@@ -31,7 +31,7 @@ export default function BlogPost() {
   const faqs = [
     { q: "What fox coloring pages do you have?", a: "Our collection features foxes in dozens of charming settings — running forest bakeries and chocolate shops, operating cozy train stations and lantern shops, managing woodland bookstores, gardening flowers, and exploring forest adventures. Each page combines cute fox characters with richly detailed backgrounds." },
     { q: "What colors work best for fox coloring?", a: "Classic red foxes look beautiful with orange-red fur, white chests, and dark ear tips. For whimsical coloring, try warm rust tones or even fantasy colors like lavender and teal. Bushy tails are the highlight — use layered strokes in 2-3 shades for a fluffy, dimensional look." },
-    { q: "Are these pages suitable for all ages?", a: "Yes! Fox coloring pages appeal to a wide age range. Kids love the cute fox characters and their imaginative jobs, while adults enjoy the detailed forest backgrounds, shop interiors, and cozy atmosphere. Most pages are rated Medium difficulty." }
+    { q: "Are these pages suitable for all ages?", a: "Fox coloring pages include cute characters, imaginative jobs, detailed forest backgrounds, and shop interiors. Most pages are rated Medium difficulty." }
   ];
 
   return (
@@ -40,9 +40,9 @@ export default function BlogPost() {
       <article className="page-container py-12 sm:py-16">
         <div className="max-w-3xl mx-auto">
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
-            <Link href="/" className="text-rose hover:underline">Home</Link>
+            <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
-            <Link href="/blog" className="text-rose hover:underline">Blog</Link>
+            <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Cute Fox Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 8 min read</p>
@@ -50,7 +50,7 @@ export default function BlogPost() {
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Discover adorable cute fox coloring pages! Foxes running forest bakeries, chocolate shops, bookstores, candle shops, and woodland adventures. Free printable JPG downloads for kids and adults....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
+            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Foxes Make the Perfect Coloring Subject</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Foxes are naturally charismatic — with their pointed ears, bushy tails, and clever expressions, they bring personality to every scene. Our collection places foxes in the coziest, most imaginative settings, from running chocolate factories to managing village bookstores. Each page tells a story you can bring to life with color.</p>
@@ -77,19 +77,19 @@ export default function BlogPost() {
               ))}
             </div>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore More Free Coloring Pages</h2>
-            <p className="text-cocoa/75 leading-relaxed mb-6">Ready for more coloring adventures? Visit our <Link href="/coloring-pages" className="text-rose hover:underline">complete collection of 750+ free printable coloring pages</Link> or browse our <Link href="/categories" className="text-rose hover:underline">fifteen curated categories</Link>.</p>
+            <p className="text-cocoa/75 leading-relaxed mb-6">Ready for more coloring adventures? Visit our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 750+ free printable coloring pages</Link> or browse our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link>.</p>
           </div>
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-6">Related Coloring Pages</h2>
             <div className="mb-10">
               <h3 className="text-xl font-bold text-cocoa mb-4">✨ Related Coloring Pages</h3>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
-                <Link href="/coloring/tiny-fox-running-a-forest-bake" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🥖</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Fox Forest Bakery</span></div></Link>
-                <Link href="/coloring/tiny-fox-running-a-chocolate-a" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍫</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Fox Chocolate Shop</span></div></Link>
-                <Link href="/coloring/tiny-fox-operating-a-forest-te" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍵</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Fox Forest Tea House</span></div></Link>
-                <Link href="/coloring/tiny-fox-managing-a-cozy-villa" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🏘️</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Fox Cozy Village</span></div></Link>
-                <Link href="/coloring/fox-gardening-flowers-an" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🌸</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Fox Gardening Flowers</span></div></Link>
-                <Link href="/coloring/tiny-fox-driving-a-forest-adve" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🚙</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Fox Forest Adventure</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-fox-running-a-forest-bake" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🥖</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Fox Forest Bakery</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-fox-running-a-chocolate-a" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍫</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Fox Chocolate Shop</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-fox-operating-a-forest-te" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍵</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Fox Forest Tea House</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-fox-managing-a-cozy-villa" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🏘️</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Fox Cozy Village</span></div></Link>
+                <Link prefetch={false} href="/coloring/fox-gardening-flowers-an" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🌸</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Fox Gardening Flowers</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-fox-driving-a-forest-adve" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🚙</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Fox Forest Adventure</span></div></Link>
               </div>
             </div>
             <RelatedArticles categoryId="cute-animals" type="coloring" count={6} title="Coloring Pages You'll Love" />

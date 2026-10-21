@@ -40,9 +40,9 @@ export default function BlogPost() {
         <div className="max-w-3xl mx-auto">
           
           <nav className="mb-6 text-sm">
-            <Link href="/" className="text-rose hover:underline">Home</Link>
+            <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
-            <Link href="/blog" className="text-rose hover:underline">Blog</Link>
+            <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
           </nav>
 
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">
@@ -50,7 +50,7 @@ export default function BlogPost() {
           </h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-03 · 8 min read</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
+            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
           <AdBanner slot="blog-top" className="mb-8" />
 
@@ -75,7 +75,7 @@ export default function BlogPost() {
 
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-4">Benefits of Fantasy-Themed Coloring</h2>
-            <p className="text-cocoa/80 leading-relaxed mb-6">Fantasy coloring encourages creative thinking and storytelling. As you color, you naturally imagine the stories behind each scene—what adventures do these characters have? This form of creative play is beneficial for both children developing their imagination and adults seeking creative stress relief.</p>
+            <p className="text-cocoa/80 leading-relaxed mb-6">Fantasy coloring encourages creative thinking and storytelling. As you color, you naturally imagine the stories behind each scene—what adventures do these characters have? This form of creative play is beneficial for both children developing their imagination and adults seeking creative quiet creative time.</p>
           </section>
 
           <AdBanner slot="blog-middle" className="my-10" />
@@ -83,10 +83,10 @@ export default function BlogPost() {
           <section className="mb-12">
             <h2 className="text-2xl font-bold text-cocoa mb-6">Explore These Fantasy Coloring Pages</h2>
             <p className="text-cocoa/80 mb-4">
-              Check out these featured coloring pages: <Link href="/coloring/dragon-bakery-village" className="text-rose hover:underline">Dragon Bakery Village Coloring Page</Link>, <Link href="/coloring/duck-unicorn-garden" className="text-rose hover:underline">Duck Unicorn Garden Coloring Page</Link>, <Link href="/coloring/magic-bunny-wizard-cottage" className="text-rose hover:underline">Magic Bunny Wizard Cottage Coloring Page</Link>, <Link href="/coloring/animal-market-square" className="text-rose hover:underline">Animal Market Square Coloring Page</Link>.
+              Check out these featured coloring pages: <Link prefetch={false} href="/coloring/dragon-bakery-village" className="text-rose hover:underline">Dragon Bakery Village Coloring Page</Link>, <Link prefetch={false} href="/coloring/duck-unicorn-garden" className="text-rose hover:underline">Duck Unicorn Garden Coloring Page</Link>, <Link prefetch={false} href="/coloring/magic-bunny-wizard-cottage" className="text-rose hover:underline">Magic Bunny Wizard Cottage Coloring Page</Link>, <Link prefetch={false} href="/coloring/animal-market-square" className="text-rose hover:underline">Animal Market Square Coloring Page</Link>.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-6">
-              <Link href="/coloring/dragon-bakery-village" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
+              <Link prefetch={false} href="/coloring/dragon-bakery-village" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-lg overflow-hidden bg-cream flex-shrink-0">
                     <Image src="/images/coloring/10_fantasy_dragon_bakery_village_.webp" alt="Dragon Bakery Village Coloring Page" width={48} height={48} className="object-cover w-full h-full" />
@@ -97,7 +97,7 @@ export default function BlogPost() {
                   </div>
                 </div>
               </Link>
-              <Link href="/coloring/duck-unicorn-garden" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
+              <Link prefetch={false} href="/coloring/duck-unicorn-garden" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-lg overflow-hidden bg-cream flex-shrink-0">
                     <Image src="/images/coloring/13_Duck_Unicorn_Garden.webp" alt="Duck Unicorn Garden Coloring Page" width={48} height={48} className="object-cover w-full h-full" />
@@ -108,7 +108,7 @@ export default function BlogPost() {
                   </div>
                 </div>
               </Link>
-              <Link href="/coloring/magic-bunny-wizard-cottage" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
+              <Link prefetch={false} href="/coloring/magic-bunny-wizard-cottage" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-lg overflow-hidden bg-cream flex-shrink-0">
                     <Image src="/images/coloring/19_Magic_Bunny_Wizard_Cottage.webp" alt="Magic Bunny Wizard Cottage Coloring Page" width={48} height={48} className="object-cover w-full h-full" />
@@ -119,7 +119,7 @@ export default function BlogPost() {
                   </div>
                 </div>
               </Link>
-              <Link href="/coloring/animal-market-square" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
+              <Link prefetch={false} href="/coloring/animal-market-square" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-lg overflow-hidden bg-cream flex-shrink-0">
                     <Image src="/images/coloring/1_fantasy_animal_market_square__.webp" alt="Animal Market Square Coloring Page" width={48} height={48} className="object-cover w-full h-full" />
@@ -130,7 +130,7 @@ export default function BlogPost() {
                   </div>
                 </div>
               </Link>
-              <Link href="/coloring/tiny-dragon-tea-shop" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
+              <Link prefetch={false} href="/coloring/tiny-dragon-tea-shop" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-lg overflow-hidden bg-cream flex-shrink-0">
                     <Image src="/images/coloring/20_Tiny_Dragon_Tea_Shop.webp" alt="Tiny Dragon Tea Shop Coloring Page" width={48} height={48} className="object-cover w-full h-full" />
@@ -141,7 +141,7 @@ export default function BlogPost() {
                   </div>
                 </div>
               </Link>
-              <Link href="/coloring/woodland-train-station" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
+              <Link prefetch={false} href="/coloring/woodland-train-station" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-lg overflow-hidden bg-cream flex-shrink-0">
                     <Image src="/images/coloring/2_fantasy_woodland_train_station.webp" alt="Woodland Train Station Coloring Page" width={48} height={48} className="object-cover w-full h-full" />
@@ -167,7 +167,7 @@ export default function BlogPost() {
               <p className="text-cocoa/60">Colored pencils let you blend magical color gradients. Gel pens add sparkle effects to fairy wings and magical elements!</p>
             </div>
             <div className="bg-cream/30 rounded-xl p-6">
-              <h3 className="font-semibold text-cocoa mb-2">Can I create my own fantasy story from these pages?</h3>
+              <h3 className="font-semibold text-cocoa mb-2">Can I create a fantasy story from these pages?</h3>
               <p className="text-cocoa/60">Absolutely! Many of our colorists use the pages as inspiration for creative writing and storytelling.</p>
             </div>
             </div>

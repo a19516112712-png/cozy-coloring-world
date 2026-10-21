@@ -10,7 +10,7 @@ import { wordSearches } from "@/data/wordSearches";
 
 export const metadata: Metadata = generatePageMetadata({
   title: "Categories Directory | Coloring Pages, Word Search & More | Tiny Animal Worlds",
-  description: "Browse all categories — 15+ coloring themes, 1000+ word search puzzles, and 120+ blog articles. Find free printable activities for kids and adults.",
+  description: `Browse ${categories.filter(c => c.slug !== "word-search").length} coloring themes, ${wordSearches.length} word search puzzles, and ${blogPosts.length} blog articles. Find free printable activities for kids and adults.`,
   path: "/categories",
 });
 
@@ -42,8 +42,7 @@ export default function CategoriesPage() {
       </h2>
       <div className="space-y-4 max-w-3xl mx-auto mb-12">
         {coloringCats.map((category) => (
-          <Link
-            key={category.id + category.slug}
+          <Link prefetch={false} key={category.id + category.slug}
             href={`/category/${category.slug}`}
             className="group flex items-center gap-5 p-4 sm:p-5 bg-white rounded-2xl border border-blush/20 shadow-card hover:shadow-xl hover:border-rose/30 transition-all duration-300"
           >
@@ -87,8 +86,7 @@ export default function CategoriesPage() {
             <span>🔍</span> Word Search
             <span className="text-sm font-normal text-cocoa/40 ml-2">({wordSearches.length} puzzles)</span>
           </h2>
-          <Link
-            href="/word-search"
+          <Link prefetch={false} href="/word-search"
             className="group flex items-center gap-5 p-4 sm:p-5 bg-white rounded-2xl border border-blush/20 shadow-card hover:shadow-xl hover:border-rose/30 transition-all duration-300"
           >
             <div className="relative w-24 h-24 sm:w-28 sm:h-28 rounded-xl overflow-hidden bg-cream flex-shrink-0 flex items-center justify-center text-4xl">
@@ -121,8 +119,7 @@ export default function CategoriesPage() {
         </h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
           {recentBlogs.map((post) => (
-            <Link
-              key={post.slug}
+            <Link prefetch={false} key={post.slug}
               href={`/blog/${post.slug}`}
               className="group p-4 bg-white rounded-xl border border-blush/20 hover:shadow-md hover:border-rose/20 transition-all"
             >
@@ -141,16 +138,16 @@ export default function CategoriesPage() {
       <div className="text-center mt-12 pt-8 border-t border-blush/20 max-w-3xl mx-auto">
         <h2 className="text-xl font-bold text-cocoa mb-4">Explore All Content</h2>
         <div className="flex flex-wrap justify-center gap-3">
-          <Link href="/coloring-pages" className="px-5 py-2.5 bg-rose text-white rounded-pill text-sm font-semibold hover:bg-rose/90 transition-all">
+          <Link prefetch={false} href="/coloring-pages" className="px-5 py-2.5 bg-rose text-white rounded-pill text-sm font-semibold hover:bg-rose/90 transition-all">
             🎨 All Coloring Pages
           </Link>
-          <Link href="/word-search" className="px-5 py-2.5 bg-white border border-blush/20 text-cocoa rounded-pill text-sm font-semibold hover:border-rose/30 transition-all">
+          <Link prefetch={false} href="/word-search" className="px-5 py-2.5 bg-white border border-blush/20 text-cocoa rounded-pill text-sm font-semibold hover:border-rose/30 transition-all">
             🔍 Word Search Puzzles
           </Link>
-          <Link href="/blog" className="px-5 py-2.5 bg-white border border-blush/20 text-cocoa rounded-pill text-sm font-semibold hover:border-rose/30 transition-all">
+          <Link prefetch={false} href="/blog" className="px-5 py-2.5 bg-white border border-blush/20 text-cocoa rounded-pill text-sm font-semibold hover:border-rose/30 transition-all">
             📝 Blog Articles
           </Link>
-          <Link href="/collections" className="px-5 py-2.5 bg-white border border-blush/20 text-cocoa rounded-pill text-sm font-semibold hover:border-rose/30 transition-all">
+          <Link prefetch={false} href="/collections" className="px-5 py-2.5 bg-white border border-blush/20 text-cocoa rounded-pill text-sm font-semibold hover:border-rose/30 transition-all">
             📚 Collections
           </Link>
         </div>

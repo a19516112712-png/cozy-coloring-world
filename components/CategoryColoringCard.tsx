@@ -17,8 +17,7 @@ interface CategoryColoringCardProps {
 export default function CategoryColoringCard({ page }: CategoryColoringCardProps) {
   return (
     <div className="group rounded-cozy border border-blush/20 bg-white overflow-hidden shadow-card hover:shadow-hover transition-all hover:-translate-y-1">
-      <Link
-        href={`/coloring/${page.slug}`}
+      <Link prefetch={false} href={`/coloring/${page.slug}`}
         className="block relative aspect-[2/3] bg-cream overflow-hidden"
       >
         <Image
@@ -50,14 +49,13 @@ export default function CategoryColoringCard({ page }: CategoryColoringCardProps
         </div>
       </Link>
       <div className="p-4">
-        <Link href={`/coloring/${page.slug}`}>
+        <Link prefetch={false} href={`/coloring/${page.slug}`}>
           <h3 className="font-semibold text-cocoa group-hover:text-rose transition-colors line-clamp-1 text-sm">
             {page.title}
           </h3>
         </Link>
         <p className="mt-1 text-xs text-cocoa/60 line-clamp-2">{page.description}</p>
-        <Link
-          href={`/coloring/${page.slug}`}
+        <Link prefetch={false} href={`/coloring/${page.slug}`}
           className="mt-3 w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-pill bg-rose text-white text-xs font-semibold hover:bg-rose/90 transition-all"
         >
           <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">

@@ -13,7 +13,7 @@ export default function AffiliateDisclosurePage() {
   return (
     <div className="page-container py-12 sm:py-16 max-w-3xl">
       <nav className="mb-8 text-sm" aria-label="Breadcrumb">
-        <Link href="/" className="text-rose hover:underline">Home</Link>
+        <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
         <span className="mx-2 text-cocoa/30">/</span>
         <span className="text-cocoa/60">Affiliate Disclosure</span>
       </nav>
@@ -60,10 +60,10 @@ export default function AffiliateDisclosurePage() {
       <section className="mb-10">
         <h2 className="text-xl font-semibold text-cocoa">Related Pages</h2>
         <ul className="space-y-2 text-cocoa/70 mt-3">
-          <li><Link href="/about" className="text-rose hover:underline">About Us</Link> — Learn about Tiny Animal Worlds</li>
-          <li><Link href="/editorial-policy" className="text-rose hover:underline">Editorial Policy</Link> — How we create content</li>
-          <li><Link href="/terms" className="text-rose hover:underline">Terms of Use</Link> — Site usage terms</li>
-          <li><Link href="/contact" className="text-rose hover:underline">Contact</Link> — Get in touch</li>
+          <li><Link prefetch={false} href="/about" className="text-rose hover:underline">About Us</Link> — Learn about Tiny Animal Worlds</li>
+          <li><Link prefetch={false} href="/editorial-policy" className="text-rose hover:underline">Editorial Policy</Link> — How we create content</li>
+          <li><Link prefetch={false} href="/terms" className="text-rose hover:underline">Terms of Use</Link> — Site usage terms</li>
+          <li><Link prefetch={false} href="/contact" className="text-rose hover:underline">Contact</Link> — Get in touch</li>
         </ul>
       </section>
 

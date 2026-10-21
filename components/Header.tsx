@@ -18,7 +18,7 @@ export default function Header() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-2 group">
+          <Link prefetch={false} href="/" className="flex items-center gap-2 group">
             <span className="text-2xl">🎨</span>
             <span className="text-lg font-bold text-cocoa tracking-tight">
               Cozy Coloring <span className="text-rose">World</span>
@@ -28,16 +28,14 @@ export default function Header() {
           {/* Desktop Nav */}
           <nav className="hidden md:flex items-center gap-8">
             {navLinks.map((link) => (
-              <Link
-                key={link.href}
+              <Link prefetch={false} key={link.href}
                 href={link.href}
                 className="text-sm font-medium text-cocoa/80 hover:text-rose transition-colors"
               >
                 {link.label}
               </Link>
             ))}
-            <Link
-              href="/coloring-pages"
+            <Link prefetch={false} href="/coloring-pages"
               className="inline-flex items-center px-4 py-2 rounded-pill bg-rose text-white text-sm font-semibold hover:bg-rose/90 transition-all shadow-cozy hover:shadow-hover"
             >
               Start Coloring ✨
@@ -67,8 +65,7 @@ export default function Header() {
           <nav className="md:hidden pb-4 border-t border-blush/30 pt-4">
             <div className="flex flex-col gap-3">
               {navLinks.map((link) => (
-                <Link
-                  key={link.href}
+                <Link prefetch={false} key={link.href}
                   href={link.href}
                   onClick={() => setMenuOpen(false)}
                   className="text-sm font-medium text-cocoa/80 hover:text-rose transition-colors py-2"
@@ -76,8 +73,7 @@ export default function Header() {
                   {link.label}
                 </Link>
               ))}
-              <Link
-                href="/coloring-pages"
+              <Link prefetch={false} href="/coloring-pages"
                 onClick={() => setMenuOpen(false)}
                 className="inline-flex items-center justify-center px-4 py-2 rounded-pill bg-rose text-white text-sm font-semibold hover:bg-rose/90 transition-all"
               >

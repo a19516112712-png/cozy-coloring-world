@@ -30,7 +30,7 @@ const blogSchema = {
 export default function BlogPost() {
   const faqs = [
     { q: "What camping and outdoor coloring pages do you have?", a: "Our collection features adorable animals on outdoor adventures — bears camping beside mountain lakes, foxes on woodland explorations, squirrels flying hot air balloons, otters sailing houseboats, and bunnies traveling in flower caravans. Each page captures the magic of outdoor life." },
-    { q: "Are camping coloring pages good for nature-loving kids?", a: "Definitely! Camping and outdoor adventure coloring pages are perfect for kids who love nature, animals, and exploration. They inspire curiosity about the outdoors while providing a creative, screen-free activity. Many parents use them before or after real camping trips!" },
+    { q: "Are camping coloring pages good for nature-loving kids?", a: "Camping and outdoor-adventure coloring pages feature nature, animals, and exploration in a creative, screen-free format. They can be printed before or after a camping trip if the theme fits the activity." },
     { q: "What colors create the best outdoor atmosphere?", a: "For camping scenes, use deep forest greens, mountain blues, and warm campfire oranges. Sunrise and sunset sky gradients add beautiful atmosphere. Tent canvases look great in warm beige or soft olive, while campfires need layered reds, oranges, and yellows with gray smoke wisps." }
   ];
 
@@ -40,9 +40,9 @@ export default function BlogPost() {
       <article className="page-container py-12 sm:py-16">
         <div className="max-w-3xl mx-auto">
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
-            <Link href="/" className="text-rose hover:underline">Home</Link>
+            <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
-            <Link href="/blog" className="text-rose hover:underline">Blog</Link>
+            <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Cozy Animal Camping & Outdoor Adventures Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 9 min read</p>
@@ -50,7 +50,7 @@ export default function BlogPost() {
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Pack your imaginary backpack for cozy animal camping coloring pages! Bears camping by mountain lakes, foxes on woodland adventures, and squirrels in hot air balloons. Free printable JPG downloads....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
+            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Magic of Outdoor Adventure Coloring</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Camping and outdoor coloring pages transport you to peaceful natural settings — mountain lakes, forest clearings, and starry night skies. Combined with our signature cute animals, these pages offer a mini mental vacation with every coloring session. Breathe in the fresh air through your colored pencils!</p>
@@ -84,7 +84,7 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore More Free Coloring Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">This is just one delightful theme in our collection of over 650 free printable coloring pages. Browse our complete library for even more adorable animals, cozy scenes, and creative coloring adventures.</p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Ready to explore? Visit our <Link href="/coloring-pages" className="text-rose hover:underline">complete collection of 650+ free printable coloring pages</Link> or browse our <Link href="/categories" className="text-rose hover:underline">fifteen curated categories</Link>.
+              Ready to explore? Visit our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 650+ free printable coloring pages</Link> or browse our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link>.
             </p>
           </div>
           <section className="mb-10">
@@ -92,12 +92,12 @@ export default function BlogPost() {
             <div className="mb-10">
               <h3 className="text-xl font-bold text-cocoa mb-4">✨ Related Coloring Pages</h3>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
-                <Link href="/coloring/tiny-bear-camping-beside-a-mou" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🏕️</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Bear Mountain Camping</span></div></Link>
-                <Link href="/coloring/tiny-fox-driving-a-forest-adve" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🚙</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Fox Forest Adventure</span></div></Link>
-                <Link href="/coloring/tiny-squirrel-flying-a-hot-air" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎈</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Squirrel Hot Air Balloon</span></div></Link>
-                <Link href="/coloring/tiny-otter-sailing-a-cozy-hous" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">⛵</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Otter Cozy Houseboat</span></div></Link>
-                <Link href="/coloring/tiny-bunny-traveling-in-a-flow" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🌸</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Bunny Flower Caravan</span></div></Link>
-                <Link href="/coloring/tiny-bear-relaxing-in-a-woodla" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🌲</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Bear Woodland Relaxing</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-bear-camping-beside-a-mou" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🏕️</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Bear Mountain Camping</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-fox-driving-a-forest-adve" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🚙</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Fox Forest Adventure</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-squirrel-flying-a-hot-air" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎈</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Squirrel Hot Air Balloon</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-otter-sailing-a-cozy-hous" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">⛵</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Otter Cozy Houseboat</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-bunny-traveling-in-a-flow" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🌸</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Bunny Flower Caravan</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-bear-relaxing-in-a-woodla" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🌲</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Bear Woodland Relaxing</span></div></Link>
               </div>
             </div>
             <RelatedArticles categoryId="tiny-animal-worlds" type="coloring" count={6} title="Coloring Pages You'll Love" />

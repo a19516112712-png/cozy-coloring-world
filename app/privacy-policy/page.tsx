@@ -14,7 +14,7 @@ export default function PrivacyPage() {
     <div className="page-container py-12 sm:py-16">
       <div className="max-w-3xl mx-auto">
         <nav className="mb-8 text-sm" aria-label="Breadcrumb">
-          <Link href="/" className="text-rose hover:underline">Home</Link>
+          <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
           <span className="mx-2 text-cocoa/30">/</span>
           <span className="text-cocoa/60">Privacy Policy</span>
         </nav>
@@ -55,7 +55,7 @@ export default function PrivacyPage() {
             <ul className="space-y-1 text-cocoa/70">
               <li><strong>Log Data:</strong> IP address, browser type, operating system, referring URLs, pages visited, and time stamps.</li>
               <li><strong>Cookies and Similar Technologies:</strong> See our{" "}
-                <Link href="/cookie-policy" className="text-rose hover:underline">Cookie Policy</Link> for details.</li>
+                <Link prefetch={false} href="/cookie-policy" className="text-rose hover:underline">Cookie Policy</Link> for details.</li>
               <li><strong>Usage Data:</strong> Pages viewed, time spent on pages, and interaction patterns.</li>
             </ul>
           </section>
@@ -80,7 +80,7 @@ export default function PrivacyPage() {
               Cookies are small text files stored on your device by your web browser. We use cookies 
               for essential site functionality and analytics. For detailed information about the 
               cookies we use and how to manage them, please see our{" "}
-              <Link href="/cookie-policy" className="text-rose hover:underline">Cookie Policy</Link>.
+              <Link prefetch={false} href="/cookie-policy" className="text-rose hover:underline">Cookie Policy</Link>.
             </p>
           </section>
 
@@ -118,7 +118,7 @@ export default function PrivacyPage() {
                 <p className="text-sm text-cocoa/70">
                   As an Amazon Associate, we earn from qualifying purchases. Amazon may use cookies 
                   to track referrals from our Site. See our{" "}
-                  <Link href="/affiliate-disclosure" className="text-rose hover:underline">Affiliate Disclosure</Link> for more information.
+                  <Link prefetch={false} href="/affiliate-disclosure" className="text-rose hover:underline">Affiliate Disclosure</Link> for more information.
                 </p>
               </div>
             </div>
@@ -233,10 +233,10 @@ export default function PrivacyPage() {
         <section className="mb-10">
           <h2 className="text-xl font-semibold text-cocoa">Related Policies</h2>
           <ul className="space-y-2 text-cocoa/70 mt-3">
-            <li><Link href="/cookie-policy" className="text-rose hover:underline">Cookie Policy</Link> — Details about cookies we use</li>
-            <li><Link href="/terms" className="text-rose hover:underline">Terms of Use</Link> — Rules for using our site</li>
-            <li><Link href="/about" className="text-rose hover:underline">About Us</Link> — Learn who we are</li>
-            <li><Link href="/contact" className="text-rose hover:underline">Contact</Link> — Get in touch</li>
+            <li><Link prefetch={false} href="/cookie-policy" className="text-rose hover:underline">Cookie Policy</Link> — Details about cookies we use</li>
+            <li><Link prefetch={false} href="/terms" className="text-rose hover:underline">Terms of Use</Link> — Rules for using our site</li>
+            <li><Link prefetch={false} href="/about" className="text-rose hover:underline">About Us</Link> — Learn who we are</li>
+            <li><Link prefetch={false} href="/contact" className="text-rose hover:underline">Contact</Link> — Get in touch</li>
           </ul>
         </section>
 

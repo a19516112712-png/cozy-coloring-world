@@ -35,9 +35,9 @@ export default function BlogPost() {
         <div className="max-w-3xl mx-auto">
           
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
-            <Link href="/" className="text-rose hover:underline">Home</Link>
+            <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
-            <Link href="/blog" className="text-rose hover:underline">Blog</Link>
+            <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Spring and Flower Garden Coloring Pages: Free Printable Blooming Scenes</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-20 - 8 min read</p>
@@ -45,7 +45,7 @@ export default function BlogPost() {
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Spring bursts onto the page with our flower garden coloring collection! From rabbits tending sun-drenched greenhouses to cats arranging bouquets at flower markets, these pages celebrate the season of renewal. All available as free printable JPG downloads.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Joy of Spring Coloring Pages</h2>
-          <p className="text-cocoa/75 leading-relaxed mb-6">Spring pages offer the brightest, most cheerful palette of all seasons. With flowers in every color, fresh green leaves, and clear blue skies, these pages are an instant mood booster. Our collection focuses on garden settings where cute animals tend flowers and run greenhouses.</p>
+          <p className="text-cocoa/75 leading-relaxed mb-6">Spring pages use bright palettes with flowers, fresh green leaves, and clear skies. The collection focuses on garden settings where cute animals tend flowers and run greenhouses.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Greenhouse and Garden Cottage Pages</h2>
           <p className="text-cocoa/75 leading-relaxed mb-6">The rabbit flower greenhouse page is a sanctuary of blooms — a glass greenhouse with potted plants, hanging baskets, and seed trays. The garden cottage page shows a vegetable and flower garden with a picket fence and climbing roses.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Flower Market and Florist Shop Scenes</h2>
@@ -75,7 +75,7 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore More Free Coloring Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">Beyond bears, our collection features over 180 free printable coloring pages across fifteen categories. If you enjoy bear coloring pages, you will also love our cute cat coloring pages, cozy reading nook scenes, and seasonal coloring collections. Every page is free to download as a JPG.</p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Ready to start your coloring adventure? Browse our <Link href="/coloring-pages" className="text-rose hover:underline">complete collection of 180+ free printable coloring pages</Link>, or explore our <Link href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> to find exactly what you are looking for. Every page is a free JPG download with no catch.
+              Ready to start your coloring adventure? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 180+ free printable coloring pages</Link>, or explore our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> to find exactly what you are looking for. Every page is a free JPG download with no catch.
             </p>
           </div>
           
@@ -86,12 +86,12 @@ export default function BlogPost() {
           <div className="mb-10">
             <h3 className="text-xl font-bold text-cocoa mb-4">✨ Related Coloring Pages</h3>
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
-              <Link key={"cute-rabbit-flower-greenhouse"} href={`/coloring/cute-rabbit-flower-greenhouse`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cute Rabbit Flower Greenhouse</span></div></Link>
-              <Link key={"cute-cat-flower-market-bouque"} href={`/coloring/cute-cat-flower-market-bouque`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cute Cat Flower Market Bouque</span></div></Link>
-              <Link key={"cute-rabbit-flower-shop-interi"} href={`/coloring/cute-rabbit-flower-shop-interi`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cute Rabbit Flower Shop Interi</span></div></Link>
-              <Link key={"tiny-rabbit-garden-cottage-ve"} href={`/coloring/tiny-rabbit-garden-cottage-ve`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Rabbit Garden Cottage Ve</span></div></Link>
-              <Link key={"cute-fox-florist-shop-flower"} href={`/coloring/cute-fox-florist-shop-flower`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cute Fox Florist Shop Flower</span></div></Link>
-              <Link key={"spring-frog-flower-festival"} href={`/coloring/spring-frog-flower-festival`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Spring Frog Flower Festival</span></div></Link>
+              <Link prefetch={false} key={"cute-rabbit-flower-greenhouse"} href={`/coloring/cute-rabbit-flower-greenhouse`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cute Rabbit Flower Greenhouse</span></div></Link>
+              <Link prefetch={false} key={"cute-cat-flower-market-bouque"} href={`/coloring/cute-cat-flower-market-bouque`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cute Cat Flower Market Bouque</span></div></Link>
+              <Link prefetch={false} key={"cute-rabbit-flower-shop-interi"} href={`/coloring/cute-rabbit-flower-shop-interi`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cute Rabbit Flower Shop Interi</span></div></Link>
+              <Link prefetch={false} key={"tiny-rabbit-garden-cottage-ve"} href={`/coloring/tiny-rabbit-garden-cottage-ve`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Rabbit Garden Cottage Ve</span></div></Link>
+              <Link prefetch={false} key={"cute-fox-florist-shop-flower"} href={`/coloring/cute-fox-florist-shop-flower`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cute Fox Florist Shop Flower</span></div></Link>
+              <Link prefetch={false} key={"spring-frog-flower-festival"} href={`/coloring/spring-frog-flower-festival`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Spring Frog Flower Festival</span></div></Link>
             </div>
           </div>
 

@@ -40,9 +40,9 @@ export default function BlogPost() {
         <div className="max-w-3xl mx-auto">
           
           <nav className="mb-6 text-sm">
-            <Link href="/" className="text-rose hover:underline">Home</Link>
+            <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
-            <Link href="/blog" className="text-rose hover:underline">Blog</Link>
+            <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
           </nav>
 
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">
@@ -50,7 +50,7 @@ export default function BlogPost() {
           </h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-02 · 8 min read</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
+            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
           <AdBanner slot="blog-top" className="mb-8" />
 
@@ -65,7 +65,7 @@ export default function BlogPost() {
 
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-4">Our Cozy Coloring Collection</h2>
-            <p className="text-cocoa/80 leading-relaxed mb-6">Our collection includes reading nooks with comfortable armchairs, rainy day window scenes with cats dozing nearby, autumn cottage interiors with crackling fireplaces, bakery kitchens filled with freshly baked bread, and cozy coffee shop corners. Each scene is lovingly illustrated with intricate details that make coloring a meditative experience.</p>
+            <p className="text-cocoa/80 leading-relaxed mb-6">Our collection includes reading nooks with comfortable armchairs, rainy day window scenes with cats dozing nearby, autumn cottage interiors with crackling fireplaces, bakery kitchens filled with freshly baked bread, and cozy coffee shop corners. Each scene is lovingly illustrated with intricate details that make coloring a quiet experience.</p>
           </section>
 
           <section className="mb-10">
@@ -83,10 +83,10 @@ export default function BlogPost() {
           <section className="mb-12">
             <h2 className="text-2xl font-bold text-cocoa mb-6">Explore These Cozy Coloring Coloring Pages</h2>
             <p className="text-cocoa/80 mb-4">
-              Check out these featured coloring pages: <Link href="/coloring/evening-study-desk-candl" className="text-rose hover:underline">Evening Study Desk Candl Coloring Page</Link>, <Link href="/coloring/garden-reading-corner-fl" className="text-rose hover:underline">Garden Reading Corner Fl Coloring Page</Link>, <Link href="/coloring/bakery-kitchen-cakes-co" className="text-rose hover:underline">Bakery Kitchen Cakes Co Coloring Page</Link>, <Link href="/coloring/tea-room-filled-with-flow" className="text-rose hover:underline">Tea Room Filled With Flow Coloring Page</Link>.
+              Check out these featured coloring pages: <Link prefetch={false} href="/coloring/evening-study-desk-candl" className="text-rose hover:underline">Evening Study Desk Candl Coloring Page</Link>, <Link prefetch={false} href="/coloring/garden-reading-corner-fl" className="text-rose hover:underline">Garden Reading Corner Fl Coloring Page</Link>, <Link prefetch={false} href="/coloring/bakery-kitchen-cakes-co" className="text-rose hover:underline">Bakery Kitchen Cakes Co Coloring Page</Link>, <Link prefetch={false} href="/coloring/tea-room-filled-with-flow" className="text-rose hover:underline">Tea Room Filled With Flow Coloring Page</Link>.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-6">
-              <Link href="/coloring/evening-study-desk-candl" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
+              <Link prefetch={false} href="/coloring/evening-study-desk-candl" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-lg overflow-hidden bg-cream flex-shrink-0">
                     <Image src="/images/coloring/31_cozy_evening_study_desk__candl.webp" alt="Evening Study Desk Candl Coloring Page" width={48} height={48} className="object-cover w-full h-full" />
@@ -97,7 +97,7 @@ export default function BlogPost() {
                   </div>
                 </div>
               </Link>
-              <Link href="/coloring/garden-reading-corner-fl" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
+              <Link prefetch={false} href="/coloring/garden-reading-corner-fl" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-lg overflow-hidden bg-cream flex-shrink-0">
                     <Image src="/images/coloring/32_cozy_garden_reading_corner__fl.webp" alt="Garden Reading Corner Fl Coloring Page" width={48} height={48} className="object-cover w-full h-full" />
@@ -108,7 +108,7 @@ export default function BlogPost() {
                   </div>
                 </div>
               </Link>
-              <Link href="/coloring/bakery-kitchen-cakes-co" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
+              <Link prefetch={false} href="/coloring/bakery-kitchen-cakes-co" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-lg overflow-hidden bg-cream flex-shrink-0">
                     <Image src="/images/coloring/33_cozy_bakery_kitchen__cakes__co.webp" alt="Bakery Kitchen Cakes Co Coloring Page" width={48} height={48} className="object-cover w-full h-full" />
@@ -119,7 +119,7 @@ export default function BlogPost() {
                   </div>
                 </div>
               </Link>
-              <Link href="/coloring/tea-room-filled-with-flow" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
+              <Link prefetch={false} href="/coloring/tea-room-filled-with-flow" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-lg overflow-hidden bg-cream flex-shrink-0">
                     <Image src="/images/coloring/34_cozy_tea_room_filled_with_flow.webp" alt="Tea Room Filled With Flow Coloring Page" width={48} height={48} className="object-cover w-full h-full" />
@@ -130,7 +130,7 @@ export default function BlogPost() {
                   </div>
                 </div>
               </Link>
-              <Link href="/coloring/cabin-in-snowy-forest-la" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
+              <Link prefetch={false} href="/coloring/cabin-in-snowy-forest-la" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-lg overflow-hidden bg-cream flex-shrink-0">
                     <Image src="/images/coloring/35_cozy_cabin_in_snowy_forest__la.webp" alt="Cabin In Snowy Forest La Coloring Page" width={48} height={48} className="object-cover w-full h-full" />
@@ -141,7 +141,7 @@ export default function BlogPost() {
                   </div>
                 </div>
               </Link>
-              <Link href="/coloring/window-seat-during-rain" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
+              <Link prefetch={false} href="/coloring/window-seat-during-rain" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-lg overflow-hidden bg-cream flex-shrink-0">
                     <Image src="/images/coloring/36_cozy_window_seat_during_rain__.webp" alt="Window Seat During Rain Coloring Page" width={48} height={48} className="object-cover w-full h-full" />

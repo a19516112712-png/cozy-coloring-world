@@ -19,14 +19,14 @@ export default function BlogPost() {
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(bs) }} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(br) }} />
     <article className="page-container py-12 sm:py-16"><div className="max-w-3xl mx-auto">
-      <nav className="mb-6 text-sm"><Link href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link href="/blog" className="text-rose hover:underline">Blog</Link></nav>
+      <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
       <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">{title}</h1>
       <p className="text-sm text-cocoa/40 mb-8">Published {date} &middot; 7 min read</p>
       <AdBanner slot="blog-top" className="mb-8" />
       <div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Welcome to the enchanted forest! Our forest life word search puzzles capture the magic of woodland living with vocabulary like woods, mushroom, acorn, pinecone, stream, fern, moss, deer, owl, and path. Each puzzle is a walk through the forest with adorable animal guides leading the way.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
+            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Magic of Woodland Life</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">There&rsquo;s something truly special about forest life. The dappled sunlight through the trees, the crunch of leaves underfoot, the discovery of mushrooms and acorns along the path. Our forest-themed word searches bring this magic to the page with beautiful animal illustrations and carefully chosen woodland vocabulary.</p>
@@ -36,20 +36,20 @@ export default function BlogPost() {
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Seasonal Forest Changes</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">The forest changes with every season, and our puzzles reflect this beautiful diversity. Spring brings new leaves and baby animals. Summer features lush green canopies and babbling streams. Autumn covers the forest floor in colorful leaves. Winter transforms the woods into a quiet, snowy wonderland. Each season gets its own special puzzles.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Download Free Word Searches</h2>
-          <p className="text-cocoa/75 leading-relaxed mb-4">All free — no sign-up required. Browse our <Link href="/word-search" className="text-rose hover:underline">Word Search Hub</Link> for 1000+ puzzles, or check out <Link href="/category/word-search" className="text-rose hover:underline">Word Search Categories</Link>.</p>
+          <p className="text-cocoa/75 leading-relaxed mb-4">All free — no sign-up required. Browse our <Link prefetch={false} href="/word-search" className="text-rose hover:underline">Word Search Hub</Link> for 1000+ puzzles, or check out <Link prefetch={false} href="/category/word-search" className="text-rose hover:underline">Word Search Categories</Link>.</p>
           <h3 className="text-xl font-bold text-cocoa mt-8 mb-3">Featured Forest Life Word Search Puzzles</h3>
           <ul className="space-y-2 mb-6">
-            <li><Link href="/word-search/fox-forest-life-word-search" className="text-rose hover:underline">Fox Forest Life Word Search</Link></li>
-            <li><Link href="/word-search/deer-forest-life-word-search" className="text-rose hover:underline">Deer Forest Life Word Search</Link></li>
-            <li><Link href="/word-search/owl-forest-life-word-search" className="text-rose hover:underline">Owl Forest Life Word Search</Link></li>
-            <li><Link href="/word-search/squirrel-forest-life-word-search" className="text-rose hover:underline">Squirrel Forest Life Word Search</Link></li>
-            <li><Link href="/word-search/bear-forest-life-word-search" className="text-rose hover:underline">Bear Forest Life Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/fox-forest-life-word-search" className="text-rose hover:underline">Fox Forest Life Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/deer-forest-life-word-search" className="text-rose hover:underline">Deer Forest Life Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/owl-forest-life-word-search" className="text-rose hover:underline">Owl Forest Life Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/squirrel-forest-life-word-search" className="text-rose hover:underline">Squirrel Forest Life Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/bear-forest-life-word-search" className="text-rose hover:underline">Bear Forest Life Word Search</Link></li>
           </ul>
           <h3 className="text-xl font-bold text-cocoa mt-8 mb-3">Related Coloring Pages</h3>
           <ul className="space-y-2 mb-6">
-            <li><Link href="/coloring/cute-fox-reading-beside-firepl" className="text-rose hover:underline">Fox on Forest Path</Link></li>
-            <li><Link href="/coloring/cute-deer-decorating-a-woodlan" className="text-rose hover:underline">Deer in Woodland</Link></li>
-            <li><Link href="/coloring/owl-cute-owl-reading-a-book-in-a" className="text-rose hover:underline">Owl in Forest</Link></li>
+            <li><Link prefetch={false} href="/coloring/cute-fox-reading-beside-firepl" className="text-rose hover:underline">Fox on Forest Path</Link></li>
+            <li><Link prefetch={false} href="/coloring/cute-deer-decorating-a-woodlan" className="text-rose hover:underline">Deer in Woodland</Link></li>
+            <li><Link prefetch={false} href="/coloring/owl-cute-owl-reading-a-book-in-a" className="text-rose hover:underline">Owl in Forest</Link></li>
           </ul>
           <p className="text-cocoa/75 leading-relaxed mb-6">Explore 1500+ free printable coloring pages and 1000+ word search puzzles at Tiny Animal Worlds!</p>
       </div>

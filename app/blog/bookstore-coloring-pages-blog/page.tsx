@@ -38,9 +38,9 @@ export default function BlogPost() {
         <div className="max-w-3xl mx-auto">
           
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
-            <Link href="/" className="text-rose hover:underline">Home</Link>
+            <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
-            <Link href="/blog" className="text-rose hover:underline">Blog</Link>
+            <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Bookstore Coloring Pages: Free Printable Cozy Bookshop and Library Scenes</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-24 - 8 min read</p>
@@ -48,12 +48,12 @@ export default function BlogPost() {
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Get lost in the pages of our bookstore coloring pages! Charming bookshops, magical libraries, and cozy reading corners, free JPG downloads for book lovers who love to color.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
+            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Welcome to Our Collection</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">For those who love the smell of old books and the quiet comfort of a cozy bookshop, our bookstore coloring pages are a dream come true. Each page captures the magic of literary spaces: floor-to-ceiling bookshelves, window seats with reading lamps, spiral staircases in grand libraries, and sleepy bookshop cats. Every design is a love letter to book culture.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why These Pages Are So Popular</h2>
-            <p className="text-cocoa/75 leading-relaxed mb-4">Bookstore coloring pages resonate with bibliophiles because they allow us to design our dream reading spaces. Choose warm wood tones for shelves, jewel-toned book spines, and soft golden lamplight for reading areas. The repetitive patterns of books offer a soothing, meditative coloring experience. These pages celebrate the beauty of books as objects and gateways to imagination.</p>
+            <p className="text-cocoa/75 leading-relaxed mb-4">Bookstore coloring pages resonate with bibliophiles because they allow us to design our dream reading spaces. Choose warm wood tones for shelves, jewel-toned book spines, and soft golden lamplight for reading areas. The repetitive patterns of books offer a soothing, quiet coloring experience. These pages celebrate the beauty of books as objects and gateways to imagination.</p>
             <AdBanner slot="blog-mid-1" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">How to Get Beautiful Coloring Results</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">Use rich mahogany and oak for wooden shelves. Fill book spines with every color imaginable. Add warm light sources with yellow and gold around lamps and windows. Create depth with darker colors in background shelves and brighter colors for foreground books. A touch of metallic gel pen on book titles adds a magical gleam.</p>
@@ -87,7 +87,7 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore More Free Coloring Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">Book lovers will also adore our reading nook coloring pages, rainy day coloring collection, and coffee shop scenes. Explore all 180+ free printable coloring pages and find your next chapter in coloring creativity.</p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Ready to start your coloring adventure? Browse our <Link href="/coloring-pages" className="text-rose hover:underline">complete collection of 180+ free printable coloring pages</Link>, or explore our <Link href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> to find exactly what you are looking for. Every page is a free JPG download with no catch.
+              Ready to start your coloring adventure? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 180+ free printable coloring pages</Link>, or explore our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> to find exactly what you are looking for. Every page is a free JPG download with no catch.
             </p>
           </div>
           

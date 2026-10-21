@@ -40,9 +40,9 @@ export default function BlogPost() {
         <div className="max-w-3xl mx-auto">
           
           <nav className="mb-6 text-sm">
-            <Link href="/" className="text-rose hover:underline">Home</Link>
+            <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
-            <Link href="/blog" className="text-rose hover:underline">Blog</Link>
+            <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
           </nav>
 
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">
@@ -50,7 +50,7 @@ export default function BlogPost() {
           </h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-08 · 8 min read</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
+            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
           <AdBanner slot="blog-top" className="mb-8" />
 
@@ -83,10 +83,10 @@ export default function BlogPost() {
           <section className="mb-12">
             <h2 className="text-2xl font-bold text-cocoa mb-6">Explore These Tiny Animal Worlds Coloring Pages</h2>
             <p className="text-cocoa/80 mb-4">
-              Check out these featured coloring pages: <Link href="/coloring/harvest-squirrel-farm-market" className="text-rose hover:underline">Harvest Squirrel Farm Market Coloring Page</Link>, <Link href="/coloring/tiny-squirrel-acorn-bakery" className="text-rose hover:underline">Tiny Squirrel Acorn Bakery Coloring Page</Link>, <Link href="/coloring/squirrel-woodland-village" className="text-rose hover:underline">Squirrel Woodland Village Coloring Page</Link>, <Link href="/coloring/tiny-panda-noodle-shop" className="text-rose hover:underline">Tiny Panda Noodle Shop Coloring Page</Link>.
+              Check out these featured coloring pages: <Link prefetch={false} href="/coloring/harvest-squirrel-farm-market" className="text-rose hover:underline">Harvest Squirrel Farm Market Coloring Page</Link>, <Link prefetch={false} href="/coloring/tiny-squirrel-acorn-bakery" className="text-rose hover:underline">Tiny Squirrel Acorn Bakery Coloring Page</Link>, <Link prefetch={false} href="/coloring/squirrel-woodland-village" className="text-rose hover:underline">Squirrel Woodland Village Coloring Page</Link>, <Link prefetch={false} href="/coloring/tiny-panda-noodle-shop" className="text-rose hover:underline">Tiny Panda Noodle Shop Coloring Page</Link>.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-6">
-              <Link href="/coloring/harvest-squirrel-farm-market" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
+              <Link prefetch={false} href="/coloring/harvest-squirrel-farm-market" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-lg overflow-hidden bg-cream flex-shrink-0">
                     <Image src="/images/coloring/1_Harvest_Squirrel_Farm_Market.webp" alt="Harvest Squirrel Farm Market Coloring Page" width={48} height={48} className="object-cover w-full h-full" />
@@ -97,7 +97,7 @@ export default function BlogPost() {
                   </div>
                 </div>
               </Link>
-              <Link href="/coloring/tiny-squirrel-acorn-bakery" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
+              <Link prefetch={false} href="/coloring/tiny-squirrel-acorn-bakery" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-lg overflow-hidden bg-cream flex-shrink-0">
                     <Image src="/images/coloring/41_Tiny_Squirrel_Acorn_Bakery.webp" alt="Tiny Squirrel Acorn Bakery Coloring Page" width={48} height={48} className="object-cover w-full h-full" />
@@ -108,7 +108,7 @@ export default function BlogPost() {
                   </div>
                 </div>
               </Link>
-              <Link href="/coloring/squirrel-woodland-village" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
+              <Link prefetch={false} href="/coloring/squirrel-woodland-village" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-lg overflow-hidden bg-cream flex-shrink-0">
                     <Image src="/images/coloring/41_tiny_squirrel_woodland_village.webp" alt="Squirrel Woodland Village Coloring Page" width={48} height={48} className="object-cover w-full h-full" />
@@ -119,7 +119,7 @@ export default function BlogPost() {
                   </div>
                 </div>
               </Link>
-              <Link href="/coloring/tiny-panda-noodle-shop" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
+              <Link prefetch={false} href="/coloring/tiny-panda-noodle-shop" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-lg overflow-hidden bg-cream flex-shrink-0">
                     <Image src="/images/coloring/42_Tiny_Panda_Noodle_Shop.webp" alt="Tiny Panda Noodle Shop Coloring Page" width={48} height={48} className="object-cover w-full h-full" />
@@ -130,7 +130,7 @@ export default function BlogPost() {
                   </div>
                 </div>
               </Link>
-              <Link href="/coloring/duck-farmers-market-vege" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
+              <Link prefetch={false} href="/coloring/duck-farmers-market-vege" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-lg overflow-hidden bg-cream flex-shrink-0">
                     <Image src="/images/coloring/42_tiny_duck_farmers_market__vege.webp" alt="Duck Farmers Market Vege Coloring Page" width={48} height={48} className="object-cover w-full h-full" />
@@ -141,7 +141,7 @@ export default function BlogPost() {
                   </div>
                 </div>
               </Link>
-              <Link href="/coloring/tiny-duck-pancake-stand" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
+              <Link prefetch={false} href="/coloring/tiny-duck-pancake-stand" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-lg overflow-hidden bg-cream flex-shrink-0">
                     <Image src="/images/coloring/43_Tiny_Duck_Pancake_Stand.webp" alt="Tiny Duck Pancake Stand Coloring Page" width={48} height={48} className="object-cover w-full h-full" />

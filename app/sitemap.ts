@@ -1,11 +1,11 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/site";
 import { categories } from "@/data/categories";
-import { coloringPages } from "@/data/coloring-pages";
+import { indexableColoringPages as coloringPages } from "@/lib/coloringCatalog";
 import { blogPosts } from "@/data/blogPosts";
 import { collections } from "@/data/collections";
 import { faqPages } from "@/data/faqs";
-import { wordSearches } from "@/data/wordSearches";
+import { indexableWordSearches } from "@/lib/wordSearchCatalog";
 import { tagCategories } from "@/data/tagCategories";
 
 export const dynamic = "force-static";
@@ -84,6 +84,11 @@ const staleColoringSlugs = new Set([
   "tiny-bunny-running-a-strawberr-副本",
 ]);
 
+const noindexCategorySlugs = new Set([
+  "christmas-coloring",
+  "halloween-coloring",
+]);
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = SITE_URL;
   const now = new Date();
@@ -109,7 +114,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   // Category routes
-  const categoryRoutes: MetadataRoute.Sitemap = categories.map((cat) => ({
+  const categoryRoutes: MetadataRoute.Sitemap = categories.filter((cat) => !noindexCategorySlugs.has(cat.slug)).map((cat) => ({
     url: `${baseUrl}/category/${cat.slug}`,
     lastModified: now,
     changeFrequency: "weekly",
@@ -158,7 +163,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.5,
   }));
 
-  const wordSearchRoutes: MetadataRoute.Sitemap = wordSearches.map((ws) => ({
+  const wordSearchRoutes: MetadataRoute.Sitemap = indexableWordSearches.map((ws) => ({
     url: `${baseUrl}/word-search/${ws.slug}`,
     lastModified: new Date(ws.createdAt || now),
     changeFrequency: "weekly",

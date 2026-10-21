@@ -1,18 +1,20 @@
 "use client";
 
-import { generateWordSearchGrid } from "@/lib/wordSearchUtils";
+import type { WordSearchPuzzle } from "@/lib/wordSearchUtils";
 
 interface Props {
-  wordList: string[];
-  difficulty: "Easy" | "Medium" | "Hard";
+  puzzle: WordSearchPuzzle;
   title: string;
 }
 
-export default function PrintButton({ wordList, difficulty, title }: Props) {
+export default function PrintButton({ puzzle, title }: Props) {
   const handlePrint = () => {
-    const { grid, size } = generateWordSearchGrid(wordList, difficulty);
+    const { grid, size, words, difficulty } = puzzle;
+    const escapeHtml = (value: string) => value.replace(/[&<>"']/g, (character) => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
+    })[character]!);
 
-    const cellPx = size > 12 ? 30 : 36;
+    const cellPx = Math.min(36, Math.floor(560 / size));
     const cellFont = size > 12 ? "10pt" : "12pt";
     const gridGap = "0.5px";
 
@@ -28,10 +30,10 @@ export default function PrintButton({ wordList, difficulty, title }: Props) {
       )
       .join("");
 
-    const wordsHtml = wordList
+    const wordsHtml = words
       .map(
         (w) =>
-          `<span style="font-size:10pt;background:#f0f0f0;padding:3px 10px;border-radius:4px;border:1px solid #ddd;text-transform:capitalize;margin:3px">${w}</span>`
+          `<span style="font-size:10pt;background:#f0f0f0;padding:3px 10px;border-radius:4px;border:1px solid #ddd;text-transform:capitalize;margin:3px">${escapeHtml(w.labels.join(" / "))}</span>`
       )
       .join("");
 
@@ -39,7 +41,7 @@ export default function PrintButton({ wordList, difficulty, title }: Props) {
 <html>
 <head>
 <meta charset="utf-8">
-<title>${title}</title>
+<title>${escapeHtml(title)}</title>
 <style>
   *{margin:0;padding:0;box-sizing:border-box}
   body{font-family:Georgia,'Times New Roman',serif;color:#000;padding:0.4in;max-width:100%}
@@ -49,7 +51,7 @@ export default function PrintButton({ wordList, difficulty, title }: Props) {
   .words-label{font-size:10pt;font-weight:bold;margin:0 0 5px 0}
   .words-list{display:flex;flex-wrap:wrap;gap:4px}
   .grid-wrap{text-align:center;margin:14px 0}
-  .grid{display:inline-grid;grid-template-columns:repeat(${size},${cellPx}px);gap:${gridGap};border:2px solid #333}
+  .grid{display:inline-grid;grid-template-columns:repeat(${size},${cellPx}px);gap:${gridGap};border:2px solid #333;break-inside:avoid}
   .footer{margin-top:18px;padding-top:8px;border-top:1px solid #ccc;text-align:center}
   .footer a{font-size:8pt;color:#888;text-decoration:none}
   .footer p{font-size:7pt;color:#aaa;margin:2px 0 0 0}
@@ -57,8 +59,8 @@ export default function PrintButton({ wordList, difficulty, title }: Props) {
 </style>
 </head>
 <body>
-<h1>${title}</h1>
-<p class="meta">Difficulty: ${difficulty} &bull; ${wordList.length} words</p>
+<h1>${escapeHtml(title)}</h1>
+<p class="meta">Difficulty: ${difficulty} &bull; ${words.length} words</p>
 <div class="words">
   <p class="words-label">Words to Find:</p>
   <div class="words-list">${wordsHtml}</div>

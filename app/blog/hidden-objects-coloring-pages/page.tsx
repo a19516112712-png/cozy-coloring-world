@@ -31,7 +31,7 @@ export default function BlogPost() {
   const faqs = [
     { q: "What are hidden objects coloring pages?", a: "Hidden objects coloring pages combine coloring fun with a search-and-find challenge. Each page features a detailed scene with a specific number of hidden items to discover — like 8 hidden books in a library or 10 hidden objects in a village market. You color the scene AND hunt for hidden treasures!" },
     { q: "How many hidden items are in each page?", a: "Our hidden objects pages typically contain 8-10 items to find. For example, the animal library page hides 8 books, the fox bookstore hides 8 objects, the frog bakery hides 10 items, and the bear flower shop hides 10 objects. Each page clearly states how many items to hunt for." },
-    { q: "Are these suitable for classroom activities?", a: "Absolutely! Hidden objects coloring pages are fantastic for classrooms. They develop observation skills, patience, and attention to detail while providing creative coloring fun. Teachers love using them as engaging, screen-free activities." }
+    { q: "Are these suitable for classroom activities?", a: "Absolutely! Hidden objects coloring pages are fantastic for classrooms. They develop observation skills, patience, and attention to detail while providing creative coloring fun. Teachers can use them as engaging, screen-free activities." }
   ];
 
   return (
@@ -40,9 +40,9 @@ export default function BlogPost() {
       <article className="page-container py-12 sm:py-16">
         <div className="max-w-3xl mx-auto">
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
-            <Link href="/" className="text-rose hover:underline">Home</Link>
+            <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
-            <Link href="/blog" className="text-rose hover:underline">Blog</Link>
+            <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Hidden Objects & Search-and-Find Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 9 min read</p>
@@ -50,7 +50,7 @@ export default function BlogPost() {
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Challenge your observation skills with hidden objects coloring pages! Search for hidden books, treasures, objects, and surprises in cozy animal scenes. Free printable JPG downloads for kids and adults...</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
+            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Double Fun of Hidden Objects Coloring</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Why choose between coloring and puzzle games when you can have both? Our hidden objects coloring pages offer a unique two-in-one experience: first, search the detailed scene to find all the hidden items, then bring the entire illustration to life with color. It is coloring with a delightful twist!</p>
@@ -82,7 +82,7 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore More Free Coloring Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">This is just one delightful theme in our collection of over 650 free printable coloring pages. Browse our complete library for even more adorable animals, cozy scenes, and creative coloring adventures. Every page is a free high-quality JPG download.</p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Ready to explore? Visit our <Link href="/coloring-pages" className="text-rose hover:underline">complete collection of 650+ free printable coloring pages</Link> or browse our <Link href="/categories" className="text-rose hover:underline">fifteen curated categories</Link>.
+              Ready to explore? Visit our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 650+ free printable coloring pages</Link> or browse our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link>.
             </p>
           </div>
           <section className="mb-10">
@@ -90,12 +90,12 @@ export default function BlogPost() {
             <div className="mb-10">
               <h3 className="text-xl font-bold text-cocoa mb-4">✨ Related Coloring Pages</h3>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
-                <Link href="/coloring/animal-library-with-hidden-boo" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">📚</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Animal Library Hidden Books</span></div></Link>
-                <Link href="/coloring/fox-bookstore-with-8-hidden-ob" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🦊</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Fox Bookstore Hidden Objects</span></div></Link>
-                <Link href="/coloring/frog-bakery-with-10-hidden-obj" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🐸</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Frog Bakery Hidden Objects</span></div></Link>
-                <Link href="/coloring/bear-flower-shop-with-10-hidde" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🐻</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Bear Flower Shop Hidden Objects</span></div></Link>
-                <Link href="/coloring/animal-village-market-with-10" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🏘️</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Village Market Hidden Objects</span></div></Link>
-                <Link href="/coloring/bunny-cottage-garden-with-8-hi" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🐰</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Bunny Garden Hidden Objects</span></div></Link>
+                <Link prefetch={false} href="/coloring/animal-library-with-hidden-boo" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">📚</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Animal Library Hidden Books</span></div></Link>
+                <Link prefetch={false} href="/coloring/fox-bookstore-with-8-hidden-ob" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🦊</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Fox Bookstore Hidden Objects</span></div></Link>
+                <Link prefetch={false} href="/coloring/frog-bakery-with-10-hidden-obj" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🐸</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Frog Bakery Hidden Objects</span></div></Link>
+                <Link prefetch={false} href="/coloring/bear-flower-shop-with-10-hidde" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🐻</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Bear Flower Shop Hidden Objects</span></div></Link>
+                <Link prefetch={false} href="/coloring/animal-village-market-with-10" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🏘️</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Village Market Hidden Objects</span></div></Link>
+                <Link prefetch={false} href="/coloring/bunny-cottage-garden-with-8-hi" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🐰</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Bunny Garden Hidden Objects</span></div></Link>
               </div>
             </div>
             <RelatedArticles categoryId="cozy-coloring" type="coloring" count={6} title="Coloring Pages You'll Love" />

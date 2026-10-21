@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { blogPosts } from "@/data/blogPosts";
-import { coloringPages } from "@/data/coloring-pages";
+import { indexableColoringPages as coloringPages } from "@/lib/coloringCatalog";
 
 interface Props {
   categoryId?: string;
@@ -68,8 +68,7 @@ export default function RelatedArticles({
       </h3>
       <div className="space-y-3">
         {items.map((item) => (
-          <Link
-            key={item.slug}
+          <Link prefetch={false} key={item.slug}
             href={type === "coloring" ? `/coloring/${item.slug}` : `/blog/${item.slug}`}
             className="flex items-center gap-3 p-3 rounded-xl hover:bg-cream transition-colors group"
           >

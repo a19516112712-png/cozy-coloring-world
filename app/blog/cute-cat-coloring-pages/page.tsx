@@ -38,9 +38,9 @@ export default function BlogPost() {
         <div className="max-w-3xl mx-auto">
           
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
-            <Link href="/" className="text-rose hover:underline">Home</Link>
+            <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
-            <Link href="/blog" className="text-rose hover:underline">Blog</Link>
+            <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Cute Cat Coloring Pages: Free Printable Cozy Kitty Scenes for Coloring Lovers</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-21 - 8 min read</p>
@@ -48,7 +48,7 @@ export default function BlogPost() {
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Discover purr-fectly adorable cute cat coloring pages! From cozy cafes and bookshops to rainy window scenes and knitting rooms, free JPG downloads for cat lovers everywhere.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
+            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Welcome to Our Collection</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">Cats and coloring are a match made in coziness heaven. From cats curled up in bookshop windows to kitties baking cupcakes and felines tending greenhouse gardens, our cute cat coloring page collection celebrates cats in their most charming moments. Every page is a free JPG download, ready to print and color.</p>
@@ -87,7 +87,7 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore More Free Coloring Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">If you love our cat coloring pages, you will adore our bookstore coloring pages (featuring cats in libraries), coffee shop scenes (cats as cafe companions), and rainy day coloring collection (cozy cats by windows). With 180+ free printable coloring pages, there is always something new to discover.</p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Ready to start your coloring adventure? Browse our <Link href="/coloring-pages" className="text-rose hover:underline">complete collection of 180+ free printable coloring pages</Link>, or explore our <Link href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> to find exactly what you are looking for. Every page is a free JPG download with no catch.
+              Ready to start your coloring adventure? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 180+ free printable coloring pages</Link>, or explore our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> to find exactly what you are looking for. Every page is a free JPG download with no catch.
             </p>
           </div>
           

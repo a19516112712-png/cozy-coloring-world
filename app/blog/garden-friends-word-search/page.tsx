@@ -19,14 +19,14 @@ export default function BlogPost() {
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(bs) }} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(br) }} />
     <article className="page-container py-12 sm:py-16"><div className="max-w-3xl mx-auto">
-      <nav className="mb-6 text-sm"><Link href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link href="/blog" className="text-rose hover:underline">Blog</Link></nav>
+      <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
       <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">{title}</h1>
       <p className="text-sm text-cocoa/40 mb-8">Published {date} &middot; 7 min read</p>
       <AdBanner slot="blog-top" className="mb-8" />
       <div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Welcome to the garden! Our garden friends word search puzzles celebrate the tiny creatures and beautiful plants that make gardens magical. With words like flower, seed, soil, butterfly, bee, ladybug, watering, bloom, and vine, kids explore the wonders of garden life one word at a time.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
+            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Tiny Garden Creatures</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Gardens are bustling with life! Butterflies flutter from flower to flower, bees buzz busily collecting nectar, ladybugs crawl along stems, and worms wiggle through rich soil. Our garden friends puzzles introduce these charming creatures and the vocabulary of their world. Children learn to appreciate the smallest garden helpers.</p>
@@ -34,22 +34,22 @@ export default function BlogPost() {
           <p className="text-cocoa/75 leading-relaxed mb-4">Garden-themed word searches naturally support science and language learning. Kids learn plant parts (seed, root, stem, leaf, flower), garden actions (planting, watering, growing, blooming), and garden wildlife (butterfly, bee, ladybug, bird, worm). The gentle, nature-focused theme is perfect for quiet classroom time or rainy day activities.</p>
           <AdBanner slot="blog-mid" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Perfect for Spring Learning</h2>
-          <p className="text-cocoa/75 leading-relaxed mb-4">These puzzles shine brightest in spring when gardens come alive! Use them alongside seed-planting activities, butterfly life cycle lessons, or nature journal projects. The garden theme connects indoor learning with outdoor exploration. Many teachers incorporate these puzzles into their spring curriculum.</p>
+          <p className="text-cocoa/75 leading-relaxed mb-4">These garden puzzles can be paired with seed planting, a butterfly-life-cycle lesson, a nature journal, or another spring activity after reviewing the word list.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Download Free Word Searches</h2>
-          <p className="text-cocoa/75 leading-relaxed mb-4">All free — no sign-up required. Browse our <Link href="/word-search" className="text-rose hover:underline">Word Search Hub</Link> for 1000+ puzzles, or check out <Link href="/category/word-search" className="text-rose hover:underline">Word Search Categories</Link>.</p>
+          <p className="text-cocoa/75 leading-relaxed mb-4">All free — no sign-up required. Browse our <Link prefetch={false} href="/word-search" className="text-rose hover:underline">Word Search Hub</Link> for 1000+ puzzles, or check out <Link prefetch={false} href="/category/word-search" className="text-rose hover:underline">Word Search Categories</Link>.</p>
           <h3 className="text-xl font-bold text-cocoa mt-8 mb-3">Featured Garden Friends Word Search Puzzles</h3>
           <ul className="space-y-2 mb-6">
-            <li><Link href="/word-search/bunny-garden-friends-word-search" className="text-rose hover:underline">Bunny Garden Friends Word Search</Link></li>
-            <li><Link href="/word-search/hedgehog-garden-friends-word-search" className="text-rose hover:underline">Hedgehog Garden Friends Word Search</Link></li>
-            <li><Link href="/word-search/cat-garden-friends-word-search" className="text-rose hover:underline">Cat Garden Friends Word Search</Link></li>
-            <li><Link href="/word-search/frog-garden-friends-word-search" className="text-rose hover:underline">Frog Garden Friends Word Search</Link></li>
-            <li><Link href="/word-search/frog-garden-friends-word-search" className="text-rose hover:underline">Frog Garden Friends Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/bunny-garden-friends-word-search" className="text-rose hover:underline">Bunny Garden Friends Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/hedgehog-garden-friends-word-search" className="text-rose hover:underline">Hedgehog Garden Friends Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/cat-garden-friends-word-search" className="text-rose hover:underline">Cat Garden Friends Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/frog-garden-friends-word-search" className="text-rose hover:underline">Frog Garden Friends Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/frog-garden-friends-word-search" className="text-rose hover:underline">Frog Garden Friends Word Search</Link></li>
           </ul>
           <h3 className="text-xl font-bold text-cocoa mt-8 mb-3">Related Coloring Pages</h3>
           <ul className="space-y-2 mb-6">
-            <li><Link href="/coloring/29-cute-bunny-selling-carrots-and" className="text-rose hover:underline">Bunny in Garden</Link></li>
-            <li><Link href="/coloring/cute-hedgehog-exploring-librar" className="text-rose hover:underline">Hedgehog Flower Garden</Link></li>
-            <li><Link href="/coloring/cute-cat-greenhouse-cottage-f" className="text-rose hover:underline">Cat in Greenhouse</Link></li>
+            <li><Link prefetch={false} href="/coloring/29-cute-bunny-selling-carrots-and" className="text-rose hover:underline">Bunny in Garden</Link></li>
+            <li><Link prefetch={false} href="/coloring/cute-hedgehog-exploring-librar" className="text-rose hover:underline">Hedgehog Flower Garden</Link></li>
+            <li><Link prefetch={false} href="/coloring/cute-cat-greenhouse-cottage-f" className="text-rose hover:underline">Cat in Greenhouse</Link></li>
           </ul>
           <p className="text-cocoa/75 leading-relaxed mb-6">Explore 1500+ free printable coloring pages and 1000+ word search puzzles at Tiny Animal Worlds!</p>
       </div>

@@ -38,9 +38,9 @@ export default function BlogPost() {
         <div className="max-w-3xl mx-auto">
           
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
-            <Link href="/" className="text-rose hover:underline">Home</Link>
+            <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
-            <Link href="/blog" className="text-rose hover:underline">Blog</Link>
+            <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Lantern Festival & Celebration Coloring Pages: Magical Night Scenes</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-20 — 9 min read</p>
@@ -51,7 +51,7 @@ export default function BlogPost() {
               There is something truly magical about a festival at night. Hundreds of paper lanterns floating into the sky, their warm glow reflected in the water below. Streets lined with colorful decorations, music drifting through the air, and the joyful chatter of a community coming together to celebrate. Our lantern festival and celebration coloring pages capture these enchanting nighttime gatherings, featuring adorable animals enjoying seasonal festivities. Every page is a free JPG download.
             </p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
+            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Enchantment of Night Festival Coloring Pages</h2>
@@ -119,10 +119,10 @@ export default function BlogPost() {
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">More Celebrations to Discover</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
-              If celebration pages inspire you, explore our <Link href="/blog/fantasy-coloring-pages" className="text-rose hover:underline">fantasy coloring pages</Link> for more magical scenes, and our <Link href="/blog/tiny-animal-coloring-pages" className="text-rose hover:underline">tiny animal coloring pages</Link> for miniature world adventures. For cozy night scenes, visit our <Link href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy coloring pages collection</Link>.
+              If celebration pages inspire you, explore our <Link prefetch={false} href="/blog/fantasy-coloring-pages" className="text-rose hover:underline">fantasy coloring pages</Link> for more magical scenes, and our <Link prefetch={false} href="/blog/tiny-animal-coloring-pages" className="text-rose hover:underline">tiny animal coloring pages</Link> for miniature world adventures. For cozy night scenes, visit our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy coloring pages collection</Link>.
             </p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Discover your next celebration in our <Link href="/coloring-pages" className="text-rose hover:underline">complete collection of 300+ free printable coloring pages</Link>.
+              Discover your next celebration in our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 300+ free printable coloring pages</Link>.
             </p>
           </div>
           

@@ -1,3 +1,5 @@
+import { coloringPages } from "./coloring-pages";
+
 export interface TagCategory {
   slug: string;
   title: string;
@@ -6,7 +8,7 @@ export interface TagCategory {
   pageCount: number;
 }
 
-export const tagCategories: TagCategory[] = [
+const tagDefinitions: TagCategory[] = [
   {
     "slug": "tag-printable",
     "title": "Printable Coloring Pages",
@@ -708,3 +710,14 @@ export const tagCategories: TagCategory[] = [
     "pageCount": 15
   }
 ];
+
+export function getTagPages(tag: Pick<TagCategory, "tag">) {
+  return coloringPages
+    .filter((page) => page.tags?.includes(tag.tag))
+    .sort((a, b) => b.createdAt.localeCompare(a.createdAt));
+}
+
+// Routes and sitemaps share the same non-empty inventory and live counts.
+export const tagCategories: TagCategory[] = tagDefinitions
+  .map((tag) => ({ ...tag, pageCount: getTagPages(tag).length }))
+  .filter((tag) => tag.pageCount > 0);

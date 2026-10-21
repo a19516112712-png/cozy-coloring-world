@@ -19,34 +19,34 @@ export default function BlogPost() {
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(bs) }} />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(br) }} />
     <article className="page-container py-12 sm:py-16"><div className="max-w-3xl mx-auto">
-      <nav className="mb-6 text-sm"><Link href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link href="/blog" className="text-rose hover:underline">Blog</Link></nav>
+      <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
       <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">{title}</h1>
       <p className="text-sm text-cocoa/40 mb-8">Published {date} &middot; 7 min read</p>
       <AdBanner slot="blog-top" className="mb-8" />
       <div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">In a world dominated by screens, finding engaging screen-free activities for kids can feel like a challenge. Our collection of 2000+ free printable word search puzzles and coloring pages is the ultimate screen-free solution — keeping children entertained, learning, and creating without a single pixel in sight.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
+            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Power of Unplugged Play</h2>
-          <p className="text-cocoa/75 leading-relaxed mb-4">Screen-free activities offer benefits that digital games simply cannot match. Word searches develop focused attention, visual scanning, and persistence. Coloring pages build fine motor skills, color awareness, and creative confidence. Both activities provide calming, meditative experiences that help children regulate emotions and reduce overstimulation from screens.</p>
+          <p className="text-cocoa/75 leading-relaxed mb-4">Word searches and coloring pages provide two screen-free activity formats. Users can search a printed letter grid or color an illustration without an app, account, or connected device.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Easy Transition Away from Screens</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Transitioning from screen time to offline activities can be tough. Our strategy: make the offline option MORE appealing. Print a colorful stack of animal word searches and coloring pages, set out fresh crayons or colored pencils, and create an inviting activity station. The adorable animal themes naturally draw kids in — no battles required.</p>
           <AdBanner slot="blog-mid" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Perfect for Travel, Restaurants, and Waiting Rooms</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Printable activities are the ultimate on-the-go entertainment. Keep a folder of word searches and coloring pages in your bag for restaurants, doctor's appointments, long car rides, and flights. Add a small pouch of colored pencils and you have instant, quiet entertainment that works anywhere — no Wi-Fi, no batteries, no screens.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Download Free Printables</h2>
-          <p className="text-cocoa/75 leading-relaxed mb-4">All free — no sign-up. Browse <Link href="/word-search" className="text-rose hover:underline">1000+ Word Search Puzzles</Link> and <Link href="/coloring-pages" className="text-rose hover:underline">1600+ Coloring Pages</Link>.</p>
+          <p className="text-cocoa/75 leading-relaxed mb-4">All free — no sign-up. Browse <Link prefetch={false} href="/word-search" className="text-rose hover:underline">1000+ Word Search Puzzles</Link> and <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">1600+ Coloring Pages</Link>.</p>
           <h3 className="text-xl font-bold text-cocoa mt-8 mb-3">Featured Word Search Puzzles</h3>
-          <ul className="space-y-2 mb-6"><li><Link href="/word-search/fox-forest-animals-word-search" className="text-rose hover:underline">Fox Forest Animals Word Search</Link></li>
-            <li><Link href="/word-search/bunny-baby-animals-word-search" className="text-rose hover:underline">Bunny Baby Animals Word Search</Link></li>
-            <li><Link href="/word-search/cat-pets-word-search" className="text-rose hover:underline">Cat Pets Word Search</Link></li>
-            <li><Link href="/word-search/bear-woodland-animals-word-search" className="text-rose hover:underline">Bear Woodland Animals Word Search</Link></li>
-            <li><Link href="/word-search/raccoon-nocturnal-animals-word-search" className="text-rose hover:underline">Raccoon Nocturnal Animals Word Search</Link></li></ul>
+          <ul className="space-y-2 mb-6"><li><Link prefetch={false} href="/word-search/fox-forest-animals-word-search" className="text-rose hover:underline">Fox Forest Animals Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/bunny-baby-animals-word-search" className="text-rose hover:underline">Bunny Baby Animals Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/cat-pets-word-search" className="text-rose hover:underline">Cat Pets Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/bear-woodland-animals-word-search" className="text-rose hover:underline">Bear Woodland Animals Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/raccoon-nocturnal-animals-word-search" className="text-rose hover:underline">Raccoon Nocturnal Animals Word Search</Link></li></ul>
           <h3 className="text-xl font-bold text-cocoa mt-8 mb-3">Related Coloring Pages</h3>
-          <ul className="space-y-2 mb-6"><li><Link href="/coloring/fox-library-ladder-scene" className="text-rose hover:underline">cute-fox-travel-coloring</Link></li>
-            <li><Link href="/coloring/tiny-bunny-growing-flowers-in" className="text-rose hover:underline">cute-bunny-car-coloring</Link></li>
-            <li><Link href="/coloring/fox-mushroom-house" className="text-rose hover:underline">cute-cat-window-coloring</Link></li></ul>
+          <ul className="space-y-2 mb-6"><li><Link prefetch={false} href="/coloring/fox-library-ladder-scene" className="text-rose hover:underline">cute-fox-travel-coloring</Link></li>
+            <li><Link prefetch={false} href="/coloring/tiny-bunny-growing-flowers-in" className="text-rose hover:underline">cute-bunny-car-coloring</Link></li>
+            <li><Link prefetch={false} href="/coloring/fox-mushroom-house" className="text-rose hover:underline">cute-cat-window-coloring</Link></li></ul>
           <p className="text-cocoa/75 leading-relaxed mb-6">Explore 1600+ free coloring pages and 1100+ word search puzzles at Tiny Animal Worlds!</p>
       </div>
       <section className="mb-10"><h2 className="text-2xl font-bold text-cocoa mb-6">FAQ</h2><div className="space-y-3"><details key={0} className="group bg-cream/30 rounded-xl border border-blush/10 overflow-hidden"><summary className="flex items-center justify-between p-3.5 cursor-pointer hover:bg-cream transition-colors font-medium text-cocoa text-sm">How do I get my kids interested in screen-free activities?<span className="text-rose text-xs group-open:rotate-180 transition-transform ml-2">▼</span></summary><p className="px-3.5 pb-3.5 text-xs text-cocoa/65 leading-relaxed">Make it special! Create a dedicated activity corner with organized supplies, rotate new puzzles weekly, and join in yourself. Kids are more likely to engage when they see parents participating.</p></details>

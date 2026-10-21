@@ -16,7 +16,7 @@ const collectionSchema = {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Coloring Page Collections | Tiny Animal Worlds",
-  "description": "Curated collections of themed coloring pages organized by animal, scene, and season. Browse 100+ themed bundles.",
+  "description": `Curated collections of themed coloring pages organized by animal, scene, and season. Browse ${collections.length} themed bundles.`,
   "url": "https://tinyanimalworlds.com/collections",
   "mainEntity": {
     "@type": "ItemList",
@@ -80,8 +80,7 @@ export default function CollectionsPage() {
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
               {animalCollections.map((col) => (
-                <Link
-                  key={col.slug}
+                <Link prefetch={false} key={col.slug}
                   href={`/collections/${col.slug}`}
                   className="group bg-white rounded-xl border border-blush/20 p-5 hover:shadow-md hover:border-rose/30 transition-all hover:-translate-y-0.5"
                 >
@@ -139,8 +138,7 @@ export default function CollectionsPage() {
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
               {themeCollections.map((col) => (
-                <Link
-                  key={col.slug}
+                <Link prefetch={false} key={col.slug}
                   href={`/collections/${col.slug}`}
                   className="group bg-white rounded-xl border border-blush/20 p-5 hover:shadow-md hover:border-rose/30 transition-all hover:-translate-y-0.5"
                 >
@@ -171,16 +169,16 @@ export default function CollectionsPage() {
             <span>🔗</span> Explore More
           </h2>
           <div className="flex flex-wrap justify-center gap-3">
-            <Link href="/coloring-pages" className="px-5 py-2.5 bg-rose text-white rounded-pill text-sm font-semibold hover:bg-rose/90 transition-all">
+            <Link prefetch={false} href="/coloring-pages" className="px-5 py-2.5 bg-rose text-white rounded-pill text-sm font-semibold hover:bg-rose/90 transition-all">
               🎨 All Coloring Pages
             </Link>
-            <Link href="/categories" className="px-5 py-2.5 bg-white border border-blush/20 text-cocoa rounded-pill text-sm font-semibold hover:border-rose/30 transition-all">
+            <Link prefetch={false} href="/categories" className="px-5 py-2.5 bg-white border border-blush/20 text-cocoa rounded-pill text-sm font-semibold hover:border-rose/30 transition-all">
               🏷️ Categories
             </Link>
-            <Link href="/word-search" className="px-5 py-2.5 bg-white border border-blush/20 text-cocoa rounded-pill text-sm font-semibold hover:border-rose/30 transition-all">
+            <Link prefetch={false} href="/word-search" className="px-5 py-2.5 bg-white border border-blush/20 text-cocoa rounded-pill text-sm font-semibold hover:border-rose/30 transition-all">
               🔍 Word Search
             </Link>
-            <Link href="/blog" className="px-5 py-2.5 bg-white border border-blush/20 text-cocoa rounded-pill text-sm font-semibold hover:border-rose/30 transition-all">
+            <Link prefetch={false} href="/blog" className="px-5 py-2.5 bg-white border border-blush/20 text-cocoa rounded-pill text-sm font-semibold hover:border-rose/30 transition-all">
               📝 Blog
             </Link>
           </div>

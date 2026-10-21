@@ -40,9 +40,9 @@ export default function BlogPost() {
       <article className="page-container py-12 sm:py-16">
         <div className="max-w-3xl mx-auto">
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
-            <Link href="/" className="text-rose hover:underline">Home</Link>
+            <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
-            <Link href="/blog" className="text-rose hover:underline">Blog</Link>
+            <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Sweet Treats & Chocolate Factory Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 8 min read</p>
@@ -50,7 +50,7 @@ export default function BlogPost() {
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Indulge in sweet treats and chocolate factory coloring pages! Fox chocolate shops, bear honey pancake cafes, squirrel acorn cookies, and candy-themed scenes. Free printable JPG downloads....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
+            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Sweet Treat Coloring Pages Are So Satisfying</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">There is something deeply satisfying about coloring desserts and sweet shops. Maybe it is the happy associations with treats and celebrations, or the way bright candy colors pop on the page. Our sweet treat coloring pages take this joy further by adding adorable animal bakers, chocolatiers, and shopkeepers.</p>
@@ -82,7 +82,7 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore More Free Coloring Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">This is just one delightful theme in our collection of over 650 free printable coloring pages. Browse our complete library for even more adorable animals, cozy scenes, and creative coloring adventures. Every page is a free high-quality JPG download.</p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Ready to explore? Visit our <Link href="/coloring-pages" className="text-rose hover:underline">complete collection of 650+ free printable coloring pages</Link> or browse our <Link href="/categories" className="text-rose hover:underline">fifteen curated categories</Link>.
+              Ready to explore? Visit our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 650+ free printable coloring pages</Link> or browse our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link>.
             </p>
           </div>
           <section className="mb-10">
@@ -90,12 +90,12 @@ export default function BlogPost() {
             <div className="mb-10">
               <h3 className="text-xl font-bold text-cocoa mb-4">✨ Related Coloring Pages</h3>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
-                <Link href="/coloring/tiny-fox-running-a-forest-choc" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍫</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Fox Forest Chocolate Shop</span></div></Link>
-                <Link href="/coloring/tiny-fox-running-a-chocolate-a" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍬</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Fox Chocolate Factory</span></div></Link>
-                <Link href="/coloring/tiny-bear-running-a-honey-panc" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🥞</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Bear Honey Pancake Cafe</span></div></Link>
-                <Link href="/coloring/tiny-bear-managing-a-honey-caf" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍯</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Bear Honey Cafe</span></div></Link>
-                <Link href="/coloring/tiny-squirrel-baking-acorn-coo" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍪</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Squirrel Acorn Cookies</span></div></Link>
-                <Link href="/coloring/tiny-bunny-running-a-carrot-ic" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍦</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Bunny Carrot Ice Cream</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-fox-running-a-forest-choc" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍫</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Fox Forest Chocolate Shop</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-fox-running-a-chocolate-a" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍬</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Fox Chocolate Factory</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-bear-running-a-honey-panc" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🥞</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Bear Honey Pancake Cafe</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-bear-managing-a-honey-caf" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍯</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Bear Honey Cafe</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-squirrel-baking-acorn-coo" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍪</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Squirrel Acorn Cookies</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-bunny-running-a-carrot-ic" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍦</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Bunny Carrot Ice Cream</span></div></Link>
               </div>
             </div>
             <RelatedArticles categoryId="food-bakery" type="coloring" count={6} title="Coloring Pages You'll Love" />

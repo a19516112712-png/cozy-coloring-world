@@ -40,9 +40,9 @@ export default function BlogPost() {
         <div className="max-w-3xl mx-auto">
           
           <nav className="mb-6 text-sm">
-            <Link href="/" className="text-rose hover:underline">Home</Link>
+            <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
-            <Link href="/blog" className="text-rose hover:underline">Blog</Link>
+            <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
           </nav>
 
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">
@@ -50,7 +50,7 @@ export default function BlogPost() {
           </h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-06 · 8 min read</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
+            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
           <AdBanner slot="blog-top" className="mb-8" />
 
@@ -83,10 +83,10 @@ export default function BlogPost() {
           <section className="mb-12">
             <h2 className="text-2xl font-bold text-cocoa mb-6">Explore These Bookstore Coloring Pages</h2>
             <p className="text-cocoa/80 mb-4">
-              Check out these featured coloring pages: <Link href="/coloring/fox-moonlight-library" className="text-rose hover:underline">Fox Moonlight Library Coloring Page</Link>, <Link href="/coloring/raccoon-bookstore-owner" className="text-rose hover:underline">Raccoon Bookstore Owner Coloring Page</Link>, <Link href="/coloring/cat-reading-books-kawaii" className="text-rose hover:underline">Cat Reading Books Kawaii Coloring Page</Link>, <Link href="/coloring/squirrel-window-reading-corner" className="text-rose hover:underline">Squirrel Window Reading Corner Coloring Page</Link>.
+              Check out these featured coloring pages: <Link prefetch={false} href="/coloring/fox-moonlight-library" className="text-rose hover:underline">Fox Moonlight Library Coloring Page</Link>, <Link prefetch={false} href="/coloring/raccoon-bookstore-owner" className="text-rose hover:underline">Raccoon Bookstore Owner Coloring Page</Link>, <Link prefetch={false} href="/coloring/cat-reading-books-kawaii" className="text-rose hover:underline">Cat Reading Books Kawaii Coloring Page</Link>, <Link prefetch={false} href="/coloring/squirrel-window-reading-corner" className="text-rose hover:underline">Squirrel Window Reading Corner Coloring Page</Link>.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-6">
-              <Link href="/coloring/fox-moonlight-library" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
+              <Link prefetch={false} href="/coloring/fox-moonlight-library" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-lg overflow-hidden bg-cream flex-shrink-0">
                     <Image src="/images/coloring/18_Fox_Moonlight_Library.webp" alt="Fox Moonlight Library Coloring Page" width={48} height={48} className="object-cover w-full h-full" />
@@ -97,7 +97,7 @@ export default function BlogPost() {
                   </div>
                 </div>
               </Link>
-              <Link href="/coloring/raccoon-bookstore-owner" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
+              <Link prefetch={false} href="/coloring/raccoon-bookstore-owner" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-lg overflow-hidden bg-cream flex-shrink-0">
                     <Image src="/images/coloring/21_cute_raccoon_bookstore_owner__.webp" alt="Raccoon Bookstore Owner Coloring Page" width={48} height={48} className="object-cover w-full h-full" />
@@ -108,7 +108,7 @@ export default function BlogPost() {
                   </div>
                 </div>
               </Link>
-              <Link href="/coloring/cat-reading-books-kawaii" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
+              <Link prefetch={false} href="/coloring/cat-reading-books-kawaii" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-lg overflow-hidden bg-cream flex-shrink-0">
                     <Image src="/images/coloring/27_cute_cat_reading_books__kawaii.webp" alt="Cat Reading Books Kawaii Coloring Page" width={48} height={48} className="object-cover w-full h-full" />
@@ -119,7 +119,7 @@ export default function BlogPost() {
                   </div>
                 </div>
               </Link>
-              <Link href="/coloring/squirrel-window-reading-corner" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
+              <Link prefetch={false} href="/coloring/squirrel-window-reading-corner" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-lg overflow-hidden bg-cream flex-shrink-0">
                     <Image src="/images/coloring/31_Squirrel_Window_Reading_Corner.webp" alt="Squirrel Window Reading Corner Coloring Page" width={48} height={48} className="object-cover w-full h-full" />
@@ -130,7 +130,7 @@ export default function BlogPost() {
                   </div>
                 </div>
               </Link>
-              <Link href="/coloring/frog-reading-on-a-rainy-day" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
+              <Link prefetch={false} href="/coloring/frog-reading-on-a-rainy-day" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-lg overflow-hidden bg-cream flex-shrink-0">
                     <Image src="/images/coloring/40_Frog_Reading_On_A_Rainy_Day.webp" alt="Frog Reading On A Rainy Day Coloring Page" width={48} height={48} className="object-cover w-full h-full" />

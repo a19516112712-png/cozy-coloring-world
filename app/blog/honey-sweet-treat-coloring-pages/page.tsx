@@ -38,9 +38,9 @@ export default function BlogPost() {
         <div className="max-w-3xl mx-auto">
           
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
-            <Link href="/" className="text-rose hover:underline">Home</Link>
+            <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
-            <Link href="/blog" className="text-rose hover:underline">Blog</Link>
+            <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Honey & Sweet Treat Shop Coloring Pages: Bear Honey Shops & Candy Stores</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-18 — 8 min read</p>
@@ -51,7 +51,7 @@ export default function BlogPost() {
               Is there anything sweeter than a tiny bear running a honey shop? Shelves lined with golden jars, honeycomb dripping with sweetness, and the warm amber glow of a shop dedicated to nature's most delightful treat. Our honey and sweet treat shop coloring pages capture the irresistible charm of these sugary storefronts, starring adorable animal shopkeepers. Every page is a free JPG download — indulge your sweet tooth without a single calorie.
             </p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
+            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Sweet Appeal of Honey Shop Coloring Pages</h2>
@@ -111,10 +111,10 @@ export default function BlogPost() {
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">More Sweet Inspiration</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
-              If sweet shops delight you, explore our <Link href="/blog/bakery-coloring-pages" className="text-rose hover:underline">bakery coloring pages</Link> for more food-filled fun, and our <Link href="/blog/coffee-shop-coloring-pages" className="text-rose hover:underline">coffee shop coloring pages</Link> for cozy cafe scenes. For adorable bear content, visit our <Link href="/blog/cute-bear-coloring-pages" className="text-rose hover:underline">cute bear coloring pages</Link>.
+              If sweet shops delight you, explore our <Link prefetch={false} href="/blog/bakery-coloring-pages" className="text-rose hover:underline">bakery coloring pages</Link> for more food-filled fun, and our <Link prefetch={false} href="/blog/coffee-shop-coloring-pages" className="text-rose hover:underline">coffee shop coloring pages</Link> for cozy cafe scenes. For adorable bear content, visit our <Link prefetch={false} href="/blog/cute-bear-coloring-pages" className="text-rose hover:underline">cute bear coloring pages</Link>.
             </p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Browse our <Link href="/coloring-pages" className="text-rose hover:underline">full collection of 300+ free printable coloring pages</Link>.
+              Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">full collection of 300+ free printable coloring pages</Link>.
             </p>
           </div>
           

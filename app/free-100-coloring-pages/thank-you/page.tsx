@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Your Free Coloring Pages | Tiny Animal Worlds",
+    absolute: "Browse Free Coloring Pages | Tiny Animal Worlds",
   },
   description:
-    "Your free 100-page cozy animal coloring pack is ready to download.",
+    "Browse the free coloring library and download individual printable JPG pages.",
   robots: {
     index: false,
     follow: false,
@@ -37,29 +38,28 @@ export default function FreeColoringPackThankYouPage() {
             </div>
 
             <h1 className="mt-6 text-balance text-3xl font-bold tracking-tight text-cocoa sm:text-4xl">
-              Your Free Coloring Pages Are Ready!
+              Browse the Free Coloring Library
             </h1>
             <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-cocoa/70 sm:text-lg">
-              Your free coloring pack is ready to download.
+              A bundled 100-page PDF is not currently available. You can browse the public library and download individual printable JPG pages instead.
             </p>
 
-            <a
-              href="/api/download/free-coloring-pack"
-              download
+            <Link
+              href="/coloring-pages"
               className="mt-8 inline-flex min-h-[56px] w-full items-center justify-center rounded-pill bg-rose px-6 py-4 text-sm font-bold text-white shadow-cozy transition-all hover:-translate-y-0.5 hover:bg-rose/90 hover:shadow-hover sm:w-auto sm:px-8 sm:text-lg"
             >
-              Download My Free Coloring Pages
-            </a>
+              Browse Free Coloring Pages
+            </Link>
 
             <div className="mx-auto mt-10 max-w-xl border-t border-blush/25 pt-8 text-left">
               <h2 className="text-base font-bold text-cocoa">
-                100 Free Coloring Pages
+                Individual Free Coloring Pages
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-cocoa/70">
                 Cozy animal illustrations made for relaxing creative time.
               </p>
               <p className="mt-4 text-sm leading-relaxed text-cocoa/70">
-                Save the PDF to your device and enjoy coloring whenever you like.
+                Open any resource page to download the available JPG file for printing.
               </p>
             </div>
           </div>

@@ -1,3 +1,5 @@
+import { coloringPages } from "./coloring-pages";
+
 export interface Collection {
   slug: string;
   title: string;
@@ -7,7 +9,7 @@ export interface Collection {
   pageCount: number;
 }
 
-export const collections: Collection[] = [
+const collectionDefinitions: Collection[] = [
   {
     "slug": "cute-fox-collection",
     "title": "Cute Fox Coloring Collection",
@@ -809,3 +811,66 @@ export const collections: Collection[] = [
     "pageCount": 10
   }
 ];
+
+export function getCollectionPages(collection: Pick<Collection, "theme">) {
+  return coloringPages
+    .filter((page) => page.slug.includes(collection.theme))
+    .sort((a, b) => b.createdAt.localeCompare(a.createdAt));
+}
+
+// Individually reviewed in AdSense round one: numbered collections with only
+// keyword matches and the same generic introduction, not independent curation.
+// Keep this explicit: a small, genuinely curated collection is not excluded
+// solely because it has fewer than four resources.
+const reviewedThinCollectionSlugs = new Set([
+  "curated-collection-56",
+  "curated-collection-57",
+  "curated-collection-58",
+  "curated-collection-59",
+  "curated-collection-60",
+  "curated-collection-61",
+  "curated-collection-63",
+  "curated-collection-64",
+  "curated-collection-65",
+  "curated-collection-66",
+  "curated-collection-67",
+  "curated-collection-68",
+  "curated-collection-69",
+  "curated-collection-70",
+  "curated-collection-71",
+  "curated-collection-72",
+  "curated-collection-73",
+  "curated-collection-76",
+  "curated-collection-77",
+  "curated-collection-78",
+  "curated-collection-81",
+  "curated-collection-82",
+  "curated-collection-83",
+  "curated-collection-84",
+  "curated-collection-85",
+  "curated-collection-86",
+  "curated-collection-87",
+  "curated-collection-88",
+  "curated-collection-89",
+  "curated-collection-91",
+  "curated-collection-92",
+  "curated-collection-93",
+  "curated-collection-94",
+  "curated-collection-95",
+  "curated-collection-96",
+  "curated-collection-97",
+  "curated-collection-98",
+  "curated-collection-99",
+  "curated-collection-100",
+]);
+
+// All consumers (routes, directories and sitemap) use the same live inventory.
+export const collections: Collection[] = collectionDefinitions
+  .map((collection) => ({
+    ...collection,
+    pageCount: getCollectionPages(collection).length,
+  }))
+  .filter((collection) =>
+    collection.pageCount > 0 &&
+    !(collection.pageCount < 4 && reviewedThinCollectionSlugs.has(collection.slug))
+  );

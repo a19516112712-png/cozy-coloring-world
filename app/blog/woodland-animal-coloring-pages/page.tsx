@@ -35,9 +35,9 @@ export default function BlogPost() {
         <div className="max-w-3xl mx-auto">
           
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
-            <Link href="/" className="text-rose hover:underline">Home</Link>
+            <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
-            <Link href="/blog" className="text-rose hover:underline">Blog</Link>
+            <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Woodland Animal Coloring Pages: Free Printable Forest Friends from Foxes to Owls</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-21 - 8 min read</p>
@@ -60,8 +60,8 @@ export default function BlogPost() {
             <div className="space-y-3 not-prose mb-8">
               {[
                 { q: "How many woodland animals in your collection?", a: "We feature 10+ woodland animal species including foxes, owls, squirrels, hedgehogs, rabbits, mice, deer, bears, and raccoons — each in multiple unique scenes." },
-                { q: "Are these educational for kids?", a: "Yes! Many parents and teachers use our woodland pages to teach children about forest animals and habitats. The detailed scenes spark nature conversations." },
-                { q: "Can I mix animals from different pages?", a: "Absolutely! Many colorists create their own woodland scenes by combining elements. Some even cut out colored animals and create dioramas or collages." },
+                { q: "Are these educational for kids?", a: "The woodland pages depict forest animals and habitats and can be used as an optional prompt for discussing the illustrated scene." },
+                { q: "Can I mix animals from different pages?", a: "Colored animals can be cut out and combined into an original woodland scene, diorama, or collage." },
                 { q: "Do you offer seasonal woodland pages?", a: "Yes! Check our Autumn and Winter categories for woodland animals in seasonal settings. The fox autumn cottage and winter bunny cabin are favorites." },].map((faq, i) => (
                 <details key={i} className="group bg-white rounded-xl border border-blush/20 shadow-card overflow-hidden">
                   <summary className="flex items-center justify-between p-4 cursor-pointer hover:bg-cream/50 transition-colors font-medium text-cocoa text-sm">
@@ -75,7 +75,7 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore More Free Coloring Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">Beyond bears, our collection features over 180 free printable coloring pages across fifteen categories. If you enjoy bear coloring pages, you will also love our cute cat coloring pages, cozy reading nook scenes, and seasonal coloring collections. Every page is free to download as a JPG.</p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Ready to start your coloring adventure? Browse our <Link href="/coloring-pages" className="text-rose hover:underline">complete collection of 180+ free printable coloring pages</Link>, or explore our <Link href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> to find exactly what you are looking for. Every page is a free JPG download with no catch.
+              Ready to start your coloring adventure? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 180+ free printable coloring pages</Link>, or explore our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> to find exactly what you are looking for. Every page is a free JPG download with no catch.
             </p>
           </div>
           
@@ -86,12 +86,12 @@ export default function BlogPost() {
           <div className="mb-10">
             <h3 className="text-xl font-bold text-cocoa mb-4">✨ Related Coloring Pages</h3>
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
-              <Link key={"owl-library-giant-boo"} href={`/coloring/owl-library-giant-boo`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Owl Library Giant Boo</span></div></Link>
-              <Link key={"tiny-fox-woodland-cafe-mushro"} href={`/coloring/tiny-fox-woodland-cafe-mushro`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Fox Woodland Cafe Mushro</span></div></Link>
-              <Link key={"cute-hedgehog-autumn-bookstore"} href={`/coloring/cute-hedgehog-autumn-bookstore`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cute Hedgehog Autumn Bookstore</span></div></Link>
-              <Link key={"tiny-squirrel-mushroom-house"} href={`/coloring/tiny-squirrel-mushroom-house`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Squirrel Mushroom House</span></div></Link>
-              <Link key={"cute-fox-forest-bookstore-boo"} href={`/coloring/cute-fox-forest-bookstore-boo`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cute Fox Forest Bookstore Boo</span></div></Link>
-              <Link key={"tiny-animal-treehouse-village"} href={`/coloring/tiny-animal-treehouse-village`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Animal Treehouse Village</span></div></Link>
+              <Link prefetch={false} key={"owl-library-giant-boo"} href={`/coloring/owl-library-giant-boo`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Owl Library Giant Boo</span></div></Link>
+              <Link prefetch={false} key={"tiny-fox-woodland-cafe-mushro"} href={`/coloring/tiny-fox-woodland-cafe-mushro`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Fox Woodland Cafe Mushro</span></div></Link>
+              <Link prefetch={false} key={"cute-hedgehog-autumn-bookstore"} href={`/coloring/cute-hedgehog-autumn-bookstore`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cute Hedgehog Autumn Bookstore</span></div></Link>
+              <Link prefetch={false} key={"tiny-squirrel-mushroom-house"} href={`/coloring/tiny-squirrel-mushroom-house`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Squirrel Mushroom House</span></div></Link>
+              <Link prefetch={false} key={"cute-fox-forest-bookstore-boo"} href={`/coloring/cute-fox-forest-bookstore-boo`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cute Fox Forest Bookstore Boo</span></div></Link>
+              <Link prefetch={false} key={"tiny-animal-treehouse-village"} href={`/coloring/tiny-animal-treehouse-village`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Animal Treehouse Village</span></div></Link>
             </div>
           </div>
 

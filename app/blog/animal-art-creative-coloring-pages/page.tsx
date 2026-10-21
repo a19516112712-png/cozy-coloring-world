@@ -30,7 +30,7 @@ const blogSchema = {
 export default function BlogPost() {
   const faqs = [
     { q: "What are animal art studio coloring pages?", a: "They are coloring pages featuring cute animals working in creative spaces — a mouse painting in an art studio, a bunny sewing in a cottage, a cat knitting with yarn, and more. Each page is filled with art supplies, craft materials, and cozy creative workshop details." },
-    { q: "Why are creative workshop coloring pages relaxing?", a: "Art studio and craft room scenes evoke feelings of creativity, focus, and calm. Coloring these spaces lets you imagine your own creative projects while enjoying the meditative process of bringing a detailed workshop to life with color." },
+    { q: "Why are creative workshop coloring pages relaxing?", a: "Art studio and craft room scenes evoke feelings of creativity, focus, and calm. Coloring these spaces lets you imagine your own creative projects while enjoying the quiet process of bringing a detailed workshop to life with color." },
     { q: "What difficulty level are these pages?", a: "Most creative workshop pages are Medium difficulty. The art supplies, fabric bolts, yarn balls, and workshop tools create satisfying detail without being overwhelming. They are perfect for older kids, teens, and adults." }
   ];
 
@@ -40,9 +40,9 @@ export default function BlogPost() {
       <article className="page-container py-12 sm:py-16">
         <div className="max-w-3xl mx-auto">
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
-            <Link href="/" className="text-rose hover:underline">Home</Link>
+            <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
-            <Link href="/blog" className="text-rose hover:underline">Blog</Link>
+            <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Animal Art Studio & Creative Workshop Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 8 min read</p>
@@ -50,7 +50,7 @@ export default function BlogPost() {
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Explore adorable animal art studios and creative workshops! Mice painting, bunnies sewing, cats knitting — cozy creative spaces filled with craft supplies. Free printable JPG downloads....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
+            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Joy of Coloring Creative Spaces</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">There is something magical about art studios and craft rooms — the colorful supplies, the works-in-progress, the creative energy in the air. Our animal art studio coloring pages capture this spirit with adorable animal artists surrounded by paints, fabrics, yarn, and tools of every creative trade.</p>
@@ -82,7 +82,7 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore More Free Coloring Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">This is just one delightful theme in our collection of over 650 free printable coloring pages. Browse our complete library for even more adorable animals, cozy scenes, and creative coloring adventures.</p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Ready to explore? Visit our <Link href="/coloring-pages" className="text-rose hover:underline">complete collection of 650+ free printable coloring pages</Link> or browse our <Link href="/categories" className="text-rose hover:underline">fifteen curated categories</Link>.
+              Ready to explore? Visit our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 650+ free printable coloring pages</Link> or browse our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link>.
             </p>
           </div>
           <section className="mb-10">
@@ -90,12 +90,12 @@ export default function BlogPost() {
             <div className="mb-10">
               <h3 className="text-xl font-bold text-cocoa mb-4">✨ Related Coloring Pages</h3>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
-                <Link href="/coloring/animal-art-studio" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Animal Art Studio</span></div></Link>
-                <Link href="/coloring/animal-sewing-room" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🧵</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Animal Sewing Room</span></div></Link>
-                <Link href="/coloring/cute-cat-knitting-room-colorin" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🧶</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cat Knitting Room</span></div></Link>
-                <Link href="/coloring/tiny-mouse-painting-in-an-art" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🖌️</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Mouse Painting Art Studio</span></div></Link>
-                <Link href="/coloring/tiny-cat-running-a-yarn-and-kn" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🐱</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cat Running Yarn Shop</span></div></Link>
-                <Link href="/coloring/tiny-hedgehog-selling-handmade" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🕯️</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Hedgehog Candle Shop</span></div></Link>
+                <Link prefetch={false} href="/coloring/animal-art-studio" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Animal Art Studio</span></div></Link>
+                <Link prefetch={false} href="/coloring/animal-sewing-room" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🧵</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Animal Sewing Room</span></div></Link>
+                <Link prefetch={false} href="/coloring/cute-cat-knitting-room-colorin" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🧶</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cat Knitting Room</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-mouse-painting-in-an-art" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🖌️</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Mouse Painting Art Studio</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-cat-running-a-yarn-and-kn" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🐱</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cat Running Yarn Shop</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-hedgehog-selling-handmade" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🕯️</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Hedgehog Candle Shop</span></div></Link>
               </div>
             </div>
             <RelatedArticles categoryId="cozy-coloring" type="coloring" count={6} title="Coloring Pages You'll Love" />

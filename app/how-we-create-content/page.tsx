@@ -6,7 +6,7 @@ import LegalNav from "@/components/LegalNav";
 
 export const metadata: Metadata = generatePageMetadata({
   title: "How We Create Content | Our Quality Process | Tiny Animal Worlds",
-  description: "Learn how we create every coloring page and word search — from concept to final printable. Real human review, child testing, and quality checks ensure every resource meets educational standards.",
+  description: "Learn how Tiny Animal Worlds uses structured data, reusable templates, programmatic puzzle generation, and technical checks to publish printable resources.",
   path: "/how-we-create-content",
 });
 
@@ -14,10 +14,10 @@ export default function HowWeCreateContentPage() {
   const schema = {
     "@context": "https://schema.org", "@type": "Article",
     "headline": "How We Create Content at Tiny Animal Worlds",
-    "description": "Learn how we create every coloring page and word search — from concept to final printable. Real human review, child testing, and quality checks ensure every resource meets educational standards.",
+    "description": "Learn how Tiny Animal Worlds uses structured data, reusable templates, programmatic puzzle generation, and technical checks to publish printable resources.",
     "url": "https://tinyanimalworlds.com/how-we-create-content",
     "datePublished": "2026-06-24", "dateModified": "2026-06-24",
-    "author": { "@type": "Person", "name": "Sarah", "description": "Creator of Tiny Animal Worlds" },
+    "author": { "@type": "Organization", "name": "Tiny Animal Worlds", "url": "https://tinyanimalworlds.com" },
     "publisher": { "@type": "Organization", "name": "Tiny Animal Worlds", "url": "https://tinyanimalworlds.com" }
   };
   const breadcrumbSchema = generateBreadcrumbSchema([
@@ -29,45 +29,45 @@ export default function HowWeCreateContentPage() {
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
     <div className="page-container py-12 sm:py-16">
       <div className="max-w-3xl mx-auto">
-        <nav className="mb-8 text-sm"><Link href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><span className="text-cocoa/60">How We Create Content</span></nav>
+        <nav className="mb-8 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><span className="text-cocoa/60">How We Create Content</span></nav>
         <h1 className="text-3xl sm:text-4xl font-bold text-cocoa mb-6">How We Create Content</h1>
-        <p className="text-lg text-cocoa/80 leading-relaxed mb-10">Every coloring page and word search on Tiny Animal Worlds goes through a multi-step creation process with real human oversight at every stage. This is not automated content — real people, including actual children, are involved in making sure each resource is genuinely useful, engaging, and educationally sound.</p>
+        <p className="text-lg text-cocoa/80 leading-relaxed mb-10">Tiny Animal Worlds uses a mix of structured content data, reusable templates, software-assisted generation, and maintenance checks. The process differs by resource type, so this page describes what the project can document without claiming that every item has undergone the same manual or child-testing process.</p>
 
         <section className="mb-10"><h2 className="text-2xl font-bold text-cocoa mb-4">Step 1: Theme Selection</h2>
-          <p className="text-cocoa/70 leading-relaxed mb-4">Every printable starts with a real question: What would kids actually enjoy? What do teachers need for their classrooms? What do parents actually search for? We choose themes based on genuine interest areas — animals, nature, seasons, and cozy scenes that children naturally gravitate toward. No keyword stuffing, no algorithm-chasing. Just content we'd want our own kids to use.</p>
+          <p className="text-cocoa/70 leading-relaxed mb-4">Themes are organized around the site&apos;s existing subject areas, including animals, nature, seasons, cozy scenes, and vocabulary topics. New entries are added to structured datasets so titles, descriptions, categories, and related links can be used consistently across page templates.</p>
           <p className="text-cocoa/70 leading-relaxed mb-4">Our current priorities: educational animal themes, vocabulary-building puzzles, seasonal learning activities, and screen-free creative resources.</p>
         </section>
 
         <section className="mb-10"><h2 className="text-2xl font-bold text-cocoa mb-4">Step 2: Design and Creation</h2>
-          <p className="text-cocoa/70 leading-relaxed mb-4">For coloring pages, Sarah — the creator and a mom of two — designs each concept personally. The design process focuses on creating warm, inviting illustrations with clear outlines and appropriate detail levels for different ages. Every design is made with real coloring in mind: lines can't be too thin (frustrating for young children), can't be too thick (loses detail), and must create satisfying completed pictures.</p>
-          <p className="text-cocoa/70 leading-relaxed mb-4">For word searches, Sarah selects vocabulary words related to the animal or theme, creates the puzzle grid, and writes the accompanying educational materials — learning goals, teacher notes, and usage instructions. Each word list is reviewed to ensure words are age-appropriate, educational, and interesting.</p>
+          <p className="text-cocoa/70 leading-relaxed mb-4">Coloring resources are stored with an image, title, description, tags, and category information. The page templates use that data to present printable images and navigation consistently.</p>
+          <p className="text-cocoa/70 leading-relaxed mb-4">Word searches use theme-based word lists and deterministic software generation. The same generated puzzle is shared by the on-screen grid, printable view, and answer key, and validation checks confirm that every displayed word is placed in the grid.</p>
         </section>
 
-        <section className="mb-10"><h2 className="text-2xl font-bold text-cocoa mb-4">Step 3: Child Testing (Our Secret Quality Control)</h2>
-          <p className="text-cocoa/70 leading-relaxed mb-4">This step sets us apart: every new coloring page and word search is tested with real children before publication. Sarah's own children — ages 5 and 7 — are the primary testers. If they don't want to color it, we redesign it. If they can't complete the word search, we adjust the difficulty. If they fight over who gets to use it first, we know we have a winner.</p>
-          <p className="text-cocoa/70 leading-relaxed mb-4">Additional testers include children of friends, a local elementary teacher who uses our materials, and homeschool families who provide feedback. This testing loop catches issues that algorithmic generation never would: Are the lines clear enough? Is the puzzle actually fun? Does the theme resonate with real kids?</p>
+        <section className="mb-10"><h2 className="text-2xl font-bold text-cocoa mb-4">Step 3: Technical Checks</h2>
+          <p className="text-cocoa/70 leading-relaxed mb-4">Technical checks cover whether routes build successfully, resources render at the expected URLs, and printable assets can be displayed. For word searches, validation also checks placement bounds, answer coordinates, and consistency between repeated generation of the same slug.</p>
+          <p className="text-cocoa/70 leading-relaxed mb-4">These checks do not replace a parent&apos;s or educator&apos;s judgment. Adults should review a printable for the intended child, classroom, and learning context before use.</p>
         </section>
 
         <section className="mb-10"><h2 className="text-2xl font-bold text-cocoa mb-4">Step 4: Educational Review</h2>
-          <p className="text-cocoa/70 leading-relaxed mb-4">Each resource receives educational metadata: suggested age range, learning goals, difficulty level, and teacher notes. For word searches, we ensure vocabulary words connect to real curriculum topics — animal science, habitats, seasons, and grade-appropriate language development. For coloring pages, we consider fine motor skill development, creative expression, and age-appropriate complexity.</p>
+          <p className="text-cocoa/70 leading-relaxed mb-4">Some resources include suggested age ranges, difficulty labels, learning goals, or teacher notes. These are general guidance rather than individualized educational advice, and users can select resources that match their own needs.</p>
         </section>
 
         <section className="mb-10"><h2 className="text-2xl font-bold text-cocoa mb-4">Step 5: Publication and Updates</h2>
-          <p className="text-cocoa/70 leading-relaxed mb-4">Content is published as high-quality printable downloads. We regularly review older resources and update them based on user feedback. If a teacher emails us with a suggestion, we take it seriously. If parents tell us their kids love a certain animal theme, we create more of it.</p>
-          <p className="text-cocoa/70 leading-relaxed mb-4">We add new coloring pages, word searches, and educational blog articles every week. Visit our <Link href="/" className="text-rose hover:underline">homepage</Link> for the latest additions, browse <Link href="/categories" className="text-rose hover:underline">categories</Link> for themed collections, or check the <Link href="/word-search" className="text-rose hover:underline">word search hub</Link> for all our puzzles.</p>
+          <p className="text-cocoa/70 leading-relaxed mb-4">Resources are published as printable pages and may be corrected when technical issues or content errors are identified. Reports sent through the contact page help locate items that need attention.</p>
+          <p className="text-cocoa/70 leading-relaxed mb-4">Visit our <Link prefetch={false} href="/" className="text-rose hover:underline">homepage</Link> for recent additions, browse <Link prefetch={false} href="/categories" className="text-rose hover:underline">categories</Link> for themed coloring resources, or check the <Link prefetch={false} href="/word-search" className="text-rose hover:underline">word search hub</Link> for puzzles.</p>
         </section>
 
         <section className="mb-10"><h2 className="text-2xl font-bold text-cocoa mb-4">Our Commitment to Quality</h2>
-          <p className="text-cocoa/70 leading-relaxed mb-4">We believe free educational resources should still be high-quality educational resources. Every page on this site reflects that commitment. If you ever find a resource that doesn't meet your expectations, <Link href="/contact" className="text-rose hover:underline">please tell us</Link>. We read every message and make improvements based on what real users tell us.</p>
+          <p className="text-cocoa/70 leading-relaxed mb-4">The goal is to keep resources free, usable, and technically reliable. If you find a broken download, puzzle error, or unclear description, <Link prefetch={false} href="/contact" className="text-rose hover:underline">please tell us</Link> so it can be reviewed.</p>
         </section>
 
         <section className="mb-10">
           <h2 className="text-2xl font-bold text-cocoa mb-4">Related Pages</h2>
           <ul className="space-y-2 text-cocoa/70">
-            <li><Link href="/about" className="text-rose hover:underline">About Us</Link> — Our story and mission</li>
-            <li><Link href="/educational-purpose" className="text-rose hover:underline">Educational Purpose</Link> — Why we create free resources</li>
-            <li><Link href="/editorial-policy" className="text-rose hover:underline">Editorial Policy</Link> — Content standards</li>
-            <li><Link href="/contact" className="text-rose hover:underline">Contact</Link> — Get in touch</li>
+            <li><Link prefetch={false} href="/about" className="text-rose hover:underline">About Us</Link> — Our story and mission</li>
+            <li><Link prefetch={false} href="/educational-purpose" className="text-rose hover:underline">Educational Purpose</Link> — Why we create free resources</li>
+            <li><Link prefetch={false} href="/editorial-policy" className="text-rose hover:underline">Editorial Policy</Link> — Content standards</li>
+            <li><Link prefetch={false} href="/contact" className="text-rose hover:underline">Contact</Link> — Get in touch</li>
           </ul>
         </section>
 

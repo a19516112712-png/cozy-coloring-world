@@ -25,7 +25,7 @@ export default function Breadcrumb({ items }: Props) {
             <li key={i} className="flex items-center gap-1.5">
               {i > 0 && <span className="text-cocoa/20">/</span>}
               {i < items.length - 1 ? (
-                <Link href={item.url} className="text-rose hover:underline">
+                <Link prefetch={false} href={item.url} className="text-rose hover:underline">
                   {item.name}
                 </Link>
               ) : (

@@ -35,9 +35,9 @@ export default function BlogPost() {
         <div className="max-w-3xl mx-auto">
           
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
-            <Link href="/" className="text-rose hover:underline">Home</Link>
+            <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
-            <Link href="/blog" className="text-rose hover:underline">Blog</Link>
+            <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Tiny Mouse Coloring Pages: Free Printable Mouse Village and Cottage Scenes</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-17 - 8 min read</p>
@@ -61,7 +61,7 @@ export default function BlogPost() {
               {[
                 { q: "How many mouse pages do you have?", a: "We have a growing collection of tiny mouse coloring pages across village life, cottage interiors, festivals, and stores. New pages are added weekly!" },
                 { q: "Are mouse pages suitable for children?", a: "Yes! Our mouse coloring pages are family-friendly. Simpler scenes are perfect for young children, while detailed pages offer a challenge for older kids and adults." },
-                { q: "Can I use these for classroom activities?", a: "Absolutely! Teachers love our mouse village pages for classroom activities, quiet time, and art lessons. They are free for educational use." },
+                { q: "Can I use these for classroom activities?", a: "Absolutely! Teachers can use our mouse village pages for classroom activities, quiet time, and art lessons. They are free for educational use." },
                 { q: "What other tiny animal pages do you offer?", a: "Browse our full collection for tiny foxes, squirrels, rabbits, hedgehogs, ducks, otters, and more! Each animal has its own themed collection of cozy scenes." },].map((faq, i) => (
                 <details key={i} className="group bg-white rounded-xl border border-blush/20 shadow-card overflow-hidden">
                   <summary className="flex items-center justify-between p-4 cursor-pointer hover:bg-cream/50 transition-colors font-medium text-cocoa text-sm">
@@ -75,7 +75,7 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore More Free Coloring Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">Beyond bears, our collection features over 180 free printable coloring pages across fifteen categories. If you enjoy bear coloring pages, you will also love our cute cat coloring pages, cozy reading nook scenes, and seasonal coloring collections. Every page is free to download as a JPG.</p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Ready to start your coloring adventure? Browse our <Link href="/coloring-pages" className="text-rose hover:underline">complete collection of 180+ free printable coloring pages</Link>, or explore our <Link href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> to find exactly what you are looking for. Every page is a free JPG download with no catch.
+              Ready to start your coloring adventure? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 180+ free printable coloring pages</Link>, or explore our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> to find exactly what you are looking for. Every page is a free JPG download with no catch.
             </p>
           </div>
           
@@ -86,12 +86,12 @@ export default function BlogPost() {
           <div className="mb-10">
             <h3 className="text-xl font-bold text-cocoa mb-4">✨ Related Coloring Pages</h3>
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
-              <Link key={"tiny-mouse-post-office-village"} href={`/coloring/tiny-mouse-post-office-village`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Mouse Post Office Village</span></div></Link>
-              <Link key={"tiny-mouse-cottage-kitchen-co"} href={`/coloring/tiny-mouse-cottage-kitchen-co`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Mouse Cottage Kitchen Co</span></div></Link>
-              <Link key={"tiny-mouse-forest-train-statio"} href={`/coloring/tiny-mouse-forest-train-statio`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Mouse Forest Train Statio</span></div></Link>
-              <Link key={"cute-mouse-sewing-room-fabric"} href={`/coloring/cute-mouse-sewing-room-fabric`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cute Mouse Sewing Room Fabric</span></div></Link>
-              <Link key={"tiny-mouse-lantern-festival-vi"} href={`/coloring/tiny-mouse-lantern-festival-vi`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Mouse Lantern Festival Vi</span></div></Link>
-              <Link key={"tiny-mouse-toy-store-teddy-be"} href={`/coloring/tiny-mouse-toy-store-teddy-be`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Mouse Toy Store Teddy Be</span></div></Link>
+              <Link prefetch={false} key={"tiny-mouse-post-office-village"} href={`/coloring/tiny-mouse-post-office-village`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Mouse Post Office Village</span></div></Link>
+              <Link prefetch={false} key={"tiny-mouse-cottage-kitchen-co"} href={`/coloring/tiny-mouse-cottage-kitchen-co`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Mouse Cottage Kitchen Co</span></div></Link>
+              <Link prefetch={false} key={"tiny-mouse-forest-train-statio"} href={`/coloring/tiny-mouse-forest-train-statio`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Mouse Forest Train Statio</span></div></Link>
+              <Link prefetch={false} key={"cute-mouse-sewing-room-fabric"} href={`/coloring/cute-mouse-sewing-room-fabric`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cute Mouse Sewing Room Fabric</span></div></Link>
+              <Link prefetch={false} key={"tiny-mouse-lantern-festival-vi"} href={`/coloring/tiny-mouse-lantern-festival-vi`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Mouse Lantern Festival Vi</span></div></Link>
+              <Link prefetch={false} key={"tiny-mouse-toy-store-teddy-be"} href={`/coloring/tiny-mouse-toy-store-teddy-be`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Mouse Toy Store Teddy Be</span></div></Link>
             </div>
           </div>
 

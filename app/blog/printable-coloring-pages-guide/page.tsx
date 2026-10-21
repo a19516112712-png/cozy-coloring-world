@@ -40,9 +40,9 @@ export default function BlogPost() {
         <div className="max-w-3xl mx-auto">
           
           <nav className="mb-6 text-sm">
-            <Link href="/" className="text-rose hover:underline">Home</Link>
+            <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
-            <Link href="/blog" className="text-rose hover:underline">Blog</Link>
+            <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
           </nav>
 
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">
@@ -50,7 +50,7 @@ export default function BlogPost() {
           </h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-05 · 8 min read</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
+            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
           <AdBanner slot="blog-top" className="mb-8" />
 
@@ -75,7 +75,7 @@ export default function BlogPost() {
 
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-4">Creative Ways to Use Printable Coloring Pages</h2>
-            <p className="text-cocoa/80 leading-relaxed mb-6">Beyond just coloring, there are many creative uses for printable pages! Frame completed pages as DIY wall art, use them as gift wrap for small presents, create handmade greeting cards, make a coloring binder or portfolio, or use them as party activities. Teachers love using them for classroom rewards, mindfulness corners, and art lesson warm-ups.</p>
+            <p className="text-cocoa/80 leading-relaxed mb-6">Beyond just coloring, there are many creative uses for printable pages! Frame completed pages as DIY wall art, use them as gift wrap for small presents, create handmade greeting cards, make a coloring binder or portfolio, or use them as party activities. Teachers can use them for classroom rewards, quiet activity corners, and art lesson warm-ups.</p>
           </section>
 
           <AdBanner slot="blog-middle" className="my-10" />
@@ -83,10 +83,10 @@ export default function BlogPost() {
           <section className="mb-12">
             <h2 className="text-2xl font-bold text-cocoa mb-6">Explore These Printable Coloring Pages</h2>
             <p className="text-cocoa/80 mb-4">
-              Check out these featured coloring pages: <Link href="/coloring/fox-cottage-village-mush" className="text-rose hover:underline">Fox Cottage Village Mush Coloring Page</Link>, <Link href="/coloring/picnic-with-woodla" className="text-rose hover:underline">Picnic With Woodla Coloring Page</Link>, <Link href="/coloring/hedgehog-enchanted-forest" className="text-rose hover:underline">Hedgehog Enchanted Forest Coloring Page</Link>, <Link href="/coloring/bear-star-bakery" className="text-rose hover:underline">Bear Star Bakery Coloring Page</Link>.
+              Check out these featured coloring pages: <Link prefetch={false} href="/coloring/fox-cottage-village-mush" className="text-rose hover:underline">Fox Cottage Village Mush Coloring Page</Link>, <Link prefetch={false} href="/coloring/picnic-with-woodla" className="text-rose hover:underline">Picnic With Woodla Coloring Page</Link>, <Link prefetch={false} href="/coloring/hedgehog-enchanted-forest" className="text-rose hover:underline">Hedgehog Enchanted Forest Coloring Page</Link>, <Link prefetch={false} href="/coloring/bear-star-bakery" className="text-rose hover:underline">Bear Star Bakery Coloring Page</Link>.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-6">
-              <Link href="/coloring/fox-cottage-village-mush" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
+              <Link prefetch={false} href="/coloring/fox-cottage-village-mush" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-lg overflow-hidden bg-cream flex-shrink-0">
                     <Image src="/images/coloring/47_tiny_fox_cottage_village__mush.webp" alt="Fox Cottage Village Mush Coloring Page" width={48} height={48} className="object-cover w-full h-full" />
@@ -97,7 +97,7 @@ export default function BlogPost() {
                   </div>
                 </div>
               </Link>
-              <Link href="/coloring/picnic-with-woodla" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
+              <Link prefetch={false} href="/coloring/picnic-with-woodla" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-lg overflow-hidden bg-cream flex-shrink-0">
                     <Image src="/images/coloring/13_cottagecore_picnic_with_woodla.webp" alt="Picnic With Woodla Coloring Page" width={48} height={48} className="object-cover w-full h-full" />
@@ -108,7 +108,7 @@ export default function BlogPost() {
                   </div>
                 </div>
               </Link>
-              <Link href="/coloring/hedgehog-enchanted-forest" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
+              <Link prefetch={false} href="/coloring/hedgehog-enchanted-forest" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-lg overflow-hidden bg-cream flex-shrink-0">
                     <Image src="/images/coloring/11_Hedgehog_Enchanted_Forest.webp" alt="Hedgehog Enchanted Forest Coloring Page" width={48} height={48} className="object-cover w-full h-full" />
@@ -119,7 +119,7 @@ export default function BlogPost() {
                   </div>
                 </div>
               </Link>
-              <Link href="/coloring/bear-star-bakery" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
+              <Link prefetch={false} href="/coloring/bear-star-bakery" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-lg overflow-hidden bg-cream flex-shrink-0">
                     <Image src="/images/coloring/17_Bear_Star_Bakery.webp" alt="Bear Star Bakery Coloring Page" width={48} height={48} className="object-cover w-full h-full" />
@@ -130,7 +130,7 @@ export default function BlogPost() {
                   </div>
                 </div>
               </Link>
-              <Link href="/coloring/bunny-holding-giant-straw" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
+              <Link prefetch={false} href="/coloring/bunny-holding-giant-straw" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-lg overflow-hidden bg-cream flex-shrink-0">
                     <Image src="/images/coloring/30_cute_bunny_holding_giant_straw.webp" alt="Bunny Holding Giant Straw Coloring Page" width={48} height={48} className="object-cover w-full h-full" />
@@ -141,7 +141,7 @@ export default function BlogPost() {
                   </div>
                 </div>
               </Link>
-              <Link href="/coloring/panda-cottage-picnic" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
+              <Link prefetch={false} href="/coloring/panda-cottage-picnic" className="group bg-white rounded-xl p-3 shadow-sm hover:shadow-md transition-shadow border border-pink/10">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 rounded-lg overflow-hidden bg-cream flex-shrink-0">
                     <Image src="/images/coloring/23_Panda_Cottage_Picnic.webp" alt="Panda Cottage Picnic Coloring Page" width={48} height={48} className="object-cover w-full h-full" />

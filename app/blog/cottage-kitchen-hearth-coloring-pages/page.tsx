@@ -38,9 +38,9 @@ export default function BlogPost() {
         <div className="max-w-3xl mx-auto">
           
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
-            <Link href="/" className="text-rose hover:underline">Home</Link>
+            <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
-            <Link href="/blog" className="text-rose hover:underline">Blog</Link>
+            <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Cottage Kitchen & Hearth Coloring Pages: Cozy Home Cooking Scenes</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-19 — 9 min read</p>
@@ -51,7 +51,7 @@ export default function BlogPost() {
               The kitchen is the heart of every home, and in a cozy cottage, it is the warmest room of all. Imagine a tiny mouse baking bread in a rustic kitchen, a duck stirring soup on a cast-iron stove, or a rabbit arranging fresh vegetables on a scrubbed wooden table. Our cottage kitchen and hearth coloring pages celebrate these scenes of home-cooked comfort, starring adorable animal cooks in the coziest kitchens imaginable. Every page is a free JPG download.
             </p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
+            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Cottage Kitchens Are So Wonderful to Color</h2>
@@ -119,10 +119,10 @@ export default function BlogPost() {
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">More Cozy Kitchen Inspiration</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
-              If cottage kitchens warm your heart, you will love our <Link href="/blog/bakery-coloring-pages" className="text-rose hover:underline">bakery coloring pages</Link> for more baking-themed fun, and our <Link href="/blog/cottagecore-coloring-pages" className="text-rose hover:underline">cottagecore coloring pages</Link> for rural domestic scenes. For tea lovers, visit our <Link href="/blog/tea-party-coloring-pages" className="text-rose hover:underline">tea party coloring pages</Link>.
+              If cottage kitchens warm your heart, you will love our <Link prefetch={false} href="/blog/bakery-coloring-pages" className="text-rose hover:underline">bakery coloring pages</Link> for more baking-themed fun, and our <Link prefetch={false} href="/blog/cottagecore-coloring-pages" className="text-rose hover:underline">cottagecore coloring pages</Link> for rural domestic scenes. For tea lovers, visit our <Link prefetch={false} href="/blog/tea-party-coloring-pages" className="text-rose hover:underline">tea party coloring pages</Link>.
             </p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Explore our <Link href="/coloring-pages" className="text-rose hover:underline">complete collection of 300+ free printable coloring pages</Link>.
+              Explore our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 300+ free printable coloring pages</Link>.
             </p>
           </div>
           

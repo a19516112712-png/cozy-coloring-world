@@ -8,6 +8,8 @@ import { coloringPages } from "@/data/coloring-pages";
 import AdBanner from "@/components/AdBanner";
 import WordSearchGrid from "@/components/WordSearchGrid";
 import PrintButton from "@/components/PrintButton";
+import { generateWordSearchGrid } from "@/lib/wordSearchUtils";
+import { getWordSearchPageTitle, indexableWordSearches, isIndexableWordSearch } from "@/lib/wordSearchCatalog";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -22,11 +24,20 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const ws = wordSearches.find((w) => w.slug === slug);
   if (!ws) return {};
-  return generatePageMetadata({
-    title: `${ws.title} | Free Printable Word Search Puzzle`,
+  const metadata = generatePageMetadata({
+    title: `${getWordSearchPageTitle(ws)} | Free Printable`,
     description: ws.description,
     path: `/word-search/${slug}`,
   });
+  if (isIndexableWordSearch(slug)) return metadata;
+  return {
+    ...metadata,
+    robots: {
+      index: false,
+      follow: true,
+      googleBot: { index: false, follow: true },
+    },
+  };
 }
 
 const difficultyColors: Record<string, string> = {
@@ -50,11 +61,11 @@ const pageFAQs = [
   },
   {
     question: "Can teachers use these in classrooms?",
-    answer: "Absolutely! Teachers are welcome to print and distribute these word search puzzles for classroom activities, homework, and educational use. They're great for vocabulary building, spelling practice, and quiet time activities.",
+    answer: "Yes. Teachers can print these word search puzzles for classroom activities, optional homework, or quiet activity time after reviewing the displayed words and difficulty.",
   },
   {
-    question: "What are the educational benefits of word searches?",
-    answer: "Word searches help develop pattern recognition, improve spelling and vocabulary, enhance visual scanning skills, boost concentration and focus, and provide a fun screen-free activity. They're also excellent for building confidence in young readers.",
+    question: "How does this word search activity work?",
+    answer: "A word search is a screen-free activity in which the listed words are located and circled in a letter grid. Results vary by user and context, so this site does not promise a specific result.",
   },
 ];
 
@@ -71,19 +82,19 @@ function generateLearningGoal(animal: string, theme: string, difficulty: string,
   const animalName = animal.charAt(0).toUpperCase() + animal.slice(1);
   const goals: Record<string, string[]> = {
     "Easy": [
-      `Students will identify and circle ${wordCount} ${animalName.toLowerCase()}-related words, building early literacy skills and letter recognition confidence for ages ${ageRange}.`,
-      `Young learners will practice visual letter discrimination by finding ${wordCount} simple ${animalName.toLowerCase()} vocabulary words in a beginner-friendly grid designed for ages ${ageRange}.`,
-      `Children will develop foundational word recognition skills by locating ${wordCount} ${animalName.toLowerCase()}-themed words, suitable for independent work at ages ${ageRange}.`,
+      `Find and circle ${wordCount} ${animalName.toLowerCase()}-related words in an Easy grid labeled for ages ${ageRange}.`,
+      `Locate ${wordCount} simple ${animalName.toLowerCase()}-themed words in a beginner-friendly grid labeled for ages ${ageRange}.`,
+      `Search the grid for ${wordCount} ${animalName.toLowerCase()}-themed words using the displayed word list. Suggested age range: ${ageRange}.`,
     ],
     "Medium": [
-      `Learners will strengthen spelling and vocabulary by searching for ${wordCount} ${animalName.toLowerCase()}-related words including horizontal, vertical, and diagonal placements. Designed to challenge students ages ${ageRange}.`,
-      `Students will expand their ${animalName.toLowerCase()} vocabulary knowledge by identifying ${wordCount} themed words across multiple directions — building reading fluency and spelling accuracy for ages ${ageRange}.`,
-      `Children will apply pattern recognition strategies to locate ${wordCount} ${animalName.toLowerCase()} vocabulary words, reinforcing both spelling and concentration skills at the ${ageRange} level.`,
+      `Find ${wordCount} ${animalName.toLowerCase()}-related words placed horizontally, vertically, or diagonally. Suggested age range: ${ageRange}.`,
+      `Use the displayed list to locate ${wordCount} ${animalName.toLowerCase()}-themed words in multiple directions. Suggested age range: ${ageRange}.`,
+      `Search the Medium grid for ${wordCount} ${animalName.toLowerCase()}-themed words. Suggested age range: ${ageRange}.`,
     ],
     "Hard": [
-      `Advanced learners will master ${wordCount} challenging ${animalName.toLowerCase()}-related vocabulary words with backward, diagonal, and multi-directional placements — building advanced spelling proficiency for ages ${ageRange}.`,
-      `Students will demonstrate advanced visual scanning and vocabulary mastery by finding ${wordCount} ${animalName.toLowerCase()}-themed words in a complex multi-directional grid designed for confident readers ages ${ageRange}.`,
-      `Learners will strengthen upper-elementary vocabulary skills by tackling ${wordCount} ${animalName.toLowerCase()} words with challenging letter arrangements — an excellent assessment-ready activity for ages ${ageRange}.`,
+      `Find ${wordCount} ${animalName.toLowerCase()}-related words with backward, diagonal, and multi-directional placements. Suggested age range: ${ageRange}.`,
+      `Use the displayed list to locate ${wordCount} ${animalName.toLowerCase()}-themed words in a complex multi-directional grid. Suggested age range: ${ageRange}.`,
+      `Search the Hard grid for ${wordCount} ${animalName.toLowerCase()}-themed words with more complex letter arrangements. Suggested age range: ${ageRange}.`,
     ],
   };
   const pool = goals[difficulty] || goals["Easy"];
@@ -101,11 +112,11 @@ function generateTeacherNote(animal: string, theme: string, difficulty: string, 
   const animalName = animal.charAt(0).toUpperCase() + animal.slice(1);
   const themeDesc = theme.replace(/-/g, " ");
   if (difficulty === "Easy") {
-    return `This ${animalName.toLowerCase()} ${themeDesc} word search is ideal for morning warm-ups, literacy centers, and early finisher activities in K-1 classrooms. The ${wordCount}-word format with large-print letters keeps young learners engaged without overwhelming them. For best results, pair this puzzle with a read-aloud about ${animalName.toLowerCase()}s or a related science lesson on animal habitats. Students benefit from first hearing the vocabulary in context before searching for the words independently.`;
+    return `This Easy ${animalName.toLowerCase()} ${themeDesc} word search contains ${wordCount} listed words. It can be offered as an optional morning warm-up, literacy-center item, or early-finisher activity after the teacher reviews the puzzle.`;
   } else if (difficulty === "Medium") {
-    return `This ${animalName.toLowerCase()} ${themeDesc} puzzle works exceptionally well for grades 2-3 literacy stations, homework packets, and small group vocabulary instruction. With ${wordCount} words across multiple directions, students practice both spelling and persistence. Differentiate by allowing partners to work together on harder words, or challenge advanced students to write a sentence using each word after finding it. Great for connecting to science units on ${animalName.toLowerCase()}s and their ecosystems.`;
+    return `This Medium ${animalName.toLowerCase()} ${themeDesc} puzzle contains ${wordCount} words placed in multiple directions. It can be used individually or with a partner after the teacher reviews the word list and difficulty.`;
   } else {
-    return `This challenging ${animalName.toLowerCase()} ${themeDesc} word search is designed for grades 3-5 students ready for multi-directional vocabulary work. The ${wordCount}-word format with backward and diagonal placements makes it perfect for gifted enrichment, test-prep vocabulary review, and upper-elementary literacy centers. Consider using it as an optional challenge activity — students feel genuine pride completing these harder puzzles. Excellent for building the persistence and focus skills essential for standardized testing success.`;
+    return `This Hard ${animalName.toLowerCase()} ${themeDesc} word search contains ${wordCount} words with backward, diagonal, and multi-directional placements. It can be offered as an optional challenge after the teacher reviews the puzzle.`;
   }
 }
 
@@ -113,11 +124,11 @@ function generateTeacherNote(animal: string, theme: string, difficulty: string, 
 function generateHowToUse(animal: string, difficulty: string, ageRange: string): Array<{step: number, title: string, desc: string}> {
   const animalName = animal.charAt(0).toUpperCase() + animal.slice(1);
   return [
-    { step: 1, title: "Preview the Words Together", desc: `Before searching, read through all ${animalName.toLowerCase()}-themed vocabulary words aloud. Discuss any unfamiliar terms — this preview step significantly boosts comprehension and success rate for ages ${ageRange}.` },
+    { step: 1, title: "Preview the Words", desc: `Read the ${animalName.toLowerCase()}-themed word list before starting and check any unfamiliar terms. Suggested age range: ${ageRange}.` },
     { step: 2, title: "Print at the Right Size", desc: "Use standard letter paper (8.5x11) or A4. Select 'Fit to Page' in your print settings for optimal sizing. For classroom reuse, print on cardstock and slip into sheet protectors — students can use dry-erase markers and puzzles last for years." },
-    { step: 3, title: difficulty === "Easy" ? "Start with Horizontal Words" : "Scan Methodically", desc: difficulty === "Easy" ? `Encourage children to scan left-to-right first for horizontal words, then top-to-bottom for vertical ones. This structured approach helps young learners ages ${ageRange} build systematic search skills.` : `Teach students to scan row by row, looking for the first letter of each target word. For diagonal and backward words, suggest starting from the last letter and working backwards — a technique that builds advanced visual processing skills.` },
-    { step: 4, title: "Celebrate Every Find", desc: `Each circled word is a small victory! For classroom use, consider letting students put a sticker next to each found word. The positive reinforcement builds confidence and encourages persistence through harder words in the ${difficulty.toLowerCase()} level puzzle.` },
-    { step: 5, title: "Extend the Learning", desc: `After completing the puzzle, challenge students to write a short story using 3-5 words from the word list. Or have them draw a picture of a ${animalName.toLowerCase()} in its habitat — connecting vocabulary to creative expression deepens retention and makes learning memorable.` },
+    { step: 3, title: difficulty === "Easy" ? "Start with Horizontal Words" : "Scan Methodically", desc: difficulty === "Easy" ? `Scan left-to-right for horizontal words, then top-to-bottom for vertical words. Suggested age range: ${ageRange}.` : "Scan row by row for the first letter of each target word. Remember that Hard and Medium grids may include diagonal or backward placements." },
+    { step: 4, title: "Mark Each Word", desc: `Circle each word in the grid and mark it off the displayed list. Continue until all words in the ${difficulty.toLowerCase()} puzzle have been found.` },
+    { step: 5, title: "Optional Follow-Up", desc: `After the puzzle, users can write a sentence using words from the list or draw a ${animalName.toLowerCase()} in its habitat if they want another activity.` },
   ];
 }
 
@@ -126,13 +137,17 @@ export default async function WordSearchPage({ params }: Props) {
   const ws = wordSearches.find((w) => w.slug === slug);
   if (!ws) notFound();
 
+  const isIndexable = isIndexableWordSearch(slug);
+  const pageTitle = getWordSearchPageTitle(ws);
+  const puzzle = generateWordSearchGrid(ws.wordList, ws.difficulty, ws.slug);
+  const wordCount = puzzle.words.length;
   const baseUrl = "https://tinyanimalworlds.com";
 
-  const sameAnimalSearches = wordSearches
+  const sameAnimalSearches = indexableWordSearches
     .filter((w) => w.animal === ws.animal && w.slug !== ws.slug)
     .slice(0, 3);
 
-  const sameDifficultySearches = wordSearches
+  const sameDifficultySearches = indexableWordSearches
     .filter((w) => w.difficulty === ws.difficulty && w.animal !== ws.animal)
     .sort(() => Math.random() - 0.5)
     .slice(0, 3);
@@ -147,12 +162,12 @@ export default async function WordSearchPage({ params }: Props) {
   const breadcrumbSchema = generateBreadcrumbSchema([
     { name: "Home", url: baseUrl },
     { name: "Word Search", url: `${baseUrl}/word-search` },
-    { name: ws.title, url: `${baseUrl}/word-search/${ws.slug}` },
+    { name: pageTitle, url: `${baseUrl}/word-search/${ws.slug}` },
   ]);
 
 
   
-  const teacherNote = generateTeacherNote(ws.animal, ws.theme, ws.difficulty, ws.wordCount);
+  const teacherNote = generateTeacherNote(ws.animal, ws.theme, ws.difficulty, wordCount);
   const howToUseSteps = generateHowToUse(ws.animal, ws.difficulty, ws.ageRange);
 
   return (
@@ -171,9 +186,9 @@ export default async function WordSearchPage({ params }: Props) {
         <div className="bg-cream/50 border-b border-blush/20">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
             <nav className="flex items-center gap-2 text-xs text-cocoa/50">
-              <Link href="/" className="hover:text-rose transition-colors">Home</Link>
+              <Link prefetch={false} href="/" className="hover:text-rose transition-colors">Home</Link>
               <span>/</span>
-              <Link href="/categories" className="hover:text-rose transition-colors">Categories</Link>
+              <Link prefetch={false} href="/categories" className="hover:text-rose transition-colors">Categories</Link>
               <span>/</span>
               <span className="text-cocoa/70">Word Search</span>
             </nav>
@@ -181,7 +196,7 @@ export default async function WordSearchPage({ params }: Props) {
         </div>
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4">
-          <Link href="/word-search" className="inline-flex items-center gap-1 text-sm text-cocoa/50 hover:text-rose transition-colors">
+          <Link prefetch={false} href="/word-search" className="inline-flex items-center gap-1 text-sm text-cocoa/50 hover:text-rose transition-colors">
             <span>←</span> Back to All Word Searches
           </Link>
         </div>
@@ -196,7 +211,7 @@ export default async function WordSearchPage({ params }: Props) {
                   🔍 Word Search Puzzle
                 </span>
                 <h1 className="text-3xl sm:text-4xl font-bold text-cocoa mb-3">
-                  Free Printable {animalName} Word Search
+                  {pageTitle}
                 </h1>
                 <p className="text-cocoa/60 text-lg leading-relaxed max-w-2xl">
                   {ws.description}
@@ -207,23 +222,25 @@ export default async function WordSearchPage({ params }: Props) {
                   <span>🎯</span> Learning Goal
                 </h2>
                 <p className="text-cocoa/70 text-sm leading-relaxed">
-                  {generateLearningGoal(ws.animal, ws.theme, ws.difficulty, ws.wordCount, ws.ageRange, ws.slug)}
+                  {generateLearningGoal(ws.animal, ws.theme, ws.difficulty, wordCount, ws.ageRange, ws.slug)}
                 </p>
               </div>
 
               </div>
 
               {/* Ad Banner */}
-              <div className="mb-8">
-                <AdBanner slot="above-content" />
-              </div>
+              {isIndexable && (
+                <div className="mb-8">
+                  <AdBanner slot="above-content" />
+                </div>
+              )}
 
               {/* Word Search Grid Visual */}
               <div className="bg-white rounded-cozy border border-blush/20 p-6 sm:p-8 shadow-card mb-8">
                 <h2 className="text-xl font-bold text-cocoa mb-4 flex items-center gap-2">
                   <span>🔍</span> {animalName} {ws.theme} Word Search
                 </h2>
-                <WordSearchGrid wordList={ws.wordList} difficulty={ws.difficulty} title={ws.title} />
+                <WordSearchGrid puzzle={puzzle} />
               </div>
 
               {/* Print Button */}
@@ -232,7 +249,7 @@ export default async function WordSearchPage({ params }: Props) {
                   <h3 className="font-semibold text-cocoa mb-1">Ready to Print!</h3>
                   <p className="text-sm text-cocoa/60">Use your browser print function (Ctrl+P / Cmd+P) to print this word search puzzle.</p>
                 </div>
-                <PrintButton wordList={ws.wordList} difficulty={ws.difficulty} title={ws.title} />
+                <PrintButton puzzle={puzzle} title={pageTitle} />
               </div>
 
               {/* Puzzle Information */}
@@ -254,7 +271,7 @@ export default async function WordSearchPage({ params }: Props) {
                   <div className="bg-cream/50 rounded-xl p-4 text-center">
                     <span className="text-2xl block mb-1">🔤</span>
                     <p className="text-xs text-cocoa/50 uppercase tracking-wide">Word Count</p>
-                    <p className="text-sm font-semibold text-cocoa">{ws.wordCount} words</p>
+                    <p className="text-sm font-semibold text-cocoa">{wordCount} words</p>
                   </div>
                   <div className="bg-cream/50 rounded-xl p-4 text-center">
                     <span className="text-2xl block mb-1">👶</span>
@@ -278,9 +295,9 @@ export default async function WordSearchPage({ params }: Props) {
               </div>
 
               <div className="flex flex-wrap gap-2">
-                    {ws.wordList.map((word: string) => (
-                      <span key={word} className="px-3 py-1 bg-white border border-blush/20 rounded-full text-sm font-medium text-cocoa capitalize">
-                        {word}
+                    {puzzle.words.map((word) => (
+                      <span key={word.word} className="px-3 py-1 bg-white border border-blush/20 rounded-full text-sm font-medium text-cocoa capitalize">
+                        {word.labels.join(" / ")}
                       </span>
                     ))}
                   </div>
@@ -337,9 +354,11 @@ export default async function WordSearchPage({ params }: Props) {
                 </div>
               </div>
 
-              <div className="mb-8">
-                <AdBanner slot="below-content" />
-              </div>
+              {isIndexable && (
+                <div className="mb-8">
+                  <AdBanner slot="below-content" />
+                </div>
+              )}
             </div>
 
             {/* Sidebar */}
@@ -351,10 +370,10 @@ export default async function WordSearchPage({ params }: Props) {
                   </h3>
                   <div className="space-y-3">
                     {sameAnimalSearches.map((rws) => (
-                      <Link key={rws.id} href={`/word-search/${rws.slug}`} className="flex items-center gap-3 p-3 rounded-xl hover:bg-cream transition-colors group">
+                      <Link prefetch={false} key={rws.id} href={`/word-search/${rws.slug}`} className="flex items-center gap-3 p-3 rounded-xl hover:bg-cream transition-colors group">
                         <span className="text-xl flex-shrink-0">🔍</span>
                         <div className="min-w-0">
-                          <p className="text-sm font-medium text-cocoa group-hover:text-rose transition-colors truncate">{rws.title}</p>
+                          <p className="text-sm font-medium text-cocoa group-hover:text-rose transition-colors truncate">{getWordSearchPageTitle(rws)}</p>
                           <span className={`text-xs px-2 py-0.5 rounded-full ${difficultyColors[rws.difficulty]}`}>{rws.difficulty}</span>
                         </div>
                       </Link>
@@ -370,10 +389,10 @@ export default async function WordSearchPage({ params }: Props) {
                   </h3>
                   <div className="space-y-3">
                     {sameDifficultySearches.map((rws) => (
-                      <Link key={rws.id} href={`/word-search/${rws.slug}`} className="flex items-center gap-3 p-3 rounded-xl hover:bg-cream transition-colors group">
+                      <Link prefetch={false} key={rws.id} href={`/word-search/${rws.slug}`} className="flex items-center gap-3 p-3 rounded-xl hover:bg-cream transition-colors group">
                         <span className="text-lg flex-shrink-0">{animalEmojis[rws.animal] || "🔍"}</span>
                         <div className="min-w-0">
-                          <p className="text-sm font-medium text-cocoa group-hover:text-rose transition-colors truncate">{rws.title}</p>
+                          <p className="text-sm font-medium text-cocoa group-hover:text-rose transition-colors truncate">{getWordSearchPageTitle(rws)}</p>
                         </div>
                       </Link>
                     ))}
@@ -388,7 +407,7 @@ export default async function WordSearchPage({ params }: Props) {
                   </h3>
                   <div className="space-y-3">
                     {relatedColoring.map((cp) => (
-                      <Link key={cp.id} href={`/coloring/${cp.slug}`} className="flex items-center gap-3 p-3 rounded-xl hover:bg-cream transition-colors group">
+                      <Link prefetch={false} key={cp.id} href={`/coloring/${cp.slug}`} className="flex items-center gap-3 p-3 rounded-xl hover:bg-cream transition-colors group">
                         <span className="text-xl flex-shrink-0">🎨</span>
                         <div className="min-w-0">
                           <p className="text-sm font-medium text-cocoa group-hover:text-rose transition-colors truncate">{cp.title}</p>
@@ -406,7 +425,7 @@ export default async function WordSearchPage({ params }: Props) {
                 <p className="text-xs text-cocoa/60 mb-4">
                   Explore our full collection of 100+ free printable word search puzzles featuring your favorite animals!
                 </p>
-                <Link href="/categories" className="inline-flex items-center justify-center w-full px-4 py-2.5 bg-rose text-white rounded-pill text-sm font-semibold hover:bg-rose/90 transition-all">
+                <Link prefetch={false} href="/categories" className="inline-flex items-center justify-center w-full px-4 py-2.5 bg-rose text-white rounded-pill text-sm font-semibold hover:bg-rose/90 transition-all">
                   Browse All Puzzles →
                 </Link>
               </div>

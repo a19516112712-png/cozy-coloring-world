@@ -25,8 +25,7 @@ export default function LegalNav({ current }: Props) {
             {link.label}
           </span>
         ) : (
-          <Link
-            key={link.href}
+          <Link prefetch={false} key={link.href}
             href={link.href}
             className="text-sm text-cocoa/60 hover:text-rose transition-colors px-2"
           >

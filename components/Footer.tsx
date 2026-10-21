@@ -33,6 +33,7 @@ const footerLinks = {
     { href: "/affiliate-disclosure", label: "Affiliate Disclosure" },
     { href: "/educational-purpose", label: "Educational Purpose" },
     { href: "/how-we-create-content", label: "How We Create Content" },
+    { href: "/html-sitemap", label: "HTML Sitemap" },
   ],
 };
 
@@ -42,19 +43,19 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         {/* Top: Cross-content-type quick links */}
         <div className="flex flex-wrap justify-center gap-3 mb-12 pb-10 border-b border-cream/10">
-          <Link href="/coloring-pages" className="px-4 py-2 bg-cream/10 text-cream/80 rounded-pill text-xs font-medium hover:bg-rose/20 hover:text-white transition-all">
+          <Link prefetch={false} href="/coloring-pages" className="px-4 py-2 bg-cream/10 text-cream/80 rounded-pill text-xs font-medium hover:bg-rose/20 hover:text-white transition-all">
             🎨 Coloring Pages
           </Link>
-          <Link href="/word-search" className="px-4 py-2 bg-cream/10 text-cream/80 rounded-pill text-xs font-medium hover:bg-rose/20 hover:text-white transition-all">
+          <Link prefetch={false} href="/word-search" className="px-4 py-2 bg-cream/10 text-cream/80 rounded-pill text-xs font-medium hover:bg-rose/20 hover:text-white transition-all">
             🔍 Word Search
           </Link>
-          <Link href="/blog" className="px-4 py-2 bg-cream/10 text-cream/80 rounded-pill text-xs font-medium hover:bg-rose/20 hover:text-white transition-all">
+          <Link prefetch={false} href="/blog" className="px-4 py-2 bg-cream/10 text-cream/80 rounded-pill text-xs font-medium hover:bg-rose/20 hover:text-white transition-all">
             📝 Blog
           </Link>
-          <Link href="/categories" className="px-4 py-2 bg-cream/10 text-cream/80 rounded-pill text-xs font-medium hover:bg-rose/20 hover:text-white transition-all">
+          <Link prefetch={false} href="/categories" className="px-4 py-2 bg-cream/10 text-cream/80 rounded-pill text-xs font-medium hover:bg-rose/20 hover:text-white transition-all">
             🏷️ Categories
           </Link>
-          <Link href="/collections" className="px-4 py-2 bg-cream/10 text-cream/80 rounded-pill text-xs font-medium hover:bg-rose/20 hover:text-white transition-all">
+          <Link prefetch={false} href="/collections" className="px-4 py-2 bg-cream/10 text-cream/80 rounded-pill text-xs font-medium hover:bg-rose/20 hover:text-white transition-all">
             📚 Collections
           </Link>
         </div>
@@ -62,7 +63,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
           {/* Brand */}
           <div className="lg:col-span-1">
-            <Link href="/" className="flex items-center gap-2 mb-4">
+            <Link prefetch={false} href="/" className="flex items-center gap-2 mb-4">
               <span className="text-2xl">🎨</span>
               <span className="text-lg font-bold text-white">
                 Cozy Coloring <span className="text-rose">World</span>
@@ -82,8 +83,7 @@ export default function Footer() {
               <ul className="space-y-2">
                 {links.map((link) => (
                   <li key={link.href}>
-                    <Link
-                      href={link.href}
+                    <Link prefetch={false} href={link.href}
                       className="text-sm text-cream/60 hover:text-rose transition-colors"
                     >
                       {link.label}

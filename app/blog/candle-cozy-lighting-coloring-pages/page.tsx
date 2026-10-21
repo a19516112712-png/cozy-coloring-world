@@ -38,9 +38,9 @@ export default function BlogPost() {
         <div className="max-w-3xl mx-auto">
           
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
-            <Link href="/" className="text-rose hover:underline">Home</Link>
+            <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
-            <Link href="/blog" className="text-rose hover:underline">Blog</Link>
+            <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Candle & Cozy Lighting Coloring Pages: Warm Glow & Flickering Light Scenes</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-17 — 8 min read</p>
@@ -51,7 +51,7 @@ export default function BlogPost() {
               Light transforms a space. A single candle flickering on a windowsill, a string of fairy lights draped across a bookshop ceiling, a warm lantern glowing on a cottage porch — these small sources of illumination create an atmosphere of pure coziness. Our candle and cozy lighting coloring pages celebrate these luminous moments, featuring adorable animals in candle-lit shops, lamp-lit reading nooks, and spaces aglow with twinkling lights. Every page is a free JPG download.
             </p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
+            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Magic of Coloring Light</h2>
@@ -87,7 +87,7 @@ export default function BlogPost() {
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Psychological Warmth of Light-Themed Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
-              There is a reason candle and lighting scenes feel so comforting. Humans have gathered around firelight for thousands of years. Candlelight signals safety, rest, and togetherness. Coloring these luminous scenes taps into that deep, primal comfort. Many colorists choose candle and lighting-themed pages specifically on gloomy days or before bedtime, drawing warmth from the creative process itself.
+              Candle and lighting scenes use glowing focal points, surrounding shadows, and warm interior details. Colorists can experiment with yellow, orange, and neutral tones or choose an original palette.
             </p>
             <p className="text-cocoa/75 leading-relaxed mb-4">
               These pages are also wonderful for holiday seasons. Candle shop pages feel perfectly festive in December. Fairy light scenes are magical for birthdays and celebrations. Lantern pages complement autumn and harvest décor. Display your colored lighting pages during corresponding seasons for home décor that feels intentional and seasonal.
@@ -114,10 +114,10 @@ export default function BlogPost() {
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Continue the Cozy Glow</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
-              If candlelight and cozy lighting warm your heart, you will love our <Link href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy interior coloring pages</Link> for more warm indoor scenes, and our <Link href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy coloring pages collection</Link>. For nighttime ambiance, explore our <Link href="/blog/rainy-day-coloring-pages" className="text-rose hover:underline">rainy day coloring pages</Link>.
+              If candlelight and cozy lighting warm your heart, you will love our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy interior coloring pages</Link> for more warm indoor scenes, and our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy coloring pages collection</Link>. For nighttime ambiance, explore our <Link prefetch={false} href="/blog/rainy-day-coloring-pages" className="text-rose hover:underline">rainy day coloring pages</Link>.
             </p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Discover all 300+ pages in our <Link href="/coloring-pages" className="text-rose hover:underline">complete free printable coloring collection</Link>.
+              Discover all 300+ pages in our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete free printable coloring collection</Link>.
             </p>
           </div>
           

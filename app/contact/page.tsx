@@ -14,7 +14,7 @@ export default function ContactPage() {
     <div className="page-container py-12 sm:py-16">
       <div className="max-w-3xl mx-auto">
         <nav className="mb-8 text-sm" aria-label="Breadcrumb">
-          <Link href="/" className="text-rose hover:underline">Home</Link>
+          <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
           <span className="mx-2 text-cocoa/30">/</span>
           <span className="text-cocoa/60">Contact</span>
         </nav>
@@ -120,19 +120,19 @@ export default function ContactPage() {
             You might also find these pages helpful:
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            <Link href="/about" className="bg-cream/50 rounded-xl p-4 hover:bg-cream transition-colors">
+            <Link prefetch={false} href="/about" className="bg-cream/50 rounded-xl p-4 hover:bg-cream transition-colors">
               <h3 className="font-semibold text-cocoa text-sm">About Us</h3>
               <p className="text-xs text-cocoa/60 mt-1">Learn about our story and mission</p>
             </Link>
-            <Link href="/privacy-policy" className="bg-cream/50 rounded-xl p-4 hover:bg-cream transition-colors">
+            <Link prefetch={false} href="/privacy-policy" className="bg-cream/50 rounded-xl p-4 hover:bg-cream transition-colors">
               <h3 className="font-semibold text-cocoa text-sm">Privacy Policy</h3>
               <p className="text-xs text-cocoa/60 mt-1">How we protect your data</p>
             </Link>
-            <Link href="/terms" className="bg-cream/50 rounded-xl p-4 hover:bg-cream transition-colors">
+            <Link prefetch={false} href="/terms" className="bg-cream/50 rounded-xl p-4 hover:bg-cream transition-colors">
               <h3 className="font-semibold text-cocoa text-sm">Terms of Use</h3>
               <p className="text-xs text-cocoa/60 mt-1">Rules for using our site</p>
             </Link>
-            <Link href="/editorial-policy" className="bg-cream/50 rounded-xl p-4 hover:bg-cream transition-colors">
+            <Link prefetch={false} href="/editorial-policy" className="bg-cream/50 rounded-xl p-4 hover:bg-cream transition-colors">
               <h3 className="font-semibold text-cocoa text-sm">Editorial Policy</h3>
               <p className="text-xs text-cocoa/60 mt-1">How we create content</p>
             </Link>

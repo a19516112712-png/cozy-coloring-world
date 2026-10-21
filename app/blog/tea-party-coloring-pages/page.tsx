@@ -38,9 +38,9 @@ export default function BlogPost() {
         <div className="max-w-3xl mx-auto">
           
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
-            <Link href="/" className="text-rose hover:underline">Home</Link>
+            <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
-            <Link href="/blog" className="text-rose hover:underline">Blog</Link>
+            <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Tea Party Coloring Pages: Free Printable Elegant and Cozy Tea Time Scenes</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-22 - 8 min read</p>
@@ -48,7 +48,7 @@ export default function BlogPost() {
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Sip into creativity with our tea party coloring pages! Elegant tea sets, garden tea parties, and cozy afternoon tea scenes, all free JPG downloads for coloring enthusiasts.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
+            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Welcome to Our Collection</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">There is something magical about a tea party: the delicate clink of teacups, the steam rising from a fresh pot, the array of tiny pastries arranged on tiered stands. Our tea party coloring pages capture this elegance and charm in beautifully detailed line art. From garden tea parties to cozy indoor afternoon teas, each page invites you to create your own color story.</p>
@@ -61,7 +61,7 @@ export default function BlogPost() {
               For all our coloring pages, we recommend starting with good quality materials. Prismacolor or Faber-Castell colored pencils offer rich pigment and smooth blending. For markers, Ohuhu or Copic alcohol markers deliver vibrant, streak-free results. Gel pens add beautiful metallic and glitter accents. And for the youngest artists, classic Crayola crayons on standard printer paper work perfectly.
             </p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Tips for the Best Coloring Experience</h2>
-            <p className="text-cocoa/75 leading-relaxed mb-4">Tea party coloring pages make wonderful gifts. Color a page, frame it, and give it to a tea-loving friend. Print copies for guests to color during actual tea parties. For classrooms, pair with lessons about hosting or cultural traditions. The detailed patterns also make excellent mindfulness coloring exercises.</p>
+            <p className="text-cocoa/75 leading-relaxed mb-4">Tea party coloring pages make wonderful gifts. Color a page, frame it, and give it to a tea-loving friend. Print copies for guests to color during actual tea parties. For classrooms, pair with lessons about hosting or cultural traditions. The detailed patterns also make excellent quiet coloring exercises.</p>
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Remember that coloring is about the journey, not just the destination. Put on some calming music, make a cup of tea, and allow yourself to get lost in the creative process. There are no mistakes in coloring, only happy accidents that make your page uniquely yours.
             </p>
@@ -87,7 +87,7 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore More Free Coloring Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">Loved our tea party scenes? You will also enjoy our bakery coloring pages, garden coloring pages, and cottagecore coloring collection. Browse all 180+ free printable coloring pages and discover your next creative escape.</p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Ready to start your coloring adventure? Browse our <Link href="/coloring-pages" className="text-rose hover:underline">complete collection of 180+ free printable coloring pages</Link>, or explore our <Link href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> to find exactly what you are looking for. Every page is a free JPG download with no catch.
+              Ready to start your coloring adventure? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 180+ free printable coloring pages</Link>, or explore our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> to find exactly what you are looking for. Every page is a free JPG download with no catch.
             </p>
           </div>
           

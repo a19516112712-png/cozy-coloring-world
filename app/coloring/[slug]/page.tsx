@@ -8,9 +8,14 @@ import PinterestSaveButton from "@/components/PinterestSaveButton";
 import AdBanner from "@/components/AdBanner";
 import AmazonBookPromo from "@/components/AmazonBookPromo";
 import RelatedArticles from "@/components/RelatedArticles";
-import { coloringPages } from "@/data/coloring-pages";
+import {
+  allColoringPages,
+  indexableColoringPages,
+  isIndexableColoringPage,
+} from "@/lib/coloringCatalog";
 import { generateFAQSchema, generateImageSchema, generateBreadcrumbSchema } from "@/lib/schema";
 import { categories } from "@/data/categories";
+import { getCategoryPages, getColoringCategorySlugs } from "@/lib/categoryTaxonomy";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -18,19 +23,29 @@ interface Props {
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return coloringPages.map((page) => ({ slug: page.slug }));
+  return allColoringPages.map((page) => ({ slug: page.slug }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  const page = coloringPages.find((p) => p.slug === slug);
+  const page = allColoringPages.find((p) => p.slug === slug);
   if (!page) return {};
-  return generatePageMetadata({
+  const metadata = generatePageMetadata({
     title: `${page.title} | Free Printable Coloring Page JPG`,
     description: `Download and print this free ${page.title.toLowerCase()} coloring page. ${page.description}. Perfect for kids and adults who love coloring!`,
     path: `/coloring/${slug}`,
     imageUrl: page.imageUrl,
   });
+  if (isIndexableColoringPage(slug)) return metadata;
+
+  return {
+    ...metadata,
+    robots: {
+      index: false,
+      follow: true,
+      googleBot: { index: false, follow: true },
+    },
+  };
 }
 
 const difficultyColors: Record<string, string> = {
@@ -64,10 +79,12 @@ const pageFAQs = [
 
 export default async function ColoringDetailPage({ params }: Props) {
   const { slug } = await params;
-  const page = coloringPages.find((p) => p.slug === slug);
+  const page = allColoringPages.find((p) => p.slug === slug);
   if (!page) notFound();
+  const isIndexable = isIndexableColoringPage(slug);
 
-  const category = categories.find((c) => c.slug === page.category);
+  const categorySlug = getColoringCategorySlugs(page)[0];
+  const category = categories.find((c) => c.slug === categorySlug);
   const baseUrl = "https://tinyanimalworlds.com";
 
   // Detect animal from slug
@@ -76,23 +93,24 @@ export default async function ColoringDetailPage({ params }: Props) {
 
   // Same animal pages
   const sameAnimalPages = pageAnimal
-    ? coloringPages
+    ? indexableColoringPages
         .filter((p) => p.slug.includes(pageAnimal) && p.id !== page.id)
         .sort((a, b) => b.createdAt.localeCompare(a.createdAt))
         .slice(0, 5)
     : [];
 
   // Same category pages
-  const relatedPages = coloringPages
-    .filter((p) => p.category === page.category && p.id !== page.id)
-    .sort((a, b) => b.createdAt.localeCompare(a.createdAt))
+  const categoryPages = getCategoryPages(categorySlug ?? "");
+  const categoryResourceSlugs = new Set(categoryPages.map(p => p.slug));
+  const relatedPages = categoryPages
+    .filter((p) => p.id !== page.id && isIndexableColoringPage(p.slug))
     .slice(0, 5);
 
   // Related theme pages (based on keyword overlap in title)
   const titleWords = page.title.toLowerCase().replace(/coloring page/gi, "").split(/\s+/).filter(w => w.length > 3);
-  const themePages = coloringPages
+  const themePages = indexableColoringPages
     .filter((p) => {
-      if (p.id === page.id || p.category === page.category) return false;
+      if (p.id === page.id || categoryResourceSlugs.has(p.slug)) return false;
       if (sameAnimalPages.find(s => s.id === p.id)) return false;
       return titleWords.some(w => p.title.toLowerCase().includes(w));
     })
@@ -100,8 +118,8 @@ export default async function ColoringDetailPage({ params }: Props) {
     .slice(0, 5);
 
   // Popular from other categories
-  const popularPages = coloringPages
-    .filter((p) => p.category !== page.category)
+  const popularPages = indexableColoringPages
+    .filter((p) => p.id !== page.id && !categoryResourceSlugs.has(p.slug))
     .sort((a, b) => b.createdAt.localeCompare(a.createdAt))
     .slice(0, 4);
   const faqSchema = generateFAQSchema(pageFAQs);
@@ -139,13 +157,13 @@ export default async function ColoringDetailPage({ params }: Props) {
       <article key={page.slug} className="page-container py-12 sm:py-16">
         {/* Breadcrumb */}
         <nav className="mb-8 text-sm" aria-label="Breadcrumb">
-          <Link href="/" className="text-rose hover:underline">Home</Link>
+          <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
           <span className="mx-2 text-cocoa/30">/</span>
-          <Link href="/coloring-pages" className="text-rose hover:underline">Coloring Pages</Link>
+          <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">Coloring Pages</Link>
           {category && (
             <>
               <span className="mx-2 text-cocoa/30">/</span>
-              <Link href={`/category/${category.slug}`} className="text-rose hover:underline">
+              <Link prefetch={false} href={`/category/${category.slug}`} className="text-rose hover:underline">
                 {category.name}
               </Link>
             </>
@@ -185,8 +203,7 @@ export default async function ColoringDetailPage({ params }: Props) {
                 👶 {(() => { const ages: Record<string, string> = {"Easy": "Ages 3-6", "Medium": "Ages 5-10", "Hard": "Ages 8+"}; return ages[page.difficulty] || "Ages 4+"; })()}
               </span>
               {category && (
-                <Link
-                  href={`/category/${category.slug}`}
+                <Link prefetch={false} href={`/category/${category.slug}`}
                   className="text-sm font-medium px-3 py-1 rounded-pill bg-cream border border-blush/30 text-cocoa/70 hover:text-rose hover:border-rose transition-colors"
                 >
                   {category.emoji} {category.name}
@@ -206,17 +223,17 @@ export default async function ColoringDetailPage({ params }: Props) {
             </p>
 
             
-            {/* Learning Purpose */}
+            {/* Suggested Use */}
             <div className="mb-6 p-5 bg-lavender/20 rounded-xl border border-lavender/30">
               <h2 className="text-lg font-bold text-cocoa mb-2 flex items-center gap-2">
-                <span>📚</span> Learning Purpose
+                <span>📚</span> Suggested Use
               </h2>
               <p className="text-cocoa/70 text-sm leading-relaxed">
                 {(() => {
                   const purposes: Record<string, string> = {
-                    "Easy": "This coloring page helps young children develop fine motor skills, hand-eye coordination, and color recognition. The bold, simple outlines are designed to build coloring confidence in preschoolers and kindergarteners — a perfect first creative activity for little hands learning pencil grip and control.",
-                    "Medium": "This coloring page supports creative expression while building concentration and attention to detail. Children practice staying within lines, making intentional color choices, and completing a longer project — skills that transfer directly to handwriting, drawing, and other academic tasks.",
-                    "Hard": "This detailed coloring page challenges older children and adults to practice patience, precision, and artistic decision-making. The intricate patterns promote mindfulness, stress reduction, and sustained focus — making it an excellent creative break from screen time and structured academic work.",
+                    "Easy": "This page uses bold, simple outlines and larger open areas. It is a straightforward choice for anyone who prefers a less detailed coloring activity.",
+                    "Medium": "This page combines clear main shapes with moderate detail. Colorists can use simple colors or add their own shading and patterns.",
+                    "Hard": "This page includes smaller areas and intricate details. It is best suited to colorists who prefer a more detailed project and precise coloring tools.",
                   };
                   const diff = page.difficulty || "Medium";
                   return purposes[diff] || purposes["Medium"];
@@ -234,7 +251,7 @@ export default async function ColoringDetailPage({ params }: Props) {
             </div>
 
             {/* Ad Banner near download */}
-            <AdBanner slot="1111111111" className="mb-8" />
+            {isIndexable && <AdBanner slot="1111111111" className="mb-8" />}
 
             {/* Long Description — SEO Content */}
             <div className="prose prose-cocoa max-w-none mb-10">
@@ -278,10 +295,10 @@ export default async function ColoringDetailPage({ params }: Props) {
                 {(() => {
                   const animalName = pageAnimal ? pageAnimal.charAt(0).toUpperCase() + pageAnimal.slice(1) : "Animal";
                   const scenarios = [
-                    `Perfect for a quiet afternoon at home — print this ${animalName.toLowerCase()} coloring page and set it at the kitchen table with crayons or colored pencils. My own kids will happily color for 30+ minutes with pages like this, giving parents a much-needed break.`,
-                    `Ideal for classroom art centers, early finisher activities, or take-home packets. Teachers tell us these ${animalName.toLowerCase()}-themed pages are among the most requested by their students. Print a class set and use with any coloring supplies you have on hand.`,
+                    `For a quiet activity at home, print this ${animalName.toLowerCase()} coloring page and set it out with crayons, colored pencils, or another suitable coloring medium.`,
+                    `This ${animalName.toLowerCase()}-themed page can be printed for classroom art centers, early-finisher activities, or take-home packets. Use it with the coloring supplies available in your setting.`,
                     `Great for travel and waiting rooms — keep a few printed copies in your bag for restaurants, doctor's appointments, or long car rides. No batteries, no WiFi, no screen-time negotiations. Just a paper and colors.`,
-                    `Wonderful for multi-age groups — younger children enjoy the bold shapes while older kids and adults can add shading, patterns, and creative color combinations. A single printed page can engage a 4-year-old and a 10-year-old simultaneously.`,
+                    `For a mixed-age group, each person can use the same printed page in a different way, from simple color blocks to added shading, patterns, and custom color combinations.`,
                   ];
                   // Deterministic selection based on slug
                   let hash = 0;
@@ -299,7 +316,7 @@ export default async function ColoringDetailPage({ params }: Props) {
             <AmazonBookPromo className="mb-10" categoryId={page.category} />
 
             {/* Ad Banner in content */}
-            <AdBanner slot="2222222222" className="mb-10" />
+            {isIndexable && <AdBanner slot="2222222222" className="mb-10" />}
 
             {/* FAQ Section */}
             <section className="mb-10">
@@ -343,7 +360,7 @@ export default async function ColoringDetailPage({ params }: Props) {
           <aside className="lg:col-span-2 space-y-6">
             {/* Fixed Ad */}
             <div className="lg:sticky lg:top-24">
-              <AdBanner slot="3333333333" className="mb-6" />
+              {isIndexable && <AdBanner slot="3333333333" className="mb-6" />}
 
               {/* Same Animal Pages */}
               {sameAnimalPages.length > 0 && (
@@ -353,8 +370,7 @@ export default async function ColoringDetailPage({ params }: Props) {
                   </h3>
                   <div className="space-y-3">
                     {sameAnimalPages.map((ap) => (
-                      <Link
-                        key={ap.id}
+                      <Link prefetch={false} key={ap.id}
                         href={`/coloring/${ap.slug}`}
                         className="flex items-center gap-3 p-3 rounded-xl hover:bg-cream transition-colors group"
                       >
@@ -383,8 +399,7 @@ export default async function ColoringDetailPage({ params }: Props) {
                   </h3>
                   <div className="space-y-3">
                     {relatedPages.map((rp) => (
-                      <Link
-                        key={rp.id}
+                      <Link prefetch={false} key={rp.id}
                         href={`/coloring/${rp.slug}`}
                         className="flex items-center gap-3 p-3 rounded-xl hover:bg-cream transition-colors group"
                       >
@@ -413,9 +428,9 @@ export default async function ColoringDetailPage({ params }: Props) {
                   </h3>
                   <div className="space-y-3">
                     {themePages.map((tp) => {
-                      const tpCat = categories.find((c) => c.id === tp.category);
+                      const tpCat = categories.find((c) => c.slug === getColoringCategorySlugs(tp)[0]);
                       return (
-                        <Link key={tp.id} href={`/coloring/${tp.slug}`} className="flex items-center gap-3 p-3 rounded-xl hover:bg-cream transition-colors group">
+                        <Link prefetch={false} key={tp.id} href={`/coloring/${tp.slug}`} className="flex items-center gap-3 p-3 rounded-xl hover:bg-cream transition-colors group">
                           <div className="w-12 h-12 rounded-xl bg-cream flex items-center justify-center text-xl flex-shrink-0 border border-blush/10">
                             {tpCat?.emoji || "🎨"}
                           </div>
@@ -437,8 +452,7 @@ export default async function ColoringDetailPage({ params }: Props) {
                 </h3>
                 <div className="space-y-2">
                   {categories.map((cat) => (
-                    <Link
-                      key={cat.id}
+                    <Link prefetch={false} key={cat.id}
                       href={`/category/${cat.slug}`}
                       className="flex items-center gap-3 p-2.5 rounded-xl hover:bg-cream transition-colors group"
                     >
@@ -446,7 +460,7 @@ export default async function ColoringDetailPage({ params }: Props) {
                       <span className="text-sm font-medium text-cocoa group-hover:text-rose transition-colors">
                         {cat.name}
                       </span>
-                      <span className="ml-auto text-xs text-cocoa/40">{cat.count} pages</span>
+                      <span className="ml-auto text-xs text-cocoa/40">{cat.count} {cat.slug === "word-search" ? "puzzles" : "pages"}</span>
                     </Link>
                   ))}
                 </div>
@@ -460,10 +474,9 @@ export default async function ColoringDetailPage({ params }: Props) {
                   </h3>
                   <div className="space-y-3">
                     {popularPages.map((pp) => {
-                      const ppCat = categories.find((c) => c.id === pp.category);
+                      const ppCat = categories.find((c) => c.slug === getColoringCategorySlugs(pp)[0]);
                       return (
-                        <Link
-                          key={pp.id}
+                        <Link prefetch={false} key={pp.id}
                           href={`/coloring/${pp.slug}`}
                           className="flex items-center gap-3 p-3 rounded-xl hover:bg-cream transition-colors group"
                         >

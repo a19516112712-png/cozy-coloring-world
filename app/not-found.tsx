@@ -18,8 +18,7 @@ export default function NotFound() {
         <p className="text-cocoa/60 mb-8 max-w-md mx-auto">
           Oops! This coloring page seems to have wandered off. Let&apos;s get you back to the fun!
         </p>
-        <Link
-          href="/"
+        <Link prefetch={false} href="/"
           className="inline-flex items-center gap-2 px-6 py-3 rounded-pill bg-rose text-white font-semibold hover:bg-rose/90 transition-all shadow-cozy hover:shadow-hover"
         >
           ← Back to Home

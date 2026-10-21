@@ -14,7 +14,7 @@ export default function CookiePolicyPage() {
     <div className="page-container py-12 sm:py-16">
       <div className="max-w-3xl mx-auto">
         <nav className="mb-8 text-sm" aria-label="Breadcrumb">
-          <Link href="/" className="text-rose hover:underline">Home</Link>
+          <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
           <span className="mx-2 text-cocoa/30">/</span>
           <span className="text-cocoa/60">Cookie Policy</span>
         </nav>
@@ -157,15 +157,15 @@ export default function CookiePolicyPage() {
             <h2 className="text-xl font-semibold text-cocoa">8. Related Policies</h2>
             <ul className="space-y-1">
               <li>
-                <Link href="/privacy-policy" className="text-rose hover:underline">Privacy Policy</Link>
+                <Link prefetch={false} href="/privacy-policy" className="text-rose hover:underline">Privacy Policy</Link>
                 <span className="text-cocoa/60"> — Full privacy practices</span>
               </li>
               <li>
-                <Link href="/terms-of-service" className="text-rose hover:underline">Terms of Use</Link>
+                <Link prefetch={false} href="/terms-of-service" className="text-rose hover:underline">Terms of Use</Link>
                 <span className="text-cocoa/60"> — Site usage terms</span>
               </li>
               <li>
-                <Link href="/affiliate-disclosure" className="text-rose hover:underline">Affiliate Disclosure</Link>
+                <Link prefetch={false} href="/affiliate-disclosure" className="text-rose hover:underline">Affiliate Disclosure</Link>
                 <span className="text-cocoa/60"> — Amazon Associates information</span>
               </li>
             </ul>
@@ -174,10 +174,10 @@ export default function CookiePolicyPage() {
           <section className="mb-10">
             <h2 className="text-xl font-semibold text-cocoa">Related Policies</h2>
             <ul className="space-y-2 text-cocoa/70 mt-3">
-              <li><Link href="/privacy-policy" className="text-rose hover:underline">Privacy Policy</Link> — Full privacy practices</li>
-              <li><Link href="/terms-of-service" className="text-rose hover:underline">Terms of Service</Link> — Complete terms and conditions</li>
-              <li><Link href="/about" className="text-rose hover:underline">About Us</Link> — Learn who we are</li>
-              <li><Link href="/contact" className="text-rose hover:underline">Contact</Link> — Get in touch</li>
+              <li><Link prefetch={false} href="/privacy-policy" className="text-rose hover:underline">Privacy Policy</Link> — Full privacy practices</li>
+              <li><Link prefetch={false} href="/terms-of-service" className="text-rose hover:underline">Terms of Service</Link> — Complete terms and conditions</li>
+              <li><Link prefetch={false} href="/about" className="text-rose hover:underline">About Us</Link> — Learn who we are</li>
+              <li><Link prefetch={false} href="/contact" className="text-rose hover:underline">Contact</Link> — Get in touch</li>
             </ul>
           </section>
 

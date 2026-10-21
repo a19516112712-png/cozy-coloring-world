@@ -31,7 +31,7 @@ export default function BlogPost() {
   const faqs = [
     { q: "What waterside coloring pages do you have?", a: "Our collection features charming waterside scenes — frogs living on lily pads and fishing from ponds, otters sailing houseboats and hosting riverside tea parties, ducks on peaceful ponds, and cozy cottages beside tranquil waters. Each page captures the calm beauty of life by the water." },
     { q: "What colors create the best water scenes?", a: "Layered blues and teals create beautiful water depth. Light blue for shallow areas, deeper blue for depths, and white gel pen highlights for ripples and reflections. Add soft greens for pond vegetation, warm browns for docks and cottages, and bright accent colors for flowers and wildlife." },
-    { q: "Are these pages relaxing to color?", a: "Absolutely! Water scenes are among the most calming coloring subjects. The flowing lines, gentle colors, and peaceful natural settings create a meditative coloring experience. Many people specifically choose waterside pages for stress relief and mindfulness coloring." }
+    { q: "Are these pages relaxing to color?", a: "Absolutely! Water scenes are among the most calming coloring subjects. The flowing lines, gentle colors, and peaceful natural settings create a quiet coloring experience. Many people specifically choose waterside pages for quiet creative time coloring." }
   ];
 
   return (
@@ -40,9 +40,9 @@ export default function BlogPost() {
       <article className="page-container py-12 sm:py-16">
         <div className="max-w-3xl mx-auto">
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
-            <Link href="/" className="text-rose hover:underline">Home</Link>
+            <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
-            <Link href="/blog" className="text-rose hover:underline">Blog</Link>
+            <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Riverside & Pond Life Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 8 min read</p>
@@ -50,7 +50,7 @@ export default function BlogPost() {
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Relax by the water with riverside and pond life coloring pages! Frogs on lily pads, otters by rivers, ducks on ponds, and cozy waterside cottages. Free printable JPG downloads....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
+            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Calming Magic of Waterside Coloring</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">There is something inherently peaceful about water scenes. Whether it is a frog resting on a lily pad, an otter sailing a cozy houseboat, or a cottage reflected in a still pond — these pages invite you to slow down, breathe deeply, and lose yourself in gentle blues and soft greens.</p>
@@ -77,19 +77,19 @@ export default function BlogPost() {
               ))}
             </div>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore More Free Coloring Pages</h2>
-            <p className="text-cocoa/75 leading-relaxed mb-6">Ready for more coloring adventures? Visit our <Link href="/coloring-pages" className="text-rose hover:underline">complete collection of 750+ free printable coloring pages</Link> or browse our <Link href="/categories" className="text-rose hover:underline">fifteen curated categories</Link>.</p>
+            <p className="text-cocoa/75 leading-relaxed mb-6">Ready for more coloring adventures? Visit our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 750+ free printable coloring pages</Link> or browse our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link>.</p>
           </div>
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-6">Related Coloring Pages</h2>
             <div className="mb-10">
               <h3 className="text-xl font-bold text-cocoa mb-4">✨ Related Coloring Pages</h3>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
-                <Link href="/coloring/tiny-frog-operating-a-mushroom" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍄</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Frog Mushroom Ferry</span></div></Link>
-                <Link href="/coloring/tiny-frog-living-in-a-floating" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🏠</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Frog Floating House</span></div></Link>
-                <Link href="/coloring/tiny-frog-fishing-from-a-lily" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎣</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Frog Fishing Lily Pad</span></div></Link>
-                <Link href="/coloring/tiny-otter-sailing-a-cozy-hous" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">⛵</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Otter Cozy Houseboat</span></div></Link>
-                <Link href="/coloring/tiny-otter-operating-a-tiny-ha" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍵</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Otter Riverside Tea</span></div></Link>
-                <Link href="/coloring/tiny-frog-operating-a-lily-pad" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🪷</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Frog Lily Pad Cafe</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-frog-operating-a-mushroom" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍄</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Frog Mushroom Ferry</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-frog-living-in-a-floating" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🏠</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Frog Floating House</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-frog-fishing-from-a-lily" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎣</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Frog Fishing Lily Pad</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-otter-sailing-a-cozy-hous" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">⛵</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Otter Cozy Houseboat</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-otter-operating-a-tiny-ha" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍵</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Otter Riverside Tea</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-frog-operating-a-lily-pad" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🪷</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Frog Lily Pad Cafe</span></div></Link>
               </div>
             </div>
             <RelatedArticles categoryId="tiny-animal-worlds" type="coloring" count={6} title="Coloring Pages You'll Love" />

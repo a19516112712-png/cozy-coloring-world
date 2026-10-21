@@ -41,9 +41,9 @@ export default function BlogPost() {
       <article className="page-container py-12 sm:py-16">
         <div className="max-w-3xl mx-auto">
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
-            <Link href="/" className="text-rose hover:underline">Home</Link>
+            <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
-            <Link href="/blog" className="text-rose hover:underline">Blog</Link>
+            <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Cute Hamster & Mouse Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-05-31 - 8 min read</p>
@@ -51,7 +51,7 @@ export default function BlogPost() {
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Welcome to the tiniest, cutest corner of our coloring world! Our hamster and mouse coloring pages celebrate these beloved small animals in the most charming settings imaginable. From hamsters baking cupcakes in tiny kitchens to mice operating miniature train stations, every page is packed with personality. Free printable JPG downloads for coloring fans of all ages.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
+            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
             
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why We Love Hamster and Mouse Coloring Pages</h2>
@@ -92,7 +92,7 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore More Free Coloring Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">Hamsters and mice are just two stars in our collection of over 500 free printable coloring pages. If you love tiny animals, explore our cute cat coloring pages, bear coloring pages, and tiny animal worlds collection. Every page is free, and new designs are added regularly.</p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Ready to start coloring? Browse our <Link href="/coloring-pages" className="text-rose hover:underline">complete collection of 500+ free printable coloring pages</Link> or check out our <Link href="/categories" className="text-rose hover:underline">fifteen themed categories</Link> for more adorable animals.
+              Ready to start coloring? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 500+ free printable coloring pages</Link> or check out our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen themed categories</Link> for more adorable animals.
             </p>
           </div>
           
@@ -101,12 +101,12 @@ export default function BlogPost() {
             <div className="mb-10">
               <h3 className="text-xl font-bold text-cocoa mb-4">✨ Related Coloring Pages</h3>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
-                <Link href="/coloring/tiny-hamster-baking-cupcakes-i" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🧁</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Hamster Baking Cupcakes</span></div></Link>
-                <Link href="/coloring/tiny-mouse-managing-a-tiny-che" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🧀</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Mouse Managing a Cheese Shop</span></div></Link>
-                <Link href="/coloring/tiny-hamster-running-a-mini-pl" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🌿</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Hamster Running a Mini Plant Shop</span></div></Link>
-                <Link href="/coloring/tiny-mouse-repairing-tiny-cloc" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🕐</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Mouse Repairing Tiny Clocks</span></div></Link>
-                <Link href="/coloring/tiny-hamster-driving-a-tiny-sc" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🚌</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Hamster Driving a School Bus</span></div></Link>
-                <Link href="/coloring/tiny-mouse-driving-a-cheese-de" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🚚</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Mouse Driving a Cheese Van</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-hamster-baking-cupcakes-i" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🧁</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Hamster Baking Cupcakes</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-mouse-managing-a-tiny-che" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🧀</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Mouse Managing a Cheese Shop</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-hamster-running-a-mini-pl" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🌿</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Hamster Running a Mini Plant Shop</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-mouse-repairing-tiny-cloc" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🕐</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Mouse Repairing Tiny Clocks</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-hamster-driving-a-tiny-sc" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🚌</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Hamster Driving a School Bus</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-mouse-driving-a-cheese-de" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🚚</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Mouse Driving a Cheese Van</span></div></Link>
               </div>
             </div>
             <RelatedArticles categoryId="tiny-animal-worlds" type="coloring" count={6} title="Coloring Pages You'll Love" />

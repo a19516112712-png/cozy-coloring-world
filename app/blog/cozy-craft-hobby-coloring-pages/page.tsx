@@ -38,9 +38,9 @@ export default function BlogPost() {
         <div className="max-w-3xl mx-auto">
           
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
-            <Link href="/" className="text-rose hover:underline">Home</Link>
+            <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
-            <Link href="/blog" className="text-rose hover:underline">Blog</Link>
+            <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Cozy Craft & Hobby Coloring Pages: Knitting, Sewing & Art Studios</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-12 — 9 min read</p>
@@ -51,7 +51,7 @@ export default function BlogPost() {
               There is a reason craft rooms feel like the coziest places in any home. Baskets of colorful yarn, fabric scraps waiting to become something beautiful, easels by sunlit windows, and the peaceful rhythm of making something with your hands. Our cozy craft and hobby coloring pages capture that creative sanctuary feeling, featuring adorable animals in their knitting corners, sewing cottages, and artist studios. Every page is a free JPG download — print and color your own creative hideaway.
             </p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
+            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Coloring Craft Rooms Is So Satisfying</h2>
@@ -119,10 +119,10 @@ export default function BlogPost() {
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Discover More Cozy Coloring Inspiration</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
-              If craft room pages spark your creativity, you will love our <Link href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy interior coloring pages</Link> featuring warm living spaces, and our <Link href="/blog/cottagecore-coloring-pages" className="text-rose hover:underline">cottagecore coloring pages</Link> with charming domestic scenes. For more relaxing themes, explore our <Link href="/blog/relaxing-coloring-pages" className="text-rose hover:underline">relaxing coloring pages collection</Link>.
+              If craft room pages spark your creativity, you will love our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy interior coloring pages</Link> featuring warm living spaces, and our <Link prefetch={false} href="/blog/cottagecore-coloring-pages" className="text-rose hover:underline">cottagecore coloring pages</Link> with charming domestic scenes. For more relaxing themes, explore our <Link prefetch={false} href="/blog/relaxing-coloring-pages" className="text-rose hover:underline">relaxing coloring pages collection</Link>.
             </p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Ready to color? Browse our <Link href="/coloring-pages" className="text-rose hover:underline">full collection of 300+ free printable coloring pages</Link>. Every design is a free JPG download.
+              Ready to color? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">full collection of 300+ free printable coloring pages</Link>. Every design is a free JPG download.
             </p>
           </div>
           

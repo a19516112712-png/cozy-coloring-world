@@ -52,8 +52,7 @@ export default function BlogPage() {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {blogPosts.map((post) => (
-            <Link
-              key={post.slug}
+            <Link prefetch={false} key={post.slug}
               href={`/blog/${post.slug}`}
               className="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border border-pink/20"
             >
@@ -103,8 +102,7 @@ export default function BlogPage() {
                 { icon: "🔍", label: "Word Search", desc: "Browse 1100+ printable word search puzzles", href: "/word-search" },
                 { icon: "🏷️", label: "Categories", desc: "Browse all categories and themes", href: "/categories" },
               ].map((item) => (
-                <Link
-                  key={item.href}
+                <Link prefetch={false} key={item.href}
                   href={item.href}
                   className="bg-white rounded-cozy border border-blush/20 p-5 hover:shadow-md hover:-translate-y-0.5 transition-all text-center group"
                 >

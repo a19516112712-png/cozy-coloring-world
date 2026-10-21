@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
 import { categories } from "@/data/categories";
-import { coloringPages } from "@/data/coloring-pages";
+import { indexableColoringPages as coloringPages } from "@/lib/coloringCatalog";
 import { blogPosts } from "@/data/blogPosts";
 import { collections } from "@/data/collections";
 import { faqPages } from "@/data/faqs";
@@ -23,7 +23,7 @@ export default function HtmlSitemapPage() {
 
         {/* Breadcrumb */}
         <nav className="mb-8 text-sm">
-          <Link href="/" className="text-rose hover:underline">Home</Link>
+          <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
           <span className="mx-2 text-cocoa/30">/</span>
           <span className="text-cocoa/60">HTML Sitemap</span>
         </nav>
@@ -54,7 +54,7 @@ export default function HtmlSitemapPage() {
               { label: "🎓 Educational Purpose", href: "/educational-purpose" },
               { label: "🔬 How We Create Content", href: "/how-we-create-content" },
             ].map((item) => (
-              <Link key={item.href} href={item.href} className="text-sm text-cocoa/70 hover:text-rose transition-colors py-1">
+              <Link prefetch={false} key={item.href} href={item.href} className="text-sm text-cocoa/70 hover:text-rose transition-colors py-1">
                 {item.label}
               </Link>
             ))}
@@ -64,11 +64,11 @@ export default function HtmlSitemapPage() {
         {/* Categories */}
         <section className="mb-10">
           <h2 className="text-xl font-bold text-cocoa mb-4">
-            <Link href="/categories" className="hover:text-rose transition-colors">🏷️ Categories ({categories.length})</Link>
+            <Link prefetch={false} href="/categories" className="hover:text-rose transition-colors">🏷️ Categories ({categories.length})</Link>
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
             {categories.map((cat) => (
-              <Link key={cat.id} href={`/category/${cat.slug}`} className="flex items-center gap-2 text-sm text-cocoa/70 hover:text-rose transition-colors py-1">
+              <Link prefetch={false} key={cat.id} href={`/category/${cat.slug}`} className="flex items-center gap-2 text-sm text-cocoa/70 hover:text-rose transition-colors py-1">
                 <span>{cat.emoji}</span>
                 <span>{cat.name}</span>
                 <span className="text-xs text-cocoa/30">({cat.count})</span>
@@ -80,11 +80,11 @@ export default function HtmlSitemapPage() {
         {/* Collections */}
         <section className="mb-10">
           <h2 className="text-xl font-bold text-cocoa mb-4">
-            <Link href="/collections" className="hover:text-rose transition-colors">📚 Collections ({collections.length})</Link>
+            <Link prefetch={false} href="/collections" className="hover:text-rose transition-colors">📚 Collections ({collections.length})</Link>
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
             {collections.map((col) => (
-              <Link key={col.slug} href={`/collections/${col.slug}`} className="text-sm text-cocoa/70 hover:text-rose transition-colors py-1">
+              <Link prefetch={false} key={col.slug} href={`/collections/${col.slug}`} className="text-sm text-cocoa/70 hover:text-rose transition-colors py-1">
                 📚 {col.title}
               </Link>
             ))}
@@ -94,11 +94,11 @@ export default function HtmlSitemapPage() {
         {/* FAQ Pages */}
         <section className="mb-10">
           <h2 className="text-xl font-bold text-cocoa mb-4">
-            <Link href={`/faq/${faqPages[0]?.slug || "faq-foxes-coloring"}`} className="hover:text-rose transition-colors">❓ FAQ Pages ({faqPages.length})</Link>
+            <Link prefetch={false} href={`/faq/${faqPages[0]?.slug || "faq-foxes-coloring"}`} className="hover:text-rose transition-colors">❓ FAQ Pages ({faqPages.length})</Link>
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
             {faqPages.map((faq) => (
-              <Link key={faq.slug} href={`/faq/${faq.slug}`} className="text-sm text-cocoa/70 hover:text-rose transition-colors py-1">
+              <Link prefetch={false} key={faq.slug} href={`/faq/${faq.slug}`} className="text-sm text-cocoa/70 hover:text-rose transition-colors py-1">
                 ❓ {faq.title}
               </Link>
             ))}
@@ -110,7 +110,7 @@ export default function HtmlSitemapPage() {
           <h2 className="text-xl font-bold text-cocoa mb-4">🆕 Latest Coloring Pages (50)</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
             {latestPages.map((page) => (
-              <Link key={page.id} href={`/coloring/${page.slug}`} className="text-sm text-cocoa/70 hover:text-rose transition-colors py-1 truncate">
+              <Link prefetch={false} key={page.id} href={`/coloring/${page.slug}`} className="text-sm text-cocoa/70 hover:text-rose transition-colors py-1 truncate">
                 🎨 {page.title}
               </Link>
             ))}
@@ -122,7 +122,7 @@ export default function HtmlSitemapPage() {
           <h2 className="text-xl font-bold text-cocoa mb-4">🎨 All Coloring Pages A-Z ({coloringPages.length})</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
             {sortedPages.map((page) => (
-              <Link key={page.id} href={`/coloring/${page.slug}`} className="text-sm text-cocoa/70 hover:text-rose transition-colors py-1 truncate">
+              <Link prefetch={false} key={page.id} href={`/coloring/${page.slug}`} className="text-sm text-cocoa/70 hover:text-rose transition-colors py-1 truncate">
                 🎨 {page.title}
               </Link>
             ))}
@@ -132,11 +132,11 @@ export default function HtmlSitemapPage() {
         {/* Blog Posts */}
         <section className="mb-10">
           <h2 className="text-xl font-bold text-cocoa mb-4">
-            <Link href="/blog" className="hover:text-rose transition-colors">📝 Blog Posts ({blogPosts.length})</Link>
+            <Link prefetch={false} href="/blog" className="hover:text-rose transition-colors">📝 Blog Posts ({blogPosts.length})</Link>
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
             {blogPosts.map((post) => (
-              <Link key={post.slug} href={`/blog/${post.slug}`} className="text-sm text-cocoa/70 hover:text-rose transition-colors py-1 truncate">
+              <Link prefetch={false} key={post.slug} href={`/blog/${post.slug}`} className="text-sm text-cocoa/70 hover:text-rose transition-colors py-1 truncate">
                 📝 {post.title}
               </Link>
             ))}

@@ -38,9 +38,9 @@ export default function BlogPost() {
         <div className="max-w-3xl mx-auto">
           
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
-            <Link href="/" className="text-rose hover:underline">Home</Link>
+            <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
-            <Link href="/blog" className="text-rose hover:underline">Blog</Link>
+            <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Tiny Village Community Coloring Pages: Market Day, Post Office & Train Station</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-13 — 9 min read</p>
@@ -51,7 +51,7 @@ export default function BlogPost() {
               There is something irresistible about a tiny village where everyone knows each other. The market square bustling with stalls, the post office where letters arrive with a friendly smile, the train station where adventures begin — these community spaces form the beating heart of any cozy town. Our tiny village community coloring pages bring these beloved neighborhood scenes to life, filled with adorable animal citizens going about their daily routines. Every page is a free JPG download, ready to transport you to a miniature world of warmth and togetherness.
             </p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
+            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Magic of Village Community Coloring Pages</h2>
@@ -122,10 +122,10 @@ export default function BlogPost() {
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Continue Your Village Adventure</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
-              If village community scenes warm your heart, you will love our <Link href="/blog/tiny-animal-coloring-pages" className="text-rose hover:underline">tiny animal coloring pages</Link> for more miniature world adventures, and our <Link href="/blog/cute-animal-worlds" className="text-rose hover:underline">cute animal worlds collection</Link>. For cozy domestic scenes, explore our <Link href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy interior coloring pages</Link>.
+              If village community scenes warm your heart, you will love our <Link prefetch={false} href="/blog/tiny-animal-coloring-pages" className="text-rose hover:underline">tiny animal coloring pages</Link> for more miniature world adventures, and our <Link prefetch={false} href="/blog/cute-animal-worlds" className="text-rose hover:underline">cute animal worlds collection</Link>. For cozy domestic scenes, explore our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy interior coloring pages</Link>.
             </p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Discover your next favorite page in our <Link href="/coloring-pages" className="text-rose hover:underline">complete collection of 300+ free printable coloring pages</Link>.
+              Discover your next favorite page in our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 300+ free printable coloring pages</Link>.
             </p>
           </div>
           

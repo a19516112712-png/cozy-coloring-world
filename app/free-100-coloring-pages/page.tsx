@@ -1,20 +1,20 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import FreeColoringPackForm from "@/components/FreeColoringPackForm";
 
 export const metadata: Metadata = {
   ...generatePageMetadata({
-    title: "100 Free Cozy Animal Coloring Pages | Tiny Animal Worlds",
+    title: "Free Cozy Animal Coloring Page Previews | Tiny Animal Worlds",
     description:
-      "Get 100 free printable cozy animal coloring pages for kids, families, teachers, and relaxing creative time. Download the free coloring pack.",
+      "Preview cozy animal coloring pages, then browse the free coloring library to open and download individual printable JPG pages.",
     path: "/free-100-coloring-pages/",
     imageUrl: "/og-image.webp",
     imageWidth: 1200,
     imageHeight: 630,
   }),
   title: {
-    absolute: "100 Free Cozy Animal Coloring Pages | Tiny Animal Worlds",
+    absolute: "Free Cozy Animal Coloring Page Previews | Tiny Animal Worlds",
   },
 };
 
@@ -62,8 +62,8 @@ const previewPages = [
 
 const featureCards = [
   {
-    title: "100 Printable Pages",
-    description: "A full collection you can print at home.",
+    title: "8 Preview Pages",
+    description: "See the available preview artwork before browsing the full library.",
     emoji: "🖨️",
     color: "bg-mint/35",
   },
@@ -108,12 +108,12 @@ const audiences = [
 
 const faqs = [
   {
-    question: "Are these coloring pages really free?",
-    answer: "Yes. The free pack includes 100 printable cozy animal coloring pages.",
+    question: "Are the coloring pages free?",
+    answer: "Yes. Individual coloring pages in the public library can be opened and downloaded without a paid subscription.",
   },
   {
-    question: "What format will I receive?",
-    answer: "You&apos;ll receive a printable PDF.",
+    question: "What format is available?",
+    answer: "The coloring library provides individual printable JPG pages. A bundled PDF is not currently offered.",
   },
   {
     question: "Can I print them at home?",
@@ -123,11 +123,6 @@ const faqs = [
     question: "Is this suitable for kids?",
     answer:
       "The collection is designed for family-friendly creative time, with simple cozy animal scenes.",
-  },
-  {
-    question: "Will I receive emails?",
-    answer:
-      "Yes. After receiving the free pack, you may receive occasional coloring ideas and updates. You can unsubscribe at any time.",
   },
 ];
 
@@ -158,7 +153,7 @@ export default function FreeColoringPagesPage() {
             <span className="inline-flex items-center gap-2 rounded-pill border border-blush bg-white/70 px-4 py-1.5">
               <span className="h-2 w-2 rounded-full bg-rose" />
               <span className="text-xs font-semibold uppercase tracking-wide text-cocoa">
-                Free Printable Coloring Pack
+                Free Coloring Page Previews
               </span>
             </span>
           </div>
@@ -167,9 +162,9 @@ export default function FreeColoringPagesPage() {
             {/* Title */}
             <div className="order-1 text-center lg:order-none lg:col-start-1 lg:row-start-1 lg:text-left">
               <h1 className="text-balance text-4xl font-bold leading-[0.98] tracking-tight sm:text-5xl lg:text-[3.25rem] xl:text-[3.875rem]">
-                <span className="block text-rose">100 FREE</span>
+                <span className="block text-rose">FREE</span>
                 <span className="block text-cocoa">COZY ANIMAL</span>
-                <span className="block text-cocoa">COLORING PAGES</span>
+                <span className="block text-cocoa">COLORING PREVIEWS</span>
               </h1>
               <p className="mx-auto mt-5 max-w-xl text-base leading-relaxed text-cocoa/70 sm:text-lg lg:mx-0 xl:max-w-[34rem]">
                 A cozy collection of cute animal coloring pages for kids, families,
@@ -177,14 +172,16 @@ export default function FreeColoringPagesPage() {
               </p>
             </div>
 
-            {/* Form and trust */}
+            {/* Library link */}
             <div className="order-2 lg:order-none lg:col-start-1 lg:row-start-2">
-              <FreeColoringPackForm
-                submitLabel="GET MY FREE COLORING PACK"
-                instanceId="hero"
-              />
+              <Link
+                href="/coloring-pages"
+                className="mt-7 inline-flex min-h-[52px] w-full items-center justify-center rounded-pill bg-rose px-6 py-3 text-center text-sm font-bold text-white shadow-cozy transition-all hover:-translate-y-0.5 hover:bg-rose/90 hover:shadow-hover sm:w-auto"
+              >
+                Browse Free Coloring Pages
+              </Link>
               <p className="mt-4 text-center text-sm font-medium text-cocoa/60 lg:text-left">
-                Instant access &bull; Printable PDF &bull; 100 coloring pages
+                Individual printable JPG pages &bull; No paid subscription
               </p>
             </div>
 
@@ -222,7 +219,7 @@ export default function FreeColoringPagesPage() {
             A Little Peek Inside
           </h2>
           <p className="mt-3 text-base text-cocoa/65">
-            Here are a few pages from your free coloring collection.
+            These eight images are previews of the cozy animal artwork available on the site.
           </p>
         </div>
 
@@ -241,7 +238,7 @@ export default function FreeColoringPagesPage() {
       <section className="page-container pb-8 pt-12 sm:pb-10 sm:pt-16">
         <div className="mx-auto max-w-2xl text-center">
           <h2 className="text-balance text-3xl font-bold tracking-tight text-cocoa sm:text-4xl">
-            What&apos;s Inside Your Free Pack?
+            What&apos;s Available?
           </h2>
         </div>
 
@@ -292,15 +289,17 @@ export default function FreeColoringPagesPage() {
       <section className="page-container py-10 sm:py-14">
         <div className="rounded-[1.75rem] border border-blush/30 bg-blush/20 px-6 py-10 text-center sm:px-10 sm:py-14">
           <h2 className="text-balance text-3xl font-bold tracking-tight text-cocoa sm:text-4xl">
-            Ready for 100 Cozy Coloring Pages?
+            Ready to Browse the Coloring Library?
           </h2>
           <p className="mx-auto mt-3 max-w-xl text-base text-cocoa/70">
-            Enter your email and we&apos;ll send your free printable coloring pack.
+            Open the public library to choose and download individual printable coloring pages.
           </p>
-          <FreeColoringPackForm
-            submitLabel="SEND ME THE FREE PACK"
-            instanceId="mid"
-          />
+          <Link
+            href="/coloring-pages"
+            className="mt-7 inline-flex min-h-[52px] items-center justify-center rounded-pill bg-rose px-8 py-3 text-sm font-bold text-white shadow-cozy transition-all hover:-translate-y-0.5 hover:bg-rose/90 hover:shadow-hover"
+          >
+            View All Coloring Pages
+          </Link>
         </div>
       </section>
 
@@ -337,16 +336,18 @@ export default function FreeColoringPagesPage() {
       <section className="page-container pb-16 sm:pb-20">
         <div className="mx-auto max-w-2xl text-center">
           <h2 className="text-balance text-3xl font-bold leading-tight tracking-tight sm:text-4xl">
-            <span className="block text-rose">100 FREE COZY ANIMAL</span>
-            <span className="block text-cocoa">COLORING PAGES</span>
+            <span className="block text-rose">FREE COZY ANIMAL</span>
+            <span className="block text-cocoa">COLORING LIBRARY</span>
           </h2>
           <p className="mt-4 text-base text-cocoa/70">
-            Enter your email and we&apos;ll send your free printable pack.
+            Browse the current collection and download the individual pages you want to print.
           </p>
-          <FreeColoringPackForm
-            submitLabel="GET THE FREE PACK"
-            instanceId="final"
-          />
+          <Link
+            href="/coloring-pages"
+            className="mt-7 inline-flex min-h-[52px] items-center justify-center rounded-pill bg-rose px-8 py-3 text-sm font-bold text-white shadow-cozy transition-all hover:-translate-y-0.5 hover:bg-rose/90 hover:shadow-hover"
+          >
+            Browse the Library
+          </Link>
         </div>
       </section>
     </>

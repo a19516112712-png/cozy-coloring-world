@@ -17,8 +17,7 @@ export default function ColoringCard({ page }: ColoringCardProps) {
   return (
     <div className="group rounded-cozy border border-blush/20 bg-white overflow-hidden shadow-card hover:shadow-hover transition-all hover:-translate-y-1">
       {/* Image */}
-      <Link
-        href={`/coloring/${page.slug}`}
+      <Link prefetch={false} href={`/coloring/${page.slug}`}
         className="block relative aspect-[4/5] bg-cream overflow-hidden"
       >
         <Image
@@ -38,7 +37,7 @@ export default function ColoringCard({ page }: ColoringCardProps) {
 
       {/* Content */}
       <div className="p-3 sm:p-4">
-        <Link href={`/coloring/${page.slug}`}>
+        <Link prefetch={false} href={`/coloring/${page.slug}`}>
           <h3 className="font-semibold text-cocoa text-sm group-hover:text-rose transition-colors line-clamp-1">
             {page.title}
           </h3>

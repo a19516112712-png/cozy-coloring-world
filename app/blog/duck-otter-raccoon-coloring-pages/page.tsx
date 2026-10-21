@@ -40,9 +40,9 @@ export default function BlogPost() {
       <article className="page-container py-12 sm:py-16">
         <div className="max-w-3xl mx-auto">
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
-            <Link href="/" className="text-rose hover:underline">Home</Link>
+            <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
-            <Link href="/blog" className="text-rose hover:underline">Blog</Link>
+            <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Cute Duck, Otter & Raccoon Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-05-31 - 8 min read</p>
@@ -50,7 +50,7 @@ export default function BlogPost() {
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Dive into the delightful world of our duck, otter, and raccoon coloring pages! These charming water-loving and woodland creatures bring personality and whimsy to every scene. From otters piloting seaplanes to ducks selling fresh bread at country markets, each page offers a unique story. Free printable JPG downloads for all ages!</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
+            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
             
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Charm of Water and Woodland Animals</h2>
@@ -88,7 +88,7 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore More Free Coloring Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">Ducks, otters, and raccoons are just a few of the adorable animals in our collection of over 500 free printable coloring pages. Explore our cute animal worlds, woodland animal pages, and cozy village scenes for even more coloring fun. Every page is a free high-quality JPG download.</p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Ready to meet more animal friends? Browse our <Link href="/coloring-pages" className="text-rose hover:underline">complete collection of 500+ free printable coloring pages</Link> or dive into our <Link href="/categories" className="text-rose hover:underline">fifteen curated categories</Link>.
+              Ready to meet more animal friends? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 500+ free printable coloring pages</Link> or dive into our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link>.
             </p>
           </div>
           
@@ -97,12 +97,12 @@ export default function BlogPost() {
             <div className="mb-10">
               <h3 className="text-xl font-bold text-cocoa mb-4">✨ Related Coloring Pages</h3>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
-                <Link href="/coloring/tiny-otter-operating-a-tiny-ha" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍵</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Otter Hosting a Riverside Tea</span></div></Link>
-                <Link href="/coloring/tiny-duck-selling-fresh-bread" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍞</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Duck Selling Fresh Bread</span></div></Link>
-                <Link href="/coloring/tiny-raccoon-owning-a-vintage" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🏺</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Raccoon Owning a Vintage Shop</span></div></Link>
-                <Link href="/coloring/tiny-otter-piloting-a-seaplane" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">✈️</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Otter Piloting a Seaplane</span></div></Link>
-                <Link href="/coloring/duck-country-kitchen" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍳</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Duck Country Kitchen</span></div></Link>
-                <Link href="/coloring/tiny-otter-managing-a-riversid" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🏞️</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Otter Riverside Business</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-otter-operating-a-tiny-ha" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍵</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Otter Hosting a Riverside Tea</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-duck-selling-fresh-bread" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍞</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Duck Selling Fresh Bread</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-raccoon-owning-a-vintage" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🏺</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Raccoon Owning a Vintage Shop</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-otter-piloting-a-seaplane" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">✈️</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Otter Piloting a Seaplane</span></div></Link>
+                <Link prefetch={false} href="/coloring/duck-country-kitchen" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍳</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Duck Country Kitchen</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-otter-managing-a-riversid" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🏞️</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Otter Riverside Business</span></div></Link>
               </div>
             </div>
             <RelatedArticles categoryId="tiny-animal-worlds" type="coloring" count={6} title="Coloring Pages You'll Love" />

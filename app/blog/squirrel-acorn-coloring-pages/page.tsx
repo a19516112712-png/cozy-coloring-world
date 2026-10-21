@@ -40,9 +40,9 @@ export default function BlogPost() {
       <article className="page-container py-12 sm:py-16">
         <div className="max-w-3xl mx-auto">
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
-            <Link href="/" className="text-rose hover:underline">Home</Link>
+            <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
-            <Link href="/blog" className="text-rose hover:underline">Blog</Link>
+            <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Cute Squirrel & Acorn Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 8 min read</p>
@@ -50,7 +50,7 @@ export default function BlogPost() {
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Discover adorable squirrel and acorn coloring pages! Squirrels baking acorn cookies, running woodland cafes, flying hot air balloons, and living inside giant acorns. Free printable JPG downloads....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
+            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Squirrels Are Coloring Favorites</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Squirrels embody the cozy woodland spirit — busy, cheerful, and endlessly charming. Their distinctive bushy tails, bright eyes, and association with acorns and autumn make them naturally appealing coloring subjects. Our squirrel pages place them in imaginative settings that go beyond the ordinary.</p>
@@ -77,19 +77,19 @@ export default function BlogPost() {
               ))}
             </div>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore More Free Coloring Pages</h2>
-            <p className="text-cocoa/75 leading-relaxed mb-6">Ready for more coloring adventures? Visit our <Link href="/coloring-pages" className="text-rose hover:underline">complete collection of 750+ free printable coloring pages</Link> or browse our <Link href="/categories" className="text-rose hover:underline">fifteen curated categories</Link>.</p>
+            <p className="text-cocoa/75 leading-relaxed mb-6">Ready for more coloring adventures? Visit our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 750+ free printable coloring pages</Link> or browse our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link>.</p>
           </div>
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-6">Related Coloring Pages</h2>
             <div className="mb-10">
               <h3 className="text-xl font-bold text-cocoa mb-4">✨ Related Coloring Pages</h3>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
-                <Link href="/coloring/tiny-squirrel-living-inside-an" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🏠</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Squirrel Inside Giant Acorn</span></div></Link>
-                <Link href="/coloring/tiny-squirrel-baking-acorn-coo" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍪</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Squirrel Baking Acorn Cookies</span></div></Link>
-                <Link href="/coloring/tiny-squirrel-flying-a-hot-air" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎈</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Squirrel Hot Air Balloon</span></div></Link>
-                <Link href="/coloring/tiny-squirrel-running-a-woodla" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🛒</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Squirrel Woodland Market</span></div></Link>
-                <Link href="/coloring/tiny-squirrel-making-berry-jam" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍓</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Squirrel Making Berry Jam</span></div></Link>
-                <Link href="/coloring/tiny-squirrel-hosting-an-acorn" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">☕</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Squirrel Acorn Tea Party</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-squirrel-living-inside-an" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🏠</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Squirrel Inside Giant Acorn</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-squirrel-baking-acorn-coo" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍪</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Squirrel Baking Acorn Cookies</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-squirrel-flying-a-hot-air" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎈</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Squirrel Hot Air Balloon</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-squirrel-running-a-woodla" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🛒</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Squirrel Woodland Market</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-squirrel-making-berry-jam" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍓</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Squirrel Making Berry Jam</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-squirrel-hosting-an-acorn" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">☕</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Squirrel Acorn Tea Party</span></div></Link>
               </div>
             </div>
             <RelatedArticles categoryId="cute-animals" type="coloring" count={6} title="Coloring Pages You'll Love" />

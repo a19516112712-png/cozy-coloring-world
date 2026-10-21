@@ -14,7 +14,7 @@ export default function EditorialPolicyPage() {
     <div className="page-container py-12 sm:py-16">
       <div className="max-w-3xl mx-auto">
         <nav className="mb-8 text-sm">
-          <Link href="/" className="text-rose hover:underline">Home</Link>
+          <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
           <span className="mx-2 text-cocoa/30">/</span>
           <span className="text-cocoa/60">Editorial Policy</span>
         </nav>
@@ -59,7 +59,7 @@ export default function EditorialPolicyPage() {
             <h2 className="text-xl font-semibold text-cocoa">Advertising & Affiliate Disclosure</h2>
             <p className="text-cocoa/70 leading-relaxed">
               Tiny Animal Worlds is supported by advertising (Google AdSense) and affiliate partnerships (Amazon Associates). Sponsored content is clearly labeled. Advertisements do not influence our content selection or editorial decisions. Read our full{" "}
-              <Link href="/affiliate-disclosure" className="text-rose hover:underline">Affiliate Disclosure</Link>.
+              <Link prefetch={false} href="/affiliate-disclosure" className="text-rose hover:underline">Affiliate Disclosure</Link>.
             </p>
           </section>
 
@@ -67,7 +67,7 @@ export default function EditorialPolicyPage() {
             <h2 className="text-xl font-semibold text-cocoa">Updates & Corrections</h2>
             <p className="text-cocoa/70 leading-relaxed">
               We regularly review and update our content. If you find an error or have a concern, please{" "}
-              <Link href="/contact" className="text-rose hover:underline">contact us</Link>.
+              <Link prefetch={false} href="/contact" className="text-rose hover:underline">contact us</Link>.
             </p>
           </section>
         </div>
@@ -75,12 +75,12 @@ export default function EditorialPolicyPage() {
         <section className="mb-10">
           <h2 className="text-xl font-semibold text-cocoa">Related Pages</h2>
           <ul className="space-y-2 text-cocoa/70 mt-3">
-            <li><Link href="/about" className="text-rose hover:underline">About Us</Link> — Our story and mission</li>
-            <li><Link href="/privacy-policy" className="text-rose hover:underline">Privacy Policy</Link> — How we protect your data</li>
-            <li><Link href="/cookie-policy" className="text-rose hover:underline">Cookie Policy</Link> — Cookie usage details</li>
-            <li><Link href="/terms" className="text-rose hover:underline">Terms of Use</Link> — Site usage terms</li>
-            <li><Link href="/affiliate-disclosure" className="text-rose hover:underline">Affiliate Disclosure</Link> — Our Amazon partnership</li>
-            <li><Link href="/educational-purpose" className="text-rose hover:underline">Educational Purpose</Link> — Why we create free resources</li>
+            <li><Link prefetch={false} href="/about" className="text-rose hover:underline">About Us</Link> — Our story and mission</li>
+            <li><Link prefetch={false} href="/privacy-policy" className="text-rose hover:underline">Privacy Policy</Link> — How we protect your data</li>
+            <li><Link prefetch={false} href="/cookie-policy" className="text-rose hover:underline">Cookie Policy</Link> — Cookie usage details</li>
+            <li><Link prefetch={false} href="/terms" className="text-rose hover:underline">Terms of Use</Link> — Site usage terms</li>
+            <li><Link prefetch={false} href="/affiliate-disclosure" className="text-rose hover:underline">Affiliate Disclosure</Link> — Our Amazon partnership</li>
+            <li><Link prefetch={false} href="/educational-purpose" className="text-rose hover:underline">Educational Purpose</Link> — Why we create free resources</li>
           </ul>
         </section>
 
@@ -89,7 +89,7 @@ export default function EditorialPolicyPage() {
         <div className="mt-12 p-6 bg-cream rounded-xl border border-blush/20">
           <h3 className="font-semibold text-cocoa mb-2">📧 Have Feedback?</h3>
           <p className="text-sm text-cocoa/60">
-            We value your input. <Link href="/contact" className="text-rose hover:underline">Contact us</Link> with any suggestions or concerns about our content.
+            We value your input. <Link prefetch={false} href="/contact" className="text-rose hover:underline">Contact us</Link> with any suggestions or concerns about our content.
           </p>
         </div>
       </div>

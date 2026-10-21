@@ -14,7 +14,7 @@ import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import Link from "next/link";
 import { categories } from "@/data/categories";
-import { coloringPages } from "@/data/coloring-pages";
+import { indexableColoringPages as coloringPages } from "@/lib/coloringCatalog";
 import { blogPosts } from "@/data/blogPosts";
 import { collections } from "@/data/collections";
 import { faqPages } from "@/data/faqs";
@@ -72,7 +72,7 @@ export default function HomePage() {
             Fresh free printable coloring pages — download and start coloring today
           </p>
         </div>
-        <Link href="/coloring-pages" className="text-sm font-medium text-rose hover:underline whitespace-nowrap">
+        <Link prefetch={false} href="/coloring-pages" className="text-sm font-medium text-rose hover:underline whitespace-nowrap">
           View All {coloringPages.length} Pages →
         </Link>
       </div>
@@ -95,14 +95,13 @@ export default function HomePage() {
             Free printable word search puzzles — fun educational activities for kids
           </p>
         </div>
-        <Link href="/word-search" className="text-sm font-medium text-rose hover:underline whitespace-nowrap">
+        <Link prefetch={false} href="/word-search" className="text-sm font-medium text-rose hover:underline whitespace-nowrap">
           View All {wordSearches.length} Puzzles →
         </Link>
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
         {latestWordSearches.map((ws) => (
-          <Link
-            key={ws.id}
+          <Link prefetch={false} key={ws.id}
             href={`/word-search/${ws.slug}`}
             className="bg-white rounded-cozy border border-blush/20 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all group"
           >
@@ -140,8 +139,7 @@ export default function HomePage() {
           { emoji: "🔍", label: "Word Search", href: "/word-search" },
         { emoji: "📌", label: "Pinterest", href: "/collections" },
         ].map((item) => (
-          <Link
-            key={item.href}
+          <Link prefetch={false} key={item.href}
             href={item.href}
             className="bg-white rounded-xl border border-blush/20 p-3 sm:p-4 hover:shadow-md hover:-translate-y-0.5 transition-all text-center group"
           >
@@ -179,8 +177,7 @@ export default function HomePage() {
         </h3>
         <div className="flex flex-wrap gap-2">
           {categories.map((cat) => (
-            <Link
-              key={cat.id}
+            <Link prefetch={false} key={cat.id}
               href={`/category/${cat.slug}`}
               className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-white border border-blush/20 rounded-full text-xs sm:text-sm text-cocoa/70 hover:text-rose hover:border-rose hover:bg-blush/10 transition-all"
             >
@@ -204,7 +201,7 @@ export default function HomePage() {
             Most loved by our community — free to download and print
           </p>
         </div>
-        <Link href="/coloring-pages" className="text-sm font-medium text-rose hover:underline whitespace-nowrap">
+        <Link prefetch={false} href="/coloring-pages" className="text-sm font-medium text-rose hover:underline whitespace-nowrap">
           See All →
         </Link>
       </div>
@@ -226,7 +223,7 @@ export default function HomePage() {
             What&apos;s hot — hand-picked coloring pages everyone is downloading
           </p>
         </div>
-        <Link href="/coloring-pages" className="text-sm font-medium text-rose hover:underline whitespace-nowrap">
+        <Link prefetch={false} href="/coloring-pages" className="text-sm font-medium text-rose hover:underline whitespace-nowrap">
           Discover More →
         </Link>
       </div>
@@ -248,14 +245,13 @@ export default function HomePage() {
             Curated sets of themed coloring pages — download entire collections
           </p>
         </div>
-        <Link href="/collections" className="text-sm font-medium text-rose hover:underline whitespace-nowrap">
+        <Link prefetch={false} href="/collections" className="text-sm font-medium text-rose hover:underline whitespace-nowrap">
           All Collections →
         </Link>
       </div>
       <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
         {topCollections.map((col) => (
-          <Link
-            key={col.slug}
+          <Link prefetch={false} key={col.slug}
             href={`/collections/${col.slug}`}
             className="bg-white rounded-xl border border-blush/20 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all group"
           >
@@ -280,14 +276,13 @@ export default function HomePage() {
             Tips, ideas, and inspiration for coloring enthusiasts
           </p>
         </div>
-        <Link href="/blog" className="text-sm font-medium text-rose hover:underline whitespace-nowrap">
+        <Link prefetch={false} href="/blog" className="text-sm font-medium text-rose hover:underline whitespace-nowrap">
           Read All {blogPosts.length} Articles →
         </Link>
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
         {recentBlogs.map((post) => (
-          <Link
-            key={post.slug}
+          <Link prefetch={false} key={post.slug}
             href={`/blog/${post.slug}`}
             className="bg-white rounded-xl border border-blush/20 p-5 hover:shadow-md hover:-translate-y-0.5 transition-all group"
           >
@@ -319,8 +314,7 @@ export default function HomePage() {
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
           {topFaqs.map((faq) => (
-            <Link
-              key={faq.slug}
+            <Link prefetch={false} key={faq.slug}
               href={`/faq/${faq.slug}`}
               className="bg-white rounded-xl border border-blush/20 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all group"
             >
@@ -335,7 +329,7 @@ export default function HomePage() {
           ))}
         </div>
         <div className="text-center">
-          <Link href="/blog" className="text-sm font-medium text-rose hover:underline">
+          <Link prefetch={false} href="/blog" className="text-sm font-medium text-rose hover:underline">
             Browse All Resources →
           </Link>
         </div>
@@ -352,7 +346,7 @@ export default function HomePage() {
           Love our coloring pages? Save them to your Pinterest boards and share with friends!
         </p>
         <div className="flex flex-wrap justify-center gap-3">
-          <Link href="/collections" className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#e60023] text-white rounded-full text-sm font-semibold hover:bg-[#cc001f] transition-colors shadow-md">
+          <Link prefetch={false} href="/collections" className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#e60023] text-white rounded-full text-sm font-semibold hover:bg-[#cc001f] transition-colors shadow-md">
             <span>📌</span> Browse Pinterest Pins
           </Link>
           <a
@@ -407,34 +401,33 @@ export default function HomePage() {
 
           <h3 className="text-xl font-semibold text-cocoa mt-8 mb-3">What Are Coloring Pages?</h3>
           <p className="text-cocoa/70 text-sm leading-relaxed mb-5">
-            Coloring pages are printable black-and-white illustrations for filling with colors. Our free printable coloring pages feature cozy, kawaii, and cottagecore designs — from cute animals and woodland villages to fantasy castles. Every page is a free JPG download with no sign-up required. Browse our <Link href="/coloring-pages" className="text-rose hover:underline">complete collection of {coloringPages.length}+ pages</Link>, explore <Link href="/categories" className="text-rose hover:underline">all categories</Link>, or check out our <Link href="/blog" className="text-rose hover:underline">coloring blog</Link> for tips and inspiration.
+            Coloring pages are printable black-and-white illustrations for filling with colors. Our free printable coloring pages feature cozy, kawaii, and cottagecore designs — from cute animals and woodland villages to fantasy castles. Every page is a free JPG download with no sign-up required. Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of {coloringPages.length}+ pages</Link>, explore <Link prefetch={false} href="/categories" className="text-rose hover:underline">all categories</Link>, or check out our <Link prefetch={false} href="/blog" className="text-rose hover:underline">coloring blog</Link> for tips and inspiration.
           </p>
 
-          <h3 className="text-xl font-semibold text-cocoa mt-8 mb-3">Benefits of Coloring</h3>
+          <h3 className="text-xl font-semibold text-cocoa mt-8 mb-3">Ways to Enjoy Coloring</h3>
           <ul className="space-y-2 text-sm text-cocoa/70">
-            <li><strong>Stress relief</strong> — Coloring reduces anxiety by focusing attention on a creative task</li>
-            <li><strong>Improves focus</strong> — Building attention spans for both children and adults</li>
-            <li><strong>Fine motor skills</strong> — Gripping crayons builds hand coordination for kids</li>
+            <li><strong>Quiet creative time</strong> — Choose colors and work through the illustration at your own pace</li>
+            <li><strong>Flexible detail</strong> — Choose simple color blocks or add shading and patterns</li>
+            <li><strong>Multiple supplies</strong> — Use crayons, colored pencils, markers, or other suitable materials</li>
             <li><strong>Screen-free fun</strong> — A calming analog break from digital devices</li>
           </ul>
 
           <h3 className="text-xl font-semibold text-cocoa mt-8 mb-3">How to Print</h3>
           <p className="text-cocoa/70 text-sm leading-relaxed mb-5">
-            Use standard 8.5×11 letter paper or A4. For markers and watercolors, use cardstock (80lb+). Select &ldquo;High Quality&rdquo; in printer settings. Click download, open JPG, print — as many copies as you want! Check our <Link href="/faq/faq-what-paper-is-best-for-coloring-pages" className="text-rose hover:underline">paper guide FAQ</Link> for detailed recommendations.
+            Use standard 8.5×11 letter paper or A4. For markers and watercolors, use cardstock (80lb+). Select &ldquo;High Quality&rdquo; in printer settings. Click download, open JPG, print — as many copies as you want! Check our <Link prefetch={false} href="/faq/faq-what-paper-is-best-for-coloring-pages" className="text-rose hover:underline">paper guide FAQ</Link> for detailed recommendations.
           </p>
 
           <h3 className="text-xl font-semibold text-cocoa mt-8 mb-3">Popular Coloring Categories</h3>
           <div className="flex flex-wrap gap-2 mb-5 not-prose">
             {categories.slice(0, 8).map((cat) => (
-              <Link
-                key={cat.id}
+              <Link prefetch={false} key={cat.id}
                 href={`/category/${cat.slug}`}
                 className="inline-flex items-center gap-1 px-3 py-1.5 bg-cream border border-blush/20 rounded-full text-xs text-cocoa/70 hover:text-rose hover:border-rose transition-all"
               >
                 {cat.emoji} {cat.name}
               </Link>
             ))}
-            <Link href="/categories" className="inline-flex items-center gap-1 px-3 py-1.5 bg-white border border-blush/20 rounded-full text-xs text-rose hover:underline transition-all">
+            <Link prefetch={false} href="/categories" className="inline-flex items-center gap-1 px-3 py-1.5 bg-white border border-blush/20 rounded-full text-xs text-rose hover:underline transition-all">
               + More Categories →
             </Link>
           </div>
@@ -458,7 +451,7 @@ export default function HomePage() {
             ))}
           </div>
           <p className="text-center mt-6">
-            <Link href="/blog" className="text-sm font-medium text-rose hover:underline">
+            <Link prefetch={false} href="/blog" className="text-sm font-medium text-rose hover:underline">
               Browse More FAQs & Resources →
             </Link>
           </p>
@@ -476,19 +469,19 @@ export default function HomePage() {
           <div>
             <h3 className="text-sm font-semibold text-cocoa mb-3">🎨 Coloring</h3>
             <ul className="space-y-1.5">
-              <li><Link href="/coloring-pages" className="text-xs text-cocoa/60 hover:text-rose transition-colors">All Pages</Link></li>
-              <li><Link href="/categories" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Categories</Link></li>
-              <li><Link href="/collections" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Collections</Link></li>
-              <li><Link href="/coloring-pages" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Latest</Link></li>
-              <li><Link href="/word-search" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Word Search</Link></li>
+              <li><Link prefetch={false} href="/coloring-pages" className="text-xs text-cocoa/60 hover:text-rose transition-colors">All Pages</Link></li>
+              <li><Link prefetch={false} href="/categories" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Categories</Link></li>
+              <li><Link prefetch={false} href="/collections" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Collections</Link></li>
+              <li><Link prefetch={false} href="/coloring-pages" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Latest</Link></li>
+              <li><Link prefetch={false} href="/word-search" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Word Search</Link></li>
             </ul>
           </div>
           <div>
             <h3 className="text-sm font-semibold text-cocoa mb-3">📝 Resources</h3>
             <ul className="space-y-1.5">
-              <li><Link href="/blog" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Blog</Link></li>
-              <li><Link href="/faq/faq-what-paper-is-best-for-coloring-pages" className="text-xs text-cocoa/60 hover:text-rose transition-colors">FAQ</Link></li>
-              <li><Link href="/collections" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Pinterest</Link></li>
+              <li><Link prefetch={false} href="/blog" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Blog</Link></li>
+              <li><Link prefetch={false} href="/faq/faq-what-paper-is-best-for-coloring-pages" className="text-xs text-cocoa/60 hover:text-rose transition-colors">FAQ</Link></li>
+              <li><Link prefetch={false} href="/collections" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Pinterest</Link></li>
             </ul>
           </div>
           <div>
@@ -496,7 +489,7 @@ export default function HomePage() {
             <ul className="space-y-1.5">
               {categories.slice(0, 5).map((cat) => (
                 <li key={cat.id}>
-                  <Link href={`/category/${cat.slug}`} className="text-xs text-cocoa/60 hover:text-rose transition-colors">
+                  <Link prefetch={false} href={`/category/${cat.slug}`} className="text-xs text-cocoa/60 hover:text-rose transition-colors">
                     {cat.emoji} {cat.name}
                   </Link>
                 </li>
@@ -506,16 +499,16 @@ export default function HomePage() {
           <div>
             <h3 className="text-sm font-semibold text-cocoa mb-3">📄 Info</h3>
             <ul className="space-y-1.5">
-              <li><Link href="/about" className="text-xs text-cocoa/60 hover:text-rose transition-colors">About</Link></li>
-              <li><Link href="/privacy-policy" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Privacy</Link></li>
-              <li><Link href="/cookie-policy" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Cookie Policy</Link></li>
-              <li><Link href="/terms" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Terms</Link></li>
-              <li><Link href="/terms-of-service" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Terms of Service</Link></li>
-              <li><Link href="/editorial-policy" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Editorial Policy</Link></li>
-              <li><Link href="/affiliate-disclosure" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Affiliate Disclosure</Link></li>
-              <li><Link href="/educational-purpose" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Educational Purpose</Link></li>
-              <li><Link href="/how-we-create-content" className="text-xs text-cocoa/60 hover:text-rose transition-colors">How We Create Content</Link></li>
-              <li><Link href="/contact" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Contact</Link></li>
+              <li><Link prefetch={false} href="/about" className="text-xs text-cocoa/60 hover:text-rose transition-colors">About</Link></li>
+              <li><Link prefetch={false} href="/privacy-policy" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Privacy</Link></li>
+              <li><Link prefetch={false} href="/cookie-policy" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Cookie Policy</Link></li>
+              <li><Link prefetch={false} href="/terms" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Terms</Link></li>
+              <li><Link prefetch={false} href="/terms-of-service" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Terms of Service</Link></li>
+              <li><Link prefetch={false} href="/editorial-policy" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Editorial Policy</Link></li>
+              <li><Link prefetch={false} href="/affiliate-disclosure" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Affiliate Disclosure</Link></li>
+              <li><Link prefetch={false} href="/educational-purpose" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Educational Purpose</Link></li>
+              <li><Link prefetch={false} href="/how-we-create-content" className="text-xs text-cocoa/60 hover:text-rose transition-colors">How We Create Content</Link></li>
+              <li><Link prefetch={false} href="/contact" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Contact</Link></li>
               <li><a href="https://www.pinterest.com/tinyanimalworlds" target="_blank" rel="noopener noreferrer" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Pinterest ↗</a></li>
             </ul>
           </div>

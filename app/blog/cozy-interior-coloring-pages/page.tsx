@@ -35,9 +35,9 @@ export default function BlogPost() {
         <div className="max-w-3xl mx-auto">
           
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
-            <Link href="/" className="text-rose hover:underline">Home</Link>
+            <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
-            <Link href="/blog" className="text-rose hover:underline">Blog</Link>
+            <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Cozy Interior Coloring Pages: Reading Nooks, Bedrooms, and Quiet Spaces</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-24 - 8 min read</p>
@@ -60,7 +60,7 @@ export default function BlogPost() {
             <div className="space-y-3 not-prose mb-8">
               {[
                 { q: "Which interior page is most relaxing?", a: "The hedgehog reading beside the rainy window page is widely considered the most relaxing. The combination of indoor warmth and outdoor rain creates a deeply calming atmosphere." },
-                { q: "Can these inspire real home decor?", a: "Absolutely! Many colorists use these pages to experiment with color schemes for their own rooms. Try different wall colors and fabric patterns to find combinations you love." },
+                { q: "Can these inspire real home decor?", a: "These pages can be used to experiment with wall colors and fabric patterns before choosing a preferred combination." },
                 { q: "Do you have more indoor scenes?", a: "Yes! Our Reading & Relaxing category and Bookstore category both feature beautiful indoor scenes. Browse the Categories page to explore the full collection." },
                 { q: "What coloring tools work best?", a: "Colored pencils are excellent for interior scenes with precise shading. Fine markers work well for book spines and fairy lights. Gel pens add beautiful highlights to lamps and windows." },].map((faq, i) => (
                 <details key={i} className="group bg-white rounded-xl border border-blush/20 shadow-card overflow-hidden">
@@ -75,7 +75,7 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore More Free Coloring Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">Beyond bears, our collection features over 180 free printable coloring pages across fifteen categories. If you enjoy bear coloring pages, you will also love our cute cat coloring pages, cozy reading nook scenes, and seasonal coloring collections. Every page is free to download as a JPG.</p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Ready to start your coloring adventure? Browse our <Link href="/coloring-pages" className="text-rose hover:underline">complete collection of 180+ free printable coloring pages</Link>, or explore our <Link href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> to find exactly what you are looking for. Every page is a free JPG download with no catch.
+              Ready to start your coloring adventure? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 180+ free printable coloring pages</Link>, or explore our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> to find exactly what you are looking for. Every page is a free JPG download with no catch.
             </p>
           </div>
           
@@ -86,12 +86,12 @@ export default function BlogPost() {
           <div className="mb-10">
             <h3 className="text-xl font-bold text-cocoa mb-4">✨ Related Coloring Pages</h3>
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
-              <Link key={"cute-bunny-reading-books-insid"} href={`/coloring/cute-bunny-reading-books-insid`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cute Bunny Reading Books Insid</span></div></Link>
-              <Link key={"tiny-rabbit-cozy-bedroom-book"} href={`/coloring/tiny-rabbit-cozy-bedroom-book`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Rabbit Cozy Bedroom Book</span></div></Link>
-              <Link key={"cute-hedgehog-reading-beside-r"} href={`/coloring/cute-hedgehog-reading-beside-r`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cute Hedgehog Reading Beside R</span></div></Link>
-              <Link key={"cute-mouse-sewing-room-fabric"} href={`/coloring/cute-mouse-sewing-room-fabric`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cute Mouse Sewing Room Fabric</span></div></Link>
-              <Link key={"cute-bear-bookstore-interior"} href={`/coloring/cute-bear-bookstore-interior`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cute Bear Bookstore Interior</span></div></Link>
-              <Link key={"tiny-bunny-winter-cabin-firep"} href={`/coloring/tiny-bunny-winter-cabin-firep`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Bunny Winter Cabin Firep</span></div></Link>
+              <Link prefetch={false} key={"cute-bunny-reading-books-insid"} href={`/coloring/cute-bunny-reading-books-insid`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cute Bunny Reading Books Insid</span></div></Link>
+              <Link prefetch={false} key={"tiny-rabbit-cozy-bedroom-book"} href={`/coloring/tiny-rabbit-cozy-bedroom-book`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Rabbit Cozy Bedroom Book</span></div></Link>
+              <Link prefetch={false} key={"cute-hedgehog-reading-beside-r"} href={`/coloring/cute-hedgehog-reading-beside-r`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cute Hedgehog Reading Beside R</span></div></Link>
+              <Link prefetch={false} key={"cute-mouse-sewing-room-fabric"} href={`/coloring/cute-mouse-sewing-room-fabric`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cute Mouse Sewing Room Fabric</span></div></Link>
+              <Link prefetch={false} key={"cute-bear-bookstore-interior"} href={`/coloring/cute-bear-bookstore-interior`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cute Bear Bookstore Interior</span></div></Link>
+              <Link prefetch={false} key={"tiny-bunny-winter-cabin-firep"} href={`/coloring/tiny-bunny-winter-cabin-firep`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Bunny Winter Cabin Firep</span></div></Link>
             </div>
           </div>
 

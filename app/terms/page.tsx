@@ -14,7 +14,7 @@ export default function TermsPage() {
   return (
     <div className="page-container py-12 sm:py-16 max-w-3xl">
       <nav className="mb-8 text-sm" aria-label="Breadcrumb">
-        <Link href="/" className="text-rose hover:underline">Home</Link>
+        <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
         <span className="mx-2 text-cocoa/30">/</span>
         <span className="text-cocoa/60">Terms of Use</span>
       </nav>
@@ -72,7 +72,7 @@ export default function TermsPage() {
           in affiliate advertising programs, including the Amazon Services LLC Associates 
           Program. As an Amazon Associate, we earn from qualifying purchases. We are not 
           responsible for the content or practices of any third-party sites. Read our full{" "}
-          <Link href="/affiliate-disclosure" className="text-rose hover:underline">Affiliate Disclosure</Link>.
+          <Link prefetch={false} href="/affiliate-disclosure" className="text-rose hover:underline">Affiliate Disclosure</Link>.
         </p>
 
         <h2 className="text-xl font-semibold text-cocoa mt-8">8. Changes to Terms</h2>
@@ -85,7 +85,7 @@ export default function TermsPage() {
         <h2 className="text-xl font-semibold text-cocoa mt-8">9. Contact</h2>
         <p>
           If you have any questions about these Terms of Use, please visit our{" "}
-          <Link href="/contact" className="text-rose hover:underline">Contact page</Link>.
+          <Link prefetch={false} href="/contact" className="text-rose hover:underline">Contact page</Link>.
         </p>
       </div>
       <LegalNav current="/terms" />

@@ -36,14 +36,14 @@ export default function BlogPost() {
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
     <article className="page-container py-12 sm:py-16">
       <div className="max-w-3xl mx-auto">
-        <nav className="mb-6 text-sm"><Link href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link href="/blog" className="text-rose hover:underline">Blog</Link></nav>
+        <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
         <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">{title}</h1>
         <p className="text-sm text-cocoa/40 mb-8">Published {date} · 6 min read</p>
         <AdBanner slot="blog-top" className="mb-8" />
         <div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">When autumn arrives in the woodland, the squirrels throw the most delightful acorn festivals! Our new coloring pages capture these magical celebrations — lantern-lit evening markets, acorn picnics under the trees, and grand festivals with music, dancing, and mountains of acorns. Every page is a celebration waiting for your colors.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
+            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Festival Scenes Full of Joy</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Acorn festivals are some of our most detailed and joyful coloring pages. Squirrel Acorn Festival features dancing, decorations, and happy squirrel families. Squirrel Lantern Evening Market glows with warm light and festive energy. Squirrel Woodland Celebration captures the entire forest community coming together. These pages are bursting with details to discover.</p>
@@ -53,13 +53,13 @@ export default function BlogPost() {
           <p className="text-cocoa/75 leading-relaxed mb-4">Festival pages call for celebration colors! Use warm golds, oranges, and reds for autumn festival vibes. Add string lights in soft yellow for lantern scenes. Bright banners and decorations in jewel tones — emerald, ruby, sapphire — make the festivities pop against natural woodland backgrounds.</p>
           <AdBanner slot="blog-mid" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Download Your Free Coloring Pages</h2>
-          <p className="text-cocoa/75 leading-relaxed mb-4">All pages are 100% free — no sign-up needed. Browse our <Link href="/category/tiny-animal-worlds" className="text-rose hover:underline">Cozy Coloring</Link>, <Link href="/category/cute-animals" className="text-rose hover:underline">Cute Animals</Link>, <Link href="/category/cottagecore-coloring" className="text-rose hover:underline">Cottagecore Coloring</Link> sections.</p>
-          <ul className="space-y-2 mb-6">            <li><Link href="/coloring/squirrel-acorn-festival" className="text-rose hover:underline">Free Printable Squirrel Acorn Festival Coloring Page</Link></li>
-            <li><Link href="/coloring/squirrel-lantern-evening-marke" className="text-rose hover:underline">Free Printable Squirrel Lantern Evening Marke Coloring Page</Link></li>
-            <li><Link href="/coloring/squirrel-woodland-celebration" className="text-rose hover:underline">Free Printable Squirrel Woodland Celebration Coloring Page</Link></li>
-            <li><Link href="/coloring/squirrel-acorn-picnic" className="text-rose hover:underline">Free Printable Squirrel Acorn Picnic Coloring Page</Link></li>
-            <li><Link href="/coloring/squirrel-market-day-scene" className="text-rose hover:underline">Free Printable Squirrel Market Day Scene Coloring Page</Link></li>
-            <li><Link href="/coloring/squirrel-decorating-acorn-disp" className="text-rose hover:underline">Free Printable Squirrel Decorating Acorn Disp Coloring Page</Link></li></ul>
+          <p className="text-cocoa/75 leading-relaxed mb-4">All pages are 100% free — no sign-up needed. Browse our <Link prefetch={false} href="/category/tiny-animal-worlds" className="text-rose hover:underline">Cozy Coloring</Link>, <Link prefetch={false} href="/category/cute-animals" className="text-rose hover:underline">Cute Animals</Link>, <Link prefetch={false} href="/category/cottagecore-coloring" className="text-rose hover:underline">Cottagecore Coloring</Link> sections.</p>
+          <ul className="space-y-2 mb-6">            <li><Link prefetch={false} href="/coloring/squirrel-acorn-festival" className="text-rose hover:underline">Free Printable Squirrel Acorn Festival Coloring Page</Link></li>
+            <li><Link prefetch={false} href="/coloring/squirrel-lantern-evening-marke" className="text-rose hover:underline">Free Printable Squirrel Lantern Evening Marke Coloring Page</Link></li>
+            <li><Link prefetch={false} href="/coloring/squirrel-woodland-celebration" className="text-rose hover:underline">Free Printable Squirrel Woodland Celebration Coloring Page</Link></li>
+            <li><Link prefetch={false} href="/coloring/squirrel-acorn-picnic" className="text-rose hover:underline">Free Printable Squirrel Acorn Picnic Coloring Page</Link></li>
+            <li><Link prefetch={false} href="/coloring/squirrel-market-day-scene" className="text-rose hover:underline">Free Printable Squirrel Market Day Scene Coloring Page</Link></li>
+            <li><Link prefetch={false} href="/coloring/squirrel-decorating-acorn-disp" className="text-rose hover:underline">Free Printable Squirrel Decorating Acorn Disp Coloring Page</Link></li></ul>
           <p className="text-cocoa/75 leading-relaxed mb-6">With 1,400+ free printable coloring pages, there is always something new. Download, print, and enjoy!</p>
         </div>
         <section className="mb-10"><h2 className="text-2xl font-bold text-cocoa mb-6">Related Coloring Pages</h2><RelatedArticles categoryId="cozy-coloring" type="coloring" count={6} title="Coloring Pages You Will Love" /></section>

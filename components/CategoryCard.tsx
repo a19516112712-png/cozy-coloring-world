@@ -8,8 +8,7 @@ interface CategoryCardProps {
 
 export default function CategoryCard({ category }: CategoryCardProps) {
   return (
-    <Link
-      href={`/category/${category.slug}`}
+    <Link prefetch={false} href={`/category/${category.slug}`}
       className="group block rounded-xl overflow-hidden bg-white shadow-card hover:shadow-xl hover:scale-[1.03] transition-all duration-300"
     >
       {/* Cover Image — 16:9 */}
@@ -42,7 +41,7 @@ export default function CategoryCard({ category }: CategoryCardProps) {
         {/* Bottom row */}
         <div className="mt-3 flex items-center justify-between">
           <span className="text-[11px] font-medium text-rose bg-rose/10 px-2.5 py-1 rounded-full">
-            {category.count} pages
+            {category.count} {category.slug === "word-search" ? "puzzles" : "pages"}
           </span>
           <span className="text-xs text-cocoa/30 group-hover:text-rose group-hover:translate-x-0.5 transition-all">
             Browse →

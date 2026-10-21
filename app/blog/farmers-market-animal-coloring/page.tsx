@@ -43,9 +43,9 @@ export default function BlogPost() {
     <article className="page-container py-12 sm:py-16">
       <div className="max-w-3xl mx-auto">
         <nav className="mb-6 text-sm">
-          <Link href="/" className="text-rose hover:underline">Home</Link>
+          <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
           <span className="mx-2 text-cocoa/30">/</span>
-          <Link href="/blog" className="text-rose hover:underline">Blog</Link>
+          <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
         </nav>
         <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">{title}</h1>
         <p className="text-sm text-cocoa/40 mb-8">Published {date} · 6 min read</p>
@@ -53,7 +53,7 @@ export default function BlogPost() {
         <div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Farmers markets are one of the coziest settings for a coloring page — and when you add adorable woodland animals running the stalls, they become irresistible! Our new collection features raccoons and otters selling everything from fresh bread to flower bouquets in charming market settings.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
+            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
 
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">What Makes Market Coloring Pages Special</h2>
@@ -68,10 +68,10 @@ export default function BlogPost() {
           <AdBanner slot="blog-mid" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Related Coloring Pages to Download</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">
-            Ready to start coloring? Download these free printable pages from our collection — no sign-up required! Browse more in our <Link href="/category/tiny-animal-worlds" className="text-rose hover:underline">category</Link> <Link href="/category/food-bakery" className="text-rose hover:underline">category</Link> <Link href="/category/garden-coloring" className="text-rose hover:underline">category</Link> <Link href="/category/cute-animals" className="text-rose hover:underline">category</Link> sections.
+            Ready to start coloring? Download these free printable pages from our collection — no sign-up required! Browse more in our <Link prefetch={false} href="/category/tiny-animal-worlds" className="text-rose hover:underline">category</Link> <Link prefetch={false} href="/category/food-bakery" className="text-rose hover:underline">category</Link> <Link prefetch={false} href="/category/garden-coloring" className="text-rose hover:underline">category</Link> <Link prefetch={false} href="/category/cute-animals" className="text-rose hover:underline">category</Link> sections.
           </p>
           <ul className="space-y-2 mb-6">
-            <li><Link href="/coloring/raccoon-fresh-bread-booth" className="text-rose hover:underline">Free Printable Coloring Page</Link></li> <li><Link href="/coloring/raccoon-pumpkin-market" className="text-rose hover:underline">Free Printable Coloring Page</Link></li> <li><Link href="/coloring/raccoon-flower-cart" className="text-rose hover:underline">Free Printable Coloring Page</Link></li> <li><Link href="/coloring/otter-riverside-bakery-visit" className="text-rose hover:underline">Free Printable Coloring Page</Link></li> <li><Link href="/coloring/raccoon-farmers-market-picnic" className="text-rose hover:underline">Free Printable Coloring Page</Link></li> <li><Link href="/coloring/raccoon-honey-stand" className="text-rose hover:underline">Free Printable Coloring Page</Link></li>
+            <li><Link prefetch={false} href="/coloring/raccoon-fresh-bread-booth" className="text-rose hover:underline">Free Printable Coloring Page</Link></li> <li><Link prefetch={false} href="/coloring/raccoon-pumpkin-market" className="text-rose hover:underline">Free Printable Coloring Page</Link></li> <li><Link prefetch={false} href="/coloring/raccoon-flower-cart" className="text-rose hover:underline">Free Printable Coloring Page</Link></li> <li><Link prefetch={false} href="/coloring/otter-riverside-bakery-visit" className="text-rose hover:underline">Free Printable Coloring Page</Link></li> <li><Link prefetch={false} href="/coloring/raccoon-farmers-market-picnic" className="text-rose hover:underline">Free Printable Coloring Page</Link></li> <li><Link prefetch={false} href="/coloring/raccoon-honey-stand" className="text-rose hover:underline">Free Printable Coloring Page</Link></li>
           </ul>
           <p className="text-cocoa/75 leading-relaxed mb-6">
             With 1,400+ free printable coloring pages and growing every week, you will always find something new to color. All pages are free JPG downloads — print as many copies as you like for personal use, classrooms, or coloring parties!

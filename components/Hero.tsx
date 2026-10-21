@@ -33,14 +33,12 @@ export default function Hero() {
             </p>
 
             <div className="mt-7 flex flex-col sm:flex-row items-center lg:items-start gap-3">
-              <Link
-                href="/coloring-pages"
+              <Link prefetch={false} href="/coloring-pages"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-pill bg-rose text-white text-base font-semibold hover:bg-rose/90 transition-all shadow-cozy hover:shadow-hover hover:-translate-y-0.5"
               >
                 Download Free JPGs 📥
               </Link>
-              <Link
-                href="/categories"
+              <Link prefetch={false} href="/categories"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-pill bg-white text-cocoa text-base font-semibold border-2 border-blush hover:border-rose hover:text-rose transition-all shadow-cozy hover:shadow-hover"
               >
                 Browse Categories 🎨

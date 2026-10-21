@@ -62,9 +62,9 @@ const breadcrumbSchema = generateBreadcrumbSchema([
       <div className="max-w-3xl mx-auto">
           
         <nav className="mb-6 text-sm">
-          <Link href="/" className="text-rose hover:underline">Home</Link>
+          <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
           <span className="mx-2 text-cocoa/30">/</span>
-          <Link href="/blog" className="text-rose hover:underline">Blog</Link>
+          <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
         </nav>
 
         <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">
@@ -76,7 +76,7 @@ const breadcrumbSchema = generateBreadcrumbSchema([
         <div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Treat yourself to our bakery coloring pages! Cupcake shops, bread bakeries, and sweet pastry scenes.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
+            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
 
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why These Coloring Pages Are Special</h2>
@@ -97,7 +97,7 @@ const breadcrumbSchema = generateBreadcrumbSchema([
 
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Benefits of Regular Coloring</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">
-            Research shows that coloring offers significant mental health benefits. It reduces anxiety by focusing the mind on a simple, repetitive task — similar to meditation. The rhythmic motion of coloring activates both hemispheres of the brain, promoting relaxation and improving fine motor skills. For children, coloring builds hand strength and coordination needed for writing. For adults, it provides a screen-free escape from digital overload.
+            Coloring is a simple, screen-free creative activity that can be done with ordinary art supplies. These printable pages offer different themes and detail levels for children and adults to choose from.
           </p>
           <p className="text-cocoa/75 leading-relaxed mb-4">
             Many therapists recommend coloring as part of art therapy programs. It allows for emotional expression without the pressure of creating something from scratch. The structured nature of coloring pages provides a comforting framework while still leaving room for personal creativity through color choices and shading techniques.
@@ -118,7 +118,7 @@ const breadcrumbSchema = generateBreadcrumbSchema([
             With over 180 free printable coloring pages and growing, you will never run out of creative inspiration. Browse by category — from tiny animal worlds and cottagecore scenes to cozy coffee shops and enchanted fantasy realms. Every page is a new adventure waiting for your colors.
           </p>
           <p className="text-cocoa/75 leading-relaxed mb-6">
-            Ready to start coloring? Browse our <Link href="/coloring-pages" className="text-rose hover:underline">complete collection</Link> and find your perfect page. Download, print, and let your creativity flow. Happy coloring!
+            Ready to start coloring? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection</Link> and find your perfect page. Download, print, and let your creativity flow. Happy coloring!
           </p>
         </div>
 

@@ -35,9 +35,9 @@ export default function BlogPost() {
         <div className="max-w-3xl mx-auto">
           
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
-            <Link href="/" className="text-rose hover:underline">Home</Link>
+            <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
-            <Link href="/blog" className="text-rose hover:underline">Blog</Link>
+            <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Cozy Shop Coloring Pages: Bakeries, Bookstores, Flower Shops, and Tea Houses</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-22 - 8 min read</p>
@@ -60,7 +60,7 @@ export default function BlogPost() {
             <div className="space-y-3 not-prose mb-8">
               {[
                 { q: "Which shop page is the most detailed?", a: "The bear bookstore interior and cat bakery display window are among our most detailed pages, perfect for adult colorists who love immersive scenes with small elements." },
-                { q: "Can I use these for themed parties?", a: "Yes! Print shop pages for a market day themed party, pretend-play activity, or classroom dramatic play centers. Kids love coloring shops and then playing store." },
+                { q: "Can I use these for themed parties?", a: "Print shop pages for a market-day themed party, pretend-play activity, or classroom dramatic-play center." },
                 { q: "Do you have coffee shop pages?", a: "Yes! Browse our Coffee Shop category for charming cafe scenes, or check the cozy shop collection for bakery and tea house alternatives." },
                 { q: "How to color shop window displays?", a: "Color the items inside first, then add a very light blue or gray wash over the glass area for transparency. Gel pens add beautiful reflections and highlights to windows." },].map((faq, i) => (
                 <details key={i} className="group bg-white rounded-xl border border-blush/20 shadow-card overflow-hidden">
@@ -75,7 +75,7 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore More Free Coloring Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">Beyond bears, our collection features over 180 free printable coloring pages across fifteen categories. If you enjoy bear coloring pages, you will also love our cute cat coloring pages, cozy reading nook scenes, and seasonal coloring collections. Every page is free to download as a JPG.</p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Ready to start your coloring adventure? Browse our <Link href="/coloring-pages" className="text-rose hover:underline">complete collection of 180+ free printable coloring pages</Link>, or explore our <Link href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> to find exactly what you are looking for. Every page is a free JPG download with no catch.
+              Ready to start your coloring adventure? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 180+ free printable coloring pages</Link>, or explore our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> to find exactly what you are looking for. Every page is a free JPG download with no catch.
             </p>
           </div>
           
@@ -86,12 +86,12 @@ export default function BlogPost() {
           <div className="mb-10">
             <h3 className="text-xl font-bold text-cocoa mb-4">✨ Related Coloring Pages</h3>
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
-              <Link key={"tiny-cat-bakery-display-window"} href={`/coloring/tiny-cat-bakery-display-window`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Cat Bakery Display Window</span></div></Link>
-              <Link key={"cute-bear-bookstore-interior"} href={`/coloring/cute-bear-bookstore-interior`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cute Bear Bookstore Interior</span></div></Link>
-              <Link key={"cute-rabbit-flower-shop-interi"} href={`/coloring/cute-rabbit-flower-shop-interi`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cute Rabbit Flower Shop Interi</span></div></Link>
-              <Link key={"cute-hedgehog-tea-house-teacu"} href={`/coloring/cute-hedgehog-tea-house-teacu`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cute Hedgehog Tea House Teacu</span></div></Link>
-              <Link key={"cute-fox-candle-shop-shelves"} href={`/coloring/cute-fox-candle-shop-shelves`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cute Fox Candle Shop Shelves</span></div></Link>
-              <Link key={"tiny-mouse-toy-store-teddy-be"} href={`/coloring/tiny-mouse-toy-store-teddy-be`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Mouse Toy Store Teddy Be</span></div></Link>
+              <Link prefetch={false} key={"tiny-cat-bakery-display-window"} href={`/coloring/tiny-cat-bakery-display-window`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Cat Bakery Display Window</span></div></Link>
+              <Link prefetch={false} key={"cute-bear-bookstore-interior"} href={`/coloring/cute-bear-bookstore-interior`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cute Bear Bookstore Interior</span></div></Link>
+              <Link prefetch={false} key={"cute-rabbit-flower-shop-interi"} href={`/coloring/cute-rabbit-flower-shop-interi`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cute Rabbit Flower Shop Interi</span></div></Link>
+              <Link prefetch={false} key={"cute-hedgehog-tea-house-teacu"} href={`/coloring/cute-hedgehog-tea-house-teacu`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cute Hedgehog Tea House Teacu</span></div></Link>
+              <Link prefetch={false} key={"cute-fox-candle-shop-shelves"} href={`/coloring/cute-fox-candle-shop-shelves`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cute Fox Candle Shop Shelves</span></div></Link>
+              <Link prefetch={false} key={"tiny-mouse-toy-store-teddy-be"} href={`/coloring/tiny-mouse-toy-store-teddy-be`} className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎨</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Mouse Toy Store Teddy Be</span></div></Link>
             </div>
           </div>
 

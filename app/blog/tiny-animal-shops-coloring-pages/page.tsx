@@ -32,7 +32,7 @@ export default function BlogPost() {
     { q: "What are tiny animal shops coloring pages?", a: "They are coloring pages featuring miniature animals running adorable businesses — bakeries, flower shops, bookstores, tea houses, candle shops, honey farms, and more. Each page shows a cute animal in a detailed shop or marketplace setting." },
     { q: "How many shop-themed coloring pages are available?", a: "We have over 50 tiny animal shop and marketplace coloring pages, covering bakeries, flower shops, bookstores, toy stores, candle shops, farmers markets, and many more charming business themes." },
     { q: "What skill level are these coloring pages?", a: "Most shop coloring pages are Medium difficulty, making them suitable for older children (ages 7+) and adults. The detailed shop interiors, product displays, and backgrounds offer satisfying complexity without being overwhelming." },
-    { q: "Can I use these for classroom activities?", a: "Definitely! Shop and marketplace coloring pages are great for teaching about community, commerce, and creativity. Kids love coloring the different shops and imagining the tiny animal shopkeepers at work." },
+    { q: "Can I use these for classroom activities?", a: "Shop and marketplace coloring pages depict community locations, products, and tiny animal shopkeepers. They can be used for open-ended coloring or pretend-play prompts." },
   ];
 
   return (
@@ -41,9 +41,9 @@ export default function BlogPost() {
       <article className="page-container py-12 sm:py-16">
         <div className="max-w-3xl mx-auto">
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
-            <Link href="/" className="text-rose hover:underline">Home</Link>
+            <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
-            <Link href="/blog" className="text-rose hover:underline">Blog</Link>
+            <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Tiny Animal Shops & Marketplaces Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-05-31 - 9 min read</p>
@@ -51,7 +51,7 @@ export default function BlogPost() {
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Step into the most charming shopping district ever imagined! Our tiny animal shops and marketplaces coloring pages feature adorable animals running the cutest businesses — from fox bakeries and rabbit flower shops to squirrel bookstores and otter tea houses. Every page is a miniature world of commerce and creativity. Free printable JPG downloads!</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
+            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
             
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Magic of Tiny Animal Shops</h2>
@@ -95,7 +95,7 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore More Free Coloring Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">Shops and marketplaces are just one delightful theme in our collection of over 500 free printable coloring pages. If you enjoy these charming business scenes, you will also love our bakery coloring pages, bookstore coloring pages, and coffee shop coloring pages. Every page is a free high-quality JPG download.</p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Ready for a shopping spree? Browse our <Link href="/coloring-pages" className="text-rose hover:underline">complete collection of 500+ free printable coloring pages</Link> or visit our <Link href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> for even more adorable animal scenes.
+              Ready for a shopping spree? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 500+ free printable coloring pages</Link> or visit our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> for even more adorable animal scenes.
             </p>
           </div>
           
@@ -104,12 +104,12 @@ export default function BlogPost() {
             <div className="mb-10">
               <h3 className="text-xl font-bold text-cocoa mb-4">✨ Related Coloring Pages</h3>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
-                <Link href="/coloring/tiny-fox-running-a-forest-bake" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🥖</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Fox Running a Forest Bakery</span></div></Link>
-                <Link href="/coloring/tiny-bunny-selling-handmade-ca" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎂</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Bunny Selling Handmade Cakes</span></div></Link>
-                <Link href="/coloring/tiny-hedgehog-selling-flowers" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🌻</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Hedgehog Selling Flowers</span></div></Link>
-                <Link href="/coloring/tiny-fox-operating-a-forest-te" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍵</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Fox Operating a Forest Tea House</span></div></Link>
-                <Link href="/coloring/tiny-squirrel-running-an-acorn" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">☕</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Squirrel Running an Acorn Cafe</span></div></Link>
-                <Link href="/coloring/tiny-otter-selling-fresh-fish" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🐟</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Otter Selling Fresh Fish</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-fox-running-a-forest-bake" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🥖</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Fox Running a Forest Bakery</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-bunny-selling-handmade-ca" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎂</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Bunny Selling Handmade Cakes</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-hedgehog-selling-flowers" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🌻</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Hedgehog Selling Flowers</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-fox-operating-a-forest-te" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍵</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Fox Operating a Forest Tea House</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-squirrel-running-an-acorn" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">☕</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Squirrel Running an Acorn Cafe</span></div></Link>
+                <Link prefetch={false} href="/coloring/tiny-otter-selling-fresh-fish" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🐟</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Otter Selling Fresh Fish</span></div></Link>
               </div>
             </div>
             <RelatedArticles categoryId="tiny-animal-worlds" type="coloring" count={6} title="Coloring Pages You'll Love" />
