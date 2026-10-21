@@ -9,9 +9,9 @@ import RelatedArticles from "@/components/RelatedArticles";
 export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/18_hedgehog_greenhouse_interior.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Greenhouse and Indoor Plant Coloring Pages: Free Printable JPG Downloads", description: "Step into a cozy greenhouse with plant-themed coloring pages! Greenhouse interiors, potted plants, herb corners, flower arrangements, and botanical garden scenes. Free printable JPG downloads.", path: "/blog/greenhouse-plant-coloring-pages" });
+  imageHeight: 1500, title: "Greenhouse and Indoor Plant Coloring Pages: Free Printable image Downloads", description: "Step into a cozy greenhouse with plant-themed coloring pages! Greenhouse interiors, potted plants, herb corners, flower arrangements, and botanical garden scenes. Free printable image downloads.", path: "/blog/greenhouse-plant-coloring-pages" });
 
-const blogSchema = { "@context": "https://schema.org", "@type": "BlogPosting", headline: "Greenhouse and Indoor Plant Coloring Pages: Free Printable JPG Downloads", description: "Step into a cozy greenhouse with plant-themed coloring pages! Greenhouse interiors, potted plants, herb corners, flower arrangements, and botanical garden scenes. Free printable JPG downloads.", datePublished: "2026-06-03", dateModified: "2026-06-03", author: { "@type": "Organization", name: "Tiny Animal Worlds" }, publisher: { "@type": "Organization", name: "Tiny Animal Worlds" }, keywords: "greenhouse coloring pages, indoor plant printable, botanical coloring, greenhouse garden pages, plant lover coloring" };
+const blogSchema = { "@context": "https://schema.org", "@type": "BlogPosting", headline: "Greenhouse and Indoor Plant Coloring Pages: Free Printable image Downloads", description: "Step into a cozy greenhouse with plant-themed coloring pages! Greenhouse interiors, potted plants, herb corners, flower arrangements, and botanical garden scenes. Free printable image downloads.", datePublished: "2026-06-03", dateModified: "2026-10-21", author: { "@type": "Organization", name: "Tiny Animal Worlds" }, publisher: { "@type": "Organization", name: "Tiny Animal Worlds" }, keywords: "greenhouse coloring pages, indoor plant printable, botanical coloring, greenhouse garden pages, plant lover coloring" };
 
 export default function BlogPost() {
   const faqs = [{"q":"What greenhouse scenes can I color?","a":"Our greenhouse collection features greenhouse interiors filled with plants, herb corners, flower arrangements, planting scenes, garden sheds, and botanical settings — all with cozy, inviting details."},{"q":"Are these good for plant lovers?","a":"Plant enthusiasts will love these detailed greenhouse and botanical scenes! Each page celebrates the beauty of indoor gardening, from tiny potted plants to lush greenhouse interiors."},{"q":"How many greenhouse pages are there?","a":"We have over 20 greenhouse and indoor plant coloring pages with new botanical scenes added regularly."}];
@@ -21,7 +21,7 @@ export default function BlogPost() {
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Greenhouse and Indoor Plant Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-03 - 8 min read</p>
           <AdBanner slot="blog-top" className="mb-8" />
-          <div className="prose prose-cocoa max-w-none"><p className="text-lg text-cocoa/70 leading-relaxed mb-6">Step into a cozy greenhouse with plant-themed coloring pages! Greenhouse interiors, potted plants, herb corners, flower arrangements, and botanical garden scenes. Free printable JPG downloads.</p>
+          <div className="prose prose-cocoa max-w-none"><p className="text-lg text-cocoa/70 leading-relaxed mb-6">Step into a cozy greenhouse with plant-themed coloring pages! Greenhouse interiors, potted plants, herb corners, flower arrangements, and botanical garden scenes. Free printable image downloads.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
@@ -31,7 +31,7 @@ export default function BlogPost() {
 
             <AdBanner slot="blog-mid-1" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Featured Coloring Pages in This Collection</h2>
-            <p className="text-cocoa/75 leading-relaxed mb-6">Browse our hand-picked selection of coloring pages below. Click any page to view and download the full-size printable JPG. Each page offers a unique scene with charming details waiting for your colors.</p>
+            <p className="text-cocoa/75 leading-relaxed mb-6">Browse our hand-picked selection of coloring pages below. Click any page to view and download the full-size printable image. Each page offers a unique scene with charming details waiting for your colors.</p>
 
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 mb-8">
                 <Link prefetch={false} href="/coloring/hedgehog-greenhouse-interior" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🦔</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Hedgehog Greenhouse</span></div></Link>

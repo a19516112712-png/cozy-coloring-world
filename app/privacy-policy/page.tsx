@@ -26,21 +26,21 @@ export default function PrivacyPage() {
           <section>
             <h2 className="text-xl font-semibold text-cocoa">1. Introduction</h2>
             <p className="text-cocoa/70 leading-relaxed">
-              Tiny Animal Worlds (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;) operates the website 
-              located at <strong>tinyanimalworlds.com</strong> (the &quot;Site&quot;). This Privacy 
-              Policy explains how we collect, use, disclose, and safeguard your information when you 
-              visit our Site. Please read this policy carefully. By using the Site, you agree to the 
+              Tiny Animal Worlds (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;) operates the website
+              located at <strong>tinyanimalworlds.com</strong> (the &quot;Site&quot;). This Privacy
+              Policy explains how we collect, use, disclose, and safeguard your information when you
+              visit our Site. Please read this policy carefully. By using the Site, you agree to the
               practices described in this Privacy Policy.
             </p>
           </section>
 
           <section>
             <h2 className="text-xl font-semibold text-cocoa">2. Information We Collect</h2>
-            
+
             <h3 className="text-lg font-medium text-cocoa mt-4">2.1 Information You Provide</h3>
             <p className="text-cocoa/70 leading-relaxed">
-              We do not require users to create accounts or provide personal information to access 
-              our free coloring pages and word search puzzles. However, you may voluntarily provide 
+              We do not require users to create accounts or provide personal information to access
+              our free coloring pages and word search puzzles. However, you may voluntarily provide
               information when you:
             </p>
             <ul className="space-y-1 text-cocoa/70">
@@ -77,8 +77,8 @@ export default function PrivacyPage() {
           <section>
             <h2 className="text-xl font-semibold text-cocoa">4. Cookies</h2>
             <p className="text-cocoa/70 leading-relaxed">
-              Cookies are small text files stored on your device by your web browser. We use cookies 
-              for essential site functionality and analytics. For detailed information about the 
+              Cookies are small text files stored on your device by your web browser. We use cookies
+              for essential site functionality and analytics. For detailed information about the
               cookies we use and how to manage them, please see our{" "}
               <Link prefetch={false} href="/cookie-policy" className="text-rose hover:underline">Cookie Policy</Link>.
             </p>
@@ -89,13 +89,13 @@ export default function PrivacyPage() {
             <p className="text-cocoa/70 leading-relaxed mb-2">
               We use the following third-party services that may collect information about you:
             </p>
-            
+
             <div className="space-y-3">
               <div className="bg-cream/50 rounded-xl p-4">
                 <h3 className="font-semibold text-cocoa">Google Analytics (GA4)</h3>
                 <p className="text-sm text-cocoa/70">
-                  We use Google Analytics to understand how visitors interact with our Site. Google 
-                  Analytics collects information such as pages visited, time on site, and geographic 
+                  We use Google Analytics to understand how visitors interact with our Site. Google
+                  Analytics collects information such as pages visited, time on site, and geographic
                   location. Google may use cookies to collect this data. Learn more at{" "}
                   <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" className="text-rose hover:underline">Google&apos;s Privacy Policy</a>.
                 </p>
@@ -104,10 +104,10 @@ export default function PrivacyPage() {
               <div className="bg-cream/50 rounded-xl p-4">
                 <h3 className="font-semibold text-cocoa">Google AdSense</h3>
                 <p className="text-sm text-cocoa/70">
-                  We display advertisements through Google AdSense. Google uses cookies to serve ads 
-                  based on your prior visits to our Site and other websites. Google&apos;s use of 
-                  advertising cookies enables it and its partners to serve ads based on your visit 
-                  to our Site and/or other sites on the Internet. You may opt out of personalized 
+                  Eligible content pages include Google AdSense code; ad delivery depends on Google and applicable consent settings. Google uses cookies to serve ads
+                  based on your prior visits to our Site and other websites. Google&apos;s use of
+                  advertising cookies enables it and its partners to serve ads based on your visit
+                  to our Site and/or other sites on the Internet. You may opt out of personalized
                   advertising by visiting{" "}
                   <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener noreferrer" className="text-rose hover:underline">Google Ads Settings</a>.
                 </p>
@@ -116,7 +116,7 @@ export default function PrivacyPage() {
               <div className="bg-cream/50 rounded-xl p-4">
                 <h3 className="font-semibold text-cocoa">Amazon Associates</h3>
                 <p className="text-sm text-cocoa/70">
-                  As an Amazon Associate, we earn from qualifying purchases. Amazon may use cookies 
+                  As an Amazon Associate, we earn from qualifying purchases. Amazon may use cookies
                   to track referrals from our Site. See our{" "}
                   <Link prefetch={false} href="/affiliate-disclosure" className="text-rose hover:underline">Affiliate Disclosure</Link> for more information.
                 </p>
@@ -127,15 +127,15 @@ export default function PrivacyPage() {
           <section>
             <h2 className="text-xl font-semibold text-cocoa">6. Advertising</h2>
             <p className="text-cocoa/70 leading-relaxed">
-              We use Google AdSense to display advertisements on our Site. Google AdSense may use 
-              the DoubleClick cookie to serve more relevant ads across the web and limit the number 
-              of times a given ad is shown to you. For more information about Google AdSense, 
+              Eligible content pages include Google AdSense code; this does not guarantee that an ad will be displayed. Google AdSense may use
+              the DoubleClick cookie to serve more relevant ads across the web and limit the number
+              of times a given ad is shown to you. For more information about Google AdSense,
               please visit the{" "}
               <a href="https://support.google.com/adsense/answer/1348695" target="_blank" rel="noopener noreferrer" className="text-rose hover:underline">Google AdSense Privacy FAQ</a>.
             </p>
             <p className="text-cocoa/70 leading-relaxed mt-2">
-              Third-party vendors, including Google, use cookies to serve ads based on your prior 
-              visits to our Site. You can opt out of some third-party vendors&apos; use of cookies 
+              Third-party vendors, including Google, use cookies to serve ads based on your prior
+              visits to our Site. You can opt out of some third-party vendors&apos; use of cookies
               for personalized advertising by visiting{" "}
               <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer" className="text-rose hover:underline">www.aboutads.info</a>.
             </p>
@@ -144,14 +144,14 @@ export default function PrivacyPage() {
           <section>
             <h2 className="text-xl font-semibold text-cocoa">7. Children&apos;s Privacy</h2>
             <p className="text-cocoa/70 leading-relaxed">
-              Our Site is intended for general audiences, including children, and we are committed 
-              to protecting children&apos;s privacy. We do not knowingly collect personal information 
-              from children under 13. All content on our Site is age-appropriate and family-friendly. 
-              We do not enable social features, user accounts, or interactive communication features 
+              Our Site is intended for general audiences, including children, and we are committed
+              to protecting children&apos;s privacy. We do not knowingly collect personal information
+              from children under 13. All content on our Site is age-appropriate and family-friendly.
+              We do not enable social features, user accounts, or interactive communication features
               that could compromise children&apos;s privacy.
             </p>
             <p className="text-cocoa/70 leading-relaxed mt-2">
-              If you believe we have inadvertently collected information from a child under 13, 
+              If you believe we have inadvertently collected information from a child under 13,
               please contact us immediately at{" "}
               <a href="mailto:hello@tinyanimalworlds.com" className="text-rose hover:underline">hello@tinyanimalworlds.com</a>{" "}
               and we will promptly delete such information.
@@ -161,8 +161,8 @@ export default function PrivacyPage() {
           <section>
             <h2 className="text-xl font-semibold text-cocoa">8. Data Security</h2>
             <p className="text-cocoa/70 leading-relaxed">
-              We implement reasonable security measures to protect your information. However, no 
-              method of transmission over the Internet is 100% secure. We cannot guarantee absolute 
+              We implement reasonable security measures to protect your information. However, no
+              method of transmission over the Internet is 100% secure. We cannot guarantee absolute
               security of your data.
             </p>
           </section>
@@ -170,7 +170,7 @@ export default function PrivacyPage() {
           <section>
             <h2 className="text-xl font-semibold text-cocoa">9. Your Rights</h2>
             <p className="text-cocoa/70 leading-relaxed">
-              Depending on your location, you may have certain rights regarding your personal 
+              Depending on your location, you may have certain rights regarding your personal
               information, including:
             </p>
             <ul className="space-y-1 text-cocoa/70">
@@ -188,9 +188,9 @@ export default function PrivacyPage() {
           <section>
             <h2 className="text-xl font-semibold text-cocoa">10. CCPA Compliance (California Residents)</h2>
             <p className="text-cocoa/70 leading-relaxed">
-              Under the California Consumer Privacy Act (CCPA), California residents have the right 
-              to know what personal information is collected, to request deletion, and to opt-out of 
-              the sale of personal information. We do not sell personal information. To exercise 
+              Under the California Consumer Privacy Act (CCPA), California residents have the right
+              to know what personal information is collected, to request deletion, and to opt-out of
+              the sale of personal information. We do not sell personal information. To exercise
               your CCPA rights, please contact us.
             </p>
           </section>
@@ -198,9 +198,9 @@ export default function PrivacyPage() {
           <section>
             <h2 className="text-xl font-semibold text-cocoa">11. GDPR Compliance (EU/EEA Residents)</h2>
             <p className="text-cocoa/70 leading-relaxed">
-              For residents of the European Union and European Economic Area, we process personal 
-              data based on legitimate interests (operating and improving the Site) and consent 
-              (for cookies and advertising). You have the right to withdraw consent at any time, 
+              For residents of the European Union and European Economic Area, we process personal
+              data based on legitimate interests (operating and improving the Site) and consent
+              (for cookies and advertising). You have the right to withdraw consent at any time,
               request access to your data, and request erasure of your data under applicable law.
             </p>
           </section>
@@ -208,8 +208,8 @@ export default function PrivacyPage() {
           <section>
             <h2 className="text-xl font-semibold text-cocoa">12. Changes to This Policy</h2>
             <p className="text-cocoa/70 leading-relaxed">
-              We may update this Privacy Policy from time to time. Changes will be posted on this 
-              page with an updated &quot;Last Updated&quot; date. We encourage you to review this 
+              We may update this Privacy Policy from time to time. Changes will be posted on this
+              page with an updated &quot;Last Updated&quot; date. We encourage you to review this
               policy periodically.
             </p>
           </section>

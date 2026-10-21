@@ -11,7 +11,7 @@ export const metadata: Metadata = generatePageMetadata({
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Greenhouse & Indoor Garden Coloring Pages: Free Printable Botanical Scenes",
-  description: "Step into enchanting greenhouses and indoor gardens with our free printable coloring pages! Flower-filled glasshouses, cozy potting sheds, and botanical havens — all free JPG downloads.",
+  description: "Step into enchanting greenhouses and indoor gardens with our free printable coloring pages! Flower-filled glasshouses, cozy potting sheds, and botanical havens — all free image downloads.",
   path: "/blog/greenhouse-indoor-garden-coloring-pages",
 });
 
@@ -19,9 +19,9 @@ const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   headline: "Greenhouse & Indoor Garden Coloring Pages: Free Printable Botanical Scenes",
-  description: "Step into enchanting greenhouses and indoor gardens with our free printable coloring pages! Flower-filled glasshouses, cozy potting sheds, and botanical havens — all free JPG downloads.",
+  description: "Step into enchanting greenhouses and indoor gardens with our free printable coloring pages! Flower-filled glasshouses, cozy potting sheds, and botanical havens — all free image downloads.",
   datePublished: "2026-07-11",
-  dateModified: "2026-07-11",
+  dateModified: "2026-10-21",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "greenhouse coloring pages, indoor garden coloring pages, botanical coloring pages, free printable greenhouse coloring, flower greenhouse coloring, plant coloring pages",
@@ -36,7 +36,7 @@ export default function BlogPost() {
       />
       <article className="page-container py-12 sm:py-16">
         <div className="max-w-3xl mx-auto">
-          
+
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
             <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
@@ -45,10 +45,10 @@ export default function BlogPost() {
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Greenhouse & Indoor Garden Coloring Pages: Free Printable Botanical Scenes</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-11 — 9 min read</p>
           <AdBanner slot="blog-top" className="mb-8" />
-          
+
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">
-              There is something genuinely magical about a greenhouse. The way light filters through glass panes, the earthy scent of potting soil, the quiet companionship of thriving plants — it is one of the coziest places on earth. Now imagine bringing that same warmth to your coloring table. Our greenhouse and indoor garden coloring pages capture these beloved botanical spaces, from sun-drenched Victorian glasshouses to tiny rabbit-tended garden cottages. Every page is a free JPG download, ready to print.
+              There is something genuinely magical about a greenhouse. The way light filters through glass panes, the earthy scent of potting soil, the quiet companionship of thriving plants — it is one of the coziest places on earth. Now imagine bringing that same warmth to your coloring table. Our greenhouse and indoor garden coloring pages capture these beloved botanical spaces, from sun-drenched Victorian glasshouses to tiny rabbit-tended garden cottages. Every page is a free image download, ready to print.
             </p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
@@ -96,7 +96,7 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
             <div className="space-y-3 not-prose mb-8">
               {[
-                { q: "Are these greenhouse coloring pages free to download?", a: "Yes, absolutely! Every greenhouse and indoor garden coloring page on our website is 100% free to download as a JPG file. No sign-up, no subscription, no payment required ever. Just click, download, and print as many copies as you would like." },
+                { q: "Are these greenhouse coloring pages free to download?", a: "Yes, absolutely! Every greenhouse and indoor garden coloring page on our website is 100% free to download as a image file. No sign-up, no subscription, no payment required ever. Just click, download, and print as many copies as you would like." },
                 { q: "What paper works best for botanical coloring pages?", a: "For colored pencils, standard 8.5x11 inch letter paper or A4 works beautifully. If using alcohol markers, we recommend cardstock (80lb or heavier) to prevent bleed-through. Watercolor paper is ideal if you plan to add wet media elements." },
                 { q: "Are these suitable for children?", a: "Yes! Our greenhouse pages range from simple designs perfect for young children to intricate, detailed scenes for older kids and adults. The variety ensures everyone finds a page that matches their skill level." },
                 { q: "Can I use these coloring pages in a classroom or plant-themed activity?", a: "Absolutely! Teachers and educators are welcome to use our greenhouse and garden coloring pages for classroom activities, plant science units, spring-themed lessons, and nature study projects." },
@@ -117,10 +117,10 @@ export default function BlogPost() {
               If you love our greenhouse coloring pages, you will adore our <Link prefetch={false} href="/blog/garden-coloring-pages" className="text-rose hover:underline">garden coloring pages collection</Link> featuring outdoor flower gardens, and our <Link prefetch={false} href="/blog/cottagecore-coloring-pages" className="text-rose hover:underline">cottagecore coloring pages</Link> with charming countryside scenes. For more cozy botanical vibes, explore our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy coloring pages</Link> with reading nooks and warm interiors.
             </p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 300+ free printable coloring pages</Link> and discover your next favorite page. Every design is a free JPG download — no strings attached.
+              Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 300+ free printable coloring pages</Link> and discover your next favorite page. Every design is a free image download — no strings attached.
             </p>
           </div>
-          
+
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-6">Related Coloring Pages</h2>
             <RelatedArticles categoryId="garden-coloring" type="coloring" count={6} title="Coloring Pages You'll Love" />

@@ -66,11 +66,11 @@ export default function Footer() {
             <Link prefetch={false} href="/" className="flex items-center gap-2 mb-4">
               <span className="text-2xl">🎨</span>
               <span className="text-lg font-bold text-white">
-                Cozy Coloring <span className="text-rose">World</span>
+                Tiny Animal <span className="text-rose">Worlds</span>
               </span>
             </Link>
             <p className="text-sm text-cream/60 leading-relaxed">
-              Free printable coloring pages and word search puzzles for kids and adults. New cozy, kawaii, and cute designs added every week!
+              Free printable coloring pages and word search puzzles for kids and adults. Browse cozy, kawaii, and cute designs by theme.
             </p>
           </div>
 

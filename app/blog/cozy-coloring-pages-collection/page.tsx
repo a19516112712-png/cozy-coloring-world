@@ -12,7 +12,7 @@ export const metadata: Metadata = generatePageMetadata({
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Explore our complete cozy coloring pages collection! Warm reading nooks, rainy window scenes, and comforting interiors",
-  description: "Explore our complete cozy coloring pages collection! Warm reading nooks, rainy window scenes, and comforting interiors. 30+ free printable JPG downloads for relaxation.",
+  description: "Explore our complete cozy coloring pages collection! Warm reading nooks, rainy window scenes, and comforting interiors. 30+ free printable image downloads for relaxation.",
   path: "/blog/cozy-coloring-pages-collection",
 });
 
@@ -20,9 +20,9 @@ const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   headline: "Cozy Coloring Pages Collection: Warm and Comforting Printable Scenes",
-  description: "Explore our complete cozy coloring pages collection! Warm reading nooks, rainy window scenes, and comforting interiors. 30+ free printable JPG downloads for relaxation.",
+  description: "Explore our complete cozy coloring pages collection! Warm reading nooks, rainy window scenes, and comforting interiors. 30+ free printable image downloads for relaxation.",
   datePublished: "2026-07-02",
-  dateModified: "2026-07-02",
+  dateModified: "2026-10-21",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "cozy coloring, coloring pages, free printable, cozy, coloring, pages, collection",
@@ -38,7 +38,7 @@ export default function BlogPost() {
       />
       <article className="page-container py-12 sm:py-16">
         <div className="max-w-3xl mx-auto">
-          
+
           <nav className="mb-6 text-sm">
             <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
@@ -173,7 +173,7 @@ export default function BlogPost() {
             </div>
           </section>
 
-          
+
           {/* You May Also Like */}
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-6">You May Also Like</h2>

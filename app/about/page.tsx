@@ -1,3 +1,4 @@
+import { contentStats } from "@/lib/contentStats";
 import type { Metadata } from "next";
 import Link from "next/link";
 import LegalNav from '@/components/LegalNav';
@@ -14,7 +15,7 @@ const orgSchema = {
   "@type": "Organization",
   name: "Tiny Animal Worlds",
   url: "https://tinyanimalworlds.com",
-  description: "Free printable coloring pages and word search puzzles for kids and adults — 2000+ cute, cozy, and educational designs.",
+  description: "Free printable coloring pages and word search puzzles for kids and adults — cozy designs and themed activities.",
   email: "hello@tinyanimalworlds.com",
   foundingDate: "2025",
   sameAs: [
@@ -43,9 +44,9 @@ export default function AboutPage() {
           </h1>
 
           <p className="text-lg text-cocoa/80 leading-relaxed mb-10">
-            Welcome to <strong>Tiny Animal Worlds</strong> — your destination for free printable 
-            coloring pages and word search puzzles for kids, adults, families, teachers, and 
-            homeschoolers. Our mission is simple yet powerful: to make creative, screen-free 
+            Welcome to <strong>Tiny Animal Worlds</strong> — your destination for free printable
+            coloring pages and word search puzzles for kids, adults, families, teachers, and
+            homeschoolers. Our mission is simple yet powerful: to make creative, screen-free
             activities accessible to everyone, everywhere, at no cost.
           </p>
 
@@ -69,9 +70,9 @@ export default function AboutPage() {
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-4">Our Story</h2>
             <p className="text-cocoa/70 leading-relaxed mb-4">
-              Tiny Animal Worlds was born from a simple observation: in an increasingly digital 
-              world, people of all ages crave hands-on, creative activities that bring calm and 
-              joy. Coloring is one of the most accessible forms of creative expression — it requires 
+              Tiny Animal Worlds was born from a simple observation: in an increasingly digital
+              world, people of all ages crave hands-on, creative activities that bring calm and
+              joy. Coloring is one of the most accessible forms of creative expression — it requires
               no special skills, no expensive supplies, just a printed page and something to color with.
             </p>
             <p className="text-cocoa/70 leading-relaxed mb-4">
@@ -80,9 +81,9 @@ export default function AboutPage() {
               The library later expanded to include printable word search puzzles and supporting guides.
             </p>
             <p className="text-cocoa/70 leading-relaxed mb-4">
-              Today, Tiny Animal Worlds offers over <strong>2,000 free printable coloring pages</strong> and 
-              more than <strong>2,100 word search puzzles</strong>, with new content added regularly. Our 
-              library spans dozens of themes — from cute animals and fantasy worlds to seasonal celebrations 
+              Today, Tiny Animal Worlds has <strong>{contentStats.coloring.downloadable.toLocaleString("en-US")} downloadable coloring illustrations</strong> and
+              <strong>{contentStats.wordSearch.records.toLocaleString("en-US")} printable word search pages</strong>. Our
+              library spans dozens of themes — from cute animals and fantasy worlds to seasonal celebrations
               and educational activities.
             </p>
           </section>
@@ -93,8 +94,8 @@ export default function AboutPage() {
               <div className="bg-cream/50 rounded-xl p-5">
                 <h3 className="font-semibold text-cocoa mb-1">🎨 Creativity Should Be Free</h3>
                 <p className="text-sm text-cocoa/70">
-                  We believe financial barriers should never stand between a person and their creative 
-                  potential. Every coloring page and puzzle on our site is completely free to download 
+                  We believe financial barriers should never stand between a person and their creative
+                  potential. Every coloring page and puzzle on our site is completely free to download
                   and print — no sign-up, no subscription, no hidden costs.
                 </p>
               </div>
@@ -109,7 +110,7 @@ export default function AboutPage() {
               <div className="bg-cream/50 rounded-xl p-5">
                 <h3 className="font-semibold text-cocoa mb-1">🌍 Screen-Free Joy</h3>
                 <p className="text-sm text-cocoa/70">
-                  In a world dominated by screens, we champion the simple pleasure of putting pencil to 
+                  In a world dominated by screens, we champion the simple pleasure of putting pencil to
                   paper. Coloring and puzzle-solving provide an optional activity that requires no device
                   once the page is printed.
                 </p>
@@ -173,7 +174,7 @@ export default function AboutPage() {
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-4">How We Support the Site</h2>
             <p className="text-cocoa/70 leading-relaxed mb-4">
-              Tiny Animal Worlds is free for everyone, but running a website with thousands of pages 
+              Tiny Animal Worlds is free for everyone, but running a website with thousands of pages
               requires resources. We keep the lights on through:
             </p>
             <ul className="space-y-2 text-cocoa/70">
@@ -188,7 +189,7 @@ export default function AboutPage() {
               </li>
             </ul>
             <p className="text-cocoa/70 leading-relaxed mt-2">
-              These methods allow us to keep every coloring page and puzzle completely free — forever. 
+              These methods allow us to keep every coloring page and puzzle completely free — forever.
               We never charge for downloads, require subscriptions, or sell user data.
             </p>
           </section>
@@ -215,8 +216,8 @@ export default function AboutPage() {
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-4">Join Our Community</h2>
             <p className="text-cocoa/70 leading-relaxed mb-4">
-              We love hearing from our users! Whether you have a suggestion for a new theme, 
-              found a bug, or just want to share your colored creations, we&apos;d love to hear 
+              We love hearing from our users! Whether you have a suggestion for a new theme,
+              found a bug, or just want to share your colored creations, we&apos;d love to hear
               from you.
             </p>
             <div className="flex flex-wrap gap-4">
@@ -232,7 +233,7 @@ export default function AboutPage() {
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-4">Policies &amp; Legal</h2>
             <p className="text-cocoa/70 leading-relaxed mb-4">
-              We believe in transparency. Please review our policies to understand how we operate, 
+              We believe in transparency. Please review our policies to understand how we operate,
               protect your privacy, and maintain the quality of our content.
             </p>
             <ul className="space-y-2 text-cocoa/70">

@@ -74,7 +74,7 @@ export default function BlogPost() {
             <li><Link prefetch={false} href="/coloring/raccoon-fresh-bread-booth" className="text-rose hover:underline">Free Printable Coloring Page</Link></li> <li><Link prefetch={false} href="/coloring/raccoon-pumpkin-market" className="text-rose hover:underline">Free Printable Coloring Page</Link></li> <li><Link prefetch={false} href="/coloring/raccoon-flower-cart" className="text-rose hover:underline">Free Printable Coloring Page</Link></li> <li><Link prefetch={false} href="/coloring/otter-riverside-bakery-visit" className="text-rose hover:underline">Free Printable Coloring Page</Link></li> <li><Link prefetch={false} href="/coloring/raccoon-farmers-market-picnic" className="text-rose hover:underline">Free Printable Coloring Page</Link></li> <li><Link prefetch={false} href="/coloring/raccoon-honey-stand" className="text-rose hover:underline">Free Printable Coloring Page</Link></li>
           </ul>
           <p className="text-cocoa/75 leading-relaxed mb-6">
-            With 1,400+ free printable coloring pages and growing every week, you will always find something new to color. All pages are free JPG downloads — print as many copies as you like for personal use, classrooms, or coloring parties!
+            With 1,400+ free printable coloring pages and growing every week, you will always find something new to color. All pages are free image downloads — print as many copies as you like for personal use, classrooms, or coloring parties!
           </p>
         </div>
         <section className="mb-10">

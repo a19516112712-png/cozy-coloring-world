@@ -74,7 +74,7 @@ export default function BlogPost() {
             <li><Link prefetch={false} href="/coloring/otter-family-riverside-picnic" className="text-rose hover:underline">Free Printable Coloring Page</Link></li> <li><Link prefetch={false} href="/coloring/otter-riverside-tea-table" className="text-rose hover:underline">Free Printable Coloring Page</Link></li> <li><Link prefetch={false} href="/coloring/otter-fishing-dock-scene" className="text-rose hover:underline">Free Printable Coloring Page</Link></li> <li><Link prefetch={false} href="/coloring/grand-otter-riverside-festival" className="text-rose hover:underline">Free Printable Coloring Page</Link></li> <li><Link prefetch={false} href="/coloring/otter-cottage-porch-scene" className="text-rose hover:underline">Free Printable Coloring Page</Link></li> <li><Link prefetch={false} href="/coloring/otter-relaxing-in-hammock" className="text-rose hover:underline">Free Printable Coloring Page</Link></li>
           </ul>
           <p className="text-cocoa/75 leading-relaxed mb-6">
-            With 1,400+ free printable coloring pages and growing every week, you will always find something new to color. All pages are free JPG downloads — print as many copies as you like for personal use, classrooms, or coloring parties!
+            With 1,400+ free printable coloring pages and growing every week, you will always find something new to color. All pages are free image downloads — print as many copies as you like for personal use, classrooms, or coloring parties!
           </p>
         </div>
         <section className="mb-10">

@@ -9,9 +9,9 @@ import RelatedArticles from "@/components/RelatedArticles";
 export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/68_Secret_Garden_Labyrinth.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Woodland Hideaway and Secret Garden Coloring Pages: Free JPG Downloads", description: "Discover hidden woodland hideaways and secret garden coloring pages! Mysterious courtyards, hidden fountains, secret tunnels, and lost garden paths. Free printable JPG downloads.", path: "/blog/woodland-secret-garden-coloring-pages" });
+  imageHeight: 1500, title: "Woodland Hideaway and Secret Garden Coloring Pages: Free image Downloads", description: "Discover hidden woodland hideaways and secret garden coloring pages! Mysterious courtyards, hidden fountains, secret tunnels, and lost garden paths. Free printable image downloads.", path: "/blog/woodland-secret-garden-coloring-pages" });
 
-const blogSchema = { "@context": "https://schema.org", "@type": "BlogPosting", headline: "Woodland Hideaway and Secret Garden Coloring Pages: Free JPG Downloads", description: "Discover hidden woodland hideaways and secret garden coloring pages! Mysterious courtyards, hidden fountains, secret tunnels, and lost garden paths. Free printable JPG downloads.", datePublished: "2026-06-01", dateModified: "2026-06-01", author: { "@type": "Organization", name: "Tiny Animal Worlds" }, publisher: { "@type": "Organization", name: "Tiny Animal Worlds" }, keywords: "woodland hideaway coloring, secret garden coloring pages, hidden garden printable, mystery courtyard coloring, secret tunnel coloring" };
+const blogSchema = { "@context": "https://schema.org", "@type": "BlogPosting", headline: "Woodland Hideaway and Secret Garden Coloring Pages: Free image Downloads", description: "Discover hidden woodland hideaways and secret garden coloring pages! Mysterious courtyards, hidden fountains, secret tunnels, and lost garden paths. Free printable image downloads.", datePublished: "2026-06-01", dateModified: "2026-10-21", author: { "@type": "Organization", name: "Tiny Animal Worlds" }, publisher: { "@type": "Organization", name: "Tiny Animal Worlds" }, keywords: "woodland hideaway coloring, secret garden coloring pages, hidden garden printable, mystery courtyard coloring, secret tunnel coloring" };
 
 export default function BlogPost() {
   const faqs = [ { q: "What secret garden and hideaway pages are in this collection?", a: "Our hideaway and secret garden collection features the most enchanting hidden locations such as a secret garden labyrinth, hidden woodland fountain, mystery stone circle garden, secret waterfall cave entrance, hidden fairy bridge, and secret moonlight garden path. Each page reveals a magical hidden world." },
@@ -23,7 +23,7 @@ export default function BlogPost() {
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Woodland Hideaway and Secret Garden Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 9 min read</p>
           <AdBanner slot="blog-top" className="mb-8" />
-          <div className="prose prose-cocoa max-w-none"><p className="text-lg text-cocoa/70 leading-relaxed mb-6">Discover hidden woodland hideaways and secret garden coloring pages! Mysterious courtyards, hidden fountains, secret tunnels, and lost garden paths. Free printable JPG downloads....</p>
+          <div className="prose prose-cocoa max-w-none"><p className="text-lg text-cocoa/70 leading-relaxed mb-6">Discover hidden woodland hideaways and secret garden coloring pages! Mysterious courtyards, hidden fountains, secret tunnels, and lost garden paths. Free printable image downloads....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>

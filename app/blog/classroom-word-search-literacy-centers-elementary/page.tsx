@@ -42,7 +42,7 @@ export default function BlogPost() {
       <AdBanner slot="blog-top" className="mb-8" />
       <div className="prose prose-cocoa max-w-none">
         <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Explore practical setup ideas and selection tips for using free printable animal-themed word searches in elementary literacy centers.</p>
-        
+
         <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
           <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Classroom Resources</Link> series · Free to download · No sign-up · Unlimited copies · New resources added weekly.</p>
         </div>
@@ -89,9 +89,9 @@ export default function BlogPost() {
         <p className="text-cocoa/75 leading-relaxed mb-4">Browse our complete collection: <Link prefetch={false} href="/word-search" className="text-rose hover:underline">Word Search Hub</Link> (2,100+ puzzles), <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">All Coloring Pages</Link> (2,030+ designs), <Link prefetch={false} href="/categories" className="text-rose hover:underline">Category Directory</Link> (16 themed collections), and <Link prefetch={false} href="/blog" className="text-rose hover:underline">Education Blog</Link> for more teaching strategies and printable tips.</p>
 
         <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
-        
+
         <h3 className="text-xl font-semibold text-cocoa mt-6 mb-2">How do I print these for my whole class?</h3>
-        <p className="text-cocoa/75 leading-relaxed mb-4">Simply download the JPG file from any puzzle or coloring page, open it on your computer, and print as many copies as needed. For classroom use, we recommend printing 2-3 weeks worth of puzzles at once and organizing them in labeled folders by theme and difficulty level. Standard letter paper (8.5x11) works perfectly for all our resources.</p>
+        <p className="text-cocoa/75 leading-relaxed mb-4">Simply download the image file from any puzzle or coloring page, open it on your computer, and print as many copies as needed. For classroom use, we recommend printing 2-3 weeks worth of puzzles at once and organizing them in labeled folders by theme and difficulty level. Standard letter paper (8.5x11) works perfectly for all our resources.</p>
 
         <h3 className="text-xl font-semibold text-cocoa mt-6 mb-2">How do I know which difficulty level to choose?</h3>
         <p className="text-cocoa/75 leading-relaxed mb-4">Every puzzle page displays a difficulty level (Easy, Medium, or Hard). New users can start with Easy puzzles, move to Medium when they want a larger challenge, and choose Hard puzzles for more complex grids.</p>

@@ -9,9 +9,9 @@ import RelatedArticles from "@/components/RelatedArticles";
 export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/5_cute_raccoon_camping_in_forest.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Cute Animal Outdoor Fun Coloring Pages: Free Printable JPG Downloads", description: "Watch cute animals enjoying outdoor adventures! Camping, fishing, stargazing, picnicking, biking, and nature walks. Free printable JPG downloads for kids and adults who love animal fun.", path: "/blog/animal-outdoor-fun-coloring" });
+  imageHeight: 1500, title: "Cute Animal Outdoor Fun Coloring Pages: Free Printable image Downloads", description: "Watch cute animals enjoying outdoor adventures! Camping, fishing, stargazing, picnicking, biking, and nature walks. Free printable image downloads for kids and adults who love animal fun.", path: "/blog/animal-outdoor-fun-coloring" });
 
-const blogSchema = { "@context": "https://schema.org", "@type": "BlogPosting", headline: "Cute Animal Outdoor Fun Coloring Pages: Free Printable JPG Downloads", description: "Watch cute animals enjoying outdoor adventures! Camping, fishing, stargazing, picnicking, biking, and nature walks. Free printable JPG downloads for kids and adults who love animal fun.", datePublished: "2026-06-03", dateModified: "2026-06-03", author: { "@type": "Organization", name: "Tiny Animal Worlds" }, publisher: { "@type": "Organization", name: "Tiny Animal Worlds" }, keywords: "animal outdoor coloring pages, camping animals printable, fishing animals coloring, outdoor adventure pages, cute animal activities" };
+const blogSchema = { "@context": "https://schema.org", "@type": "BlogPosting", headline: "Cute Animal Outdoor Fun Coloring Pages: Free Printable image Downloads", description: "Watch cute animals enjoying outdoor adventures! Camping, fishing, stargazing, picnicking, biking, and nature walks. Free printable image downloads for kids and adults who love animal fun.", datePublished: "2026-06-03", dateModified: "2026-10-21", author: { "@type": "Organization", name: "Tiny Animal Worlds" }, publisher: { "@type": "Organization", name: "Tiny Animal Worlds" }, keywords: "animal outdoor coloring pages, camping animals printable, fishing animals coloring, outdoor adventure pages, cute animal activities" };
 
 export default function BlogPost() {
   const faqs = [{"q":"What outdoor activities are featured?","a":"Our collection features cute animals camping in forests, fishing from docks, stargazing on picnics, relaxing in hammocks, picking berries, riding bicycles, and exploring nature trails."},{"q":"Are these good for summer activities?","a":"These outdoor-themed pages can be used for summer camp activities, vacation entertainment, or screen-free coloring time."},{"q":"How many outdoor animal pages are there?","a":"We have over 30 outdoor adventure coloring pages featuring different animals and activities, with new scenes added regularly."}];
@@ -21,7 +21,7 @@ export default function BlogPost() {
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Cute Animal Outdoor Fun Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-03 - 8 min read</p>
           <AdBanner slot="blog-top" className="mb-8" />
-          <div className="prose prose-cocoa max-w-none"><p className="text-lg text-cocoa/70 leading-relaxed mb-6">Watch cute animals enjoying outdoor adventures! Camping, fishing, stargazing, picnicking, biking, and nature walks. Free printable JPG downloads for kids and adults who love animal fun.</p>
+          <div className="prose prose-cocoa max-w-none"><p className="text-lg text-cocoa/70 leading-relaxed mb-6">Watch cute animals enjoying outdoor adventures! Camping, fishing, stargazing, picnicking, biking, and nature walks. Free printable image downloads for kids and adults who love animal fun.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
@@ -31,7 +31,7 @@ export default function BlogPost() {
 
             <AdBanner slot="blog-mid-1" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Featured Coloring Pages in This Collection</h2>
-            <p className="text-cocoa/75 leading-relaxed mb-6">Browse our hand-picked selection of coloring pages below. Click any page to view and download the full-size printable JPG. Each page offers a unique scene with charming details waiting for your colors.</p>
+            <p className="text-cocoa/75 leading-relaxed mb-6">Browse our hand-picked selection of coloring pages below. Click any page to view and download the full-size printable image. Each page offers a unique scene with charming details waiting for your colors.</p>
 
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 mb-8">
                 <Link prefetch={false} href="/coloring/cute-raccoon-camping-in-forest" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🦝</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Forest Camp</span></div></Link>

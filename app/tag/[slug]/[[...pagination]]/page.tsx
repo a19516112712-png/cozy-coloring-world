@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const page = parsePaginationSegments(pagination);
   if (!page || page > totalPages) notFound();
   return generatePageMetadata({
-    title: `${tag.title}${page > 1 ? ` — Page ${page} of ${totalPages}` : ""} | Free Printable JPG Downloads`,
+    title: `${tag.title}${page > 1 ? ` — Page ${page} of ${totalPages}` : ""} | Browse Entries`,
     description: page === 1 ? tag.description : `${tag.description} Page ${page} of ${totalPages}.`,
     path: getPaginationPath(`/tag/${slug}`, page),
   });
@@ -76,7 +76,7 @@ export default async function TagCategoryPage({ params }: Props) {
             {tag.title}{currentPage > 1 ? ` — Page ${currentPage}` : ""}
           </h1>
           <p className="text-cocoa/50 mb-8">{matchingPages.length} coloring pages · page {currentPage} of {totalPages}</p>
-          <AdBanner slot="blog-top" className="mb-8" />
+          {tag.tag !== "SVG" && <AdBanner slot="blog-top" className="mb-8" />}
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">{tag.description}</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Coloring Pages</h2>

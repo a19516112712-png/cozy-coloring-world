@@ -11,7 +11,7 @@ export const metadata: Metadata = generatePageMetadata({
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Woodland Treehouse Coloring Pages: Free Printable Squirrel Treehouse Scenes",
-  description: "Explore cozy woodland treehouse coloring pages! Squirrel treehouse porches, forest reading nooks, acorn shops in the trees — free printable JPG downloads.",
+  description: "Explore cozy woodland treehouse coloring pages! Squirrel treehouse porches, forest reading nooks, acorn shops in the trees — free printable image downloads.",
   path: "/blog/woodland-treehouse-coloring",
 });
 
@@ -20,7 +20,7 @@ export default function BlogPost() {
   const date = "2026-06-07";
   const blogSchema = {
     "@context": "https://schema.org", "@type": "Article",
-    "headline": "Woodland Treehouse Coloring Pages: Squirrel Treehouse Scenes", "description": "Explore cozy woodland treehouse coloring pages! Squirrel treehouse porches, forest reading nooks, acorn shops in the trees — free printable JPG downloads.",
+    "headline": "Woodland Treehouse Coloring Pages: Squirrel Treehouse Scenes", "description": "Explore cozy woodland treehouse coloring pages! Squirrel treehouse porches, forest reading nooks, acorn shops in the trees — free printable image downloads.",
     "url": "https://tinyanimalworlds.com/blog/woodland-treehouse-coloring",
     "datePublished": "2026-06-07", "dateModified": "2026-06-07",
     "author": { "@type": "Organization", "name": "Tiny Animal Worlds", "url": "https://tinyanimalworlds.com" },

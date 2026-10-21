@@ -1,3 +1,4 @@
+import { contentStats } from "@/lib/contentStats";
 import Link from "next/link";
 import Image from "next/image";
 
@@ -28,7 +29,7 @@ export default function Hero() {
             </h1>
 
             <p className="mt-5 text-base sm:text-lg text-cocoa/65 leading-relaxed max-w-xl lg:max-w-none">
-              Download cute printable coloring pages for kids and adults. 
+              Download cute printable coloring pages for kids and adults.
               Cozy, kawaii, and cottagecore designs to brighten your day! ✨
             </p>
 
@@ -36,7 +37,7 @@ export default function Hero() {
               <Link prefetch={false} href="/coloring-pages"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-pill bg-rose text-white text-base font-semibold hover:bg-rose/90 transition-all shadow-cozy hover:shadow-hover hover:-translate-y-0.5"
               >
-                Download Free JPGs 📥
+                Browse Free Printables 📥
               </Link>
               <Link prefetch={false} href="/categories"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-pill bg-white text-cocoa text-base font-semibold border-2 border-blush hover:border-rose hover:text-rose transition-all shadow-cozy hover:shadow-hover"
@@ -46,11 +47,11 @@ export default function Hero() {
             </div>
 
             <div className="mt-8 flex flex-wrap items-center lg:items-start justify-center lg:justify-start gap-6 text-sm text-cocoa/50">
-              <span>✨ {29}+ Pages</span>
+              <span>✨ {contentStats.coloring.downloadable.toLocaleString("en-US")} Downloads</span>
               <span className="hidden sm:inline">·</span>
               <span>🖨️ Free to Print</span>
               <span className="hidden sm:inline">·</span>
-              <span>📅 New Weekly</span>
+              <span>🎨 Choose Your Theme</span>
             </div>
           </div>
 
@@ -71,7 +72,7 @@ export default function Hero() {
                   <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
                   </svg>
-                  Free JPG Download
+                  Free image Download
                 </span>
               </div>
             </div>

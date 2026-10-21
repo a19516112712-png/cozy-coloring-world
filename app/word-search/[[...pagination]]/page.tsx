@@ -34,8 +34,8 @@ const popularThemes = [
   { animal: "duck", label: "Duck", emoji: "🦆" },
   { animal: "cat", label: "Cat", emoji: "🐱" },
   { animal: "dog", label: "Dog", emoji: "🐶" },
-  { animal: "deer", label: "Forest Animals", emoji: "🦌" },
-  { animal: "penguin", label: "Farm Animals", emoji: "🐧" },
+  { animal: "deer", label: "Deer", emoji: "🦌" },
+  { animal: "penguin", label: "Penguin", emoji: "🐧" },
 ];
 
 export const dynamicParams = false;

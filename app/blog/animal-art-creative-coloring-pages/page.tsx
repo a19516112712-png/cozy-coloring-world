@@ -10,18 +10,18 @@ export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/16_animal_art_studio.webp",
   imageWidth: 1200,
   imageHeight: 1500,
-  title: "Animal Art Studio & Creative Workshop Coloring Pages: Free JPG Downloads",
-  description: "Explore adorable animal art studios and creative workshops! Mice painting, bunnies sewing, cats knitting — cozy creative spaces filled with craft supplies. Free printable JPG downloads.",
+  title: "Animal Art Studio & Creative Workshop Coloring Pages: Free image Downloads",
+  description: "Explore adorable animal art studios and creative workshops! Mice painting, bunnies sewing, cats knitting — cozy creative spaces filled with craft supplies. Free printable image downloads.",
   path: "/blog/animal-art-creative-coloring-pages",
 });
 
 const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "Animal Art Studio & Creative Workshop Coloring Pages: Free JPG Downloads",
-  description: "Explore adorable animal art studios and creative workshops! Mice painting, bunnies sewing, cats knitting — cozy creative spaces filled with craft supplies. Free printable JPG downloads.",
+  headline: "Animal Art Studio & Creative Workshop Coloring Pages: Free image Downloads",
+  description: "Explore adorable animal art studios and creative workshops! Mice painting, bunnies sewing, cats knitting — cozy creative spaces filled with craft supplies. Free printable image downloads.",
   datePublished: "2026-06-01",
-  dateModified: "2026-06-01",
+  dateModified: "2026-10-21",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "animal art studio coloring pages, creative workshop coloring, sewing room coloring, art studio printable, cozy craft coloring pages, knitting coloring sheets",
@@ -48,7 +48,7 @@ export default function BlogPost() {
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 8 min read</p>
           <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
-            <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Explore adorable animal art studios and creative workshops! Mice painting, bunnies sewing, cats knitting — cozy creative spaces filled with craft supplies. Free printable JPG downloads....</p>
+            <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Explore adorable animal art studios and creative workshops! Mice painting, bunnies sewing, cats knitting — cozy creative spaces filled with craft supplies. Free printable image downloads....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>

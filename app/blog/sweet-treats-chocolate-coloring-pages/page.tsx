@@ -10,18 +10,18 @@ export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/21_Tiny_Fox_Running_a_Forest_Choc.webp",
   imageWidth: 1200,
   imageHeight: 1500,
-  title: "Sweet Treats & Chocolate Factory Coloring Pages: Free Printable JPG Downloads",
-  description: "Indulge in sweet treats and chocolate factory coloring pages! Fox chocolate shops, bear honey pancake cafes, squirrel acorn cookies, and candy-themed scenes. Free printable JPG downloads.",
+  title: "Sweet Treats & Chocolate Factory Coloring Pages: Free Printable image Downloads",
+  description: "Indulge in sweet treats and chocolate factory coloring pages! Fox chocolate shops, bear honey pancake cafes, squirrel acorn cookies, and candy-themed scenes. Free printable image downloads.",
   path: "/blog/sweet-treats-chocolate-coloring-pages",
 });
 
 const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "Sweet Treats & Chocolate Factory Coloring Pages: Free Printable JPG Downloads",
-  description: "Indulge in sweet treats and chocolate factory coloring pages! Fox chocolate shops, bear honey pancake cafes, squirrel acorn cookies, and candy-themed scenes. Free printable JPG downloads.",
+  headline: "Sweet Treats & Chocolate Factory Coloring Pages: Free Printable image Downloads",
+  description: "Indulge in sweet treats and chocolate factory coloring pages! Fox chocolate shops, bear honey pancake cafes, squirrel acorn cookies, and candy-themed scenes. Free printable image downloads.",
   datePublished: "2026-06-01",
-  dateModified: "2026-06-01",
+  dateModified: "2026-10-21",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "sweet treats coloring pages, chocolate factory coloring, candy shop coloring pages, free printable dessert coloring, cute food coloring pages, sweets coloring sheets",
@@ -48,7 +48,7 @@ export default function BlogPost() {
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 8 min read</p>
           <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
-            <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Indulge in sweet treats and chocolate factory coloring pages! Fox chocolate shops, bear honey pancake cafes, squirrel acorn cookies, and candy-themed scenes. Free printable JPG downloads....</p>
+            <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Indulge in sweet treats and chocolate factory coloring pages! Fox chocolate shops, bear honey pancake cafes, squirrel acorn cookies, and candy-themed scenes. Free printable image downloads....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
@@ -80,7 +80,7 @@ export default function BlogPost() {
               ))}
             </div>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore More Free Coloring Pages</h2>
-            <p className="text-cocoa/75 leading-relaxed mb-4">This is just one delightful theme in our collection of over 650 free printable coloring pages. Browse our complete library for even more adorable animals, cozy scenes, and creative coloring adventures. Every page is a free high-quality JPG download.</p>
+            <p className="text-cocoa/75 leading-relaxed mb-4">This is just one delightful theme in our collection of over 650 free printable coloring pages. Browse our complete library for even more adorable animals, cozy scenes, and creative coloring adventures. Every page is a free high-quality image download.</p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
               Ready to explore? Visit our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 650+ free printable coloring pages</Link> or browse our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link>.
             </p>

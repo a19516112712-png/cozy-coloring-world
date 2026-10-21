@@ -19,7 +19,7 @@ export default function BlogPost() {
   const title = "Fantasy Coloring Pages: Free Printable Magical and Enchanted Worlds";
   const date = "2026-06-18";
 
-  
+
 const blogSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
@@ -60,7 +60,7 @@ const breadcrumbSchema = generateBreadcrumbSchema([
     />
     <article className="page-container py-12 sm:py-16">
       <div className="max-w-3xl mx-auto">
-          
+
         <nav className="mb-6 text-sm">
           <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
           <span className="mx-2 text-cocoa/30">/</span>
@@ -84,7 +84,7 @@ const breadcrumbSchema = generateBreadcrumbSchema([
             Coloring has become one of the most beloved creative activities for people of all ages. Whether you are looking for a relaxing evening activity, a classroom resource, or quality family time, our collection of free printable coloring pages delivers. Each design is carefully crafted with bold, clear outlines that work beautifully with crayons, colored pencils, markers, and gel pens.
           </p>
           <p className="text-cocoa/75 leading-relaxed mb-4">
-            What makes our coloring pages different? Every single one is completely free — no sign-up, no subscription, no hidden costs. Just download the JPG, print, and start coloring. We believe creativity should be accessible to everyone, which is why we have built a collection of over 180 unique designs spanning cozy, cottagecore, kawaii, and fantasy themes.
+            What makes our coloring pages different? Every single one is completely free — no sign-up, no subscription, no hidden costs. Just download the image, print, and start coloring. We believe creativity should be accessible to everyone, which is why we have built a collection of over 180 unique designs spanning cozy, cottagecore, kawaii, and fantasy themes.
           </p>
 
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">How to Get the Best Coloring Results</h2>
@@ -122,7 +122,7 @@ const breadcrumbSchema = generateBreadcrumbSchema([
           </p>
         </div>
 
-        
+
           {/* Related Coloring Pages */}
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-6">Related Coloring Pages</h2>

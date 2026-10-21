@@ -8,7 +8,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 
 export const metadata: Metadata = generatePageMetadata({
   title: "Tiny Mouse Coloring Pages: Free Printable Mouse Village and Cottage Scenes",
-  description: "Explore charming tiny mouse coloring pages! Mouse post offices, cottage kitchens, forest train stations, and sewing rooms. Free printable JPG downloads for cozy coloring.",
+  description: "Explore charming tiny mouse coloring pages! Mouse post offices, cottage kitchens, forest train stations, and sewing rooms. Free printable image downloads for cozy coloring.",
   path: "/blog/tiny-mouse-coloring-pages",
 });
 
@@ -16,9 +16,9 @@ const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   headline: "Tiny Mouse Coloring Pages: Free Printable Mouse Village and Cottage Scenes",
-  description: "Explore charming tiny mouse coloring pages! Mouse post offices, cottage kitchens, forest train stations, and sewing rooms. Free printable JPG downloads for cozy coloring.",
+  description: "Explore charming tiny mouse coloring pages! Mouse post offices, cottage kitchens, forest train stations, and sewing rooms. Free printable image downloads for cozy coloring.",
   datePublished: "2026-07-17",
-  dateModified: "2026-07-17",
+  dateModified: "2026-10-21",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "tiny mouse coloring pages, mouse village coloring printable, free mouse coloring sheets, cottage mouse coloring, mouse kitchen coloring",
@@ -33,7 +33,7 @@ export default function BlogPost() {
       />
       <article className="page-container py-12 sm:py-16">
         <div className="max-w-3xl mx-auto">
-          
+
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
             <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
@@ -50,7 +50,7 @@ export default function BlogPost() {
           <p className="text-cocoa/75 leading-relaxed mb-6">The tiny mouse post office village page shows a busy mouse post office with tiny envelopes, a wooden counter, and a mouse postmaster. The forest train station page features a miniature steam train arriving at a woodland platform with mice passengers.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Mouse Cottage Kitchen and Sewing Room</h2>
           <p className="text-cocoa/75 leading-relaxed mb-6">The mouse cottage kitchen page shows a mouse with a wood-burning stove, hanging herbs, and a simmering pot. The mouse sewing room page captures a mouse at a miniature sewing machine, surrounded by colorful fabric scraps and spools of thread.</p>
-          
+
           <AdBanner slot="blog-mid-1" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Mouse Lantern Festival and Toy Store</h2>
           <p className="text-cocoa/75 leading-relaxed mb-6">The mouse lantern festival page is pure magic — a nighttime scene with mice carrying glowing paper lanterns through a cobblestone village. The toy store page features a mouse shopkeeper surrounded by teddy bears, wooden blocks, and tiny dolls.</p>
@@ -73,16 +73,16 @@ export default function BlogPost() {
               ))}
             </div>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore More Free Coloring Pages</h2>
-            <p className="text-cocoa/75 leading-relaxed mb-4">Beyond bears, our collection features over 180 free printable coloring pages across fifteen categories. If you enjoy bear coloring pages, you will also love our cute cat coloring pages, cozy reading nook scenes, and seasonal coloring collections. Every page is free to download as a JPG.</p>
+            <p className="text-cocoa/75 leading-relaxed mb-4">Beyond bears, our collection features over 180 free printable coloring pages across fifteen categories. If you enjoy bear coloring pages, you will also love our cute cat coloring pages, cozy reading nook scenes, and seasonal coloring collections. Every page is free to download as a image.</p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Ready to start your coloring adventure? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 180+ free printable coloring pages</Link>, or explore our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> to find exactly what you are looking for. Every page is a free JPG download with no catch.
+              Ready to start your coloring adventure? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 180+ free printable coloring pages</Link>, or explore our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> to find exactly what you are looking for. Every page is a free image download with no catch.
             </p>
           </div>
-          
+
           {/* Related Coloring Pages */}
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-6">Related Coloring Pages</h2>
-            
+
           <div className="mb-10">
             <h3 className="text-xl font-bold text-cocoa mb-4">✨ Related Coloring Pages</h3>
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">

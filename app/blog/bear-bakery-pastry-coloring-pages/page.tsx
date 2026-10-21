@@ -10,18 +10,18 @@ export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/4_bear_baking_with_friends.webp",
   imageWidth: 1200,
   imageHeight: 1500,
-  title: "Bear Bakery & Pastry Shop Coloring Pages: Free JPG Downloads",
-  description: "Step into the sweetest bear bakery coloring pages! Bears baking bread, decorating cakes, making donuts, and running charming pastry shops. Free printable JPG downloads for all ages.",
+  title: "Bear Bakery & Pastry Shop Coloring Pages: Free image Downloads",
+  description: "Step into the sweetest bear bakery coloring pages! Bears baking bread, decorating cakes, making donuts, and running charming pastry shops. Free printable image downloads for all ages.",
   path: "/blog/bear-bakery-pastry-coloring-pages",
 });
 
 const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "Bear Bakery & Pastry Shop Coloring Pages: Free JPG Downloads",
-  description: "Step into the sweetest bear bakery coloring pages! Bears baking bread, decorating cakes, making donuts, and running charming pastry shops. Free printable JPG downloads for all ages.",
+  headline: "Bear Bakery & Pastry Shop Coloring Pages: Free image Downloads",
+  description: "Step into the sweetest bear bakery coloring pages! Bears baking bread, decorating cakes, making donuts, and running charming pastry shops. Free printable image downloads for all ages.",
   datePublished: "2026-06-01",
-  dateModified: "2026-06-01",
+  dateModified: "2026-10-21",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "bear bakery coloring pages, bear baking coloring, pastry shop coloring, bear cake coloring, free printable bakery pages, cute bear baking",
@@ -48,7 +48,7 @@ export default function BlogPost() {
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 8 min read</p>
           <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
-            <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Step into the sweetest bear bakery coloring pages! Bears baking bread, decorating cakes, making donuts, and running charming pastry shops. Free printable JPG downloads for all ages....</p>
+            <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Step into the sweetest bear bakery coloring pages! Bears baking bread, decorating cakes, making donuts, and running charming pastry shops. Free printable image downloads for all ages....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>

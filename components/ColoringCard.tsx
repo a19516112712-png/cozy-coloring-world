@@ -1,3 +1,4 @@
+import { getColoringAsset, getAssetFormatLabel } from "@/lib/coloringAssets";
 import Link from "next/link";
 import Image from "next/image";
 import type { ColoringPage } from "@/data/coloring-pages";
@@ -14,6 +15,7 @@ const difficultyColors: Record<string, string> = {
 };
 
 export default function ColoringCard({ page }: ColoringCardProps) {
+  const asset = getColoringAsset(page.imageUrl);
   return (
     <div className="group rounded-cozy border border-blush/20 bg-white overflow-hidden shadow-card hover:shadow-hover transition-all hover:-translate-y-1">
       {/* Image */}
@@ -57,7 +59,7 @@ export default function ColoringCard({ page }: ColoringCardProps) {
         </div>
 
         {/* Download Button */}
-        <DownloadButton imageUrl={page.imageUrl} title={page.title} />
+        {asset?.available ? <DownloadButton imageUrl={page.imageUrl} title={page.title} format={getAssetFormatLabel(asset)} /> : <p className="mt-4 text-sm text-cocoa/60">Artwork unavailable</p>}
       </div>
     </div>
   );

@@ -69,6 +69,10 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 // ── Main ───────────────────────────────────────────────
 
 async function main() {
+  if (process.env.INDEXNOW_SUBMIT !== "1" || (process.env.CF_PAGES_BRANCH && process.env.CF_PAGES_BRANCH !== "main")) {
+    console.log("[IndexNow] Skipped: explicit production submission opt-in is required.");
+    return;
+  }
   console.log("[IndexNow] Starting submission for", HOST);
   console.log("[IndexNow] Sitemap path:", SITEMAP_PATH);
 

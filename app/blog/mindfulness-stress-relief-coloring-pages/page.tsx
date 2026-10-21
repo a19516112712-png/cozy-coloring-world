@@ -10,18 +10,18 @@ export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/15_Tiny_Hedgehog_Reading_Beside_a.webp",
   imageWidth: 1200,
   imageHeight: 1500,
-  title: "Coloring for Quiet Creative Time: Free Printable JPG Downloads",
-  description: "Find your calm with quiet creative time coloring pages! Cozy reading nooks, peaceful nature scenes, candlelit rooms, and relaxing animal moments. Free printable JPG downloads.",
+  title: "Coloring for Quiet Creative Time: Free Printable image Downloads",
+  description: "Find your calm with quiet creative time coloring pages! Cozy reading nooks, peaceful nature scenes, candlelit rooms, and relaxing animal moments. Free printable image downloads.",
   path: "/blog/mindfulness-stress-relief-coloring-pages",
 });
 
 const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "Coloring for Quiet Creative Time: Free Printable JPG Downloads",
-  description: "Find your calm with quiet creative time coloring pages! Cozy reading nooks, peaceful nature scenes, candlelit rooms, and relaxing animal moments. Free printable JPG downloads.",
+  headline: "Coloring for Quiet Creative Time: Free Printable image Downloads",
+  description: "Find your calm with quiet creative time coloring pages! Cozy reading nooks, peaceful nature scenes, candlelit rooms, and relaxing animal moments. Free printable image downloads.",
   datePublished: "2026-06-01",
-  dateModified: "2026-06-01",
+  dateModified: "2026-10-21",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "quiet coloring pages, quiet creative time coloring, relaxing coloring for adults, calm coloring sheets, quiet coloring, detailed coloring",
@@ -48,7 +48,7 @@ export default function BlogPost() {
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 9 min read</p>
           <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
-            <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Find your calm with quiet creative time coloring pages! Cozy reading nooks, peaceful nature scenes, candlelit rooms, and relaxing animal moments. Free printable JPG downloads....</p>
+            <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Find your calm with quiet creative time coloring pages! Cozy reading nooks, peaceful nature scenes, candlelit rooms, and relaxing animal moments. Free printable image downloads....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>

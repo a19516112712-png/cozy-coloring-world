@@ -10,21 +10,21 @@ export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/blog-covers/printable-coloring-pages.webp",
   imageWidth: 1200,
   imageHeight: 1500,
-  title: "Printable Coloring Pages: The Ultimate Guide to Free JPG Downloads",
-  description: "Your complete guide to printable coloring pages! Learn how to print, what paper to use, and discover 180+ free JPG coloring page downloads. Perfect for kids and adults.",
+  title: "Printable Coloring Pages: The Ultimate Guide to Free image Downloads",
+  description: "Your complete guide to printable coloring pages! Learn how to print, what paper to use, and discover 180+ free image coloring page downloads. Perfect for kids and adults.",
   path: "/blog/printable-coloring-pages",
 });
 
 const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "Printable Coloring Pages: The Ultimate Guide to Free JPG Downloads",
-  description: "Your complete guide to printable coloring pages! Learn how to print, what paper to use, and discover 180+ free JPG coloring page downloads. Perfect for kids and adults.",
+  headline: "Printable Coloring Pages: The Ultimate Guide to Free image Downloads",
+  description: "Your complete guide to printable coloring pages! Learn how to print, what paper to use, and discover 180+ free image coloring page downloads. Perfect for kids and adults.",
   datePublished: "2026-06-26",
-  dateModified: "2026-06-26",
+  dateModified: "2026-10-21",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
-  keywords: "printable coloring pages, free printable coloring pages, coloring pages to print, printable coloring sheets, JPG coloring pages free",
+  keywords: "printable coloring pages, free printable coloring pages, coloring pages to print, printable coloring sheets, image coloring pages free",
 };
 
 export default function BlogPost() {
@@ -36,17 +36,17 @@ export default function BlogPost() {
       />
       <article className="page-container py-12 sm:py-16">
         <div className="max-w-3xl mx-auto">
-          
+
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
             <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
             <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
           </nav>
-          <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Printable Coloring Pages: The Ultimate Guide to Free JPG Downloads</h1>
+          <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Printable Coloring Pages: The Ultimate Guide to Free image Downloads</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-26 - 8 min read</p>
           <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
-            <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Your complete guide to printable coloring pages! Learn how to print, what paper to use, and discover 180+ free JPG coloring page downloads. Perfect for kids and adults.</p>
+            <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Your complete guide to printable coloring pages! Learn how to print, what paper to use, and discover 180+ free image coloring page downloads. Perfect for kids and adults.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
@@ -69,7 +69,7 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
             <div className="space-y-3 not-prose mb-8">
               {[
-                { q: "Are these coloring pages really free?", a: "Yes, absolutely! Every coloring page on our website is 100% free to download as a JPG file. No sign-up, no subscription, no payment required ever." },
+                { q: "Are these coloring pages really free?", a: "Yes, absolutely! Every coloring page on our website is 100% free to download as a image file. No sign-up, no subscription, no payment required ever." },
                 { q: "What paper should I use for printing?", a: "Standard 8.5x11 inch letter paper or A4 works great for crayons and colored pencils. For markers or watercolors, use cardstock (80lb minimum) to prevent bleed-through." },
                 { q: "Can I use these in my classroom?", a: "Absolutely! Teachers are welcome to print our coloring pages for classroom use. We have designs suitable for preschool through elementary ages." },
                 { q: "Can I share my finished pages online?", a: "We love seeing your creativity! Share on Instagram, Pinterest, or Facebook and tag us. Link back to our site so others can download originals." },
@@ -87,10 +87,10 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore More Free Coloring Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">Ready to start printing? Browse our complete collection of 180+ free printable coloring pages organized across fifteen categories. From cute animals and cottagecore scenes to coffee shops and fantasy worlds, every page is waiting for your colors.</p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Ready to start your coloring adventure? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 180+ free printable coloring pages</Link>, or explore our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> to find exactly what you are looking for. Every page is a free JPG download with no catch.
+              Ready to start your coloring adventure? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 180+ free printable coloring pages</Link>, or explore our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> to find exactly what you are looking for. Every page is a free image download with no catch.
             </p>
           </div>
-          
+
           {/* Related Coloring Pages */}
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-6">Related Coloring Pages</h2>

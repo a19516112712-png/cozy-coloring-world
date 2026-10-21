@@ -11,18 +11,18 @@ export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/25_cute_fox_gardening__flowers_an.webp",
   imageWidth: 1200,
   imageHeight: 1500,
-  title: "Discover the best cute animal coloring pages! 50+ free printable JPG downloads featuring adorable cats, bunnies, bears, and more",
-  description: "Discover the best cute animal coloring pages! 50+ free printable JPG downloads featuring adorable cats, bunnies, bears, and more. Perfect for kids and adults!",
+  title: "Discover the best cute animal coloring pages! 50+ free printable image downloads featuring adorable cats, bunnies, bears, and more",
+  description: "Discover the best cute animal coloring pages! 50+ free printable image downloads featuring adorable cats, bunnies, bears, and more. Perfect for kids and adults!",
   path: "/blog/best-cute-animal-coloring-pages",
 });
 
 const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "Best Cute Animal Coloring Pages: 50+ Free Printable JPG Downloads",
-  description: "Discover the best cute animal coloring pages! 50+ free printable JPG downloads featuring adorable cats, bunnies, bears, and more. Perfect for kids and adults!",
+  headline: "Best Cute Animal Coloring Pages: 50+ Free Printable image Downloads",
+  description: "Discover the best cute animal coloring pages! 50+ free printable image downloads featuring adorable cats, bunnies, bears, and more. Perfect for kids and adults!",
   datePublished: "2026-07-01",
-  dateModified: "2026-07-01",
+  dateModified: "2026-10-21",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "cute animals, coloring pages, free printable, best, cute, animal, coloring, pages",
@@ -38,7 +38,7 @@ export default function BlogPost() {
       />
       <article className="page-container py-12 sm:py-16">
         <div className="max-w-3xl mx-auto">
-          
+
           <nav className="mb-6 text-sm">
             <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
@@ -46,7 +46,7 @@ export default function BlogPost() {
           </nav>
 
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">
-            Best Cute Animal Coloring Pages: 50+ Free Printable JPG Downloads
+            Best Cute Animal Coloring Pages: 50+ Free Printable image Downloads
           </h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-01 · 8 min read</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -70,7 +70,7 @@ export default function BlogPost() {
 
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-4">How to Download and Print</h2>
-            <p className="text-cocoa/80 leading-relaxed mb-6">Downloading your favorite cute animal coloring pages is easy! Simply browse our collection, click on any coloring page you love, and hit the Download JPG button. Print on standard letter-size paper (8.5x11 inches) for best results. We recommend using cardstock for markers or standard printer paper for colored pencils.</p>
+            <p className="text-cocoa/80 leading-relaxed mb-6">Downloading your favorite cute animal coloring pages is easy! Simply browse our collection, click on any coloring page you love, and hit the Download image button. Print on standard letter-size paper (8.5x11 inches) for best results. We recommend using cardstock for markers or standard printer paper for colored pencils.</p>
           </section>
 
           <section className="mb-10">
@@ -173,7 +173,7 @@ export default function BlogPost() {
             </div>
           </section>
 
-          
+
           {/* You May Also Like */}
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-6">You May Also Like</h2>

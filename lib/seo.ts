@@ -1,15 +1,16 @@
 import { Metadata } from "next";
+import { getColoringAsset } from "@/lib/coloringAssets";
 import { SITE_URL, SITE_NAME } from "@/lib/site";
 
 const siteUrl = SITE_URL;
 const siteName = SITE_NAME;
 const siteDescription =
-  "Download free cute printable coloring pages for kids and adults. Cozy, kawaii, and cottagecore designs. New coloring pages added weekly! Free PDF downloads.";
+  "Download free cute printable coloring pages for kids and adults. Cozy, kawaii, and cottagecore designs. Browse the available image downloads and printable word search grids.";
 
 export const defaultMetadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Tiny Animal Worlds | Free Printable Coloring Pages JPG",
+    default: "Tiny Animal Worlds | Free Printable Coloring Pages",
     template: "%s | Tiny Animal Worlds",
   },
   description: siteDescription,
@@ -18,7 +19,7 @@ export const defaultMetadata: Metadata = {
     "cute coloring pages",
     "cozy coloring pages",
     "kawaii coloring pages",
-    "coloring pages JPG",
+    "coloring pages image",
     "printable coloring pages for kids",
     "adult coloring pages",
     "cottagecore coloring",
@@ -27,7 +28,7 @@ export const defaultMetadata: Metadata = {
     "fantasy coloring pages",
     "kids coloring pages",
     "easy coloring pages",
-    "JPG coloring pages free",
+    "image coloring pages free",
     "coloring pages to print",
   ],
   authors: [{ name: "Tiny Animal Worlds", url: siteUrl }],
@@ -49,7 +50,7 @@ export const defaultMetadata: Metadata = {
     locale: "en_US",
     url: siteUrl,
     siteName,
-    title: "Tiny Animal Worlds | Free Printable Coloring Pages JPG",
+    title: "Tiny Animal Worlds | Free Printable Coloring Pages",
     description: siteDescription,
     images: [
       {
@@ -63,7 +64,7 @@ export const defaultMetadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Tiny Animal Worlds | Free Printable Coloring Pages JPG",
+    title: "Tiny Animal Worlds | Free Printable Coloring Pages",
     description: "Download free cute printable coloring pages for kids and adults.",
     images: ["/og-image.webp"],
     site: "@cozycoloringworld",
@@ -91,18 +92,19 @@ export function generatePageMetadata({
   imageHeight?: number;
 }): Metadata {
   const fullUrl = `${siteUrl}${path}`;
-  const imgWidth = imageWidth || 1200;
-  const imgHeight = imageHeight || 1500;
+  const asset = imageUrl ? getColoringAsset(imageUrl) : undefined;
+  const imgWidth = imageWidth || asset?.width;
+  const imgHeight = imageHeight || asset?.height;
 
   return {
-    title,
+    title: { absolute: title.includes(siteName) ? title : `${title} | ${siteName}` },
     description,
     keywords: [
       "free printable coloring pages",
       "cute coloring pages",
       "cozy coloring pages",
       "kawaii coloring pages",
-      "coloring pages JPG",
+      "coloring pages image",
       "printable coloring pages for kids",
       "free coloring pages download",
     ],
@@ -123,7 +125,7 @@ export function generatePageMetadata({
               width: imgWidth,
               height: imgHeight,
               alt: title,
-              type: "image/jpeg",
+              type: asset ? `image/${asset.format === "svg" ? "svg+xml" : asset.format}` : undefined,
             },
           ]
         : undefined,

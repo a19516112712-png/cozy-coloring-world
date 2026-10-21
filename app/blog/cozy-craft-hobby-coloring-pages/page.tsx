@@ -11,7 +11,7 @@ export const metadata: Metadata = generatePageMetadata({
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Cozy Craft & Hobby Coloring Pages: Knitting, Sewing & Art Studios",
-  description: "Discover charming craft room coloring pages! Knitting corners, sewing studios, and artist workspaces filled with yarn, fabric, and creativity. Free printable JPG downloads.",
+  description: "Discover charming craft room coloring pages! Knitting corners, sewing studios, and artist workspaces filled with yarn, fabric, and creativity. Free printable image downloads.",
   path: "/blog/cozy-craft-hobby-coloring-pages",
 });
 
@@ -19,9 +19,9 @@ const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   headline: "Cozy Craft & Hobby Coloring Pages: Knitting, Sewing & Art Studios",
-  description: "Discover charming craft room coloring pages! Knitting corners, sewing studios, and artist workspaces filled with yarn, fabric, and creativity. Free printable JPG downloads.",
+  description: "Discover charming craft room coloring pages! Knitting corners, sewing studios, and artist workspaces filled with yarn, fabric, and creativity. Free printable image downloads.",
   datePublished: "2026-07-12",
-  dateModified: "2026-07-12",
+  dateModified: "2026-10-21",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "craft room coloring pages, knitting coloring pages, sewing coloring pages, artist studio coloring, cozy hobby coloring, creative workspace coloring pages, free printable craft coloring",
@@ -36,7 +36,7 @@ export default function BlogPost() {
       />
       <article className="page-container py-12 sm:py-16">
         <div className="max-w-3xl mx-auto">
-          
+
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
             <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
@@ -45,10 +45,10 @@ export default function BlogPost() {
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Cozy Craft & Hobby Coloring Pages: Knitting, Sewing & Art Studios</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-12 — 9 min read</p>
           <AdBanner slot="blog-top" className="mb-8" />
-          
+
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">
-              There is a reason craft rooms feel like the coziest places in any home. Baskets of colorful yarn, fabric scraps waiting to become something beautiful, easels by sunlit windows, and the peaceful rhythm of making something with your hands. Our cozy craft and hobby coloring pages capture that creative sanctuary feeling, featuring adorable animals in their knitting corners, sewing cottages, and artist studios. Every page is a free JPG download — print and color your own creative hideaway.
+              There is a reason craft rooms feel like the coziest places in any home. Baskets of colorful yarn, fabric scraps waiting to become something beautiful, easels by sunlit windows, and the peaceful rhythm of making something with your hands. Our cozy craft and hobby coloring pages capture that creative sanctuary feeling, featuring adorable animals in their knitting corners, sewing cottages, and artist studios. Every page is a free image download — print and color your own creative hideaway.
             </p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
@@ -101,7 +101,7 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
             <div className="space-y-3 not-prose mb-8">
               {[
-                { q: "Are these craft room coloring pages really free?", a: "Yes! Every craft and hobby coloring page on our site is completely free to download as a JPG. No registration, no subscription, no payment — ever. Download, print, and color to your heart's content." },
+                { q: "Are these craft room coloring pages really free?", a: "Yes! Every craft and hobby coloring page on our site is completely free to download as a image. No registration, no subscription, no payment — ever. Download, print, and color to your heart's content." },
                 { q: "What age group are these best for?", a: "Our craft room pages suit a wide range. Simpler knitting scenes work for ages 5 and up, while detailed sewing studios and artist workshops appeal to teens and adults who enjoy intricate coloring." },
                 { q: "Can I gift a colored craft room page to a crafty friend?", a: "Absolutely! A beautifully colored craft room page makes a thoughtful, personal gift for a friend who loves knitting, sewing, or painting. Frame it for a unique present that celebrates their hobby." },
                 { q: "What paper should I use for detailed craft room pages?", a: "We recommend smooth cardstock or premium coloring paper (at least 80lb) for detailed pages. The smooth surface handles fine lines well and prevents colored pencil tips from catching on paper texture." },
@@ -122,10 +122,10 @@ export default function BlogPost() {
               If craft room pages spark your creativity, you will love our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy interior coloring pages</Link> featuring warm living spaces, and our <Link prefetch={false} href="/blog/cottagecore-coloring-pages" className="text-rose hover:underline">cottagecore coloring pages</Link> with charming domestic scenes. For more relaxing themes, explore our <Link prefetch={false} href="/blog/relaxing-coloring-pages" className="text-rose hover:underline">relaxing coloring pages collection</Link>.
             </p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Ready to color? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">full collection of 300+ free printable coloring pages</Link>. Every design is a free JPG download.
+              Ready to color? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">full collection of 300+ free printable coloring pages</Link>. Every design is a free image download.
             </p>
           </div>
-          
+
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-6">Related Coloring Pages</h2>
             <RelatedArticles categoryId="cottagecore-coloring" type="coloring" count={6} title="Coloring Pages You'll Love" />

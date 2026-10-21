@@ -11,7 +11,7 @@ export const metadata: Metadata = generatePageMetadata({
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Cottage Kitchen & Hearth Coloring Pages: Cozy Home Cooking Scenes",
-  description: "Warm your heart with cottage kitchen and hearth coloring pages! Adorable animals cooking in rustic kitchens, baking by the fireplace, and preparing homemade meals. Free printable JPG downloads.",
+  description: "Warm your heart with cottage kitchen and hearth coloring pages! Adorable animals cooking in rustic kitchens, baking by the fireplace, and preparing homemade meals. Free printable image downloads.",
   path: "/blog/cottage-kitchen-hearth-coloring-pages",
 });
 
@@ -19,9 +19,9 @@ const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   headline: "Cottage Kitchen & Hearth Coloring Pages: Cozy Home Cooking Scenes",
-  description: "Warm your heart with cottage kitchen and hearth coloring pages! Adorable animals cooking in rustic kitchens, baking by the fireplace, and preparing homemade meals. Free printable JPG downloads.",
+  description: "Warm your heart with cottage kitchen and hearth coloring pages! Adorable animals cooking in rustic kitchens, baking by the fireplace, and preparing homemade meals. Free printable image downloads.",
   datePublished: "2026-07-19",
-  dateModified: "2026-07-19",
+  dateModified: "2026-10-21",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "cottage kitchen coloring pages, hearth coloring pages, home cooking coloring, rustic kitchen coloring, cute animal cooking, free printable kitchen coloring pages",
@@ -36,7 +36,7 @@ export default function BlogPost() {
       />
       <article className="page-container py-12 sm:py-16">
         <div className="max-w-3xl mx-auto">
-          
+
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
             <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
@@ -45,10 +45,10 @@ export default function BlogPost() {
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Cottage Kitchen & Hearth Coloring Pages: Cozy Home Cooking Scenes</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-19 — 9 min read</p>
           <AdBanner slot="blog-top" className="mb-8" />
-          
+
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">
-              The kitchen is the heart of every home, and in a cozy cottage, it is the warmest room of all. Imagine a tiny mouse baking bread in a rustic kitchen, a duck stirring soup on a cast-iron stove, or a rabbit arranging fresh vegetables on a scrubbed wooden table. Our cottage kitchen and hearth coloring pages celebrate these scenes of home-cooked comfort, starring adorable animal cooks in the coziest kitchens imaginable. Every page is a free JPG download.
+              The kitchen is the heart of every home, and in a cozy cottage, it is the warmest room of all. Imagine a tiny mouse baking bread in a rustic kitchen, a duck stirring soup on a cast-iron stove, or a rabbit arranging fresh vegetables on a scrubbed wooden table. Our cottage kitchen and hearth coloring pages celebrate these scenes of home-cooked comfort, starring adorable animal cooks in the coziest kitchens imaginable. Every page is a free image download.
             </p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
@@ -101,7 +101,7 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
             <div className="space-y-3 not-prose mb-8">
               {[
-                { q: "Are cottage kitchen coloring pages free?", a: "Yes! Every cottage kitchen and hearth coloring page on our site is 100% free to download as a JPG. No sign-up, no subscription — just download, print, and color." },
+                { q: "Are cottage kitchen coloring pages free?", a: "Yes! Every cottage kitchen and hearth coloring page on our site is 100% free to download as a image. No sign-up, no subscription — just download, print, and color." },
                 { q: "What age group enjoys kitchen coloring pages most?", a: "Kitchen coloring pages have universal appeal. Simple kitchen scenes suit ages 4-8, while detailed cottage kitchens with many cooking implements and pantry items provide rewarding challenges for ages 10 and up through adults." },
                 { q: "How should I display colored kitchen pages?", a: "Framed kitchen coloring pages make wonderful kitchen décor. Create a gallery wall of food-themed pages in your kitchen or dining area. They also make charming additions to recipe binders or kitchen journals." },
                 { q: "Can I use these for a cooking-themed activity?", a: "Absolutely! Kitchen coloring pages pair beautifully with real cooking activities. Color a bread-baking page while waiting for dough to rise. They are also perfect for kids cooking classes and kitchen-themed parties." },
@@ -125,7 +125,7 @@ export default function BlogPost() {
               Explore our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 300+ free printable coloring pages</Link>.
             </p>
           </div>
-          
+
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-6">Related Coloring Pages</h2>
             <RelatedArticles categoryId="cottagecore-coloring" type="coloring" count={6} title="Coloring Pages You'll Love" />

@@ -61,6 +61,12 @@ async function handleDownload(request: Request): Promise<Response> {
     });
   }
 
+  if (upstream.ok && !upstream.headers.get("Content-Type")?.toLowerCase().startsWith("application/pdf")) {
+    return new Response("The coloring pack is not a valid PDF response.", {
+      status: 502,
+      headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store" },
+    });
+  }
   const headers = buildResponseHeaders(upstream);
 
   if (!upstream.ok) {

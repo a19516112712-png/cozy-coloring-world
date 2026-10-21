@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { getColoringAsset } from "@/lib/coloringAssets";
 import { SITE_URL } from "@/lib/site";
 import { categories } from "@/data/categories";
 import { indexableColoringPages as coloringPages } from "@/lib/coloringCatalog";
@@ -91,40 +92,39 @@ const noindexCategorySlugs = new Set([
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = SITE_URL;
-  const now = new Date();
 
   // Static routes
   const staticRoutes: MetadataRoute.Sitemap = [
-    { url: baseUrl, lastModified: now, changeFrequency: "daily", priority: 1.0 },
-    { url: `${baseUrl}/categories`, lastModified: now, changeFrequency: "weekly", priority: 0.9 },
-    { url: `${baseUrl}/coloring-pages`, lastModified: now, changeFrequency: "weekly", priority: 0.9 },
-    { url: `${baseUrl}/collections`, lastModified: now, changeFrequency: "weekly", priority: 0.8 },
-    { url: `${baseUrl}/blog`, lastModified: now, changeFrequency: "weekly", priority: 0.8 },
-    { url: `${baseUrl}/word-search`, lastModified: now, changeFrequency: "weekly", priority: 0.8 },
-    { url: `${baseUrl}/html-sitemap`, lastModified: now, changeFrequency: "weekly", priority: 0.5 },
-    { url: `${baseUrl}/about`, lastModified: now, changeFrequency: "monthly", priority: 0.5 },
-    { url: `${baseUrl}/editorial-policy`, lastModified: now, changeFrequency: "monthly", priority: 0.5 },
-    { url: `${baseUrl}/privacy-policy`, lastModified: now, changeFrequency: "monthly", priority: 0.3 },
-    { url: `${baseUrl}/terms`, lastModified: now, changeFrequency: "monthly", priority: 0.3 },
-    { url: `${baseUrl}/contact`, lastModified: now, changeFrequency: "monthly", priority: 0.3 },
-    { url: `${baseUrl}/cookie-policy`, lastModified: now, changeFrequency: "monthly", priority: 0.3 },
-    { url: `${baseUrl}/how-we-create-content`, lastModified: now, changeFrequency: "monthly", priority: 0.5 },
-    { url: `${baseUrl}/educational-purpose`, lastModified: now, changeFrequency: "monthly", priority: 0.5 },
-    { url: `${baseUrl}/affiliate-disclosure`, lastModified: now, changeFrequency: "monthly", priority: 0.3 },
+    { url: baseUrl, changeFrequency: "daily", priority: 1.0 },
+    { url: `${baseUrl}/categories`, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${baseUrl}/coloring-pages`, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${baseUrl}/collections`, changeFrequency: "weekly", priority: 0.8 },
+    { url: `${baseUrl}/blog`, changeFrequency: "weekly", priority: 0.8 },
+    { url: `${baseUrl}/word-search`, changeFrequency: "weekly", priority: 0.8 },
+    { url: `${baseUrl}/html-sitemap`, changeFrequency: "weekly", priority: 0.5 },
+    { url: `${baseUrl}/about`, changeFrequency: "monthly", priority: 0.5 },
+    { url: `${baseUrl}/editorial-policy`, changeFrequency: "monthly", priority: 0.5 },
+    { url: `${baseUrl}/privacy-policy`, changeFrequency: "monthly", priority: 0.3 },
+    { url: `${baseUrl}/terms`, changeFrequency: "monthly", priority: 0.3 },
+    { url: `${baseUrl}/contact`, changeFrequency: "monthly", priority: 0.3 },
+    { url: `${baseUrl}/cookie-policy`, changeFrequency: "monthly", priority: 0.3 },
+    { url: `${baseUrl}/how-we-create-content`, changeFrequency: "monthly", priority: 0.5 },
+    { url: `${baseUrl}/educational-purpose`, changeFrequency: "monthly", priority: 0.5 },
+    { url: `${baseUrl}/affiliate-disclosure`, changeFrequency: "monthly", priority: 0.3 },
   ];
 
   // Category routes
   const categoryRoutes: MetadataRoute.Sitemap = categories.filter((cat) => !noindexCategorySlugs.has(cat.slug)).map((cat) => ({
     url: `${baseUrl}/category/${cat.slug}`,
-    lastModified: now,
+
     changeFrequency: "weekly",
     priority: 0.9,
   }));
 
   // Coloring page detail routes
-  const coloringRoutes: MetadataRoute.Sitemap = coloringPages.filter((page) => !staleColoringSlugs.has(page.slug)).map((page) => ({
+  const coloringRoutes: MetadataRoute.Sitemap = coloringPages.filter((page) => !staleColoringSlugs.has(page.slug) && getColoringAsset(page.imageUrl)?.available).map((page) => ({
     url: `${baseUrl}/coloring/${page.slug}`,
-    lastModified: new Date(page.createdAt || now),
+    lastModified: new Date(page.updatedAt ?? page.createdAt),
     changeFrequency: "monthly",
     priority: 0.7,
   }));
@@ -132,7 +132,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Blog post routes
   const blogRoutes: MetadataRoute.Sitemap = blogPosts.filter((post) => !staleBlogSlugs.has(post.slug)).map((post) => ({
     url: `${baseUrl}/blog/${post.slug}`,
-    lastModified: new Date(post.date || now),
+    lastModified: new Date(post.updatedAt ?? post.date),
     changeFrequency: "weekly",
     priority: 0.8,
   }));
@@ -140,7 +140,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Collection routes
   const collectionRoutes: MetadataRoute.Sitemap = collections.map((col) => ({
     url: `${baseUrl}/collections/${col.slug}`,
-    lastModified: now,
+
     changeFrequency: "weekly",
     priority: 0.7,
   }));
@@ -148,7 +148,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // FAQ routes
   const faqRoutes: MetadataRoute.Sitemap = faqPages.map((faq) => ({
     url: `${baseUrl}/faq/${faq.slug}`,
-    lastModified: now,
+
     changeFrequency: "monthly",
     priority: 0.6,
   }));
@@ -158,14 +158,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Tag routes
   const tagRoutes: MetadataRoute.Sitemap = tagCategories.map((t) => ({
     url: `${baseUrl}/tag/${t.slug}`,
-    lastModified: now,
+
     changeFrequency: "monthly",
     priority: 0.5,
   }));
 
   const wordSearchRoutes: MetadataRoute.Sitemap = indexableWordSearches.map((ws) => ({
     url: `${baseUrl}/word-search/${ws.slug}`,
-    lastModified: new Date(ws.createdAt || now),
+    lastModified: new Date(ws.updatedAt ?? ws.createdAt),
     changeFrequency: "weekly",
     priority: 0.8,
   }));

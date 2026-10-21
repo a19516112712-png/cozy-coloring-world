@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   ...generatePageMetadata({
     title: "Free Cozy Animal Coloring Page Previews | Tiny Animal Worlds",
     description:
-      "Preview cozy animal coloring pages, then browse the free coloring library to open and download individual printable JPG pages.",
+      "Preview cozy animal coloring pages, then browse the free coloring library to open and download individual printable image pages.",
     path: "/free-100-coloring-pages/",
     imageUrl: "/og-image.webp",
     imageWidth: 1200,
@@ -113,7 +113,7 @@ const faqs = [
   },
   {
     question: "What format is available?",
-    answer: "The coloring library provides individual printable JPG pages. A bundled PDF is not currently offered.",
+    answer: "The coloring library provides individual printable image pages. Browse individual resource pages to see the available format and preview before printing.",
   },
   {
     question: "Can I print them at home?",
@@ -181,7 +181,7 @@ export default function FreeColoringPagesPage() {
                 Browse Free Coloring Pages
               </Link>
               <p className="mt-4 text-center text-sm font-medium text-cocoa/60 lg:text-left">
-                Individual printable JPG pages &bull; No paid subscription
+                Individual printable image pages &bull; No paid subscription
               </p>
             </div>
 

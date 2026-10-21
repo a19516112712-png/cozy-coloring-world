@@ -1,0 +1,81 @@
+{
+  "coloring": {
+    "title": "Cat Cottage Beside a Flower Garden | WebP Download | Tiny Animal Worlds",
+    "h1": "Cat Cottage Beside a Flower Garden — Free Printable Coloring Page",
+    "image": [
+      {
+        "complete": true,
+        "width": 1200,
+        "height": 1552
+      }
+    ],
+    "downloads": [
+      "Download WebP"
+    ],
+    "adScript": true
+  },
+  "adTransition": {
+    "before": {
+      "marker": "eligible-page",
+      "adScript": true
+    },
+    "after": {
+      "path": "/privacy-policy",
+      "marker": null,
+      "adScript": false,
+      "adFrames": 0
+    }
+  },
+  "extraAssets": [
+    {
+      "url": "/images/placeholder-blog.svg",
+      "decoded": true,
+      "width": 800,
+      "height": 450
+    },
+    {
+      "url": "/favicon.ico",
+      "decoded": true,
+      "width": 16,
+      "height": 16
+    }
+  ],
+  "placeholderMobile": {
+    "h1": "Unicorn Fairy Forest Coloring Page — Artwork Unavailable",
+    "status": "This entry currently has a placeholder title card. A printable illustration and download are not available while it awaits review.",
+    "downloads": 0,
+    "adScript": false,
+    "overflow": false
+  },
+  "puzzleMobile": {
+    "title": "Panda Animal Vocabulary Easy Word Search — 8 Words",
+    "size": "15",
+    "cells": 225,
+    "gridSha256": "184e501fe40b042d4b1b3adc2d3d0aeab6b404a08e5ba6275b59f6c99e453723",
+    "overflow": false
+  },
+  "print": {
+    "title": "Panda Animal Vocabulary Easy Word Search — 8 Words",
+    "cells": 225,
+    "gridSha256": "184e501fe40b042d4b1b3adc2d3d0aeab6b404a08e5ba6275b59f6c99e453723",
+    "words": [
+      "clumsy",
+      "china",
+      "conservation",
+      "gentle",
+      "giant",
+      "bamboo",
+      "black and white",
+      "bear"
+    ],
+    "printCalled": true,
+    "adScripts": 0
+  },
+  "printInstrumentation": "仅拦截系统打印对话框和自动关闭，保留真实打印 HTML、词表和网格；未发送实体打印任务。",
+  "download": {
+    "filename": "cat-cottage-beside-a-flower-garden.webp",
+    "sha256": "c182fe1eef914810c1925153c08b85d9a3e7ddbe22e3c5a8dbc904f64a1bb790",
+    "bytes": 92372,
+    "equalsOriginal": true
+  }
+}

@@ -8,7 +8,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 
 export const metadata: Metadata = generatePageMetadata({
   title: "Cozy Shop Coloring Pages: Bakeries, Bookstores, Flower Shops, and Tea Houses",
-  description: "Explore charming cozy shop coloring pages! Bakeries, bookstores, flower shops, tea houses, toy stores and more. Free printable JPG downloads for creative coloring fun.",
+  description: "Explore charming cozy shop coloring pages! Bakeries, bookstores, flower shops, tea houses, toy stores and more. Free printable image downloads for creative coloring fun.",
   path: "/blog/cozy-shop-coloring-pages",
 });
 
@@ -16,9 +16,9 @@ const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   headline: "Cozy Shop Coloring Pages: Bakeries, Bookstores, Flower Shops, and Tea Houses",
-  description: "Explore charming cozy shop coloring pages! Bakeries, bookstores, flower shops, tea houses, toy stores and more. Free printable JPG downloads for creative coloring fun.",
+  description: "Explore charming cozy shop coloring pages! Bakeries, bookstores, flower shops, tea houses, toy stores and more. Free printable image downloads for creative coloring fun.",
   datePublished: "2026-07-22",
-  dateModified: "2026-07-22",
+  dateModified: "2026-10-21",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "cozy shop coloring pages, bakery coloring printable, bookstore interior coloring, flower shop coloring, tea house coloring sheets, free shop coloring",
@@ -33,7 +33,7 @@ export default function BlogPost() {
       />
       <article className="page-container py-12 sm:py-16">
         <div className="max-w-3xl mx-auto">
-          
+
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
             <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
@@ -50,7 +50,7 @@ export default function BlogPost() {
           <p className="text-cocoa/75 leading-relaxed mb-6">The cat bakery display window page is pastry heaven — a charming shop window filled with croissants, cupcakes, and bread loaves. The fox candle shop page offers a different coziness: shelves lined with candles of every size and warm amber light.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Bookstore and Tea House Interiors</h2>
           <p className="text-cocoa/75 leading-relaxed mb-6">The bear bookstore interior page is a sanctuary — towering shelves, cozy reading chairs, and vintage lamps. The hedgehog tea house page captures the elegance of afternoon tea with delicate teacups and tiered cake stands.</p>
-          
+
           <AdBanner slot="blog-mid-1" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Flower Shop and Toy Store Scenes</h2>
           <p className="text-cocoa/75 leading-relaxed mb-6">The rabbit flower shop interior page bursts with botanical beauty — buckets of fresh flowers, hanging plants, and ribbon. The mouse toy store page is pure nostalgia: wooden shelves filled with teddy bears, blocks, and dolls.</p>
@@ -73,16 +73,16 @@ export default function BlogPost() {
               ))}
             </div>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore More Free Coloring Pages</h2>
-            <p className="text-cocoa/75 leading-relaxed mb-4">Beyond bears, our collection features over 180 free printable coloring pages across fifteen categories. If you enjoy bear coloring pages, you will also love our cute cat coloring pages, cozy reading nook scenes, and seasonal coloring collections. Every page is free to download as a JPG.</p>
+            <p className="text-cocoa/75 leading-relaxed mb-4">Beyond bears, our collection features over 180 free printable coloring pages across fifteen categories. If you enjoy bear coloring pages, you will also love our cute cat coloring pages, cozy reading nook scenes, and seasonal coloring collections. Every page is free to download as a image.</p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Ready to start your coloring adventure? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 180+ free printable coloring pages</Link>, or explore our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> to find exactly what you are looking for. Every page is a free JPG download with no catch.
+              Ready to start your coloring adventure? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 180+ free printable coloring pages</Link>, or explore our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> to find exactly what you are looking for. Every page is a free image download with no catch.
             </p>
           </div>
-          
+
           {/* Related Coloring Pages */}
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-6">Related Coloring Pages</h2>
-            
+
           <div className="mb-10">
             <h3 className="text-xl font-bold text-cocoa mb-4">✨ Related Coloring Pages</h3>
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">

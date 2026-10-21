@@ -1,4 +1,4 @@
-import { coloringPages } from "./coloring-pages";
+import { allColoringPages as coloringPages } from "@/lib/coloringCatalog";
 
 export interface Collection {
   slug: string;
@@ -13,7 +13,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "cute-fox-collection",
     "title": "Cute Fox Coloring Collection",
-    "description": "Explore our complete collection of cute fox coloring pages! Free printable JPG downloads.",
+    "description": "Explore our complete collection of cute fox coloring pages! Free printable image downloads.",
     "theme": "fox",
     "type": "animal",
     "pageCount": 82
@@ -21,7 +21,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "cute-bunny-collection",
     "title": "Cute Bunny Coloring Collection",
-    "description": "Explore our complete collection of cute bunny coloring pages! Free printable JPG downloads.",
+    "description": "Explore our complete collection of cute bunny coloring pages! Free printable image downloads.",
     "theme": "bunny",
     "type": "animal",
     "pageCount": 85
@@ -29,7 +29,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "cute-rabbit-collection",
     "title": "Cute Rabbit Coloring Collection",
-    "description": "Explore our complete collection of cute rabbit coloring pages! Free printable JPG downloads.",
+    "description": "Explore our complete collection of cute rabbit coloring pages! Free printable image downloads.",
     "theme": "rabbit",
     "type": "animal",
     "pageCount": 13
@@ -37,7 +37,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "cute-deer-collection",
     "title": "Cute Deer Coloring Collection",
-    "description": "Explore our complete collection of cute deer coloring pages! Free printable JPG downloads.",
+    "description": "Explore our complete collection of cute deer coloring pages! Free printable image downloads.",
     "theme": "deer",
     "type": "animal",
     "pageCount": 34
@@ -45,7 +45,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "cute-hedgehog-collection",
     "title": "Cute Hedgehog Coloring Collection",
-    "description": "Explore our complete collection of cute hedgehog coloring pages! Free printable JPG downloads.",
+    "description": "Explore our complete collection of cute hedgehog coloring pages! Free printable image downloads.",
     "theme": "hedgehog",
     "type": "animal",
     "pageCount": 76
@@ -53,7 +53,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "cute-mouse-collection",
     "title": "Cute Mouse Coloring Collection",
-    "description": "Explore our complete collection of cute mouse coloring pages! Free printable JPG downloads.",
+    "description": "Explore our complete collection of cute mouse coloring pages! Free printable image downloads.",
     "theme": "mouse",
     "type": "animal",
     "pageCount": 80
@@ -61,7 +61,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "cute-cat-collection",
     "title": "Cute Cat Coloring Collection",
-    "description": "Explore our complete collection of cute cat coloring pages! Free printable JPG downloads.",
+    "description": "Explore our complete collection of cute cat coloring pages! Free printable image downloads.",
     "theme": "cat",
     "type": "animal",
     "pageCount": 47
@@ -69,7 +69,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "cute-bear-collection",
     "title": "Cute Bear Coloring Collection",
-    "description": "Explore our complete collection of cute bear coloring pages! Free printable JPG downloads.",
+    "description": "Explore our complete collection of cute bear coloring pages! Free printable image downloads.",
     "theme": "bear",
     "type": "animal",
     "pageCount": 75
@@ -77,7 +77,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "cute-frog-collection",
     "title": "Cute Frog Coloring Collection",
-    "description": "Explore our complete collection of cute frog coloring pages! Free printable JPG downloads.",
+    "description": "Explore our complete collection of cute frog coloring pages! Free printable image downloads.",
     "theme": "frog",
     "type": "animal",
     "pageCount": 73
@@ -85,7 +85,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "cute-hamster-collection",
     "title": "Cute Hamster Coloring Collection",
-    "description": "Explore our complete collection of cute hamster coloring pages! Free printable JPG downloads.",
+    "description": "Explore our complete collection of cute hamster coloring pages! Free printable image downloads.",
     "theme": "hamster",
     "type": "animal",
     "pageCount": 25
@@ -93,7 +93,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "cute-squirrel-collection",
     "title": "Cute Squirrel Coloring Collection",
-    "description": "Explore our complete collection of cute squirrel coloring pages! Free printable JPG downloads.",
+    "description": "Explore our complete collection of cute squirrel coloring pages! Free printable image downloads.",
     "theme": "squirrel",
     "type": "animal",
     "pageCount": 44
@@ -101,7 +101,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "cute-raccoon-collection",
     "title": "Cute Raccoon Coloring Collection",
-    "description": "Explore our complete collection of cute raccoon coloring pages! Free printable JPG downloads.",
+    "description": "Explore our complete collection of cute raccoon coloring pages! Free printable image downloads.",
     "theme": "raccoon",
     "type": "animal",
     "pageCount": 10
@@ -109,7 +109,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "cute-otter-collection",
     "title": "Cute Otter Coloring Collection",
-    "description": "Explore our complete collection of cute otter coloring pages! Free printable JPG downloads.",
+    "description": "Explore our complete collection of cute otter coloring pages! Free printable image downloads.",
     "theme": "otter",
     "type": "animal",
     "pageCount": 35
@@ -117,7 +117,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "cute-ferret-collection",
     "title": "Cute Ferret Coloring Collection",
-    "description": "Explore our complete collection of cute ferret coloring pages! Free printable JPG downloads.",
+    "description": "Explore our complete collection of cute ferret coloring pages! Free printable image downloads.",
     "theme": "ferret",
     "type": "animal",
     "pageCount": 4
@@ -125,7 +125,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "cute-mole-collection",
     "title": "Cute Mole Coloring Collection",
-    "description": "Explore our complete collection of cute mole coloring pages! Free printable JPG downloads.",
+    "description": "Explore our complete collection of cute mole coloring pages! Free printable image downloads.",
     "theme": "mole",
     "type": "animal",
     "pageCount": 5
@@ -133,7 +133,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "cute-chinchilla-collection",
     "title": "Cute Chinchilla Coloring Collection",
-    "description": "Explore our complete collection of cute chinchilla coloring pages! Free printable JPG downloads.",
+    "description": "Explore our complete collection of cute chinchilla coloring pages! Free printable image downloads.",
     "theme": "chinchilla",
     "type": "animal",
     "pageCount": 5
@@ -141,7 +141,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "cute-duck-collection",
     "title": "Cute Duck Coloring Collection",
-    "description": "Explore our complete collection of cute duck coloring pages! Free printable JPG downloads.",
+    "description": "Explore our complete collection of cute duck coloring pages! Free printable image downloads.",
     "theme": "duck",
     "type": "animal",
     "pageCount": 14
@@ -149,7 +149,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "cute-owl-collection",
     "title": "Cute Owl Coloring Collection",
-    "description": "Explore our complete collection of cute owl coloring pages! Free printable JPG downloads.",
+    "description": "Explore our complete collection of cute owl coloring pages! Free printable image downloads.",
     "theme": "owl",
     "type": "animal",
     "pageCount": 4
@@ -157,7 +157,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "cute-panda-collection",
     "title": "Cute Panda Coloring Collection",
-    "description": "Explore our complete collection of cute panda coloring pages! Free printable JPG downloads.",
+    "description": "Explore our complete collection of cute panda coloring pages! Free printable image downloads.",
     "theme": "panda",
     "type": "animal",
     "pageCount": 5
@@ -165,7 +165,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "cute-dragon-collection",
     "title": "Cute Dragon Coloring Collection",
-    "description": "Explore our complete collection of cute dragon coloring pages! Free printable JPG downloads.",
+    "description": "Explore our complete collection of cute dragon coloring pages! Free printable image downloads.",
     "theme": "dragon",
     "type": "animal",
     "pageCount": 5
@@ -173,7 +173,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "cute-unicorn-collection",
     "title": "Cute Unicorn Coloring Collection",
-    "description": "Explore our complete collection of cute unicorn coloring pages! Free printable JPG downloads.",
+    "description": "Explore our complete collection of cute unicorn coloring pages! Free printable image downloads.",
     "theme": "unicorn",
     "type": "animal",
     "pageCount": 3
@@ -181,7 +181,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "tea-party-collection",
     "title": "Tea Party Coloring Collection",
-    "description": "Discover our tea party and teatime scenes coloring pages! Free printable JPG downloads.",
+    "description": "Discover our tea party and teatime scenes coloring pages! Free printable image downloads.",
     "theme": "tea",
     "type": "theme",
     "pageCount": 56
@@ -189,7 +189,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "garden-coloring-collection",
     "title": "Garden Coloring Collection",
-    "description": "Discover our garden and flower scenes coloring pages! Free printable JPG downloads.",
+    "description": "Discover our garden and flower scenes coloring pages! Free printable image downloads.",
     "theme": "garden",
     "type": "theme",
     "pageCount": 65
@@ -197,7 +197,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "bakery-coloring-collection",
     "title": "Bakery Coloring Collection",
-    "description": "Discover our bakery and pastry scenes coloring pages! Free printable JPG downloads.",
+    "description": "Discover our bakery and pastry scenes coloring pages! Free printable image downloads.",
     "theme": "bakery",
     "type": "theme",
     "pageCount": 28
@@ -205,7 +205,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "bookstore-coloring-collection",
     "title": "Bookstore Coloring Collection",
-    "description": "Discover our bookstore and library scenes coloring pages! Free printable JPG downloads.",
+    "description": "Discover our bookstore and library scenes coloring pages! Free printable image downloads.",
     "theme": "book",
     "type": "theme",
     "pageCount": 48
@@ -213,7 +213,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "cottage-coloring-collection",
     "title": "Cottage Coloring Collection",
-    "description": "Discover our cottage and countryside scenes coloring pages! Free printable JPG downloads.",
+    "description": "Discover our cottage and countryside scenes coloring pages! Free printable image downloads.",
     "theme": "cottage",
     "type": "theme",
     "pageCount": 53
@@ -221,7 +221,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "reading-coloring-collection",
     "title": "Reading Coloring Collection",
-    "description": "Discover our reading and relaxation scenes coloring pages! Free printable JPG downloads.",
+    "description": "Discover our reading and relaxation scenes coloring pages! Free printable image downloads.",
     "theme": "reading",
     "type": "theme",
     "pageCount": 47
@@ -229,7 +229,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "rainy-day-collection",
     "title": "Rainy Day Coloring Collection",
-    "description": "Discover our rainy day and indoor scenes coloring pages! Free printable JPG downloads.",
+    "description": "Discover our rainy day and indoor scenes coloring pages! Free printable image downloads.",
     "theme": "rain",
     "type": "theme",
     "pageCount": 29
@@ -237,7 +237,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "winter-coloring-collection",
     "title": "Winter Coloring Collection",
-    "description": "Discover our winter and snowy scenes coloring pages! Free printable JPG downloads.",
+    "description": "Discover our winter and snowy scenes coloring pages! Free printable image downloads.",
     "theme": "winter",
     "type": "theme",
     "pageCount": 9
@@ -245,7 +245,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "summer-coloring-collection",
     "title": "Summer Coloring Collection",
-    "description": "Discover our summer and outdoor scenes coloring pages! Free printable JPG downloads.",
+    "description": "Discover our summer and outdoor scenes coloring pages! Free printable image downloads.",
     "theme": "summer",
     "type": "theme",
     "pageCount": 52
@@ -253,7 +253,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "camping-coloring-collection",
     "title": "Camping Coloring Collection",
-    "description": "Discover our camping and adventure scenes coloring pages! Free printable JPG downloads.",
+    "description": "Discover our camping and adventure scenes coloring pages! Free printable image downloads.",
     "theme": "camp",
     "type": "theme",
     "pageCount": 24
@@ -261,7 +261,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "flower-coloring-collection",
     "title": "Flower Coloring Collection",
-    "description": "Discover our flower and meadow scenes coloring pages! Free printable JPG downloads.",
+    "description": "Discover our flower and meadow scenes coloring pages! Free printable image downloads.",
     "theme": "flower",
     "type": "theme",
     "pageCount": 72
@@ -269,7 +269,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "greenhouse-coloring-collection",
     "title": "Greenhouse Coloring Collection",
-    "description": "Discover our greenhouse and plant scenes coloring pages! Free printable JPG downloads.",
+    "description": "Discover our greenhouse and plant scenes coloring pages! Free printable image downloads.",
     "theme": "greenhouse",
     "type": "theme",
     "pageCount": 13
@@ -277,7 +277,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "picnic-coloring-collection",
     "title": "Picnic Coloring Collection",
-    "description": "Discover our picnic and outdoor dining scenes coloring pages! Free printable JPG downloads.",
+    "description": "Discover our picnic and outdoor dining scenes coloring pages! Free printable image downloads.",
     "theme": "picnic",
     "type": "theme",
     "pageCount": 36
@@ -285,7 +285,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "forest-coloring-collection",
     "title": "Forest Coloring Collection",
-    "description": "Discover our forest and woodland scenes coloring pages! Free printable JPG downloads.",
+    "description": "Discover our forest and woodland scenes coloring pages! Free printable image downloads.",
     "theme": "forest",
     "type": "theme",
     "pageCount": 65
@@ -293,7 +293,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "village-coloring-collection",
     "title": "Village Coloring Collection",
-    "description": "Discover our village and community scenes coloring pages! Free printable JPG downloads.",
+    "description": "Discover our village and community scenes coloring pages! Free printable image downloads.",
     "theme": "village",
     "type": "theme",
     "pageCount": 30
@@ -301,7 +301,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "cozy-home-collection",
     "title": "Cozy Home Coloring Collection",
-    "description": "Discover our cozy home interior scenes coloring pages! Free printable JPG downloads.",
+    "description": "Discover our cozy home interior scenes coloring pages! Free printable image downloads.",
     "theme": "cozy",
     "type": "theme",
     "pageCount": 254
@@ -309,7 +309,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "lantern-coloring-collection",
     "title": "Lantern Festival Coloring Collection",
-    "description": "Discover our lantern and evening scenes coloring pages! Free printable JPG downloads.",
+    "description": "Discover our lantern and evening scenes coloring pages! Free printable image downloads.",
     "theme": "lantern",
     "type": "theme",
     "pageCount": 18
@@ -317,7 +317,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "stargazing-coloring-collection",
     "title": "Stargazing Coloring Collection",
-    "description": "Discover our stargazing and night scenes coloring pages! Free printable JPG downloads.",
+    "description": "Discover our stargazing and night scenes coloring pages! Free printable image downloads.",
     "theme": "star",
     "type": "theme",
     "pageCount": 8
@@ -325,7 +325,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "baking-coloring-collection",
     "title": "Baking Coloring Collection",
-    "description": "Discover our baking and kitchen scenes coloring pages! Free printable JPG downloads.",
+    "description": "Discover our baking and kitchen scenes coloring pages! Free printable image downloads.",
     "theme": "baking",
     "type": "theme",
     "pageCount": 26
@@ -333,7 +333,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "crafting-coloring-collection",
     "title": "Crafting Coloring Collection",
-    "description": "Discover our crafting and hobby scenes coloring pages! Free printable JPG downloads.",
+    "description": "Discover our crafting and hobby scenes coloring pages! Free printable image downloads.",
     "theme": "craft",
     "type": "theme",
     "pageCount": 7
@@ -341,7 +341,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "meadow-coloring-collection",
     "title": "Meadow Coloring Collection",
-    "description": "Discover our meadow themed coloring pages! Free printable JPG downloads.",
+    "description": "Discover our meadow themed coloring pages! Free printable image downloads.",
     "theme": "meadow",
     "type": "theme",
     "pageCount": 14
@@ -349,7 +349,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "butterfly-coloring-collection",
     "title": "Butterfly Coloring Collection",
-    "description": "Discover our butterfly themed coloring pages! Free printable JPG downloads.",
+    "description": "Discover our butterfly themed coloring pages! Free printable image downloads.",
     "theme": "butterfly",
     "type": "theme",
     "pageCount": 5
@@ -357,7 +357,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "strawberry-coloring-collection",
     "title": "Strawberry Coloring Collection",
-    "description": "Discover our strawberry themed coloring pages! Free printable JPG downloads.",
+    "description": "Discover our strawberry themed coloring pages! Free printable image downloads.",
     "theme": "strawberry",
     "type": "theme",
     "pageCount": 5
@@ -365,7 +365,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "mushroom-coloring-collection",
     "title": "Mushroom Coloring Collection",
-    "description": "Discover our mushroom themed coloring pages! Free printable JPG downloads.",
+    "description": "Discover our mushroom themed coloring pages! Free printable image downloads.",
     "theme": "mushroom",
     "type": "theme",
     "pageCount": 14
@@ -373,7 +373,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "swing-coloring-collection",
     "title": "Swing Coloring Collection",
-    "description": "Discover our swing themed coloring pages! Free printable JPG downloads.",
+    "description": "Discover our swing themed coloring pages! Free printable image downloads.",
     "theme": "swing",
     "type": "theme",
     "pageCount": 5
@@ -381,7 +381,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "hammock-coloring-collection",
     "title": "Hammock Coloring Collection",
-    "description": "Discover our hammock themed coloring pages! Free printable JPG downloads.",
+    "description": "Discover our hammock themed coloring pages! Free printable image downloads.",
     "theme": "hammock",
     "type": "theme",
     "pageCount": 5
@@ -389,7 +389,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "porch-coloring-collection",
     "title": "Porch Coloring Collection",
-    "description": "Discover our porch themed coloring pages! Free printable JPG downloads.",
+    "description": "Discover our porch themed coloring pages! Free printable image downloads.",
     "theme": "porch",
     "type": "theme",
     "pageCount": 7
@@ -397,7 +397,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "candle-coloring-collection",
     "title": "Candle Coloring Collection",
-    "description": "Discover our candle themed coloring pages! Free printable JPG downloads.",
+    "description": "Discover our candle themed coloring pages! Free printable image downloads.",
     "theme": "candle",
     "type": "theme",
     "pageCount": 6
@@ -405,7 +405,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "blanket-coloring-collection",
     "title": "Blanket Coloring Collection",
-    "description": "Discover our blanket themed coloring pages! Free printable JPG downloads.",
+    "description": "Discover our blanket themed coloring pages! Free printable image downloads.",
     "theme": "blanket",
     "type": "theme",
     "pageCount": 8
@@ -413,7 +413,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "market-coloring-collection",
     "title": "Market Coloring Collection",
-    "description": "Discover our market themed coloring pages! Free printable JPG downloads.",
+    "description": "Discover our market themed coloring pages! Free printable image downloads.",
     "theme": "market",
     "type": "theme",
     "pageCount": 18
@@ -421,7 +421,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "shop-coloring-collection",
     "title": "Shop Coloring Collection",
-    "description": "Discover our shop themed coloring pages! Free printable JPG downloads.",
+    "description": "Discover our shop themed coloring pages! Free printable image downloads.",
     "theme": "shop",
     "type": "theme",
     "pageCount": 35
@@ -429,7 +429,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "festival-coloring-collection",
     "title": "Festival Coloring Collection",
-    "description": "Discover our festival themed coloring pages! Free printable JPG downloads.",
+    "description": "Discover our festival themed coloring pages! Free printable image downloads.",
     "theme": "festival",
     "type": "theme",
     "pageCount": 8
@@ -437,7 +437,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "kitchen-coloring-collection",
     "title": "Kitchen Coloring Collection",
-    "description": "Discover our kitchen themed coloring pages! Free printable JPG downloads.",
+    "description": "Discover our kitchen themed coloring pages! Free printable image downloads.",
     "theme": "kitchen",
     "type": "theme",
     "pageCount": 9
@@ -445,7 +445,7 @@ const collectionDefinitions: Collection[] = [
   {
     "slug": "bedroom-coloring-collection",
     "title": "Bedroom Coloring Collection",
-    "description": "Discover our bedroom themed coloring pages! Free printable JPG downloads.",
+    "description": "Discover our bedroom themed coloring pages! Free printable image downloads.",
     "theme": "bedroom",
     "type": "theme",
     "pageCount": 5

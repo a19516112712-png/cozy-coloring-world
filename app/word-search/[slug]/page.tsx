@@ -4,7 +4,7 @@ import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
 import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/schema";
 import { wordSearches } from "@/data/wordSearches";
-import { coloringPages } from "@/data/coloring-pages";
+import { allColoringPages as coloringPages } from "@/lib/coloringCatalog";
 import AdBanner from "@/components/AdBanner";
 import WordSearchGrid from "@/components/WordSearchGrid";
 import PrintButton from "@/components/PrintButton";
@@ -46,7 +46,7 @@ const difficultyColors: Record<string, string> = {
   Hard: "bg-red-100 text-red-800",
 };
 
-const pageFAQs = [
+const commonFAQs = [
   {
     question: "How do I download and print this word search?",
     answer: "Simply view the puzzle and use your browser's print function (Ctrl+P or Cmd+P) to print. For best results, select 'Fit to Page' in print settings. You can also screenshot the puzzle to save it digitally.",
@@ -57,7 +57,7 @@ const pageFAQs = [
   },
   {
     question: "What age group are these word searches for?",
-    answer: "We offer puzzles for ages 4 through 12. Easy puzzles (ages 4-7) have 8-10 short words with simple layouts. Medium (ages 6-10) have 10-12 words. Hard (ages 8-12) have 15 words with diagonal and backward placements.",
+    answer: "Age labels are suggestions. Review the displayed word list, grid size, word lengths, and search directions; a simple grid can still contain advanced vocabulary.",
   },
   {
     question: "Can teachers use these in classrooms?",
@@ -77,59 +77,8 @@ const animalEmojis: Record<string, string> = {
 };
 
 
-// Helper: generate unique learning goal per puzzle
-function generateLearningGoal(animal: string, theme: string, difficulty: string, wordCount: number, ageRange: string, slug: string): string {
-  const animalName = animal.charAt(0).toUpperCase() + animal.slice(1);
-  const goals: Record<string, string[]> = {
-    "Easy": [
-      `Find and circle ${wordCount} ${animalName.toLowerCase()}-related words in an Easy grid labeled for ages ${ageRange}.`,
-      `Locate ${wordCount} simple ${animalName.toLowerCase()}-themed words in a beginner-friendly grid labeled for ages ${ageRange}.`,
-      `Search the grid for ${wordCount} ${animalName.toLowerCase()}-themed words using the displayed word list. Suggested age range: ${ageRange}.`,
-    ],
-    "Medium": [
-      `Find ${wordCount} ${animalName.toLowerCase()}-related words placed horizontally, vertically, or diagonally. Suggested age range: ${ageRange}.`,
-      `Use the displayed list to locate ${wordCount} ${animalName.toLowerCase()}-themed words in multiple directions. Suggested age range: ${ageRange}.`,
-      `Search the Medium grid for ${wordCount} ${animalName.toLowerCase()}-themed words. Suggested age range: ${ageRange}.`,
-    ],
-    "Hard": [
-      `Find ${wordCount} ${animalName.toLowerCase()}-related words with backward, diagonal, and multi-directional placements. Suggested age range: ${ageRange}.`,
-      `Use the displayed list to locate ${wordCount} ${animalName.toLowerCase()}-themed words in a complex multi-directional grid. Suggested age range: ${ageRange}.`,
-      `Search the Hard grid for ${wordCount} ${animalName.toLowerCase()}-themed words with more complex letter arrangements. Suggested age range: ${ageRange}.`,
-    ],
-  };
-  const pool = goals[difficulty] || goals["Easy"];
-  // Deterministic selection based on slug hash
-  let hash = 0;
-  for (let i = 0; i < (slug?.length || 0); i++) {
-    hash = ((hash << 5) - hash) + (slug?.charCodeAt(i) || 0);
-    hash |= 0;
-  }
-  return pool[Math.abs(hash) % pool.length];
-}
-
-// Helper: generate teacher note per puzzle
-function generateTeacherNote(animal: string, theme: string, difficulty: string, wordCount: number): string {
-  const animalName = animal.charAt(0).toUpperCase() + animal.slice(1);
-  const themeDesc = theme.replace(/-/g, " ");
-  if (difficulty === "Easy") {
-    return `This Easy ${animalName.toLowerCase()} ${themeDesc} word search contains ${wordCount} listed words. It can be offered as an optional morning warm-up, literacy-center item, or early-finisher activity after the teacher reviews the puzzle.`;
-  } else if (difficulty === "Medium") {
-    return `This Medium ${animalName.toLowerCase()} ${themeDesc} puzzle contains ${wordCount} words placed in multiple directions. It can be used individually or with a partner after the teacher reviews the word list and difficulty.`;
-  } else {
-    return `This Hard ${animalName.toLowerCase()} ${themeDesc} word search contains ${wordCount} words with backward, diagonal, and multi-directional placements. It can be offered as an optional challenge after the teacher reviews the puzzle.`;
-  }
-}
-
-// Helper: generate how-to-use steps per puzzle
-function generateHowToUse(animal: string, difficulty: string, ageRange: string): Array<{step: number, title: string, desc: string}> {
-  const animalName = animal.charAt(0).toUpperCase() + animal.slice(1);
-  return [
-    { step: 1, title: "Preview the Words", desc: `Read the ${animalName.toLowerCase()}-themed word list before starting and check any unfamiliar terms. Suggested age range: ${ageRange}.` },
-    { step: 2, title: "Print at the Right Size", desc: "Use standard letter paper (8.5x11) or A4. Select 'Fit to Page' in your print settings for optimal sizing. For classroom reuse, print on cardstock and slip into sheet protectors — students can use dry-erase markers and puzzles last for years." },
-    { step: 3, title: difficulty === "Easy" ? "Start with Horizontal Words" : "Scan Methodically", desc: difficulty === "Easy" ? `Scan left-to-right for horizontal words, then top-to-bottom for vertical words. Suggested age range: ${ageRange}.` : "Scan row by row for the first letter of each target word. Remember that Hard and Medium grids may include diagonal or backward placements." },
-    { step: 4, title: "Mark Each Word", desc: `Circle each word in the grid and mark it off the displayed list. Continue until all words in the ${difficulty.toLowerCase()} puzzle have been found.` },
-    { step: 5, title: "Optional Follow-Up", desc: `After the puzzle, users can write a sentence using words from the list or draw a ${animalName.toLowerCase()} in its habitat if they want another activity.` },
-  ];
+function puzzleDirections(difficulty: string) {
+  return difficulty === "Easy" ? "left to right and top to bottom" : difficulty === "Medium" ? "left to right, top to bottom, and diagonally down to the right" : "horizontally, vertically, and diagonally, including backward directions";
 }
 
 export default async function WordSearchPage({ params }: Props) {
@@ -149,7 +98,7 @@ export default async function WordSearchPage({ params }: Props) {
 
   const sameDifficultySearches = indexableWordSearches
     .filter((w) => w.difficulty === ws.difficulty && w.animal !== ws.animal)
-    .sort(() => Math.random() - 0.5)
+    .sort((a, b) => a.slug.localeCompare(b.slug))
     .slice(0, 3);
 
   const relatedColoring = coloringPages
@@ -158,6 +107,11 @@ export default async function WordSearchPage({ params }: Props) {
     .slice(0, 3);
 
   const animalName = ws.animal.charAt(0).toUpperCase() + ws.animal.slice(1);
+  const directions = puzzleDirections(ws.difficulty);
+  const pageFAQs = [...commonFAQs, {
+    question: "Which directions and words does this puzzle use?",
+    answer: `This ${puzzle.size} by ${puzzle.size} grid contains ${wordCount} words. Search ${directions}. The longest listed word has ${Math.max(...puzzle.words.map(w => w.word.length))} letters.`,
+  }];
   const faqSchema = generateFAQSchema(pageFAQs);
   const breadcrumbSchema = generateBreadcrumbSchema([
     { name: "Home", url: baseUrl },
@@ -166,9 +120,14 @@ export default async function WordSearchPage({ params }: Props) {
   ]);
 
 
-  
-  const teacherNote = generateTeacherNote(ws.animal, ws.theme, ws.difficulty, wordCount);
-  const howToUseSteps = generateHowToUse(ws.animal, ws.difficulty, ws.ageRange);
+
+  const teacherNote = `Preview the ${wordCount} listed words, including ${puzzle.words.slice(0, 3).map(w => w.labels[0]).join(", ")}, before assigning this activity. Difficulty describes the search directions, not a verified reading level. The age label is a suggestion; explain unfamiliar vocabulary first.`;
+  const howToUseSteps = [
+    { step: 1, title: "Read the list", desc: "Check the meaning and spelling of each displayed word. Spaces, hyphens, and apostrophes are omitted in the letter grid." },
+    { step: 2, title: "Print the puzzle", desc: "Use the Print Word Search button for a clean copy of this same grid. Select Fit to Page on US Letter or A4 paper." },
+    { step: 3, title: "Search the grid", desc: `Look ${directions}. Mark each found word on the list.` },
+    { step: 4, title: "Check the answer", desc: "Open Show Solution to see each word's start and end row and column. Row and column numbers start at 1." },
+  ];
 
   return (
     <>
@@ -222,7 +181,7 @@ export default async function WordSearchPage({ params }: Props) {
                   <span>🎯</span> Learning Goal
                 </h2>
                 <p className="text-cocoa/70 text-sm leading-relaxed">
-                  {generateLearningGoal(ws.animal, ws.theme, ws.difficulty, wordCount, ws.ageRange, ws.slug)}
+                  Find {wordCount} words in this {puzzle.size} × {puzzle.size} grid. Search {directions}. The displayed list defines the vocabulary for this activity.
                 </p>
               </div>
 
@@ -275,7 +234,7 @@ export default async function WordSearchPage({ params }: Props) {
                   </div>
                   <div className="bg-cream/50 rounded-xl p-4 text-center">
                     <span className="text-2xl block mb-1">👶</span>
-                    <p className="text-xs text-cocoa/50 uppercase tracking-wide">Age Range</p>
+                    <p className="text-xs text-cocoa/50 uppercase tracking-wide">Suggested Ages</p>
                     <p className="text-sm font-semibold text-cocoa">Ages {ws.ageRange}</p>
                   </div>
                 </div>
@@ -283,7 +242,7 @@ export default async function WordSearchPage({ params }: Props) {
                   <h3 className="font-semibold text-cocoa mb-3 flex items-center gap-2">
                     <span>📝</span> Words to Find
                   </h3>
-                  
+
               {/* Teacher Note */}
               <div className="mb-8 p-5 bg-lavender/20 rounded-xl border border-lavender/30">
                 <h2 className="text-lg font-bold text-cocoa mb-2 flex items-center gap-2">
@@ -407,7 +366,7 @@ export default async function WordSearchPage({ params }: Props) {
                   </h3>
                   <div className="space-y-3">
                     {relatedColoring.map((cp) => (
-                      <Link prefetch={false} key={cp.id} href={`/coloring/${cp.slug}`} className="flex items-center gap-3 p-3 rounded-xl hover:bg-cream transition-colors group">
+                      <Link prefetch={false} key={cp.slug} href={`/coloring/${cp.slug}`} className="flex items-center gap-3 p-3 rounded-xl hover:bg-cream transition-colors group">
                         <span className="text-xl flex-shrink-0">🎨</span>
                         <div className="min-w-0">
                           <p className="text-sm font-medium text-cocoa group-hover:text-rose transition-colors truncate">{cp.title}</p>

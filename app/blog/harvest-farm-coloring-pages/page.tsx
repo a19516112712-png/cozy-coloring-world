@@ -11,7 +11,7 @@ export const metadata: Metadata = generatePageMetadata({
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Harvest Farm Coloring Pages: Strawberry Fields, Apple Orchards & Pumpkin Patches",
-  description: "Celebrate the harvest season with our farm coloring pages! Strawberry fields, apple orchards, pumpkin patches, and adorable animal farmers. Free printable JPG downloads.",
+  description: "Celebrate the harvest season with our farm coloring pages! Strawberry fields, apple orchards, pumpkin patches, and adorable animal farmers. Free printable image downloads.",
   path: "/blog/harvest-farm-coloring-pages",
 });
 
@@ -19,9 +19,9 @@ const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   headline: "Harvest Farm Coloring Pages: Strawberry Fields, Apple Orchards & Pumpkin Patches",
-  description: "Celebrate the harvest season with our farm coloring pages! Strawberry fields, apple orchards, pumpkin patches, and adorable animal farmers. Free printable JPG downloads.",
+  description: "Celebrate the harvest season with our farm coloring pages! Strawberry fields, apple orchards, pumpkin patches, and adorable animal farmers. Free printable image downloads.",
   datePublished: "2026-07-15",
-  dateModified: "2026-07-15",
+  dateModified: "2026-10-21",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "harvest coloring pages, farm coloring pages, strawberry farm coloring, apple orchard coloring, pumpkin patch coloring, cute animal farmer coloring, free printable farm coloring pages",
@@ -36,7 +36,7 @@ export default function BlogPost() {
       />
       <article className="page-container py-12 sm:py-16">
         <div className="max-w-3xl mx-auto">
-          
+
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
             <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
@@ -45,10 +45,10 @@ export default function BlogPost() {
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Harvest Farm Coloring Pages: Strawberry Fields, Apple Orchards & Pumpkin Patches</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-15 — 9 min read</p>
           <AdBanner slot="blog-top" className="mb-8" />
-          
+
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">
-              Few things capture the cozy charm of countryside life quite like harvest season. Rows of ruby-red strawberries gleaming in the sun, apple trees heavy with ripe fruit, and pumpkin patches dotted with orange gourds waiting to be picked. Our harvest farm coloring pages bring these idyllic agricultural scenes to life, featuring adorable animal farmers tending their crops with love and care. Every page is a free JPG download — pick your favorite harvest and start coloring.
+              Few things capture the cozy charm of countryside life quite like harvest season. Rows of ruby-red strawberries gleaming in the sun, apple trees heavy with ripe fruit, and pumpkin patches dotted with orange gourds waiting to be picked. Our harvest farm coloring pages bring these idyllic agricultural scenes to life, featuring adorable animal farmers tending their crops with love and care. Every page is a free image download — pick your favorite harvest and start coloring.
             </p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
@@ -96,7 +96,7 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
             <div className="space-y-3 not-prose mb-8">
               {[
-                { q: "Are harvest farm coloring pages free to download?", a: "Yes! Every harvest farm coloring page on our website is 100% free. Download any page as a JPG and print as many copies as you would like — no sign-up or payment required." },
+                { q: "Are harvest farm coloring pages free to download?", a: "Yes! Every harvest farm coloring page on our website is 100% free. Download any page as a image and print as many copies as you would like — no sign-up or payment required." },
                 { q: "What colors work best for realistic fruit and vegetables?", a: "For strawberries, use true reds (Crimson Red, Scarlet Lake) with bright green leaves. Apples benefit from layers of red, gold, and green. Pumpkins need rich oranges with brown shadows and green stems. Prismacolor pencils offer excellent fruit-toned shades." },
                 { q: "Are these suitable for classroom use?", a: "Absolutely! Our farm coloring pages are perfect for agriculture units, harvest festival activities, farm-to-table lessons, and seasonal classroom decorations. Teachers are welcome to print for educational use." },
                 { q: "What age group are farm coloring pages best for?", a: "Our farm pages range from simple strawberry scenes for preschoolers to detailed orchard landscapes for older kids and adults. The cute animal farmers make them appealing across all ages." },
@@ -120,7 +120,7 @@ export default function BlogPost() {
               Discover hundreds more in our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">full collection of 300+ free printable coloring pages</Link>.
             </p>
           </div>
-          
+
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-6">Related Coloring Pages</h2>
             <RelatedArticles categoryId="cottagecore-coloring" type="coloring" count={6} title="Coloring Pages You'll Love" />

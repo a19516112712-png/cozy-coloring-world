@@ -10,18 +10,18 @@ export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/3_Tiny_Fox_Managing_a_Cozy_Villa.webp",
   imageWidth: 1200,
   imageHeight: 1500,
-  title: "Cute Fox Coloring Pages: Free Printable JPG Downloads",
-  description: "Discover adorable cute fox coloring pages! Foxes running forest bakeries, chocolate shops, bookstores, candle shops, and woodland adventures. Free printable JPG downloads for kids and adults.",
+  title: "Cute Fox Coloring Pages: Free Printable image Downloads",
+  description: "Discover adorable cute fox coloring pages! Foxes running forest bakeries, chocolate shops, bookstores, candle shops, and woodland adventures. Free printable image downloads for kids and adults.",
   path: "/blog/cute-fox-coloring-pages",
 });
 
 const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "Cute Fox Coloring Pages: Free Printable JPG Downloads",
-  description: "Discover adorable cute fox coloring pages! Foxes running forest bakeries, chocolate shops, bookstores, candle shops, and woodland adventures. Free printable JPG downloads for kids and adults.",
+  headline: "Cute Fox Coloring Pages: Free Printable image Downloads",
+  description: "Discover adorable cute fox coloring pages! Foxes running forest bakeries, chocolate shops, bookstores, candle shops, and woodland adventures. Free printable image downloads for kids and adults.",
   datePublished: "2026-06-01",
-  dateModified: "2026-06-01",
+  dateModified: "2026-10-21",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "cute fox coloring pages, fox printable coloring, free fox coloring sheets, forest fox coloring, fox bakery coloring, woodland fox printable",
@@ -48,7 +48,7 @@ export default function BlogPost() {
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 8 min read</p>
           <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
-            <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Discover adorable cute fox coloring pages! Foxes running forest bakeries, chocolate shops, bookstores, candle shops, and woodland adventures. Free printable JPG downloads for kids and adults....</p>
+            <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Discover adorable cute fox coloring pages! Foxes running forest bakeries, chocolate shops, bookstores, candle shops, and woodland adventures. Free printable image downloads for kids and adults....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>

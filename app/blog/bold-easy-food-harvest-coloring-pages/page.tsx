@@ -9,9 +9,9 @@ import RelatedArticles from "@/components/RelatedArticles";
 export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/41_Bold_Easy_Orange_Grove.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Bold Easy Food and Harvest Coloring Pages: Free Printable JPG Downloads", description: "Color delicious bold easy food and harvest pages! Orange groves, cherry bowls, watermelon slices, pumpkin patches, apple baskets, and more. Free printable JPG downloads for kids.", path: "/blog/bold-easy-food-harvest-coloring-pages" });
+  imageHeight: 1500, title: "Bold Easy Food and Harvest Coloring Pages: Free Printable image Downloads", description: "Color delicious bold easy food and harvest pages! Orange groves, cherry bowls, watermelon slices, pumpkin patches, apple baskets, and more. Free printable image downloads for kids.", path: "/blog/bold-easy-food-harvest-coloring-pages" });
 
-const blogSchema = { "@context": "https://schema.org", "@type": "BlogPosting", headline: "Bold Easy Food and Harvest Coloring Pages: Free Printable JPG Downloads", description: "Color delicious bold easy food and harvest pages! Orange groves, cherry bowls, watermelon slices, pumpkin patches, apple baskets, and more. Free printable JPG downloads for kids.", datePublished: "2026-06-01", dateModified: "2026-06-01", author: { "@type": "Organization", name: "Tiny Animal Worlds" }, publisher: { "@type": "Organization", name: "Tiny Animal Worlds" }, keywords: "bold easy food coloring, harvest coloring pages, fruit coloring for kids, simple food coloring, pumpkin patch coloring, bold easy vegetables" };
+const blogSchema = { "@context": "https://schema.org", "@type": "BlogPosting", headline: "Bold Easy Food and Harvest Coloring Pages: Free Printable image Downloads", description: "Color delicious bold easy food and harvest pages! Orange groves, cherry bowls, watermelon slices, pumpkin patches, apple baskets, and more. Free printable image downloads for kids.", datePublished: "2026-06-01", dateModified: "2026-10-21", author: { "@type": "Organization", name: "Tiny Animal Worlds" }, publisher: { "@type": "Organization", name: "Tiny Animal Worlds" }, keywords: "bold easy food coloring, harvest coloring pages, fruit coloring for kids, simple food coloring, pumpkin patch coloring, bold easy vegetables" };
 
 export default function BlogPost() {
   const faqs = [ { q: "What food and harvest pages are in this collection?", a: "Our bold easy food collection features over 20 pages including orange groves, pear baskets, cherry bowls, lemon baskets, watermelon slices, carrot harvests, blueberry baskets, strawberry bowls, pumpkin patches, apple baskets, and more. Each has thick outlines and simple shapes." },
@@ -23,7 +23,7 @@ export default function BlogPost() {
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Bold Easy Food and Harvest Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 8 min read</p>
           <AdBanner slot="blog-top" className="mb-8" />
-          <div className="prose prose-cocoa max-w-none"><p className="text-lg text-cocoa/70 leading-relaxed mb-6">Color delicious bold easy food and harvest pages! Orange groves, cherry bowls, watermelon slices, pumpkin patches, apple baskets, and more. Free printable JPG downloads for kids....</p>
+          <div className="prose prose-cocoa max-w-none"><p className="text-lg text-cocoa/70 leading-relaxed mb-6">Color delicious bold easy food and harvest pages! Orange groves, cherry bowls, watermelon slices, pumpkin patches, apple baskets, and more. Free printable image downloads for kids....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>

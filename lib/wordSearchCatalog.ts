@@ -1,3 +1,4 @@
+import indexingBaseline from "@/data/word-search-indexing-baseline.json";
 import { wordSearches, type WordSearch } from "@/data/wordSearches";
 
 const normalize = (value: string) => value
@@ -16,36 +17,14 @@ export const getWordSearchWordListKey = (wordSearch: WordSearch) =>
 export const getWordSearchIntentKey = (wordSearch: WordSearch) =>
   [wordSearch.animal, wordSearch.theme, wordSearch.difficulty].map(normalize).join("|");
 
-const relevanceScore = (wordSearch: WordSearch) => {
-  const words = new Set(normalizedWords(wordSearch));
-  const subjectTokens = normalize(`${wordSearch.animal} ${wordSearch.theme}`).split(" ");
-  return subjectTokens.filter(token => token.length > 2 && words.has(token)).length;
-};
+// Preserve the pre-task indexing policy. Content corrections must not silently
+// mark additional historical URLs noindex through changing heuristic rankings.
+// New content is not silently excluded: only the historical noindex list is frozen.
+const excludedSlugs = new Set<string>(indexingBaseline.noindexSlugs);
 
-const originalOrder = new Map(wordSearches.map((wordSearch, index) => [wordSearch.slug, index]));
-const rankedWordSearches = [...wordSearches].sort((a, b) =>
-  relevanceScore(b) - relevanceScore(a)
-  || normalizedWords(b).length - normalizedWords(a).length
-  || a.slug.length - b.slug.length
-  || (originalOrder.get(a.slug) ?? 0) - (originalOrder.get(b.slug) ?? 0)
-);
+export const indexableWordSearches = wordSearches.filter(wordSearch => !excludedSlugs.has(wordSearch.slug));
 
-const retainedSlugs = new Set<string>();
-const retainedWordLists = new Set<string>();
-const retainedIntents = new Set<string>();
-
-for (const wordSearch of rankedWordSearches) {
-  const wordListKey = getWordSearchWordListKey(wordSearch);
-  const intentKey = getWordSearchIntentKey(wordSearch);
-  if (retainedWordLists.has(wordListKey) || retainedIntents.has(intentKey)) continue;
-  retainedWordLists.add(wordListKey);
-  retainedIntents.add(intentKey);
-  retainedSlugs.add(wordSearch.slug);
-}
-
-export const indexableWordSearches = wordSearches.filter(wordSearch => retainedSlugs.has(wordSearch.slug));
-
-export const isIndexableWordSearch = (slug: string) => retainedSlugs.has(slug);
+export const isIndexableWordSearch = (slug: string) => !excludedSlugs.has(slug);
 
 const titleCase = (value: string) => value
   .split(/[\s-]+/)

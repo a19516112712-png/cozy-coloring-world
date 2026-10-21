@@ -11,7 +11,7 @@ export const metadata: Metadata = generatePageMetadata({
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Candle & Cozy Lighting Coloring Pages: Warm Glow & Flickering Light Scenes",
-  description: "Illuminate your creativity with candle shop and cozy lighting coloring pages! Charming candle stores, twinkling fairy lights, and warm glowing interiors. Free printable JPG downloads.",
+  description: "Illuminate your creativity with candle shop and cozy lighting coloring pages! Charming candle stores, twinkling fairy lights, and warm glowing interiors. Free printable image downloads.",
   path: "/blog/candle-cozy-lighting-coloring-pages",
 });
 
@@ -19,9 +19,9 @@ const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   headline: "Candle & Cozy Lighting Coloring Pages: Warm Glow & Flickering Light Scenes",
-  description: "Illuminate your creativity with candle shop and cozy lighting coloring pages! Charming candle stores, twinkling fairy lights, and warm glowing interiors. Free printable JPG downloads.",
+  description: "Illuminate your creativity with candle shop and cozy lighting coloring pages! Charming candle stores, twinkling fairy lights, and warm glowing interiors. Free printable image downloads.",
   datePublished: "2026-07-17",
-  dateModified: "2026-07-17",
+  dateModified: "2026-10-21",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "candle shop coloring pages, cozy lighting coloring, candle coloring pages, warm glow coloring, fairy lights coloring, free printable candle coloring",
@@ -36,7 +36,7 @@ export default function BlogPost() {
       />
       <article className="page-container py-12 sm:py-16">
         <div className="max-w-3xl mx-auto">
-          
+
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
             <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
@@ -45,10 +45,10 @@ export default function BlogPost() {
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Candle & Cozy Lighting Coloring Pages: Warm Glow & Flickering Light Scenes</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-17 — 8 min read</p>
           <AdBanner slot="blog-top" className="mb-8" />
-          
+
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">
-              Light transforms a space. A single candle flickering on a windowsill, a string of fairy lights draped across a bookshop ceiling, a warm lantern glowing on a cottage porch — these small sources of illumination create an atmosphere of pure coziness. Our candle and cozy lighting coloring pages celebrate these luminous moments, featuring adorable animals in candle-lit shops, lamp-lit reading nooks, and spaces aglow with twinkling lights. Every page is a free JPG download.
+              Light transforms a space. A single candle flickering on a windowsill, a string of fairy lights draped across a bookshop ceiling, a warm lantern glowing on a cottage porch — these small sources of illumination create an atmosphere of pure coziness. Our candle and cozy lighting coloring pages celebrate these luminous moments, featuring adorable animals in candle-lit shops, lamp-lit reading nooks, and spaces aglow with twinkling lights. Every page is a free image download.
             </p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
@@ -96,7 +96,7 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
             <div className="space-y-3 not-prose mb-8">
               {[
-                { q: "Are candle and lighting coloring pages free?", a: "Yes! All our candle shop and cozy lighting coloring pages are 100% free to download as JPGs. No registration, no subscription — just download, print, and start coloring." },
+                { q: "Are candle and lighting coloring pages free?", a: "Yes! All our candle shop and cozy lighting coloring pages are 100% free to download as images. No registration, no subscription — just download, print, and start coloring." },
                 { q: "How do I make candle flames look realistic?", a: "Start with a white or very pale yellow flame center. Layer bright yellow around it, then light orange, then a thin edge of deeper orange at the flame tip. Use a warm golden glow around the entire flame area, gradually fading outward. A white gel pen dot at the flame center adds the final spark." },
                 { q: "What paper shows lighting effects best?", a: "Smooth, bright white paper shows glow effects best because the white base allows you to leave highlights and build transparent color layers. Bristol smooth or hot-press watercolor paper are excellent choices." },
                 { q: "Are these suitable for beginners?", a: "Yes! While achieving advanced glow effects takes practice, basic candle and lighting pages are very approachable. Start with simpler scenes and gradually work up to more complex lighting challenges." },
@@ -120,7 +120,7 @@ export default function BlogPost() {
               Discover all 300+ pages in our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete free printable coloring collection</Link>.
             </p>
           </div>
-          
+
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-6">Related Coloring Pages</h2>
             <RelatedArticles categoryId="cozy-coloring" type="coloring" count={6} title="Coloring Pages You'll Love" />

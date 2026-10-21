@@ -8,7 +8,7 @@ import RelatedArticles from "@/components/RelatedArticles";
 
 export const metadata: Metadata = generatePageMetadata({
   title: "Autumn and Fall Coloring Pages: Free Printable Cozy Seasonal Scenes with Pumpkins",
-  description: "Celebrate the beauty of autumn with cozy fall coloring pages! Pumpkin patches, autumn cottages, bookstore windows, and colorful leaves. Free printable JPG downloads.",
+  description: "Celebrate the beauty of autumn with cozy fall coloring pages! Pumpkin patches, autumn cottages, bookstore windows, and colorful leaves. Free printable image downloads.",
   path: "/blog/autumn-fall-coloring-pages",
 });
 
@@ -16,9 +16,9 @@ const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   headline: "Autumn and Fall Coloring Pages: Free Printable Cozy Seasonal Scenes with Pumpkins",
-  description: "Celebrate the beauty of autumn with cozy fall coloring pages! Pumpkin patches, autumn cottages, bookstore windows, and colorful leaves. Free printable JPG downloads.",
+  description: "Celebrate the beauty of autumn with cozy fall coloring pages! Pumpkin patches, autumn cottages, bookstore windows, and colorful leaves. Free printable image downloads.",
   datePublished: "2026-07-19",
-  dateModified: "2026-07-19",
+  dateModified: "2026-10-21",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "autumn coloring pages, fall coloring printable free, pumpkin coloring sheets, cozy autumn scenes, fall leaves coloring pages",
@@ -33,7 +33,7 @@ export default function BlogPost() {
       />
       <article className="page-container py-12 sm:py-16">
         <div className="max-w-3xl mx-auto">
-          
+
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
             <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
@@ -43,14 +43,14 @@ export default function BlogPost() {
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-19 - 8 min read</p>
           <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
-            <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Autumn is the coziest season, and our fall coloring pages capture every warm, golden moment. From fox cottages decorated with pumpkins to hedgehogs browsing bookstores as leaves drift past the window, these pages celebrate everything we love about fall. Free printable JPG downloads.</p>
+            <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Autumn is the coziest season, and our fall coloring pages capture every warm, golden moment. From fox cottages decorated with pumpkins to hedgehogs browsing bookstores as leaves drift past the window, these pages celebrate everything we love about fall. Free printable image downloads.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Autumn Pages Are So Satisfying</h2>
           <p className="text-cocoa/75 leading-relaxed mb-6">Fall offers the richest color palette: deep oranges, golden yellows, burgundy reds, and warm browns. Our autumn pages go beyond simple leaf patterns — they tell stories of cozy cottages, bustling bookstores, lantern festivals, and quiet reading moments.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Fox Autumn Cottage and Pumpkin Scenes</h2>
           <p className="text-cocoa/75 leading-relaxed mb-6">The fox autumn cottage page is a fall favorite. A cozy fox home nestles among trees with orange leaves, pumpkins decorate the doorstep, and warm light glows from the windows. Color pumpkins in shades of orange and gold.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Hedgehog Autumn Bookstore and Reading</h2>
           <p className="text-cocoa/75 leading-relaxed mb-6">Combining autumn with bookstores is a match made in cozy heaven. Our hedgehog autumn bookstore page shows a hedgehog browsing shelves while colorful leaves drift past a large shop window. The rainy window reading page adds warmth.</p>
-          
+
           <AdBanner slot="blog-mid-1" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Lantern Festival and Autumn Tea Parties</h2>
           <p className="text-cocoa/75 leading-relaxed mb-6">The mouse lantern festival page glows with autumn magic — tiny lanterns lighting a cobblestone street as villagers celebrate harvest season. The squirrel tea party shines with golden leaves and warm amber light.</p>
@@ -73,16 +73,16 @@ export default function BlogPost() {
               ))}
             </div>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore More Free Coloring Pages</h2>
-            <p className="text-cocoa/75 leading-relaxed mb-4">Beyond bears, our collection features over 180 free printable coloring pages across fifteen categories. If you enjoy bear coloring pages, you will also love our cute cat coloring pages, cozy reading nook scenes, and seasonal coloring collections. Every page is free to download as a JPG.</p>
+            <p className="text-cocoa/75 leading-relaxed mb-4">Beyond bears, our collection features over 180 free printable coloring pages across fifteen categories. If you enjoy bear coloring pages, you will also love our cute cat coloring pages, cozy reading nook scenes, and seasonal coloring collections. Every page is free to download as a image.</p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Ready to start your coloring adventure? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 180+ free printable coloring pages</Link>, or explore our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> to find exactly what you are looking for. Every page is a free JPG download with no catch.
+              Ready to start your coloring adventure? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 180+ free printable coloring pages</Link>, or explore our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> to find exactly what you are looking for. Every page is a free image download with no catch.
             </p>
           </div>
-          
+
           {/* Related Coloring Pages */}
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-6">Related Coloring Pages</h2>
-            
+
           <div className="mb-10">
             <h3 className="text-xl font-bold text-cocoa mb-4">✨ Related Coloring Pages</h3>
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">

@@ -9,9 +9,9 @@ import RelatedArticles from "@/components/RelatedArticles";
 export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/31_Bold_Easy_Baby_Chick.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Bold Easy Baby Animals and Pets Coloring Pages: Free JPG Downloads", description: "Color the cutest bold easy baby animals! Baby chicks, robins, goldfish, turtles, snails, dragonflies, ladybugs, bumblebees, and butterflies. Free printable JPG downloads for kids.", path: "/blog/bold-easy-baby-animals-coloring-pages" });
+  imageHeight: 1500, title: "Bold Easy Baby Animals and Pets Coloring Pages: Free image Downloads", description: "Color the cutest bold easy baby animals! Baby chicks, robins, goldfish, turtles, snails, dragonflies, ladybugs, bumblebees, and butterflies. Free printable image downloads for kids.", path: "/blog/bold-easy-baby-animals-coloring-pages" });
 
-const blogSchema = { "@context": "https://schema.org", "@type": "BlogPosting", headline: "Bold Easy Baby Animals and Pets Coloring Pages: Free JPG Downloads", description: "Color the cutest bold easy baby animals! Baby chicks, robins, goldfish, turtles, snails, dragonflies, ladybugs, bumblebees, and butterflies. Free printable JPG downloads for kids.", datePublished: "2026-06-01", dateModified: "2026-06-01", author: { "@type": "Organization", name: "Tiny Animal Worlds" }, publisher: { "@type": "Organization", name: "Tiny Animal Worlds" }, keywords: "bold easy baby animals, simple pet coloring, easy baby animal coloring, toddler animal printable, cute little creatures coloring" };
+const blogSchema = { "@context": "https://schema.org", "@type": "BlogPosting", headline: "Bold Easy Baby Animals and Pets Coloring Pages: Free image Downloads", description: "Color the cutest bold easy baby animals! Baby chicks, robins, goldfish, turtles, snails, dragonflies, ladybugs, bumblebees, and butterflies. Free printable image downloads for kids.", datePublished: "2026-06-01", dateModified: "2026-10-21", author: { "@type": "Organization", name: "Tiny Animal Worlds" }, publisher: { "@type": "Organization", name: "Tiny Animal Worlds" }, keywords: "bold easy baby animals, simple pet coloring, easy baby animal coloring, toddler animal printable, cute little creatures coloring" };
 
 export default function BlogPost() {
   const faqs = [ { q: "What baby animals and creatures are in this collection?", a: "Our bold easy baby animals and small creatures collection features the most adorable little beings including a baby chick, robin, songbird, goldfish, turtle, snail, dragonfly, ladybug, bumblebee, and butterfly. Plus ducklings and other tiny friends! Each uses thick outlines and simple shapes." },
@@ -23,7 +23,7 @@ export default function BlogPost() {
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Bold Easy Baby Animals and Pets Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 8 min read</p>
           <AdBanner slot="blog-top" className="mb-8" />
-          <div className="prose prose-cocoa max-w-none"><p className="text-lg text-cocoa/70 leading-relaxed mb-6">Color the cutest bold easy baby animals! Baby chicks, robins, goldfish, turtles, snails, dragonflies, ladybugs, bumblebees, and butterflies. Free printable JPG downloads for kids....</p>
+          <div className="prose prose-cocoa max-w-none"><p className="text-lg text-cocoa/70 leading-relaxed mb-6">Color the cutest bold easy baby animals! Baby chicks, robins, goldfish, turtles, snails, dragonflies, ladybugs, bumblebees, and butterflies. Free printable image downloads for kids....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>

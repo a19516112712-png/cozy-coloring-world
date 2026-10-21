@@ -10,18 +10,18 @@ export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/25_Tiny_Squirrel_Living_Inside_an.webp",
   imageWidth: 1200,
   imageHeight: 1500,
-  title: "Cute Squirrel & Acorn Coloring Pages: Free Printable JPG Downloads",
-  description: "Discover adorable squirrel and acorn coloring pages! Squirrels baking acorn cookies, running woodland cafes, flying hot air balloons, and living inside giant acorns. Free printable JPG downloads.",
+  title: "Cute Squirrel & Acorn Coloring Pages: Free Printable image Downloads",
+  description: "Discover adorable squirrel and acorn coloring pages! Squirrels baking acorn cookies, running woodland cafes, flying hot air balloons, and living inside giant acorns. Free printable image downloads.",
   path: "/blog/squirrel-acorn-coloring-pages",
 });
 
 const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "Cute Squirrel & Acorn Coloring Pages: Free Printable JPG Downloads",
-  description: "Discover adorable squirrel and acorn coloring pages! Squirrels baking acorn cookies, running woodland cafes, flying hot air balloons, and living inside giant acorns. Free printable JPG downloads.",
+  headline: "Cute Squirrel & Acorn Coloring Pages: Free Printable image Downloads",
+  description: "Discover adorable squirrel and acorn coloring pages! Squirrels baking acorn cookies, running woodland cafes, flying hot air balloons, and living inside giant acorns. Free printable image downloads.",
   datePublished: "2026-06-01",
-  dateModified: "2026-06-01",
+  dateModified: "2026-10-21",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "cute squirrel coloring pages, acorn coloring, squirrel printable, woodland squirrel coloring, free squirrel coloring sheets, acorn themed coloring",
@@ -48,7 +48,7 @@ export default function BlogPost() {
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 8 min read</p>
           <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
-            <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Discover adorable squirrel and acorn coloring pages! Squirrels baking acorn cookies, running woodland cafes, flying hot air balloons, and living inside giant acorns. Free printable JPG downloads....</p>
+            <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Discover adorable squirrel and acorn coloring pages! Squirrels baking acorn cookies, running woodland cafes, flying hot air balloons, and living inside giant acorns. Free printable image downloads....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>

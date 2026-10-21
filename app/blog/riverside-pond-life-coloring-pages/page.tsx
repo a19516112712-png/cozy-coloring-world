@@ -10,18 +10,18 @@ export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/4_Tiny_Frog_Operating_a_Mushroom.webp",
   imageWidth: 1200,
   imageHeight: 1500,
-  title: "Riverside & Pond Life Coloring Pages: Free Printable JPG Downloads",
-  description: "Relax by the water with riverside and pond life coloring pages! Frogs on lily pads, otters by rivers, ducks on ponds, and cozy waterside cottages. Free printable JPG downloads.",
+  title: "Riverside & Pond Life Coloring Pages: Free Printable image Downloads",
+  description: "Relax by the water with riverside and pond life coloring pages! Frogs on lily pads, otters by rivers, ducks on ponds, and cozy waterside cottages. Free printable image downloads.",
   path: "/blog/riverside-pond-life-coloring-pages",
 });
 
 const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "Riverside & Pond Life Coloring Pages: Free Printable JPG Downloads",
-  description: "Relax by the water with riverside and pond life coloring pages! Frogs on lily pads, otters by rivers, ducks on ponds, and cozy waterside cottages. Free printable JPG downloads.",
+  headline: "Riverside & Pond Life Coloring Pages: Free Printable image Downloads",
+  description: "Relax by the water with riverside and pond life coloring pages! Frogs on lily pads, otters by rivers, ducks on ponds, and cozy waterside cottages. Free printable image downloads.",
   datePublished: "2026-06-01",
-  dateModified: "2026-06-01",
+  dateModified: "2026-10-21",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "riverside coloring pages, pond life coloring, frog lily pad coloring, otter river coloring, waterside cottage coloring, free printable nature scenes",
@@ -48,7 +48,7 @@ export default function BlogPost() {
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 8 min read</p>
           <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
-            <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Relax by the water with riverside and pond life coloring pages! Frogs on lily pads, otters by rivers, ducks on ponds, and cozy waterside cottages. Free printable JPG downloads....</p>
+            <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Relax by the water with riverside and pond life coloring pages! Frogs on lily pads, otters by rivers, ducks on ponds, and cozy waterside cottages. Free printable image downloads....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>

@@ -24,8 +24,8 @@ export function generateImageSchema(
   imageUrl: string,
   title: string,
   description: string,
-  width = 1000,
-  height = 1500
+  width?: number,
+  height?: number
 ): object {
   return {
     "@context": "https://schema.org",

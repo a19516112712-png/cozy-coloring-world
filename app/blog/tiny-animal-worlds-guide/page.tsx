@@ -12,7 +12,7 @@ export const metadata: Metadata = generatePageMetadata({
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Discover the enchanting realm of tiny animal worlds! Miniature villages, market squares, and tiny homes filled with adorable animal communities",
-  description: "Discover the enchanting realm of tiny animal worlds! Miniature villages, market squares, and tiny homes filled with adorable animal communities. Free printable JPG downloads.",
+  description: "Discover the enchanting realm of tiny animal worlds! Miniature villages, market squares, and tiny homes filled with adorable animal communities. Free printable image downloads.",
   path: "/blog/tiny-animal-worlds-guide",
 });
 
@@ -20,9 +20,9 @@ const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   headline: "Tiny Animal Worlds: Explore Miniature Villages and Adorable Communities",
-  description: "Discover the enchanting realm of tiny animal worlds! Miniature villages, market squares, and tiny homes filled with adorable animal communities. Free printable JPG downloads.",
+  description: "Discover the enchanting realm of tiny animal worlds! Miniature villages, market squares, and tiny homes filled with adorable animal communities. Free printable image downloads.",
   datePublished: "2026-07-08",
-  dateModified: "2026-07-08",
+  dateModified: "2026-10-21",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "tiny animal worlds, coloring pages, free printable, tiny, animal, worlds, guide",
@@ -38,7 +38,7 @@ export default function BlogPost() {
       />
       <article className="page-container py-12 sm:py-16">
         <div className="max-w-3xl mx-auto">
-          
+
           <nav className="mb-6 text-sm">
             <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
@@ -173,7 +173,7 @@ export default function BlogPost() {
             </div>
           </section>
 
-          
+
           {/* You May Also Like */}
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-6">You May Also Like</h2>

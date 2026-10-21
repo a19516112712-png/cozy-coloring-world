@@ -10,9 +10,9 @@ export const faqPages: FaqPage[] = [
   {
     slug: "faq-how-do-i-print-coloring-pages-at-home",
     title: "How Do I Print Coloring Pages at Home?",
-    description: "Learn how to download and print our free JPG coloring pages on US Letter or A4 paper at home.",
+    description: "Learn how to download and print our free image coloring pages on US Letter or A4 paper at home.",
     question: "How do I print coloring pages at home?",
-    answer: "Open a coloring page, click Download JPG, and open the saved image before printing. Use standard 8.5 x 11 inch Letter paper or A4 paper, and select High Quality in your printer settings for crisp outlines.",
+    answer: "Open a coloring page, click Download image, and open the saved image before printing. Use standard 8.5 x 11 inch Letter paper or A4 paper, and select High Quality in your printer settings for crisp outlines.",
   },
   {
     slug: "faq-what-paper-is-best-for-coloring-pages",

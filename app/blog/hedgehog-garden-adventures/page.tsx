@@ -9,9 +9,9 @@ import RelatedArticles from "@/components/RelatedArticles";
 export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/1_grand_hedgehog_flower_festival.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Hedgehog Garden Adventures Coloring Pages: Free Printable JPG Downloads", description: "Join adorable hedgehogs in the garden! Flower planting, watering vegetables, greenhouse exploring, butterfly gardens, and strawberry picking. Free printable JPG downloads for all ages.", path: "/blog/hedgehog-garden-adventures" });
+  imageHeight: 1500, title: "Hedgehog Garden Adventures Coloring Pages: Free Printable image Downloads", description: "Join adorable hedgehogs in the garden! Flower planting, watering vegetables, greenhouse exploring, butterfly gardens, and strawberry picking. Free printable image downloads for all ages.", path: "/blog/hedgehog-garden-adventures" });
 
-const blogSchema = { "@context": "https://schema.org", "@type": "BlogPosting", headline: "Hedgehog Garden Adventures Coloring Pages: Free Printable JPG Downloads", description: "Join adorable hedgehogs in the garden! Flower planting, watering vegetables, greenhouse exploring, butterfly gardens, and strawberry picking. Free printable JPG downloads for all ages.", datePublished: "2026-06-03", dateModified: "2026-06-03", author: { "@type": "Organization", name: "Tiny Animal Worlds" }, publisher: { "@type": "Organization", name: "Tiny Animal Worlds" }, keywords: "hedgehog coloring pages, garden coloring printable, hedgehog garden scenes, cute animal coloring, flower garden pages" };
+const blogSchema = { "@context": "https://schema.org", "@type": "BlogPosting", headline: "Hedgehog Garden Adventures Coloring Pages: Free Printable image Downloads", description: "Join adorable hedgehogs in the garden! Flower planting, watering vegetables, greenhouse exploring, butterfly gardens, and strawberry picking. Free printable image downloads for all ages.", datePublished: "2026-06-03", dateModified: "2026-10-21", author: { "@type": "Organization", name: "Tiny Animal Worlds" }, publisher: { "@type": "Organization", name: "Tiny Animal Worlds" }, keywords: "hedgehog coloring pages, garden coloring printable, hedgehog garden scenes, cute animal coloring, flower garden pages" };
 
 export default function BlogPost() {
   const faqs = [{"q":"What hedgehog scenes are included?","a":"Our hedgehog garden collection features flower festivals, sunflower fields, planting pumpkins, cottage gardens, wildflower meadows, greenhouse interiors, flower carts, garden pathways, and strawberry picking — all starring adorable hedgehogs."},{"q":"Are these good for nature lovers?","a":"Absolutely! Each page celebrates gardening and nature through charming hedgehog characters. Perfect for kids learning about plants, gardening enthusiasts, and anyone who loves cute animal art."},{"q":"How many hedgehog garden pages are there?","a":"We have 30 unique hedgehog garden coloring pages, each featuring a different gardening activity or garden scene with delightful botanical details."}];
@@ -21,7 +21,7 @@ export default function BlogPost() {
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Hedgehog Garden Adventures Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-03 - 8 min read</p>
           <AdBanner slot="blog-top" className="mb-8" />
-          <div className="prose prose-cocoa max-w-none"><p className="text-lg text-cocoa/70 leading-relaxed mb-6">Join adorable hedgehogs in the garden! Flower planting, watering vegetables, greenhouse exploring, butterfly gardens, and strawberry picking. Free printable JPG downloads for all ages.</p>
+          <div className="prose prose-cocoa max-w-none"><p className="text-lg text-cocoa/70 leading-relaxed mb-6">Join adorable hedgehogs in the garden! Flower planting, watering vegetables, greenhouse exploring, butterfly gardens, and strawberry picking. Free printable image downloads for all ages.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
@@ -31,7 +31,7 @@ export default function BlogPost() {
 
             <AdBanner slot="blog-mid-1" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Featured Coloring Pages in This Collection</h2>
-            <p className="text-cocoa/75 leading-relaxed mb-6">Browse our hand-picked selection of coloring pages below. Click any page to view and download the full-size printable JPG. Each page offers a unique scene with charming details waiting for your colors.</p>
+            <p className="text-cocoa/75 leading-relaxed mb-6">Browse our hand-picked selection of coloring pages below. Click any page to view and download the full-size printable image. Each page offers a unique scene with charming details waiting for your colors.</p>
 
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 mb-8">
                 <Link prefetch={false} href="/coloring/hedgehog-flower-fence-scene" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🦔</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Flower Fence</span></div></Link>

@@ -37,7 +37,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const page = parsePaginationSegments(pagination);
   if (!page || page > totalPages) notFound();
   return generatePageMetadata({
-    title: `${collection.title}${page > 1 ? ` — Page ${page} of ${totalPages}` : ""} | Free Printable JPG Downloads`,
+    title: `${collection.title}${page > 1 ? ` — Page ${page} of ${totalPages}` : ""} | Free Printable image Downloads`,
     description: page === 1 ? collection.description : `${collection.description} Page ${page} of ${totalPages}.`,
     path: getPaginationPath(`/collections/${slug}`, page),
   });

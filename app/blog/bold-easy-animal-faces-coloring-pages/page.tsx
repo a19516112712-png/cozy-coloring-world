@@ -9,9 +9,9 @@ import RelatedArticles from "@/components/RelatedArticles";
 export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/100_Bold_Easy_Bunny_Face.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Bold Easy Animal Faces Coloring Pages: Free Printable JPG Downloads", description: "Color adorable bold easy animal faces! Bunny, bear, fox, cat, puppy, owl, frog, squirrel, and more. Simple, large designs perfect for kids and beginners. Free printable JPG downloads.", path: "/blog/bold-easy-animal-faces-coloring-pages" });
+  imageHeight: 1500, title: "Bold Easy Animal Faces Coloring Pages: Free Printable image Downloads", description: "Color adorable bold easy animal faces! Bunny, bear, fox, cat, puppy, owl, frog, squirrel, and more. Simple, large designs perfect for kids and beginners. Free printable image downloads.", path: "/blog/bold-easy-animal-faces-coloring-pages" });
 
-const blogSchema = { "@context": "https://schema.org", "@type": "BlogPosting", headline: "Bold Easy Animal Faces Coloring Pages: Free Printable JPG Downloads", description: "Color adorable bold easy animal faces! Bunny, bear, fox, cat, puppy, owl, frog, squirrel, and more. Simple, large designs perfect for kids and beginners. Free printable JPG downloads.", datePublished: "2026-06-01", dateModified: "2026-06-01", author: { "@type": "Organization", name: "Tiny Animal Worlds" }, publisher: { "@type": "Organization", name: "Tiny Animal Worlds" }, keywords: "bold easy animal faces, simple animal coloring, easy animal face coloring, toddler animal coloring, cute animal faces printable" };
+const blogSchema = { "@context": "https://schema.org", "@type": "BlogPosting", headline: "Bold Easy Animal Faces Coloring Pages: Free Printable image Downloads", description: "Color adorable bold easy animal faces! Bunny, bear, fox, cat, puppy, owl, frog, squirrel, and more. Simple, large designs perfect for kids and beginners. Free printable image downloads.", datePublished: "2026-06-01", dateModified: "2026-10-21", author: { "@type": "Organization", name: "Tiny Animal Worlds" }, publisher: { "@type": "Organization", name: "Tiny Animal Worlds" }, keywords: "bold easy animal faces, simple animal coloring, easy animal face coloring, toddler animal coloring, cute animal faces printable" };
 
 export default function BlogPost() {
   const faqs = [ { q: "What animals are in the bold easy faces collection?", a: "Our bold easy animal faces collection features 20 adorable animals: bunny, friendly bear, smiling fox, woodland rabbit, cozy hamster, little mouse, forest owl, baby bunny, happy puppy, sleeping cat, frog, squirrel, raccoon, duck, deer, hedgehog, otter, baby chick, robin, and songbird." },
@@ -23,7 +23,7 @@ export default function BlogPost() {
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Bold Easy Animal Faces Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 8 min read</p>
           <AdBanner slot="blog-top" className="mb-8" />
-          <div className="prose prose-cocoa max-w-none"><p className="text-lg text-cocoa/70 leading-relaxed mb-6">Color adorable bold easy animal faces! Bunny, bear, fox, cat, puppy, owl, frog, squirrel, and more. Simple, large designs perfect for kids and beginners. Free printable JPG downloads....</p>
+          <div className="prose prose-cocoa max-w-none"><p className="text-lg text-cocoa/70 leading-relaxed mb-6">Color adorable bold easy animal faces! Bunny, bear, fox, cat, puppy, owl, frog, squirrel, and more. Simple, large designs perfect for kids and beginners. Free printable image downloads....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>

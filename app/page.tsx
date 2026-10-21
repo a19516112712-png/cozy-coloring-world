@@ -1,9 +1,10 @@
+import { contentStats } from '@/lib/contentStats';
 import type { Metadata } from 'next';
 import { generatePageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = generatePageMetadata({
-  title: 'Tiny Animal Worlds | Free Printable Coloring Pages JPG',
-  description: 'Download free cute printable coloring pages for kids and adults. Cozy, kawaii, and cottagecore designs. 1700+ free downloads added weekly!',
+  title: 'Tiny Animal Worlds | Free Printable Coloring Pages',
+  description: 'Download free cute printable coloring pages for kids and adults. Cozy, kawaii, and cottagecore designs. Browse available image downloads and printable puzzles.',
   path: '/',
 });
 
@@ -55,7 +56,7 @@ export default function HomePage() {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
       "name": "Tiny Animal Worlds - Free Printable Coloring Pages",
-      "description": "Download 1700+ free printable coloring pages. Cute animals, cozy cottages, tea parties, gardens, and more!",
+      "description": "Browse free printable coloring pages. Cute animals, cozy cottages, tea parties, gardens, and more!",
       "url": "https://tinyanimalworlds.com"
     }) }} />
 
@@ -73,17 +74,17 @@ export default function HomePage() {
           </p>
         </div>
         <Link prefetch={false} href="/coloring-pages" className="text-sm font-medium text-rose hover:underline whitespace-nowrap">
-          View All {coloringPages.length} Pages →
+          Browse {coloringPages.length} Catalog Entries →
         </Link>
       </div>
       <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-5">
         {latestPages.map((page) => (
-          <ColoringCard key={page.id} page={page} />
+          <ColoringCard key={page.slug} page={page} />
         ))}
       </div>
     </section>
 
-    
+
     {/* ===== Latest Word Searches — 6 cards ===== */}
     <section className="page-container py-10 sm:py-14 bg-cream/30">
       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between mb-8 gap-3">
@@ -96,7 +97,7 @@ export default function HomePage() {
           </p>
         </div>
         <Link prefetch={false} href="/word-search" className="text-sm font-medium text-rose hover:underline whitespace-nowrap">
-          View All {wordSearches.length} Puzzles →
+          Explore {contentStats.wordSearch.records} Puzzle Pages →
         </Link>
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
@@ -207,7 +208,7 @@ export default function HomePage() {
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
         {popularPages.map((page) => (
-          <ColoringCard key={page.id} page={page} />
+          <ColoringCard key={page.slug} page={page} />
         ))}
       </div>
     </section>
@@ -229,7 +230,7 @@ export default function HomePage() {
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
         {trendingPages.map((page) => (
-          <ColoringCard key={page.id} page={page} />
+          <ColoringCard key={page.slug} page={page} />
         ))}
       </div>
     </section>
@@ -369,8 +370,8 @@ export default function HomePage() {
         </h2>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-5 max-w-2xl mx-auto">
           {[
-            { emoji: "🔍", title: "Browse & Choose", desc: "Pick from our cozy collections of 1700+ free designs" },
-            { emoji: "📥", title: "Download Free JPG", desc: "One click — no sign-up, no subscription needed" },
+            { emoji: "🔍", title: "Browse & Choose", desc: "Pick a design from our themed coloring collections" },
+            { emoji: "📥", title: "Download Free image", desc: "One click — no sign-up, no subscription needed" },
             { emoji: "🖍️", title: "Print & Color", desc: "Print at home and enjoy relaxing coloring time" },
           ].map((item, i) => (
             <div key={i} className="text-center p-5 rounded-cozy border border-blush/20 bg-white shadow-card">
@@ -396,12 +397,12 @@ export default function HomePage() {
             Free Printable Coloring Pages for Kids and Adults
           </h2>
           <p className="text-center text-cocoa/45 text-sm mb-8">
-            Discover the joy of coloring — download, print, and relax with our free JPG collection
+            Discover the joy of coloring — download, print, and relax with our free image collection
           </p>
 
           <h3 className="text-xl font-semibold text-cocoa mt-8 mb-3">What Are Coloring Pages?</h3>
           <p className="text-cocoa/70 text-sm leading-relaxed mb-5">
-            Coloring pages are printable black-and-white illustrations for filling with colors. Our free printable coloring pages feature cozy, kawaii, and cottagecore designs — from cute animals and woodland villages to fantasy castles. Every page is a free JPG download with no sign-up required. Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of {coloringPages.length}+ pages</Link>, explore <Link prefetch={false} href="/categories" className="text-rose hover:underline">all categories</Link>, or check out our <Link prefetch={false} href="/blog" className="text-rose hover:underline">coloring blog</Link> for tips and inspiration.
+            Coloring pages are printable black-and-white illustrations for filling with colors. Our free printable coloring pages feature cozy, kawaii, and cottagecore designs — from cute animals and woodland villages to fantasy castles. Available illustrations can be downloaded without signing up; entries awaiting artwork are labeled. Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of {contentStats.coloring.downloadable.toLocaleString("en-US")} downloadable illustrations</Link>, explore <Link prefetch={false} href="/categories" className="text-rose hover:underline">all categories</Link>, or check out our <Link prefetch={false} href="/blog" className="text-rose hover:underline">coloring blog</Link> for tips and inspiration.
           </p>
 
           <h3 className="text-xl font-semibold text-cocoa mt-8 mb-3">Ways to Enjoy Coloring</h3>
@@ -414,7 +415,7 @@ export default function HomePage() {
 
           <h3 className="text-xl font-semibold text-cocoa mt-8 mb-3">How to Print</h3>
           <p className="text-cocoa/70 text-sm leading-relaxed mb-5">
-            Use standard 8.5×11 letter paper or A4. For markers and watercolors, use cardstock (80lb+). Select &ldquo;High Quality&rdquo; in printer settings. Click download, open JPG, print — as many copies as you want! Check our <Link prefetch={false} href="/faq/faq-what-paper-is-best-for-coloring-pages" className="text-rose hover:underline">paper guide FAQ</Link> for detailed recommendations.
+            Use standard 8.5×11 letter paper or A4. For markers and watercolors, use cardstock (80lb+). Select &ldquo;High Quality&rdquo; in printer settings. Click download, open image, print — as many copies as you want! Check our <Link prefetch={false} href="/faq/faq-what-paper-is-best-for-coloring-pages" className="text-rose hover:underline">paper guide FAQ</Link> for detailed recommendations.
           </p>
 
           <h3 className="text-xl font-semibold text-cocoa mt-8 mb-3">Popular Coloring Categories</h3>

@@ -11,7 +11,7 @@ export const metadata: Metadata = generatePageMetadata({
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Honey & Sweet Treat Shop Coloring Pages: Bear Honey Shops & Candy Stores",
-  description: "Satisfy your sweet tooth with honey shop and candy store coloring pages! Cute bears running honey shops, candy-filled shelves, and sweet treat displays. Free printable JPG downloads.",
+  description: "Satisfy your sweet tooth with honey shop and candy store coloring pages! Cute bears running honey shops, candy-filled shelves, and sweet treat displays. Free printable image downloads.",
   path: "/blog/honey-sweet-treat-coloring-pages",
 });
 
@@ -19,9 +19,9 @@ const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   headline: "Honey & Sweet Treat Shop Coloring Pages: Bear Honey Shops & Candy Stores",
-  description: "Satisfy your sweet tooth with honey shop and candy store coloring pages! Cute bears running honey shops, candy-filled shelves, and sweet treat displays. Free printable JPG downloads.",
+  description: "Satisfy your sweet tooth with honey shop and candy store coloring pages! Cute bears running honey shops, candy-filled shelves, and sweet treat displays. Free printable image downloads.",
   datePublished: "2026-07-18",
-  dateModified: "2026-07-18",
+  dateModified: "2026-10-21",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "honey shop coloring pages, candy store coloring pages, sweet treat coloring, bear honey shop, free printable honey coloring, cute food coloring pages",
@@ -36,7 +36,7 @@ export default function BlogPost() {
       />
       <article className="page-container py-12 sm:py-16">
         <div className="max-w-3xl mx-auto">
-          
+
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
             <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
@@ -45,10 +45,10 @@ export default function BlogPost() {
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Honey & Sweet Treat Shop Coloring Pages: Bear Honey Shops & Candy Stores</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-18 — 8 min read</p>
           <AdBanner slot="blog-top" className="mb-8" />
-          
+
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">
-              Is there anything sweeter than a tiny bear running a honey shop? Shelves lined with golden jars, honeycomb dripping with sweetness, and the warm amber glow of a shop dedicated to nature's most delightful treat. Our honey and sweet treat shop coloring pages capture the irresistible charm of these sugary storefronts, starring adorable animal shopkeepers. Every page is a free JPG download — indulge your sweet tooth without a single calorie.
+              Is there anything sweeter than a tiny bear running a honey shop? Shelves lined with golden jars, honeycomb dripping with sweetness, and the warm amber glow of a shop dedicated to nature's most delightful treat. Our honey and sweet treat shop coloring pages capture the irresistible charm of these sugary storefronts, starring adorable animal shopkeepers. Every page is a free image download — indulge your sweet tooth without a single calorie.
             </p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
@@ -93,7 +93,7 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
             <div className="space-y-3 not-prose mb-8">
               {[
-                { q: "Are honey and sweet shop coloring pages free?", a: "Yes! All our honey shop and sweet treat coloring pages are 100% free to download as JPGs. No sign-up, no subscription, no payment. Download, print, and color as many as you would like." },
+                { q: "Are honey and sweet shop coloring pages free?", a: "Yes! All our honey shop and sweet treat coloring pages are 100% free to download as images. No sign-up, no subscription, no payment. Download, print, and color as many as you would like." },
                 { q: "What colors should I use for realistic honey?", a: "For realistic honey, use layers of Goldenrod, Yellow Ochre, and Light Umber with Prismacolor pencils. Add a touch of white gel pen for the glossy highlight on glass jars. Honeycomb looks best in alternating warm yellow and pale amber tones." },
                 { q: "What age are sweet shop pages best for?", a: "Sweet shop and candy store pages are universally loved from ages 3 to adult. Simpler honey shop designs suit preschoolers, while detailed candy store interiors with many small elements appeal to older children and adult colorists." },
                 { q: "Can I use these for a candy-themed birthday party?", a: "Absolutely! Print honey shop or candy store coloring pages as party activities for sweet-themed birthday parties. They double as party favors — guests can take their colored pages home." },
@@ -117,7 +117,7 @@ export default function BlogPost() {
               Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">full collection of 300+ free printable coloring pages</Link>.
             </p>
           </div>
-          
+
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-6">Related Coloring Pages</h2>
             <RelatedArticles categoryId="bakery-coloring" type="coloring" count={6} title="Coloring Pages You'll Love" />

@@ -68,17 +68,17 @@ blogPosts.forEach(p => { p.title = cleanTitle(p.title, p.slug); });
 
 const descTemplates = [
   'Free printable coloring page featuring {scene}. Download and print instantly at Tiny Animal Worlds.',
-  'Cute coloring page of {scene}. Perfect for kids and adults — free JPG download!',
+  'Cute coloring page of {scene}. Perfect for kids and adults — free image download!',
   'Adorable printable coloring page: {scene}. Relax and enjoy this cozy scene today.',
-  'Download this free coloring page of {scene}. High-quality JPG for all ages.',
+  'Download this free coloring page of {scene}. High-quality image for all ages.',
   'Cozy coloring page with {scene}. Print at home and start coloring for free!',
   '{scene} — a free printable coloring page from Tiny Animal Worlds. Download now!',
-  'Free JPG coloring page: {scene}. Great for creative fun and relaxation.',
+  'Free image coloring page: {scene}. Great for creative fun and relaxation.',
   'Printable coloring page featuring {scene}. Download, print, and color today!',
   'Free download: {scene} coloring page. Cute, cozy, and ready to print.',
-  'Coloring page of {scene}. Free printable JPG — perfect for kids, teens, and adults.',
+  'Coloring page of {scene}. Free printable image — perfect for kids, teens, and adults.',
   'Relaxing coloring page: {scene}. Download this free printable at Tiny Animal Worlds.',
-  'Free printable {scene}. A cozy coloring page for all ages. Download JPG now!',
+  'Free printable {scene}. A cozy coloring page for all ages. Download image now!',
 ];
 
 function description(title, index) {
@@ -123,11 +123,11 @@ function assignBoard(slug, category) {
 
 function pinterestKeywords(title) {
   const base = title.replace(/ Coloring Page$/i, '').toLowerCase();
-  return base.split(' ').join(', ') + ', coloring page, free printable, cute coloring, JPG download, Tiny Animal Worlds';
+  return base.split(' ').join(', ') + ', coloring page, free printable, cute coloring, image download, Tiny Animal Worlds';
 }
 
 function altText(title) {
-  return 'Free printable coloring page: ' + title.toLowerCase() + '. Cute JPG download for kids and adults from Tiny Animal Worlds.';
+  return 'Free printable coloring page: ' + title.toLowerCase() + '. Cute image download for kids and adults from Tiny Animal Worlds.';
 }
 
 // Build
@@ -148,7 +148,7 @@ coloringPages.forEach((p, i) => {
 categories.forEach(c => {
   pins.push({
     title: c.title,
-    description: 'Browse our ' + c.title.toLowerCase() + ' collection! Free printable JPG downloads for kids and adults.',
+    description: 'Browse our ' + c.title.toLowerCase() + ' collection! Free printable image downloads for kids and adults.',
     link: BASE_URL + '/category/' + c.slug,
     board: assignBoard(c.slug, c.category || ''),
     keywords: c.title.toLowerCase() + ', coloring pages, free printable, category',

@@ -1,0 +1,74 @@
+[
+  {
+    "request": "https://tinyanimalworlds.com/",
+    "headers": "HTTP/2 200 \ndate: Wed, 21 Oct 2026 12:43:45 GMT\ncontent-type: text/html; charset=utf-8",
+    "canonical": [
+      "https://tinyanimalworlds.com"
+    ],
+    "bytes": 314251
+  },
+  {
+    "request": "https://tinyanimalworlds.com/robots.txt",
+    "headers": "HTTP/2 200 \ndate: Wed, 21 Oct 2026 12:43:47 GMT\ncontent-type: text/plain; charset=utf-8",
+    "canonical": [],
+    "bytes": 108
+  },
+  {
+    "request": "https://tinyanimalworlds.com/sitemap.xml",
+    "headers": "HTTP/2 200 \ndate: Wed, 21 Oct 2026 12:43:49 GMT\ncontent-type: application/xml",
+    "canonical": [],
+    "bytes": 762625
+  },
+  {
+    "request": "https://tinyanimalworlds.com/terms",
+    "headers": "HTTP/2 200 \ndate: Wed, 21 Oct 2026 12:43:52 GMT\ncontent-type: text/html; charset=utf-8",
+    "canonical": [
+      "https://tinyanimalworlds.com/terms"
+    ],
+    "bytes": 40972
+  },
+  {
+    "request": "https://tinyanimalworlds.com/terms-of-service",
+    "headers": "HTTP/2 200 \ndate: Wed, 21 Oct 2026 12:43:53 GMT\ncontent-type: text/html; charset=utf-8",
+    "canonical": [
+      "https://tinyanimalworlds.com/terms-of-service"
+    ],
+    "bytes": 41730
+  },
+  {
+    "request": "https://www.tinyanimalworlds.com/",
+    "headers": "HTTP/2 103 \nHTTP/2 200 \ndate: Wed, 21 Oct 2026 12:43:55 GMT\ncontent-type: text/html; charset=utf-8",
+    "canonical": [
+      "https://tinyanimalworlds.com"
+    ],
+    "bytes": 314251
+  },
+  {
+    "request": "https://www.tinyanimalworlds.com/robots.txt",
+    "headers": "HTTP/2 200 \ndate: Wed, 21 Oct 2026 12:43:57 GMT\ncontent-type: text/plain; charset=utf-8",
+    "canonical": [],
+    "bytes": 108
+  },
+  {
+    "request": "https://www.tinyanimalworlds.com/sitemap.xml",
+    "headers": "HTTP/2 200 \ndate: Wed, 21 Oct 2026 12:43:58 GMT\ncontent-type: application/xml",
+    "canonical": [],
+    "bytes": 762625
+  },
+  {
+    "request": "https://www.tinyanimalworlds.com/terms",
+    "headers": "HTTP/2 200 \ndate: Wed, 21 Oct 2026 12:44:02 GMT\ncontent-type: text/html; charset=utf-8",
+    "canonical": [
+      "https://tinyanimalworlds.com/terms"
+    ],
+    "bytes": 40972
+  },
+  {
+    "request": "https://www.tinyanimalworlds.com/terms-of-service",
+    "headers": "HTTP/2 200 \ndate: Wed, 21 Oct 2026 12:44:04 GMT\ncontent-type: text/html; charset=utf-8",
+    "canonical": [
+      "https://tinyanimalworlds.com/terms-of-service"
+    ],
+    "bytes": 41730
+  }
+]

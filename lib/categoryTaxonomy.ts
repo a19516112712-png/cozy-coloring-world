@@ -1,4 +1,4 @@
-import { coloringPages, type ColoringPage } from "@/data/coloring-pages";
+import { allColoringPages as coloringPages, type ColoringPage } from "@/lib/coloringCatalog";
 
 // Public category slugs are the canonical IDs. Keep legacy resource IDs as
 // explicit aliases; the broad "cozy-coloring" bucket is deliberately NOT one.

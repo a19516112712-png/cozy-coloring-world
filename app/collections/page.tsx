@@ -8,7 +8,7 @@ import { collections } from "@/data/collections";
 
 export const metadata: Metadata = generatePageMetadata({
   title: "Coloring Page Collections | Themed Bundles for Kids & Adults | Tiny Animal Worlds",
-  description: "Browse curated collections of themed coloring pages — foxes, bunnies, bears, cottagecore scenes, and more. Free printable JPG bundles organized by theme for easy discovery.",
+  description: "Browse curated collections of themed coloring pages — foxes, bunnies, bears, cottagecore scenes, and more. Free printable image bundles organized by theme for easy discovery.",
   path: "/collections",
 });
 
@@ -59,13 +59,13 @@ export default function CollectionsPage() {
             Coloring Page Collections 📚
           </h1>
           <p className="mt-3 text-cocoa/60 max-w-2xl mx-auto text-lg">
-            Browse our curated collections of themed coloring pages. Each collection groups related pages together so you can explore entire themes — from foxes and bunnies to cottagecore villages and seasonal scenes. All pages are free printable JPGs.
+            Browse our curated collections of themed coloring pages. Each collection groups related pages together so you can explore entire themes — from foxes and bunnies to cottagecore villages and seasonal scenes. All pages are free printable images.
           </p>
           <div className="mt-4 flex flex-wrap justify-center gap-3">
             <span className="text-sm font-medium text-rose bg-rose/10 px-4 py-1.5 rounded-pill">
               {collections.length} themed collections
             </span>
-            <span className="text-sm text-cocoa/40">📥 Free JPG downloads</span>
+            <span className="text-sm text-cocoa/40">📥 Free image downloads</span>
           </div>
         </div>
 

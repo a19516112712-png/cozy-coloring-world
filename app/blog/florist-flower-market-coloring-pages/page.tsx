@@ -11,7 +11,7 @@ export const metadata: Metadata = generatePageMetadata({
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Florist & Flower Market Coloring Pages: Free Printable Blooming Shop Scenes",
-  description: "Step into charming florist shops and flower markets! Adorable animal florists arranging bouquets, colorful flower stalls, and blooming storefronts. Free printable JPG coloring pages.",
+  description: "Step into charming florist shops and flower markets! Adorable animal florists arranging bouquets, colorful flower stalls, and blooming storefronts. Free printable image coloring pages.",
   path: "/blog/florist-flower-market-coloring-pages",
 });
 
@@ -19,9 +19,9 @@ const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   headline: "Florist & Flower Market Coloring Pages: Free Printable Blooming Shop Scenes",
-  description: "Step into charming florist shops and flower markets! Adorable animal florists arranging bouquets, colorful flower stalls, and blooming storefronts. Free printable JPG coloring pages.",
+  description: "Step into charming florist shops and flower markets! Adorable animal florists arranging bouquets, colorful flower stalls, and blooming storefronts. Free printable image coloring pages.",
   datePublished: "2026-07-14",
-  dateModified: "2026-07-14",
+  dateModified: "2026-10-21",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "florist coloring pages, flower market coloring pages, flower shop coloring, free printable florist coloring, cute animal florist, bouquet coloring pages",
@@ -36,7 +36,7 @@ export default function BlogPost() {
       />
       <article className="page-container py-12 sm:py-16">
         <div className="max-w-3xl mx-auto">
-          
+
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
             <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
@@ -45,10 +45,10 @@ export default function BlogPost() {
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Florist & Flower Market Coloring Pages: Free Printable Blooming Shop Scenes</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-14 — 8 min read</p>
           <AdBanner slot="blog-top" className="mb-8" />
-          
+
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">
-              Is there any shop more delightful than a florist? Buckets of fresh blooms spilling onto the sidewalk, the sweet fragrance of roses and lavender in the air, and the quiet artistry of arranging stems into beautiful bouquets. Our florist and flower market coloring pages capture all the charm of these beloved neighborhood shops, starring adorable animal florists tending to their colorful displays. Each page is a free JPG download, ready to blossom with your colors.
+              Is there any shop more delightful than a florist? Buckets of fresh blooms spilling onto the sidewalk, the sweet fragrance of roses and lavender in the air, and the quiet artistry of arranging stems into beautiful bouquets. Our florist and flower market coloring pages capture all the charm of these beloved neighborhood shops, starring adorable animal florists tending to their colorful displays. Each page is a free image download, ready to blossom with your colors.
             </p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
@@ -93,7 +93,7 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
             <div className="space-y-3 not-prose mb-8">
               {[
-                { q: "Are these florist coloring pages free?", a: "Yes! Every florist and flower market coloring page is 100% free to download as a JPG. No sign-up, subscription, or payment required. Download and print as many as you would like." },
+                { q: "Are these florist coloring pages free?", a: "Yes! Every florist and flower market coloring page is 100% free to download as a image. No sign-up, subscription, or payment required. Download and print as many as you would like." },
                 { q: "What age group are florist pages suitable for?", a: "Our florist pages range from simple designs for children ages 5 and up to more detailed market scenes that teens and adults will enjoy. Everyone can find a page at their comfort level." },
                 { q: "Can I use these for a flower-themed party or event?", a: "Absolutely! Print multiple copies of our florist pages for flower-themed birthday parties, bridal showers, garden club meetings, or classroom spring activities. They make wonderful party activities." },
                 { q: "How should I display my colored florist pages?", a: "Framed florist coloring pages make beautiful home decor, especially in kitchens, bathrooms, and entryways. Group several flower-themed pages in matching frames for a gallery wall effect." },
@@ -114,10 +114,10 @@ export default function BlogPost() {
             Love flowers? You will adore our <Link prefetch={false} href="/blog/garden-coloring-pages" className="text-rose hover:underline">garden coloring pages</Link> featuring outdoor flower gardens, and our <Link prefetch={false} href="/blog" className="text-rose hover:underline">spring garden collection</Link>. For more shop-themed pages, explore our <Link prefetch={false} href="/blog" className="text-rose hover:underline">cozy shop coloring pages</Link>.
             </p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">full collection of 300+ free printable coloring pages</Link> — every page is a free JPG download.
+              Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">full collection of 300+ free printable coloring pages</Link> — every page is a free image download.
             </p>
           </div>
-          
+
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-6">Related Coloring Pages</h2>
             <RelatedArticles categoryId="garden-coloring" type="coloring" count={6} title="Coloring Pages You'll Love" />

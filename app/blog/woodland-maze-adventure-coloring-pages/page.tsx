@@ -9,9 +9,9 @@ import RelatedArticles from "@/components/RelatedArticles";
 export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/1_Hidden_Woodland_Adventure_Vill.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Woodland Maze and Adventure Coloring Pages: Free Printable JPG Downloads", description: "Embark on a coloring adventure with woodland maze and exploration pages! Hidden forests, secret trails, mystery paths, and lost route discoveries. Free printable JPG downloads.", path: "/blog/woodland-maze-adventure-coloring-pages" });
+  imageHeight: 1500, title: "Woodland Maze and Adventure Coloring Pages: Free Printable image Downloads", description: "Embark on a coloring adventure with woodland maze and exploration pages! Hidden forests, secret trails, mystery paths, and lost route discoveries. Free printable image downloads.", path: "/blog/woodland-maze-adventure-coloring-pages" });
 
-const blogSchema = { "@context": "https://schema.org", "@type": "BlogPosting", headline: "Woodland Maze and Adventure Coloring Pages: Free Printable JPG Downloads", description: "Embark on a coloring adventure with woodland maze and exploration pages! Hidden forests, secret trails, mystery paths, and lost route discoveries. Free printable JPG downloads.", datePublished: "2026-06-01", dateModified: "2026-06-01", author: { "@type": "Organization", name: "Tiny Animal Worlds" }, publisher: { "@type": "Organization", name: "Tiny Animal Worlds" }, keywords: "woodland maze coloring pages, forest adventure coloring, hidden trail coloring, mystery path printable, secret garden coloring" };
+const blogSchema = { "@context": "https://schema.org", "@type": "BlogPosting", headline: "Woodland Maze and Adventure Coloring Pages: Free Printable image Downloads", description: "Embark on a coloring adventure with woodland maze and exploration pages! Hidden forests, secret trails, mystery paths, and lost route discoveries. Free printable image downloads.", datePublished: "2026-06-01", dateModified: "2026-10-21", author: { "@type": "Organization", name: "Tiny Animal Worlds" }, publisher: { "@type": "Organization", name: "Tiny Animal Worlds" }, keywords: "woodland maze coloring pages, forest adventure coloring, hidden trail coloring, mystery path printable, secret garden coloring" };
 
 export default function BlogPost() {
   const faqs = [ { q: "What are woodland maze and adventure coloring pages?", a: "These unique coloring pages combine detailed woodland scenes with exploration and puzzle elements. Each page features a hidden, secret, mystery, or lost woodland location such as adventure villages, story trails, compass trails, exploration bases, and hidden crossings." },
@@ -23,7 +23,7 @@ export default function BlogPost() {
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Woodland Maze and Adventure Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 9 min read</p>
           <AdBanner slot="blog-top" className="mb-8" />
-          <div className="prose prose-cocoa max-w-none"><p className="text-lg text-cocoa/70 leading-relaxed mb-6">Embark on a coloring adventure with woodland maze and exploration pages! Hidden forests, secret trails, mystery paths, and lost route discoveries. Free printable JPG downloads....</p>
+          <div className="prose prose-cocoa max-w-none"><p className="text-lg text-cocoa/70 leading-relaxed mb-6">Embark on a coloring adventure with woodland maze and exploration pages! Hidden forests, secret trails, mystery paths, and lost route discoveries. Free printable image downloads....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>

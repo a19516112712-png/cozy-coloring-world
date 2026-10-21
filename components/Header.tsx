@@ -21,7 +21,7 @@ export default function Header() {
           <Link prefetch={false} href="/" className="flex items-center gap-2 group">
             <span className="text-2xl">🎨</span>
             <span className="text-lg font-bold text-cocoa tracking-tight">
-              Cozy Coloring <span className="text-rose">World</span>
+              Tiny Animal <span className="text-rose">Worlds</span>
             </span>
           </Link>
 

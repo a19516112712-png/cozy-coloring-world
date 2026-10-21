@@ -47,7 +47,7 @@ export default function EducationalPurposePage() {
             </div>
             <div className="bg-cream/50 rounded-xl p-5">
               <h3 className="font-semibold text-cocoa mb-1">🎨 Coloring Pages</h3>
-              <p className="text-sm text-cocoa/70">Printable JPG pages are organized by theme and difficulty so visitors can choose a design with the level of detail they prefer. Explore <Link prefetch={false} href="/categories" className="text-rose hover:underline">all categories</Link>.</p>
+              <p className="text-sm text-cocoa/70">Printable image pages are organized by theme and difficulty so visitors can choose a design with the level of detail they prefer. Explore <Link prefetch={false} href="/categories" className="text-rose hover:underline">all categories</Link>.</p>
             </div>
             <div className="bg-cream/50 rounded-xl p-5">
               <h3 className="font-semibold text-cocoa mb-1">📝 Blog Articles</h3>

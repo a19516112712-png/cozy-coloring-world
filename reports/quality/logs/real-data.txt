@@ -1,0 +1,23 @@
+
+> cozy-coloring-world@1.0.0 check:content
+> node scripts/quality/check-content.cjs
+
+{
+  "coloring": 2026,
+  "wordSearch": 2099,
+  "blogs": 196,
+  "realPuzzlesPassed": 2099,
+  "wordPlacements": 20981,
+  "deterministicRuns": 4198,
+  "inheritedWordSearchNoindex": 551,
+  "coloringIndexEligible": 2024,
+  "wordSearchIndexEligible": 1548,
+  "duplicateWordListGroups": 319,
+  "semanticReviewCandidates": 2005,
+  "titleReviewCandidates": 443,
+  "changedColoringRecords": 2026,
+  "changedWordSearchRecords": 84,
+  "changedColoringTitles": 44,
+  "knownIssues": 1,
+  "errors": 0
+}

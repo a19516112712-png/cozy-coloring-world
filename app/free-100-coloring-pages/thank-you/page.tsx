@@ -6,7 +6,7 @@ export const metadata: Metadata = {
     absolute: "Browse Free Coloring Pages | Tiny Animal Worlds",
   },
   description:
-    "Browse the free coloring library and download individual printable JPG pages.",
+    "Browse the free coloring library and download individual printable image pages.",
   robots: {
     index: false,
     follow: false,
@@ -41,7 +41,7 @@ export default function FreeColoringPackThankYouPage() {
               Browse the Free Coloring Library
             </h1>
             <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-cocoa/70 sm:text-lg">
-              A bundled 100-page PDF is not currently available. You can browse the public library and download individual printable JPG pages instead.
+              Browse the public library and choose individual printable images. Each resource page identifies its available format and preview.
             </p>
 
             <Link
@@ -59,7 +59,7 @@ export default function FreeColoringPackThankYouPage() {
                 Cozy animal illustrations made for relaxing creative time.
               </p>
               <p className="mt-4 text-sm leading-relaxed text-cocoa/70">
-                Open any resource page to download the available JPG file for printing.
+                Open any resource page to download the available image file for printing.
               </p>
             </div>
           </div>

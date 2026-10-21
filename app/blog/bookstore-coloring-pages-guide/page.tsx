@@ -12,7 +12,7 @@ export const metadata: Metadata = generatePageMetadata({
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Fall in love with our bookstore coloring pages! Charming bookshops, magical libraries, and cozy reading corners",
-  description: "Fall in love with our bookstore coloring pages! Charming bookshops, magical libraries, and cozy reading corners. Free printable JPG downloads for book lovers.",
+  description: "Fall in love with our bookstore coloring pages! Charming bookshops, magical libraries, and cozy reading corners. Free printable image downloads for book lovers.",
   path: "/blog/bookstore-coloring-pages-guide",
 });
 
@@ -20,9 +20,9 @@ const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   headline: "Bookstore Coloring Pages: Cozy Bookshop and Library Scenes to Color",
-  description: "Fall in love with our bookstore coloring pages! Charming bookshops, magical libraries, and cozy reading corners. Free printable JPG downloads for book lovers.",
+  description: "Fall in love with our bookstore coloring pages! Charming bookshops, magical libraries, and cozy reading corners. Free printable image downloads for book lovers.",
   datePublished: "2026-07-06",
-  dateModified: "2026-07-06",
+  dateModified: "2026-10-21",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "bookstore, coloring pages, free printable, bookstore, coloring, pages, guide",
@@ -38,7 +38,7 @@ export default function BlogPost() {
       />
       <article className="page-container py-12 sm:py-16">
         <div className="max-w-3xl mx-auto">
-          
+
           <nav className="mb-6 text-sm">
             <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
@@ -162,7 +162,7 @@ export default function BlogPost() {
             </div>
           </section>
 
-          
+
           {/* You May Also Like */}
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-6">You May Also Like</h2>

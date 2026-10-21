@@ -11,7 +11,7 @@ export const metadata: Metadata = generatePageMetadata({
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Bookstore Coloring Pages: Free Printable Cozy Bookshop and Library Scenes",
-  description: "Get lost in the pages of our bookstore coloring pages! Charming bookshops, magical libraries, and cozy reading corners, free JPG downloads for book lovers who love to color.",
+  description: "Get lost in the pages of our bookstore coloring pages! Charming bookshops, magical libraries, and cozy reading corners, free image downloads for book lovers who love to color.",
   path: "/blog/bookstore-coloring-pages-blog",
 });
 
@@ -19,9 +19,9 @@ const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   headline: "Bookstore Coloring Pages: Free Printable Cozy Bookshop and Library Scenes",
-  description: "Get lost in the pages of our bookstore coloring pages! Charming bookshops, magical libraries, and cozy reading corners, free JPG downloads for book lovers who love to color.",
+  description: "Get lost in the pages of our bookstore coloring pages! Charming bookshops, magical libraries, and cozy reading corners, free image downloads for book lovers who love to color.",
   datePublished: "2026-06-24",
-  dateModified: "2026-06-24",
+  dateModified: "2026-10-21",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "bookstore coloring pages, library coloring printable free, bookshop coloring, cozy library coloring, free book-themed coloring pages",
@@ -36,7 +36,7 @@ export default function BlogPost() {
       />
       <article className="page-container py-12 sm:py-16">
         <div className="max-w-3xl mx-auto">
-          
+
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
             <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
@@ -46,7 +46,7 @@ export default function BlogPost() {
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-24 - 8 min read</p>
           <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
-            <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Get lost in the pages of our bookstore coloring pages! Charming bookshops, magical libraries, and cozy reading corners, free JPG downloads for book lovers who love to color.</p>
+            <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Get lost in the pages of our bookstore coloring pages! Charming bookshops, magical libraries, and cozy reading corners, free image downloads for book lovers who love to color.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
@@ -69,7 +69,7 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
             <div className="space-y-3 not-prose mb-8">
               {[
-                { q: "Are these coloring pages really free?", a: "Yes, absolutely! Every coloring page on our website is 100% free to download as a JPG file. No sign-up, no subscription, no payment required ever." },
+                { q: "Are these coloring pages really free?", a: "Yes, absolutely! Every coloring page on our website is 100% free to download as a image file. No sign-up, no subscription, no payment required ever." },
                 { q: "What paper should I use for printing?", a: "Standard 8.5x11 inch letter paper or A4 works great for crayons and colored pencils. For markers or watercolors, use cardstock (80lb minimum) to prevent bleed-through." },
                 { q: "Can I use these in my classroom?", a: "Absolutely! Teachers are welcome to print our coloring pages for classroom use. We have designs suitable for preschool through elementary ages." },
                 { q: "Can I share my finished pages online?", a: "We love seeing your creativity! Share on Instagram, Pinterest, or Facebook and tag us. Link back to our site so others can download originals." },
@@ -87,10 +87,10 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore More Free Coloring Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">Book lovers will also adore our reading nook coloring pages, rainy day coloring collection, and coffee shop scenes. Explore all 180+ free printable coloring pages and find your next chapter in coloring creativity.</p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Ready to start your coloring adventure? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 180+ free printable coloring pages</Link>, or explore our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> to find exactly what you are looking for. Every page is a free JPG download with no catch.
+              Ready to start your coloring adventure? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 180+ free printable coloring pages</Link>, or explore our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> to find exactly what you are looking for. Every page is a free image download with no catch.
             </p>
           </div>
-          
+
           {/* Related Coloring Pages */}
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-6">Related Coloring Pages</h2>

@@ -26,10 +26,10 @@ export default function CookiePolicyPage() {
           <section>
             <h2 className="text-xl font-semibold text-cocoa">1. What Are Cookies?</h2>
             <p className="text-cocoa/70 leading-relaxed">
-              Cookies are small text files that are placed on your computer or mobile device when 
-              you visit a website. They are widely used to make websites work more efficiently, 
-              provide analytical information, and deliver personalized advertising. Cookies may be 
-              &quot;persistent&quot; (remaining on your device until they expire or are deleted) 
+              Cookies are small text files that are placed on your computer or mobile device when
+              you visit a website. They are widely used to make websites work more efficiently,
+              provide analytical information, and deliver personalized advertising. Cookies may be
+              &quot;persistent&quot; (remaining on your device until they expire or are deleted)
               or &quot;session&quot; cookies (deleted when you close your browser).
             </p>
           </section>
@@ -44,8 +44,8 @@ export default function CookiePolicyPage() {
               <div className="bg-cream/50 rounded-xl p-4">
                 <h3 className="font-semibold text-cocoa">Essential Cookies</h3>
                 <p className="text-sm text-cocoa/70">
-                  These cookies are necessary for the Site to function properly. They enable core 
-                  functionality such as page navigation and access to secure areas. The Site cannot 
+                  These cookies are necessary for the Site to function properly. They enable core
+                  functionality such as page navigation and access to secure areas. The Site cannot
                   function properly without these cookies.
                 </p>
               </div>
@@ -53,9 +53,9 @@ export default function CookiePolicyPage() {
               <div className="bg-cream/50 rounded-xl p-4">
                 <h3 className="font-semibold text-cocoa">Analytics Cookies (Google Analytics)</h3>
                 <p className="text-sm text-cocoa/70">
-                  We use Google Analytics to collect information about how visitors use our Site. 
-                  These cookies help us understand which pages are most popular, how visitors 
-                  navigate the Site, and how we can improve the user experience. The information 
+                  We use Google Analytics to collect information about how visitors use our Site.
+                  These cookies help us understand which pages are most popular, how visitors
+                  navigate the Site, and how we can improve the user experience. The information
                   collected is aggregated and anonymous. Google Analytics cookies include:{" "}
                   <code className="text-xs bg-white px-1 rounded">_ga</code>,{" "}
                   <code className="text-xs bg-white px-1 rounded">_gid</code>,{" "}
@@ -66,10 +66,10 @@ export default function CookiePolicyPage() {
               <div className="bg-cream/50 rounded-xl p-4">
                 <h3 className="font-semibold text-cocoa">Advertising Cookies (Google AdSense)</h3>
                 <p className="text-sm text-cocoa/70">
-                  We use Google AdSense to display advertisements. Google and its partners use 
-                  cookies to serve ads based on your prior visits to our Site and other websites. 
-                  These cookies help make advertising more relevant and limit the number of times 
-                  you see the same ad. Google AdSense may use the DoubleClick cookie and other 
+                  Eligible content pages include Google AdSense code. Ads may be served when enabled by Google and applicable consent settings. Google and its partners use
+                  cookies to serve ads based on your prior visits to our Site and other websites.
+                  These cookies help make advertising more relevant and limit the number of times
+                  you see the same ad. Google AdSense may use the DoubleClick cookie and other
                   advertising cookies.
                 </p>
               </div>
@@ -79,13 +79,12 @@ export default function CookiePolicyPage() {
           <section>
             <h2 className="text-xl font-semibold text-cocoa">3. Third-Party Cookies</h2>
             <p className="text-cocoa/70 leading-relaxed">
-              In addition to our own cookies, we may also use various third-party cookies to report 
+              In addition to our own cookies, we may also use various third-party cookies to report
               usage statistics and deliver advertisements. These third-party services include:
             </p>
             <ul className="space-y-1 text-cocoa/70">
               <li><strong>Google Analytics</strong> — Analytics and performance measurement</li>
               <li><strong>Google AdSense</strong> — Advertising delivery and measurement</li>
-              <li><strong>Google Ad Manager</strong> — Ad serving and frequency capping</li>
             </ul>
           </section>
 
@@ -96,18 +95,18 @@ export default function CookiePolicyPage() {
             </p>
             <ul className="space-y-2 text-cocoa/70">
               <li>
-                <strong>Browser Settings:</strong> Most web browsers allow you to manage your cookie 
-                preferences. You can usually find these settings in the &quot;Options,&quot; 
-                &quot;Preferences,&quot; or &quot;Settings&quot; menu. You can set your browser to 
+                <strong>Browser Settings:</strong> Most web browsers allow you to manage your cookie
+                preferences. You can usually find these settings in the &quot;Options,&quot;
+                &quot;Preferences,&quot; or &quot;Settings&quot; menu. You can set your browser to
                 refuse cookies, delete cookies, or alert you when cookies are being sent.
               </li>
               <li>
-                <strong>Google Analytics Opt-out:</strong> You can opt out of Google Analytics by 
+                <strong>Google Analytics Opt-out:</strong> You can opt out of Google Analytics by
                 installing the{" "}
                 <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer" className="text-rose hover:underline">Google Analytics Opt-out Browser Add-on</a>.
               </li>
               <li>
-                <strong>Advertising Opt-out:</strong> You can opt out of personalized advertising 
+                <strong>Advertising Opt-out:</strong> You can opt out of personalized advertising
                 from Google by visiting{" "}
                 <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener noreferrer" className="text-rose hover:underline">Google Ads Settings</a>.{" "}
                 You can also opt out of many third-party advertising cookies through{" "}
@@ -119,8 +118,8 @@ export default function CookiePolicyPage() {
 
             <div className="bg-rose/10 rounded-xl p-4 mt-4 border border-rose/20">
               <p className="text-sm text-cocoa/80">
-                <strong>⚠️ Important:</strong> Disabling certain cookies may affect the functionality 
-                of the Site and your ability to access all features. Essential cookies cannot be 
+                <strong>⚠️ Important:</strong> Disabling certain cookies may affect the functionality
+                of the Site and your ability to access all features. Essential cookies cannot be
                 disabled as they are required for the Site to work properly.
               </p>
             </div>
@@ -129,9 +128,9 @@ export default function CookiePolicyPage() {
           <section>
             <h2 className="text-xl font-semibold text-cocoa">5. Do Not Track Signals</h2>
             <p className="text-cocoa/70 leading-relaxed">
-              Some browsers have a &quot;Do Not Track&quot; feature that signals to websites that 
-              you do not want to have your online activity tracked. Our Site currently does not 
-              respond to Do Not Track signals. However, you can use the cookie management options 
+              Some browsers have a &quot;Do Not Track&quot; feature that signals to websites that
+              you do not want to have your online activity tracked. Our Site currently does not
+              respond to Do Not Track signals. However, you can use the cookie management options
               described above to control tracking.
             </p>
           </section>
@@ -139,8 +138,8 @@ export default function CookiePolicyPage() {
           <section>
             <h2 className="text-xl font-semibold text-cocoa">6. Changes to This Cookie Policy</h2>
             <p className="text-cocoa/70 leading-relaxed">
-              We may update this Cookie Policy from time to time to reflect changes in our practices 
-              or applicable laws. Changes will be posted on this page with an updated &quot;Last 
+              We may update this Cookie Policy from time to time to reflect changes in our practices
+              or applicable laws. Changes will be posted on this page with an updated &quot;Last
               Updated&quot; date. We encourage you to review this page periodically.
             </p>
           </section>

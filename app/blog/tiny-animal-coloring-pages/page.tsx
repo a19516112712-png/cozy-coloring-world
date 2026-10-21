@@ -11,7 +11,7 @@ export const metadata: Metadata = generatePageMetadata({
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Tiny Animal Coloring Pages: Free Printable Miniature World Scenes",
-  description: "Discover enchanting tiny animal coloring pages featuring miniature villages, mushroom houses, and adorable woodland creatures. Free printable JPG downloads for all ages!",
+  description: "Discover enchanting tiny animal coloring pages featuring miniature villages, mushroom houses, and adorable woodland creatures. Free printable image downloads for all ages!",
   path: "/blog/tiny-animal-coloring-pages",
 });
 
@@ -19,12 +19,12 @@ export default function BlogPost() {
   const title = "Tiny Animal Coloring Pages: Free Printable Miniature World Scenes";
   const date = "2026-06-10";
 
-  
+
 const blogSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Tiny Animal Coloring Pages: Free Printable Miniature World Scenes",
-  "description": "Discover enchanting tiny animal coloring pages featuring miniature villages, mushroom houses, and adorable woodland creatures. Free printable JPG downloads for all ages!",
+  "description": "Discover enchanting tiny animal coloring pages featuring miniature villages, mushroom houses, and adorable woodland creatures. Free printable image downloads for all ages!",
   "url": "https://tinyanimalworlds.com/blog/tiny-animal-coloring-pages",
   "datePublished": "2026-06-10",
   "dateModified": "2026-06-10",
@@ -60,7 +60,7 @@ const breadcrumbSchema = generateBreadcrumbSchema([
     />
     <article className="page-container py-12 sm:py-16">
       <div className="max-w-3xl mx-auto">
-          
+
         <nav className="mb-6 text-sm">
           <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
           <span className="mx-2 text-cocoa/30">/</span>
@@ -74,7 +74,7 @@ const breadcrumbSchema = generateBreadcrumbSchema([
         <AdBanner slot="blog-top" className="mb-8" />
 
         <div className="prose prose-cocoa max-w-none">
-          <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Discover enchanting tiny animal coloring pages featuring miniature villages, mushroom houses, and adorable woodland creatures. Free printable JPG downloads for all ages!</p>
+          <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Discover enchanting tiny animal coloring pages featuring miniature villages, mushroom houses, and adorable woodland creatures. Free printable image downloads for all ages!</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
@@ -84,7 +84,7 @@ const breadcrumbSchema = generateBreadcrumbSchema([
             Coloring has become one of the most beloved creative activities for people of all ages. Whether you are looking for a relaxing evening activity, a classroom resource, or quality family time, our collection of free printable coloring pages delivers. Each design is carefully crafted with bold, clear outlines that work beautifully with crayons, colored pencils, markers, and gel pens.
           </p>
           <p className="text-cocoa/75 leading-relaxed mb-4">
-            What makes our coloring pages different? Every single one is completely free — no sign-up, no subscription, no hidden costs. Just download the JPG, print, and start coloring. We believe creativity should be accessible to everyone, which is why we have built a collection of over 180 unique designs spanning cozy, cottagecore, kawaii, and fantasy themes.
+            What makes our coloring pages different? Every single one is completely free — no sign-up, no subscription, no hidden costs. Just download the image, print, and start coloring. We believe creativity should be accessible to everyone, which is why we have built a collection of over 180 unique designs spanning cozy, cottagecore, kawaii, and fantasy themes.
           </p>
 
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">How to Get the Best Coloring Results</h2>
@@ -122,7 +122,7 @@ const breadcrumbSchema = generateBreadcrumbSchema([
           </p>
         </div>
 
-        
+
           {/* Related Coloring Pages */}
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-6">Related Coloring Pages</h2>

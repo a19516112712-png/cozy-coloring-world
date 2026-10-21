@@ -42,7 +42,7 @@ export default function BlogPost() {
       <AdBanner slot="blog-top" className="mb-8" />
       <div className="prose prose-cocoa max-w-none">
         <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Double the fun with combo printable activities! Pair our adorable animal coloring pages with matching word search puzzles for a complete screen-free learning bundle. Perfect for classrooms, homeschool, and rainy day fun.</p>
-        
+
         <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
           <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download · No sign-up required · Unlimited copies for personal and classroom use.</p>
         </div>
@@ -78,9 +78,9 @@ export default function BlogPost() {
         <p className="text-cocoa/75 leading-relaxed mb-4">Explore our <Link prefetch={false} href="/word-search" className="text-rose hover:underline">Word Search Hub</Link> for 2,100+ puzzles, browse <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">All Coloring Pages</Link> for 2,030+ designs, and check <Link prefetch={false} href="/categories" className="text-rose hover:underline">Categories</Link> for themed collections. Visit our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link> for more activity ideas and learning tips.</p>
 
         <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
-        
+
         <h3 className="text-xl font-semibold text-cocoa mt-6 mb-2">How do I print these activities?</h3>
-        <p className="text-cocoa/75 leading-relaxed mb-4">Click the Print button on any word search page for a clean, puzzle-only print layout. For coloring pages, click Download to save the JPG, then print from your device. Use standard letter paper (8.5x11 inches) or A4 for best results.</p>
+        <p className="text-cocoa/75 leading-relaxed mb-4">Click the Print button on any word search page for a clean, puzzle-only print layout. For coloring pages, click Download to save the image, then print from your device. Use standard letter paper (8.5x11 inches) or A4 for best results.</p>
 
         <h3 className="text-xl font-semibold text-cocoa mt-6 mb-2">Are these resources really free?</h3>
         <p className="text-cocoa/75 leading-relaxed mb-4">Yes! All resources on Tiny Animal Worlds are 100% free. No sign-up, no subscription, no hidden costs. Print unlimited copies for personal, classroom, or homeschool use. We support our site through advertising, keeping everything free for families and educators.</p>

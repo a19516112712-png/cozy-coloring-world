@@ -11,7 +11,7 @@ export const metadata: Metadata = generatePageMetadata({
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Cute Hedgehog Coloring Pages: Free Printable Spiky Friend Scenes",
-  description: "Discover adorable cute hedgehog coloring pages! Hedgehogs baking, gardening, reading, delivering mail, and living in mushroom houses. Free printable JPG downloads for kids and adults.",
+  description: "Discover adorable cute hedgehog coloring pages! Hedgehogs baking, gardening, reading, delivering mail, and living in mushroom houses. Free printable image downloads for kids and adults.",
   path: "/blog/cute-hedgehog-coloring-pages",
 });
 
@@ -19,9 +19,9 @@ const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   headline: "Cute Hedgehog Coloring Pages: Free Printable Spiky Friend Scenes",
-  description: "Discover adorable cute hedgehog coloring pages! Hedgehogs baking, gardening, reading, delivering mail, and living in mushroom houses. Free printable JPG downloads for kids and adults.",
+  description: "Discover adorable cute hedgehog coloring pages! Hedgehogs baking, gardening, reading, delivering mail, and living in mushroom houses. Free printable image downloads for kids and adults.",
   datePublished: "2026-06-01",
-  dateModified: "2026-06-01",
+  dateModified: "2026-10-21",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "cute hedgehog coloring pages, hedgehog printable coloring, free hedgehog coloring sheets, cute animal coloring pages, hedgehog scenes coloring",
@@ -48,7 +48,7 @@ export default function BlogPost() {
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 8 min read</p>
           <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
-            <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Discover adorable cute hedgehog coloring pages! Hedgehogs baking, gardening, reading, delivering mail, and living in mushroom houses. Free printable JPG downloads for kids and adults....</p>
+            <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Discover adorable cute hedgehog coloring pages! Hedgehogs baking, gardening, reading, delivering mail, and living in mushroom houses. Free printable image downloads for kids and adults....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
@@ -80,7 +80,7 @@ export default function BlogPost() {
               ))}
             </div>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore More Free Coloring Pages</h2>
-            <p className="text-cocoa/75 leading-relaxed mb-4">This is just one delightful theme in our collection of over 650 free printable coloring pages. Browse our complete library for even more adorable animals, cozy scenes, and creative coloring adventures. Every page is a free high-quality JPG download.</p>
+            <p className="text-cocoa/75 leading-relaxed mb-4">This is just one delightful theme in our collection of over 650 free printable coloring pages. Browse our complete library for even more adorable animals, cozy scenes, and creative coloring adventures. Every page is a free high-quality image download.</p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
               Ready to explore? Visit our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 650+ free printable coloring pages</Link> or browse our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link>.
             </p>

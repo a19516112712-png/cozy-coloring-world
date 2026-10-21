@@ -9,9 +9,9 @@ import RelatedArticles from "@/components/RelatedArticles";
 export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/5_Bold_Easy_Forest_Adventure.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Seasonal and Weather Coloring Pages: Free Printable JPG Downloads", description: "Celebrate every season with bold easy seasonal coloring pages! Winter mittens, spring gardens, summer picnics, autumn harvests, snowflakes, rainbows, and more. Free printable JPG downloads.", path: "/blog/seasonal-weather-coloring-pages" });
+  imageHeight: 1500, title: "Seasonal and Weather Coloring Pages: Free Printable image Downloads", description: "Celebrate every season with bold easy seasonal coloring pages! Winter mittens, spring gardens, summer picnics, autumn harvests, snowflakes, rainbows, and more. Free printable image downloads.", path: "/blog/seasonal-weather-coloring-pages" });
 
-const blogSchema = { "@context": "https://schema.org", "@type": "BlogPosting", headline: "Seasonal and Weather Coloring Pages: Free Printable JPG Downloads", description: "Celebrate every season with bold easy seasonal coloring pages! Winter mittens, spring gardens, summer picnics, autumn harvests, snowflakes, rainbows, and more. Free printable JPG downloads.", datePublished: "2026-06-01", dateModified: "2026-06-01", author: { "@type": "Organization", name: "Tiny Animal Worlds" }, publisher: { "@type": "Organization", name: "Tiny Animal Worlds" }, keywords: "seasonal coloring pages, weather coloring printable, four seasons coloring, winter spring summer autumn pages, bold easy seasonal" };
+const blogSchema = { "@context": "https://schema.org", "@type": "BlogPosting", headline: "Seasonal and Weather Coloring Pages: Free Printable image Downloads", description: "Celebrate every season with bold easy seasonal coloring pages! Winter mittens, spring gardens, summer picnics, autumn harvests, snowflakes, rainbows, and more. Free printable image downloads.", datePublished: "2026-06-01", dateModified: "2026-10-21", author: { "@type": "Organization", name: "Tiny Animal Worlds" }, publisher: { "@type": "Organization", name: "Tiny Animal Worlds" }, keywords: "seasonal coloring pages, weather coloring printable, four seasons coloring, winter spring summer autumn pages, bold easy seasonal" };
 
 export default function BlogPost() {
   const faqs = [ { q: "What seasons and weather are covered?", a: "Our seasonal and weather collection covers all four seasons plus various weather types including winter mittens and snowflakes, spring gardens, summer picnics, autumn harvests and leaves, rain clouds, rainbows, sunshine, and starry nights. Each page uses bold easy outlines." },
@@ -23,7 +23,7 @@ export default function BlogPost() {
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Seasonal and Weather Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 8 min read</p>
           <AdBanner slot="blog-top" className="mb-8" />
-          <div className="prose prose-cocoa max-w-none"><p className="text-lg text-cocoa/70 leading-relaxed mb-6">Celebrate every season with bold easy seasonal coloring pages! Winter mittens, spring gardens, summer picnics, autumn harvests, snowflakes, rainbows, and more. Free printable JPG downloads....</p>
+          <div className="prose prose-cocoa max-w-none"><p className="text-lg text-cocoa/70 leading-relaxed mb-6">Celebrate every season with bold easy seasonal coloring pages! Winter mittens, spring gardens, summer picnics, autumn harvests, snowflakes, rainbows, and more. Free printable image downloads....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>

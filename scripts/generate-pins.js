@@ -80,16 +80,16 @@ function boardName(category) {
 function pinDescription(title, type) {
   const t = title.replace(/ Coloring Page$/i, '').trim();
   if (type === 'coloring') {
-    return `Free printable ${t.toLowerCase()} coloring page! Download this cute JPG for kids and adults. Perfect for cozy coloring sessions. #coloringpages #freeprintable #cute`;
+    return `Free printable ${t.toLowerCase()} coloring page! Download this cute image for kids and adults. Perfect for cozy coloring sessions. #coloringpages #freeprintable #cute`;
   } else if (type === 'category') {
-    return `Browse our ${t.toLowerCase()} collection! Free printable JPG coloring pages for kids and adults. Download and print instantly. #coloringpages #freeprintable`;
+    return `Browse our ${t.toLowerCase()} collection! Free printable image coloring pages for kids and adults. Download and print instantly. #coloringpages #freeprintable`;
   } else {
     return `${t} — read our complete guide with tips, ideas, and free downloads. #coloringblog #freeprintable #coloringpages`;
   }
 }
 
 function pinKeywords(title) {
-  return title.toLowerCase().replace(/\s+/g, ', ') + ', coloring pages, free printable, cute coloring, JPG download';
+  return title.toLowerCase().replace(/\s+/g, ', ') + ', coloring pages, free printable, cute coloring, image download';
 }
 
 // Coloring pages (280)
@@ -108,7 +108,7 @@ coloringPages.forEach((cp, i) => {
 // Categories (16)
 categories.forEach(cat => {
   pins.push({
-    title: `${cat.name} Coloring Pages | Free Printable JPG Downloads`,
+    title: `${cat.name} Coloring Pages | Free Printable image Downloads`,
     description: pinDescription(cat.name, 'category'),
     link: `${BASE_URL}/category/${cat.slug}`,
     board: boardName(cat.id),

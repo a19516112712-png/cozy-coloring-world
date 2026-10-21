@@ -9,9 +9,9 @@ import RelatedArticles from "@/components/RelatedArticles";
 export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/10_Cozy_Summer_Orchard_Walk.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Cozy Summer Outdoor Coloring Pages: Free Printable JPG Downloads", description: "Enjoy the warmth of summer with cozy outdoor coloring pages! Lakeside picnics, orchard walks, garden benches, hammock naps, and stargazing nights. Free printable JPG downloads for all ages.", path: "/blog/cozy-summer-outdoor-coloring" });
+  imageHeight: 1500, title: "Cozy Summer Outdoor Coloring Pages: Free Printable image Downloads", description: "Enjoy the warmth of summer with cozy outdoor coloring pages! Lakeside picnics, orchard walks, garden benches, hammock naps, and stargazing nights. Free printable image downloads for all ages.", path: "/blog/cozy-summer-outdoor-coloring" });
 
-const blogSchema = { "@context": "https://schema.org", "@type": "BlogPosting", headline: "Cozy Summer Outdoor Coloring Pages: Free Printable JPG Downloads", description: "Enjoy the warmth of summer with cozy outdoor coloring pages! Lakeside picnics, orchard walks, garden benches, hammock naps, and stargazing nights. Free printable JPG downloads for all ages.", datePublished: "2026-06-02", dateModified: "2026-06-02", author: { "@type": "Organization", name: "Tiny Animal Worlds" }, publisher: { "@type": "Organization", name: "Tiny Animal Worlds" }, keywords: "cozy summer coloring pages, summer outdoor printable, lakeside picnic coloring, garden coloring pages, summer scenes for kids" };
+const blogSchema = { "@context": "https://schema.org", "@type": "BlogPosting", headline: "Cozy Summer Outdoor Coloring Pages: Free Printable image Downloads", description: "Enjoy the warmth of summer with cozy outdoor coloring pages! Lakeside picnics, orchard walks, garden benches, hammock naps, and stargazing nights. Free printable image downloads for all ages.", datePublished: "2026-06-02", dateModified: "2026-10-21", author: { "@type": "Organization", name: "Tiny Animal Worlds" }, publisher: { "@type": "Organization", name: "Tiny Animal Worlds" }, keywords: "cozy summer coloring pages, summer outdoor printable, lakeside picnic coloring, garden coloring pages, summer scenes for kids" };
 
 export default function BlogPost() {
   const faqs = [{"q":"What summer scenes are included?","a":"Our cozy summer collection features orchard walks, lakeside picnics, hammock naps, garden bench reading, stargazing chairs, wildflower meadows, and much more. Each scene captures the warmth and relaxation of summer days."},{"q":"Are these suitable for all ages?","a":"Absolutely! The bold outlines and medium difficulty make these pages perfect for kids, teens, and adults. Younger children can enjoy the larger spaces while adults can add detailed shading and blending."},{"q":"How many summer outdoor pages are available?","a":"We have over 80 cozy summer outdoor coloring pages covering lakeside, garden, forest, picnic, reading, and camping themes. New pages are added regularly!"}];
@@ -21,7 +21,7 @@ export default function BlogPost() {
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Cozy Summer Outdoor Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-02 - 8 min read</p>
           <AdBanner slot="blog-top" className="mb-8" />
-          <div className="prose prose-cocoa max-w-none"><p className="text-lg text-cocoa/70 leading-relaxed mb-6">Enjoy the warmth of summer with cozy outdoor coloring pages! Lakeside picnics, orchard walks, garden benches, hammock naps, and stargazing nights. Free printable JPG downloads for all ages.</p>
+          <div className="prose prose-cocoa max-w-none"><p className="text-lg text-cocoa/70 leading-relaxed mb-6">Enjoy the warmth of summer with cozy outdoor coloring pages! Lakeside picnics, orchard walks, garden benches, hammock naps, and stargazing nights. Free printable image downloads for all ages.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
@@ -31,7 +31,7 @@ export default function BlogPost() {
 
             <AdBanner slot="blog-mid-1" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Featured Coloring Pages in This Collection</h2>
-            <p className="text-cocoa/75 leading-relaxed mb-6">Browse our hand-picked selection of coloring pages below. Click any page to view and download the full-size printable JPG. Each page offers a unique scene with charming details waiting for your colors.</p>
+            <p className="text-cocoa/75 leading-relaxed mb-6">Browse our hand-picked selection of coloring pages below. Click any page to view and download the full-size printable image. Each page offers a unique scene with charming details waiting for your colors.</p>
 
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 mb-8">
                 <Link prefetch={false} href="/coloring/cozy-summer-orchard-walk" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍎</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Orchard Walk</span></div></Link>

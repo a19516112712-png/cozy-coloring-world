@@ -12,7 +12,7 @@ export const metadata: Metadata = generatePageMetadata({
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Discover the best free coloring pages for adults! 280+ relaxing printable designs for quiet creative time, quiet coloring, and creative expression",
-  description: "Discover the best free coloring pages for adults! 280+ relaxing printable designs for quiet creative time, quiet coloring, and creative expression. Free JPG downloads.",
+  description: "Discover the best free coloring pages for adults! 280+ relaxing printable designs for quiet creative time, quiet coloring, and creative expression. Free image downloads.",
   path: "/blog/free-coloring-pages-for-adults-guide",
 });
 
@@ -20,9 +20,9 @@ const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   headline: "Free Coloring Pages for Adults: Relaxing Printable Designs for Quiet Creative Time",
-  description: "Discover the best free coloring pages for adults! 280+ relaxing printable designs for quiet creative time, quiet coloring, and creative expression. Free JPG downloads.",
+  description: "Discover the best free coloring pages for adults! 280+ relaxing printable designs for quiet creative time, quiet coloring, and creative expression. Free image downloads.",
   datePublished: "2026-07-10",
-  dateModified: "2026-07-10",
+  dateModified: "2026-10-21",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "adults, coloring pages, free printable, free, coloring, pages, for, adults, guide",
@@ -38,7 +38,7 @@ export default function BlogPost() {
       />
       <article className="page-container py-12 sm:py-16">
         <div className="max-w-3xl mx-auto">
-          
+
           <nav className="mb-6 text-sm">
             <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
@@ -173,7 +173,7 @@ export default function BlogPost() {
             </div>
           </section>
 
-          
+
           {/* You May Also Like */}
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-6">You May Also Like</h2>

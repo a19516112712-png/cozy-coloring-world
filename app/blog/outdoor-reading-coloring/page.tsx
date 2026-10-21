@@ -9,9 +9,9 @@ import RelatedArticles from "@/components/RelatedArticles";
 export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/28_Cozy_Summer_Hammock_Reading.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Outdoor Reading and Relaxation Coloring Pages: Free Printable JPG Downloads", description: "Read under the sun with outdoor reading coloring pages! Hammock reading, porch rocking chairs, garden bench books, and picnic blanket stories. Free printable JPG downloads for bookworms.", path: "/blog/outdoor-reading-coloring" });
+  imageHeight: 1500, title: "Outdoor Reading and Relaxation Coloring Pages: Free Printable image Downloads", description: "Read under the sun with outdoor reading coloring pages! Hammock reading, porch rocking chairs, garden bench books, and picnic blanket stories. Free printable image downloads for bookworms.", path: "/blog/outdoor-reading-coloring" });
 
-const blogSchema = { "@context": "https://schema.org", "@type": "BlogPosting", headline: "Outdoor Reading and Relaxation Coloring Pages: Free Printable JPG Downloads", description: "Read under the sun with outdoor reading coloring pages! Hammock reading, porch rocking chairs, garden bench books, and picnic blanket stories. Free printable JPG downloads for bookworms.", datePublished: "2026-06-02", dateModified: "2026-06-02", author: { "@type": "Organization", name: "Tiny Animal Worlds" }, publisher: { "@type": "Organization", name: "Tiny Animal Worlds" }, keywords: "outdoor reading coloring pages, reading nook printable, hammock coloring, porch reading pages, book lover coloring" };
+const blogSchema = { "@context": "https://schema.org", "@type": "BlogPosting", headline: "Outdoor Reading and Relaxation Coloring Pages: Free Printable image Downloads", description: "Read under the sun with outdoor reading coloring pages! Hammock reading, porch rocking chairs, garden bench books, and picnic blanket stories. Free printable image downloads for bookworms.", datePublished: "2026-06-02", dateModified: "2026-10-21", author: { "@type": "Organization", name: "Tiny Animal Worlds" }, publisher: { "@type": "Organization", name: "Tiny Animal Worlds" }, keywords: "outdoor reading coloring pages, reading nook printable, hammock coloring, porch reading pages, book lover coloring" };
 
 export default function BlogPost() {
   const faqs = [{"q":"What reading scenes are featured?","a":"Our outdoor reading collection includes hammock reading, porch rocking chairs, garden bench reading, picnic blanket reading, lakeside story time, forest reading, and tree swing reading — all perfect for book lovers."},{"q":"Are these good for book clubs?","a":"Yes! These pages make wonderful book club activities or library program materials. Each scene celebrates the joy of reading in beautiful outdoor settings."},{"q":"How many outdoor reading pages are there?","a":"We have over 25 outdoor reading and relaxation coloring pages, combining the love of books with the beauty of nature."}];
@@ -21,7 +21,7 @@ export default function BlogPost() {
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Outdoor Reading and Relaxation Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-02 - 8 min read</p>
           <AdBanner slot="blog-top" className="mb-8" />
-          <div className="prose prose-cocoa max-w-none"><p className="text-lg text-cocoa/70 leading-relaxed mb-6">Read under the sun with outdoor reading coloring pages! Hammock reading, porch rocking chairs, garden bench books, and picnic blanket stories. Free printable JPG downloads for bookworms.</p>
+          <div className="prose prose-cocoa max-w-none"><p className="text-lg text-cocoa/70 leading-relaxed mb-6">Read under the sun with outdoor reading coloring pages! Hammock reading, porch rocking chairs, garden bench books, and picnic blanket stories. Free printable image downloads for bookworms.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
@@ -31,7 +31,7 @@ export default function BlogPost() {
 
             <AdBanner slot="blog-mid-1" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Featured Coloring Pages in This Collection</h2>
-            <p className="text-cocoa/75 leading-relaxed mb-6">Browse our hand-picked selection of coloring pages below. Click any page to view and download the full-size printable JPG. Each page offers a unique scene with charming details waiting for your colors.</p>
+            <p className="text-cocoa/75 leading-relaxed mb-6">Browse our hand-picked selection of coloring pages below. Click any page to view and download the full-size printable image. Each page offers a unique scene with charming details waiting for your colors.</p>
 
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 mb-8">
                 <Link prefetch={false} href="/coloring/cozy-summer-hammock-reading" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">📖</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Hammock Read</span></div></Link>

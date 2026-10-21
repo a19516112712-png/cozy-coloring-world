@@ -74,7 +74,7 @@ export default function BlogPost() {
             <li><Link prefetch={false} href="/coloring/otter-family-riverside-picnic" className="text-rose hover:underline">Free Printable Coloring Page</Link></li> <li><Link prefetch={false} href="/coloring/raccoon-village-marketplace" className="text-rose hover:underline">Free Printable Coloring Page</Link></li> <li><Link prefetch={false} href="/coloring/deer-cottage-porch-swing" className="text-rose hover:underline">Free Printable Coloring Page</Link></li> <li><Link prefetch={false} href="/coloring/fox-library-window-seat" className="text-rose hover:underline">Free Printable Coloring Page</Link></li> <li><Link prefetch={false} href="/coloring/hedgehog-flower-fence-scene" className="text-rose hover:underline">Free Printable Coloring Page</Link></li> <li><Link prefetch={false} href="/coloring/bunny-mushroom-cottage" className="text-rose hover:underline">Free Printable Coloring Page</Link></li>
           </ul>
           <p className="text-cocoa/75 leading-relaxed mb-6">
-            With 1,400+ free printable coloring pages and growing every week, you will always find something new to color. All pages are free JPG downloads — print as many copies as you like for personal use, classrooms, or coloring parties!
+            With 1,400+ free printable coloring pages and growing every week, you will always find something new to color. All pages are free image downloads — print as many copies as you like for personal use, classrooms, or coloring parties!
           </p>
         </div>
         <section className="mb-10">

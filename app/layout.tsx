@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import { SITE_URL } from "@/lib/site";
 import { defaultMetadata } from "@/lib/seo";
+import AdNavigationGuard from "@/components/AdNavigationGuard";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import "./globals.css";
@@ -49,7 +50,8 @@ export default function RootLayout({
           }}
         />
 
-      
+
+        <AdNavigationGuard />
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />

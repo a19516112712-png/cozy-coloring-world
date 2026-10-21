@@ -8,7 +8,13 @@
     "start": "next start",
     "lint": "next lint",
     "check-images": "node scripts/find-orphan-images.js",
-    "postbuild": "node scripts/submit-indexnow.mjs"
+    "postbuild": "node scripts/submit-indexnow.mjs",
+    "typecheck": "tsc --noEmit --incremental false",
+    "check:assets": "node scripts/quality/check-assets.cjs",
+    "check:content": "node scripts/quality/check-content.cjs",
+    "check:export": "node scripts/quality/check-export.cjs",
+    "build:check": "npm --ignore-scripts run build",
+    "lint:all": "next lint --dir app --dir components --dir lib --dir data --dir functions"
   },
   "dependencies": {
     "@tailwindcss/typography": "^0.5.19",

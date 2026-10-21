@@ -9,9 +9,9 @@ import RelatedArticles from "@/components/RelatedArticles";
 export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/21_Bold_Easy_Watermill.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Bold Easy Nature and Outdoor Scenes Coloring Pages: Free JPG Downloads", description: "Explore bold easy nature and outdoor coloring pages! Watermills, cabins, bridges, gazebos, greenhouses, lighthouses, barns, windmills, and treehouses. Free printable JPG downloads.", path: "/blog/bold-easy-nature-outdoor-coloring-pages" });
+  imageHeight: 1500, title: "Bold Easy Nature and Outdoor Scenes Coloring Pages: Free image Downloads", description: "Explore bold easy nature and outdoor coloring pages! Watermills, cabins, bridges, gazebos, greenhouses, lighthouses, barns, windmills, and treehouses. Free printable image downloads.", path: "/blog/bold-easy-nature-outdoor-coloring-pages" });
 
-const blogSchema = { "@context": "https://schema.org", "@type": "BlogPosting", headline: "Bold Easy Nature and Outdoor Scenes Coloring Pages: Free JPG Downloads", description: "Explore bold easy nature and outdoor coloring pages! Watermills, cabins, bridges, gazebos, greenhouses, lighthouses, barns, windmills, and treehouses. Free printable JPG downloads.", datePublished: "2026-06-01", dateModified: "2026-06-01", author: { "@type": "Organization", name: "Tiny Animal Worlds" }, publisher: { "@type": "Organization", name: "Tiny Animal Worlds" }, keywords: "bold easy nature coloring, outdoor scene coloring, simple landscape coloring, bold easy buildings, nature printable for kids" };
+const blogSchema = { "@context": "https://schema.org", "@type": "BlogPosting", headline: "Bold Easy Nature and Outdoor Scenes Coloring Pages: Free image Downloads", description: "Explore bold easy nature and outdoor coloring pages! Watermills, cabins, bridges, gazebos, greenhouses, lighthouses, barns, windmills, and treehouses. Free printable image downloads.", datePublished: "2026-06-01", dateModified: "2026-10-21", author: { "@type": "Organization", name: "Tiny Animal Worlds" }, publisher: { "@type": "Organization", name: "Tiny Animal Worlds" }, keywords: "bold easy nature coloring, outdoor scene coloring, simple landscape coloring, bold easy buildings, nature printable for kids" };
 
 export default function BlogPost() {
   const faqs = [ { q: "What outdoor landscapes are in this collection?", a: "Our bold easy nature and outdoor collection features charming buildings and landscapes including a watermill, cozy cabin, wooden bridge, gazebo, greenhouse, lighthouse, barn, windmill, treehouse, and cozy cottage. Each scene uses thick outlines and simple shapes." },
@@ -23,7 +23,7 @@ export default function BlogPost() {
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Bold Easy Nature and Outdoor Scenes Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 8 min read</p>
           <AdBanner slot="blog-top" className="mb-8" />
-          <div className="prose prose-cocoa max-w-none"><p className="text-lg text-cocoa/70 leading-relaxed mb-6">Explore bold easy nature and outdoor coloring pages! Watermills, cabins, bridges, gazebos, greenhouses, lighthouses, barns, windmills, and treehouses. Free printable JPG downloads....</p>
+          <div className="prose prose-cocoa max-w-none"><p className="text-lg text-cocoa/70 leading-relaxed mb-6">Explore bold easy nature and outdoor coloring pages! Watermills, cabins, bridges, gazebos, greenhouses, lighthouses, barns, windmills, and treehouses. Free printable image downloads....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>

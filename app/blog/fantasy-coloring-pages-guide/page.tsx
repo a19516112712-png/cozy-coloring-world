@@ -12,7 +12,7 @@ export const metadata: Metadata = generatePageMetadata({
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Enter magical realms with our fantasy coloring pages! Dragons, unicorns, enchanted forests, and fairy tale worlds",
-  description: "Enter magical realms with our fantasy coloring pages! Dragons, unicorns, enchanted forests, and fairy tale worlds. Free printable JPG downloads for imaginative coloring.",
+  description: "Enter magical realms with our fantasy coloring pages! Dragons, unicorns, enchanted forests, and fairy tale worlds. Free printable image downloads for imaginative coloring.",
   path: "/blog/fantasy-coloring-pages-guide",
 });
 
@@ -20,9 +20,9 @@ const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   headline: "Fantasy Coloring Pages: Free Printable Magical Worlds and Enchanted Scenes",
-  description: "Enter magical realms with our fantasy coloring pages! Dragons, unicorns, enchanted forests, and fairy tale worlds. Free printable JPG downloads for imaginative coloring.",
+  description: "Enter magical realms with our fantasy coloring pages! Dragons, unicorns, enchanted forests, and fairy tale worlds. Free printable image downloads for imaginative coloring.",
   datePublished: "2026-07-03",
-  dateModified: "2026-07-03",
+  dateModified: "2026-10-21",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "fantasy, coloring pages, free printable, fantasy, coloring, pages, guide",
@@ -38,7 +38,7 @@ export default function BlogPost() {
       />
       <article className="page-container py-12 sm:py-16">
         <div className="max-w-3xl mx-auto">
-          
+
           <nav className="mb-6 text-sm">
             <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
@@ -173,7 +173,7 @@ export default function BlogPost() {
             </div>
           </section>
 
-          
+
           {/* You May Also Like */}
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-6">You May Also Like</h2>

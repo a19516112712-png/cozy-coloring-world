@@ -11,7 +11,7 @@ export const metadata: Metadata = generatePageMetadata({
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Lantern Festival & Celebration Coloring Pages: Magical Night Scenes",
-  description: "Celebrate with lantern festival and holiday coloring pages! Glowing paper lanterns, festival night markets, and seasonal celebrations with adorable animals. Free printable JPG downloads.",
+  description: "Celebrate with lantern festival and holiday coloring pages! Glowing paper lanterns, festival night markets, and seasonal celebrations with adorable animals. Free printable image downloads.",
   path: "/blog/lantern-festival-celebration-coloring-pages",
 });
 
@@ -19,9 +19,9 @@ const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   headline: "Lantern Festival & Celebration Coloring Pages: Magical Night Scenes",
-  description: "Celebrate with lantern festival and holiday coloring pages! Glowing paper lanterns, festival night markets, and seasonal celebrations with adorable animals. Free printable JPG downloads.",
+  description: "Celebrate with lantern festival and holiday coloring pages! Glowing paper lanterns, festival night markets, and seasonal celebrations with adorable animals. Free printable image downloads.",
   datePublished: "2026-07-20",
-  dateModified: "2026-07-20",
+  dateModified: "2026-10-21",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "lantern festival coloring pages, celebration coloring pages, night festival coloring, holiday coloring pages, paper lantern coloring, free printable festival coloring",
@@ -36,7 +36,7 @@ export default function BlogPost() {
       />
       <article className="page-container py-12 sm:py-16">
         <div className="max-w-3xl mx-auto">
-          
+
           <nav className="mb-6 text-sm" aria-label="Breadcrumb">
             <Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link>
             <span className="mx-2 text-cocoa/30">/</span>
@@ -45,10 +45,10 @@ export default function BlogPost() {
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Lantern Festival & Celebration Coloring Pages: Magical Night Scenes</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-20 — 9 min read</p>
           <AdBanner slot="blog-top" className="mb-8" />
-          
+
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">
-              There is something truly magical about a festival at night. Hundreds of paper lanterns floating into the sky, their warm glow reflected in the water below. Streets lined with colorful decorations, music drifting through the air, and the joyful chatter of a community coming together to celebrate. Our lantern festival and celebration coloring pages capture these enchanting nighttime gatherings, featuring adorable animals enjoying seasonal festivities. Every page is a free JPG download.
+              There is something truly magical about a festival at night. Hundreds of paper lanterns floating into the sky, their warm glow reflected in the water below. Streets lined with colorful decorations, music drifting through the air, and the joyful chatter of a community coming together to celebrate. Our lantern festival and celebration coloring pages capture these enchanting nighttime gatherings, featuring adorable animals enjoying seasonal festivities. Every page is a free image download.
             </p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
@@ -101,7 +101,7 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
             <div className="space-y-3 not-prose mb-8">
               {[
-                { q: "Are lantern festival coloring pages free?", a: "Yes! All our lantern festival and celebration coloring pages are 100% free to download as JPGs. No sign-up, no subscription — just download, print, and enjoy." },
+                { q: "Are lantern festival coloring pages free?", a: "Yes! All our lantern festival and celebration coloring pages are 100% free to download as images. No sign-up, no subscription — just download, print, and enjoy." },
                 { q: "How do I make night sky backgrounds look smooth?", a: "Use light pressure and multiple layers of colored pencil in deep blue and indigo. Blend with a colorless blender pencil or blending stump. Work from the darkest area (top of sky) down, gradually lightening pressure. Avoid pressing hard, which creates streaks." },
                 { q: "What makes lanterns look like they are glowing?", a: "A soft warm halo around each lantern is key. Lightly layer yellow or light peach in a circle around the lantern, blending outward. The contrast between the dark sky and the warm glow creates the illusion of illuminated lanterns. White gel pen highlights on the lantern itself add brightness." },
                 { q: "Are these culturally specific to one celebration?", a: "Our pages feature whimsical animal characters in imaginary festival settings inspired by universal themes of light, celebration, and community. They are designed to be enjoyed by everyone, celebrating the joy of festivals in a general, inclusive way." },
@@ -125,7 +125,7 @@ export default function BlogPost() {
               Discover your next celebration in our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 300+ free printable coloring pages</Link>.
             </p>
           </div>
-          
+
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-6">Related Coloring Pages</h2>
             <RelatedArticles categoryId="fantasy-coloring" type="coloring" count={6} title="Coloring Pages You'll Love" />
