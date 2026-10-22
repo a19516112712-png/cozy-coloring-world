@@ -161,6 +161,22 @@
       "exitCode": 0,
       "evidence": "artifact-integrity.json",
       "details": "原版PDF和候选SHA匹配；报告链接存在；用户原tsconfig缓存字节已恢复。不重跑此前通过的构建/类型/Lint。"
+    },
+    {
+      "name": "提交日志格式检查初次",
+      "command": "git diff --cached --check",
+      "status": "FAIL",
+      "exitCode": 2,
+      "evidence": "logs/build-final.txt",
+      "details": "复制的原始终端输出含行尾回车与末尾空行；原始日志另存外部保护备份。仅清理展示日志格式，执行内容/结果不变。"
+    },
+    {
+      "name": "提交日志格式检查修正后",
+      "command": "git diff --check / git diff --cached --check",
+      "status": "PASS",
+      "exitCode": 0,
+      "evidence": "logs/build-final.txt",
+      "details": "只修正日志格式并检查本批文档差异；未重复构建/内容/类型/Lint测试。"
     }
   ],
   "intermediateBrowserFailures": [
