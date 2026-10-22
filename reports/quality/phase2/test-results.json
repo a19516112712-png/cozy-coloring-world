@@ -1,0 +1,176 @@
+{
+  "continuationReviewDate": "2026-10-22 (Asia/Shanghai, client context)",
+  "logs": "原始执行日志保留其实际时戳；续接后未重跑已通过且源码未变的测试。",
+  "results": [
+    {
+      "name": "TypeScript",
+      "command": "npm run typecheck",
+      "status": "PASS",
+      "exitCode": 0,
+      "evidence": "logs/typecheck-final.txt",
+      "details": "最后一次源码批次后执行；续接时只核对现存文件与证据，未重复运行。"
+    },
+    {
+      "name": "ESLint",
+      "command": "npm run lint:all",
+      "status": "PASS",
+      "exitCode": 0,
+      "evidence": "logs/lint-final.txt",
+      "details": "Next lint 已弃用的工具提示保留；无 lint 错误。"
+    },
+    {
+      "name": "全部实际谜题",
+      "command": "QUALITY_REPORT_DIR=reports/quality/phase2/tests npm run check:content",
+      "status": "PASS",
+      "exitCode": 0,
+      "evidence": "logs/content-final.txt",
+      "details": "2099 个真实谜题，20981 个答案放置，4198 次确定性运行；不代表语义/年龄已认证。"
+    },
+    {
+      "name": "静态构建",
+      "command": "npm run build:check",
+      "status": "PASS",
+      "exitCode": 0,
+      "evidence": "logs/build-final.txt",
+      "details": "最后源码批次后执行；忽略 npm 生命周期，不触发 IndexNow。"
+    },
+    {
+      "name": "静态导出",
+      "command": "QUALITY_REPORT_DIR=reports/quality/phase2/tests npm run check:export",
+      "status": "PASS",
+      "exitCode": 0,
+      "evidence": "logs/export-final.txt",
+      "details": "5046 HTML，2099 真实 HTML 网格与答案坐标，0 缺失内链/图片/metadata/schema/sitemap 错误。"
+    },
+    {
+      "name": "全 public 原生解码",
+      "command": "QUALITY_REPORT_DIR=reports/quality/phase2/tests npm run check:assets",
+      "status": "FAIL",
+      "exitCode": 1,
+      "evidence": "logs/assets.txt",
+      "details": "3015 个资源；未被涂色页引用的 placeholder-blog.svg 因本机 Pango 字体崩溃。favicon ICO 不受 sharp 支持。引用资源无缺失或扩展名错配。"
+    },
+    {
+      "name": "Pages Functions 本地编译",
+      "command": "cached wrangler pages functions build functions --outdir /tmp/taw-stage2-functions --compatibility-date 2026-10-03",
+      "status": "PASS",
+      "exitCode": 0,
+      "evidence": "logs/functions-build.txt",
+      "details": "本地编译，未认证/部署；兼容日期是本机 runtime 支持日期，未修改生产配置。"
+    },
+    {
+      "name": "本地 HTTP",
+      "command": "python3 scripts/quality/phase2/check-local-http.py",
+      "status": "PASS",
+      "exitCode": 0,
+      "evidence": "logs/local-http-final.txt",
+      "details": "45 项：29 占位页、9 博客、robots/sitemap/404/既有 Function 404/308/POST405。未请求远程 PDF。"
+    },
+    {
+      "name": "浏览器最终复核",
+      "command": "Playwright CLI taw-stage2 run-code",
+      "status": "PASS",
+      "exitCode": 0,
+      "evidence": "logs/browser-final.txt",
+      "details": "6 页实际 DOM；备用 SVG 与 favicon 带新查询参数均 Image.decode PASS。第三方广告/分析请求已拦截。"
+    },
+    {
+      "name": "路由保留检查初次",
+      "command": "python3 scripts/quality/phase2/audit-export.py",
+      "status": "FAIL",
+      "exitCode": null,
+      "evidence": "logs/route-initial-failure.txt",
+      "details": "初版报告错误假定 HTML 总数不能增加；发现 5046 而非 5045，保留该 FAIL 证据。旧脚本未把此报告 FAIL 传播成非零退出，后续已修复断言。"
+    },
+    {
+      "name": "路由差异确认",
+      "command": "node scripts/quality/phase2/check-route-inventory.cjs",
+      "status": "PASS",
+      "exitCode": 0,
+      "evidence": "route-inventory-delta.json",
+      "details": "旧/新受影响分页542/543；新增 /category/food-bakery/page/5，删除0，旧分页缺失0。"
+    },
+    {
+      "name": "路由保留检查修正后",
+      "command": "python3 scripts/quality/phase2/audit-export.py",
+      "status": "PASS",
+      "exitCode": 0,
+      "evidence": "logs/route-resolved.txt",
+      "details": "只重跑这个失败检查；以实际路由增量核对5046 HTML，所有详情和558个 noindex 均保留。"
+    },
+    {
+      "name": "PDF 候选生成与数字 QA",
+      "command": "bundled python scripts/quality/phase2/build-pdf-candidate.py",
+      "status": "PASS",
+      "exitCode": 0,
+      "evidence": "pdf-candidate-qa.json",
+      "details": "本地原始200页均检查；保留100奇数插画页；100页候选逐页尺寸/渲染/非空校验，5页人工抽查。"
+    },
+    {
+      "name": "实物打印",
+      "command": null,
+      "status": "NOT RUN",
+      "exitCode": null,
+      "evidence": "pdf-candidate-qa.json",
+      "details": "需要人工打印和纸张/打印机验收；没有用数字渲染代替实物打印。"
+    },
+    {
+      "name": "远程 Cloudflare Preview / 生产部署",
+      "command": null,
+      "status": "NOT RUN",
+      "exitCode": null,
+      "evidence": null,
+      "details": "用户明确禁止本轮推送/生产部署；没有 Preview URL。"
+    },
+    {
+      "name": "Search Console / AdSense账户配置 / Lighthouse与真实CWV",
+      "command": null,
+      "status": "NOT RUN",
+      "exitCode": null,
+      "evidence": null,
+      "details": "未访问账户后台或执行性能测试，不把技术导出通过视为收录/广告审批通过。"
+    },
+    {
+      "name": "全部443幅标题候选原图人工验收",
+      "command": null,
+      "status": "NOT RUN",
+      "exitCode": null,
+      "evidence": "title-classification.json",
+      "details": "候选中实际查看69条；A89含28占位格式规范，B323待原图，C31仅语法/词典误报判断。"
+    },
+    {
+      "name": "全部2005语义/年龄候选逐条人工认证",
+      "command": null,
+      "status": "NOT RUN",
+      "exitCode": null,
+      "evidence": "word-list-groups.json",
+      "details": "已审核319重复词表组的主题/动物/词表，未把全部2005筛查候选认证为正确。"
+    },
+    {
+      "name": "续接工作区逐字段核对",
+      "command": "node scripts/quality/phase2/review-worktree.cjs",
+      "status": "PASS",
+      "exitCode": 0,
+      "evidence": "worktree-review.json",
+      "details": "5个核心文件仍在；165条涂色变更与10条描述逐字段匹配证据，16个已修改跟踪文件均属预期范围，原16份JSON哈希未变。"
+    },
+    {
+      "name": "交付文件完整性",
+      "command": "本地 JSON/文档链接/PDF与用户缓存 SHA 核对",
+      "status": "PASS",
+      "exitCode": 0,
+      "evidence": "artifact-integrity.json",
+      "details": "原版PDF和候选SHA匹配；报告链接存在；用户原tsconfig缓存字节已恢复。不重跑此前通过的构建/类型/Lint。"
+    }
+  ],
+  "intermediateBrowserFailures": [
+    {
+      "status": "FAIL",
+      "reason": "测试代码曾误写 pie-cooling-windowsill，真实保留的 slug 是 pie-cooling-on-windowsill；已按实际 slug 复测，未新增重定向。"
+    },
+    {
+      "status": "FAIL",
+      "reason": "原 favicon URL 的早期 Image.decode/Fetch 曾失败；同文件 HTTP 200，带新查询参数的直接 Image.decode 和 Blob decode 均 PASS。未修改图标文件，早期失败原因未最终定位。"
+    }
+  ]
+}

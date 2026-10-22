@@ -1,0 +1,16 @@
+
+> cozy-coloring-world@1.0.0 check:assets
+> node scripts/quality/check-assets.cjs
+
+{
+  "checked": 3015,
+  "referencedUnique": 1975,
+  "missing": [],
+  "decodeFailures": 1,
+  "extensionMismatches": 0,
+  "placeholders": 32,
+  "referencedFormats": {
+    "webp": 1946,
+    "svg": 29
+  }
+}

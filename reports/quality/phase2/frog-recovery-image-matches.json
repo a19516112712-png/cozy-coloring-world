@@ -1,0 +1,37 @@
+{
+  "method": "32x48 grayscale RMSE screening only, not provenance proof",
+  "matches": [
+    {
+      "file": "40_Cute_frog_bakery_coloring_page.webp",
+      "rmse": 17.87583768433431
+    },
+    {
+      "file": "17_Village_post_office_filled_wit.jpg",
+      "rmse": 24.730092477755385
+    },
+    {
+      "file": "19_Owl_browsing_bookshelves_in_a_.jpg",
+      "rmse": 24.89739360522168
+    },
+    {
+      "file": "19_Owl_browsing_bookshelves_in_a_.webp",
+      "rmse": 25.00139319034708
+    },
+    {
+      "file": "17_Village_post_office_filled_wit.webp",
+      "rmse": 25.177068249202488
+    },
+    {
+      "file": "36_Cute_hamster_bookstore_colorin.webp",
+      "rmse": 25.305631784249133
+    },
+    {
+      "file": "2_panoramic_frog_village_scene.webp",
+      "rmse": 25.33245098518236
+    },
+    {
+      "file": "2_Cozy_Lake_Sunset_Picnic.webp",
+      "rmse": 25.36544103614864
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "exportedHtml": 5046,
+  "expectedHtml": 5046,
+  "newRoutes": [
+    "/category/food-bakery/page/5"
+  ],
+  "removedRoutes": [],
+  "noindexBefore": 558,
+  "noindexAfter": 558,
+  "newNoindex": [],
+  "removedNoindex": [],
+  "allColoringUrlsRetained": true,
+  "allWordSearchUrlsRetained": true,
+  "detailCounts": {
+    "coloring": 2026,
+    "wordSearch": 2099
+  },
+  "notes": "与第一阶段真实 noindex 集合逐 URL 对比。全部2026涂色和2099谜题 URL 按本轮开始快照检查，身份另由 content 验证；从 sitemap 移除不等于 noindex。"
+}

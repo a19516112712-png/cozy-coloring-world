@@ -1,0 +1,6 @@
+### Result
+[{"src":"/favicon.ico?qa=phase2","http":200,"type":"image/vnd.microsoft.icon","status":"PASS","width":16,"height":16},{"src":"/images/placeholder-blog.svg?qa=phase2","http":200,"type":"image/svg+xml","status":"PASS","width":800,"height":450}]
+### Ran Playwright code
+```js
+await (async (page) => { return await page.evaluate(async()=>{const results=[];for(const src of ["/favicon.ico?qa=phase2","/images/placeholder-blog.svg?qa=phase2"]){const r={src};try{const response=await fetch(src);r.http=response.status;r.type=response.headers.get("content-type");const b=await response.blob();const i=new Image();i.src=URL.createObjectURL(b);await i.decode();r.status="PASS";r.width=i.naturalWidth;r.height=i.naturalHeight;}catch(e){r.status="FAIL";r.error=String(e)}results.push(r)}return results}); })(page);
+```

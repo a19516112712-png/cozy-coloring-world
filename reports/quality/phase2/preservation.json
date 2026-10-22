@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "coloringRows": 2026,
+  "wordSearchRows": 2099,
+  "identityAndImageErrors": [],
+  "wordListsChanged": 0,
+  "notes": "slug/ID/图片路径/分类及全部词表逐条与本轮开始快照比较；未添加 noindex/删除/重定向。生成导出后另验路由和 robots。"
+}

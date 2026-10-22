@@ -1,0 +1,98 @@
+[
+  {
+    "file": "reports/quality/approval-urls.json",
+    "bytes": 224164,
+    "sha256": "3366116145a97144641c7c78e648177c7ae25023235bce2f9c83db6b62d50208",
+    "parsed": true
+  },
+  {
+    "file": "reports/quality/assets.json",
+    "bytes": 762899,
+    "sha256": "345f74e5f7f018a45c0c517723811210fe4c57f4ddb3a607464eb67d3e100197",
+    "parsed": true
+  },
+  {
+    "file": "reports/quality/baseline-data.json",
+    "bytes": 24877,
+    "sha256": "217f7624c45742e354731150b741781388ee401b0fecbf413be4a556ed72adb7",
+    "parsed": true
+  },
+  {
+    "file": "reports/quality/browser-validation.json",
+    "bytes": 2153,
+    "sha256": "9929145fc6cab39a114e2f6d82de499278b72ed2e2765e9cbcead78bca8abd87",
+    "parsed": true
+  },
+  {
+    "file": "reports/quality/cloudflare-runtime.json",
+    "bytes": 3067,
+    "sha256": "6b098e27f8dab7dfe9e3688263707bb2566ba3aeab9745d87ffb661ae10c7d09",
+    "parsed": true
+  },
+  {
+    "file": "reports/quality/coloring-content-review.json",
+    "bytes": 37694,
+    "sha256": "4db806eed880369be9963e1b4632b998fc36769a44f4720d46221e52508fd157",
+    "parsed": true
+  },
+  {
+    "file": "reports/quality/content-validation.json",
+    "bytes": 1700313,
+    "sha256": "8eb40a2dd6f88b97394b9631b5f2d7ea6991420c279b4062627bc48c038f14ab",
+    "parsed": true
+  },
+  {
+    "file": "reports/quality/data-changes.json",
+    "bytes": 525959,
+    "sha256": "45aaa98634ed2218dbdbe30c135ed602b14c88e6a642f81c7520764264ac208b",
+    "parsed": true
+  },
+  {
+    "file": "reports/quality/delivery-summary.json",
+    "bytes": 1613,
+    "sha256": "ab0c669769e82986d9797054f6d23b9552284634a01f0fb208bfc8788ef933b8",
+    "parsed": true
+  },
+  {
+    "file": "reports/quality/export-validation.json",
+    "bytes": 206068,
+    "sha256": "686d34bfb930f5d10dfa9cb71cd28d4bcc7f12c4b873973a554ac09f1d4dc9ac",
+    "parsed": true
+  },
+  {
+    "file": "reports/quality/inherited-noindex-review.json",
+    "bytes": 179695,
+    "sha256": "2331ac43197add2d2b470adefceec94bca7eb92ff426759ac6645f6265dd8c49",
+    "parsed": true
+  },
+  {
+    "file": "reports/quality/live-http.json",
+    "bytes": 2442,
+    "sha256": "a614963f68336726d4e214db680857c258e33541049a400df47a34c4d4054c4f",
+    "parsed": true
+  },
+  {
+    "file": "reports/quality/noindex-inventory.json",
+    "bytes": 27762,
+    "sha256": "749a5c377c2f4e90baf34c7b4bb081d69befe69084b7cc2e55cb4584fc5d910c",
+    "parsed": true
+  },
+  {
+    "file": "reports/quality/pdf-validation.json",
+    "bytes": 2179,
+    "sha256": "4ba448e692d61abe3f944d445899874b7b2b5735536e84d0fd72430e33a3d65b",
+    "parsed": true
+  },
+  {
+    "file": "reports/quality/title-review.json",
+    "bytes": 121947,
+    "sha256": "6c0846001832d03a03761d8ebe9bb5972db6ac51dd8758001027fd9737cf06fe",
+    "parsed": true
+  },
+  {
+    "file": "reports/quality/word-search-review.json",
+    "bytes": 858156,
+    "sha256": "c29b1a60de3508fcde41d5ce02ac0ffd5e2b44671740d0c0a251c8fb7b5dd3f4",
+    "parsed": true
+  }
+]

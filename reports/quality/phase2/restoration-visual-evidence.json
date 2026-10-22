@@ -1,0 +1,20 @@
+{
+  "url": "/coloring/cute-frog-bakery",
+  "status": "RECOVERY_SOURCE_IDENTIFIED_PENDING_APPROVAL",
+  "recoverableOriginalConfirmed": true,
+  "masterOriginalVerified": false,
+  "evidence": "已实际查看历史1000x1500 JPEG、当前600x900 Pinterest WebP与站内1200x1552线稿：同一青蛙厨师、面包刀、杯子蛋糕和花瓶构图。存在裁边/缩放差异；未确认最初生成母版。",
+  "existingArtworkUrl": "/coloring/cute-frog-bakery-2",
+  "historicalJpegBlob": "0cd0b5a9c1c26e6b9325a8d2fcfc37b5a6f97f78",
+  "files": [
+    {
+      "file": "public/pinterest/cute-frog-bakery.webp",
+      "sha256": "e407e4f1364a2753126e904d239e106a3abaf00bbb08cedd6e1f1d963e19e92d"
+    },
+    {
+      "file": "public/images/coloring/40_Cute_frog_bakery_coloring_page.webp",
+      "sha256": "66707c6cbe447f17a80c85606412310ba81601e83fd26f52c8133d22434b9637"
+    }
+  ],
+  "recoveryPlan": "审批后可采用已存在的同幅1200x1552 WebP线稿，先确认与 cute-frog-bakery-2 的重复页面关系和历史路径兼容方案，再恢复预览/下载/广告及 sitemap。本轮仅提出方案，未更换资源、重定向或新增 noindex。"
+}

@@ -1,0 +1,300 @@
+
+> cozy-coloring-world@1.0.0 build:check
+> npm --ignore-scripts run build
+
+
+> cozy-coloring-world@1.0.0 build
+> next build && node scripts/create-free-coloring-pages-index.mjs
+
+   ▲ Next.js 15.5.21
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 8.0s
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/5049) ...
+   Generating static pages (1262/5049) 
+   Generating static pages (2524/5049) 
+   Generating static pages (3786/5049) 
+ ✓ Generating static pages (5049/5049)
+   Finalizing page optimization ...
+   Collecting build traces ...
+   Exporting (0/2) ...
+ ✓ Exporting (2/2)
+
+Route (app)                                                              Size  First Load JS
+┌ ○ /                                                                   813 B         115 kB
+├ ○ /_not-found                                                         135 B         103 kB
+├ ○ /about                                                              198 B         106 kB
+├ ○ /admin/pinterest                                                  3.15 kB         111 kB
+├ ○ /affiliate-disclosure                                               198 B         106 kB
+├ ○ /blog                                                               502 B         106 kB
+├ ○ /blog/acorn-festival-coloring                                       642 B         109 kB
+├ ○ /blog/adorable-rabbit-coloring-pages                                642 B         109 kB
+├ ○ /blog/adventure-quest-word-search                                   642 B         109 kB
+├ ○ /blog/animal-art-creative-coloring-pages                            642 B         109 kB
+├ ○ /blog/animal-habitats-learning-printable-puzzles                    642 B         109 kB
+├ ○ /blog/animal-habitats-science-word-search-homeschool                642 B         109 kB
+├ ○ /blog/animal-learning-printables-kids                               642 B         109 kB
+├ ○ /blog/animal-outdoor-fun-coloring                                   642 B         109 kB
+├ ○ /blog/animal-vocabulary-building-printable-puzzles                  642 B         109 kB
+├ ○ /blog/animal-word-search-benefits-kids-learning                     642 B         109 kB
+├ ○ /blog/arctic-animal-activities-kids-printable                       642 B         109 kB
+├ ○ /blog/arts-crafts-printable-word-search-creative-kids               642 B         109 kB
+├ ○ /blog/autumn-fall-coloring-pages                                    642 B         109 kB
+├ ○ /blog/backyard-garden-coloring                                      642 B         109 kB
+├ ○ /blog/bakery-coloring-pages                                         642 B         109 kB
+├ ○ /blog/bakery-coloring-pages-guide                                   220 B         114 kB
+├ ○ /blog/bear-bakery-pastry-coloring-pages                             642 B         109 kB
+├ ○ /blog/benefits-of-printable-puzzles-for-child-development           642 B         109 kB
+├ ○ /blog/best-cute-animal-coloring-pages                               220 B         114 kB
+├ ○ /blog/best-free-coloring-pages                                      642 B         109 kB
+├ ○ /blog/bold-easy-animal-faces-coloring-pages                         642 B         109 kB
+├ ○ /blog/bold-easy-baby-animals-coloring-pages                         642 B         109 kB
+├ ○ /blog/bold-easy-coloring-pages                                      642 B         109 kB
+├ ○ /blog/bold-easy-food-harvest-coloring-pages                         642 B         109 kB
+├ ○ /blog/bold-easy-nature-outdoor-coloring-pages                       642 B         109 kB
+├ ○ /blog/bookstore-coloring-pages-blog                                 642 B         109 kB
+├ ○ /blog/bookstore-coloring-pages-guide                                220 B         114 kB
+├ ○ /blog/candle-cozy-lighting-coloring-pages                           642 B         109 kB
+├ ○ /blog/classroom-printable-activities-elementary-teachers-guide      642 B         109 kB
+├ ○ /blog/classroom-puzzle-of-the-day-tradition                         642 B         109 kB
+├ ○ /blog/classroom-word-search-literacy-centers-elementary             642 B         109 kB
+├ ○ /blog/cliff-canyon-geography-printable-kids-puzzles                 642 B         109 kB
+├ ○ /blog/coffee-shop-coloring-pages                                    642 B         109 kB
+├ ○ /blog/coloring-pages-for-adults                                     642 B         109 kB
+├ ○ /blog/coloring-word-search-homeschool-resources                     642 B         109 kB
+├ ○ /blog/coloring-word-search-multisensory-learning                    642 B         109 kB
+├ ○ /blog/community-places-printable-word-search-neighborhood           642 B         109 kB
+├ ○ /blog/cottage-garden-flowers-coloring                               642 B         109 kB
+├ ○ /blog/cottage-kitchen-hearth-coloring-pages                         642 B         109 kB
+├ ○ /blog/cottagecore-coloring-pages                                    642 B         109 kB
+├ ○ /blog/cottagecore-coloring-pages-guide                              220 B         114 kB
+├ ○ /blog/countryside-cottage-coloring-pages                            642 B         109 kB
+├ ○ /blog/cozy-animal-camping-coloring-pages                            642 B         109 kB
+├ ○ /blog/cozy-bedroom-reading-nook-coloring-pages                      642 B         109 kB
+├ ○ /blog/cozy-collection-rooms                                         642 B         109 kB
+├ ○ /blog/cozy-coloring-pages                                           642 B         109 kB
+├ ○ /blog/cozy-coloring-pages-collection                                220 B         114 kB
+├ ○ /blog/cozy-cottage-interior-coloring                                642 B         109 kB
+├ ○ /blog/cozy-craft-hobby-coloring-pages                               642 B         109 kB
+├ ○ /blog/cozy-interior-coloring-pages                                  642 B         109 kB
+├ ○ /blog/cozy-patterns-coloring-pages                                  642 B         109 kB
+├ ○ /blog/cozy-shop-coloring-pages                                      642 B         109 kB
+├ ○ /blog/cozy-summer-outdoor-coloring                                  642 B         109 kB
+├ ○ /blog/cozy-village-word-search                                      642 B         109 kB
+├ ○ /blog/cute-animal-crafts                                            642 B         109 kB
+├ ○ /blog/cute-animal-worlds                                            642 B         109 kB
+├ ○ /blog/cute-bear-coloring-pages                                      642 B         109 kB
+├ ○ /blog/cute-bunny-coloring-pages                                     642 B         109 kB
+├ ○ /blog/cute-cat-coloring-pages                                       642 B         109 kB
+├ ○ /blog/cute-deer-coloring-pages                                      642 B         109 kB
+├ ○ /blog/cute-fox-coloring-pages                                       642 B         109 kB
+├ ○ /blog/cute-frog-coloring-pages                                      642 B         109 kB
+├ ○ /blog/cute-hamster-mouse-coloring-pages                             642 B         109 kB
+├ ○ /blog/cute-hedgehog-coloring-pages                                  642 B         109 kB
+├ ○ /blog/cute-squirrel-hedgehog-coloring-pages                         642 B         109 kB
+├ ○ /blog/cute-woodland-creatures-coloring                              642 B         109 kB
+├ ○ /blog/daily-life-printable-word-search-chores-routine               642 B         109 kB
+├ ○ /blog/deer-cottage-coloring-pages                                   642 B         109 kB
+├ ○ /blog/duck-market-shopping-coloring-pages                           642 B         109 kB
+├ ○ /blog/duck-otter-coloring-pages                                     642 B         109 kB
+├ ○ /blog/duck-otter-raccoon-coloring-pages                             642 B         109 kB
+├ ○ /blog/duck-pathway-bridge-coloring-pages                            642 B         109 kB
+├ ○ /blog/duck-rain-water-coloring-pages                                642 B         109 kB
+├ ○ /blog/duck-sunset-evening-coloring-pages                            642 B         109 kB
+├ ○ /blog/duckling-baby-duck-coloring-pages                             642 B         109 kB
+├ ○ /blog/educational-games-printable-word-puzzles-kids                 642 B         109 kB
+├ ○ /blog/educational-printables-elementary-teachers                    642 B         109 kB
+├ ○ /blog/elementary-teacher-free-printable-resources                   642 B         109 kB
+├ ○ /blog/fantasy-coloring-pages                                        642 B         109 kB
+├ ○ /blog/fantasy-coloring-pages-guide                                  220 B         114 kB
+├ ○ /blog/farmers-market-animal-coloring                                642 B         109 kB
+├ ○ /blog/farmyard-animal-printable-classroom-resources                 642 B         109 kB
+├ ○ /blog/florist-flower-market-coloring-pages                          642 B         109 kB
+├ ○ /blog/flower-meadow-coloring-pages                                  642 B         109 kB
+├ ○ /blog/food-cooking-printable-word-search-kids-fun                   642 B         109 kB
+├ ○ /blog/forest-cafe-coloring                                          642 B         109 kB
+├ ○ /blog/forest-discovery-coloring                                     642 B         109 kB
+├ ○ /blog/forest-exploration-trail-coloring-pages                       642 B         109 kB
+├ ○ /blog/forest-life-word-search                                       642 B         109 kB
+├ ○ /blog/forest-toy-workshop                                           642 B         109 kB
+├ ○ /blog/fox-bookstore-library-coloring                                642 B         109 kB
+├ ○ /blog/free-coloring-pages-for-adults-guide                          220 B         114 kB
+├ ○ /blog/free-educational-printables-collection-kids-activities        642 B         109 kB
+├ ○ /blog/free-printable-coloring-pages                                 642 B         109 kB
+├ ○ /blog/free-printable-holiday-word-search-kids-activities            642 B         109 kB
+├ ○ /blog/free-printable-word-search-classroom                          642 B         109 kB
+├ ○ /blog/friends-family-word-search                                    642 B         109 kB
+├ ○ /blog/from-teacher-burnout-to-balance-printables                    642 B         109 kB
+├ ○ /blog/garden-animal-word-search-coloring-pages                      642 B         109 kB
+├ ○ /blog/garden-coloring-pages                                         642 B         109 kB
+├ ○ /blog/garden-friends-word-search                                    642 B         109 kB
+├ ○ /blog/greenhouse-indoor-garden-coloring-pages                       642 B         109 kB
+├ ○ /blog/greenhouse-plant-coloring-pages                               642 B         109 kB
+├ ○ /blog/grove-forest-vocabulary-building-kids-puzzles                 642 B         109 kB
+├ ○ /blog/habitats-homes-word-search                                    642 B         109 kB
+├ ○ /blog/harbor-seaside-classroom-printable-resources                  642 B         109 kB
+├ ○ /blog/harvest-farm-coloring-pages                                   642 B         109 kB
+├ ○ /blog/hedgehog-garden-adventures                                    642 B         109 kB
+├ ○ /blog/hidden-objects-coloring-pages                                 642 B         109 kB
+├ ○ /blog/homeschool-animal-science-unit-study-printables               642 B         109 kB
+├ ○ /blog/homeschool-printable-activities-bundle                        642 B         109 kB
+├ ○ /blog/homeschool-resources-free-printable-bundle                    642 B         109 kB
+├ ○ /blog/honey-sweet-treat-coloring-pages                              642 B         109 kB
+├ ○ /blog/how-i-plan-homeschool-week-free-printables                    642 B         109 kB
+├ ○ /blog/how-i-use-printable-worksheets-with-my-kids-every-morning     642 B         109 kB
+├ ○ /blog/how-kindergarten-teacher-uses-printables-fine-motor-skills    642 B         109 kB
+├ ○ /blog/jungle-animal-word-search-printable                           642 B         109 kB
+├ ○ /blog/kawaii-coloring-pages                                         642 B         109 kB
+├ ○ /blog/kindergarten-classroom-printable-activities                   642 B         109 kB
+├ ○ /blog/lagoon-ocean-printable-activities-elementary                  642 B         109 kB
+├ ○ /blog/lakeside-waterfront-coloring                                  642 B         109 kB
+├ ○ /blog/landmark-geography-printable-word-search-classroom            642 B         109 kB
+├ ○ /blog/lantern-festival-celebration-coloring-pages                   642 B         109 kB
+├ ○ /blog/marsh-habitat-animal-printable-worksheets                     642 B         109 kB
+├ ○ /blog/meadow-woodland-printable-homeschool-bundle                   642 B         109 kB
+├ ○ /blog/mindfulness-stress-relief-coloring-pages                      642 B         109 kB
+├ ○ /blog/morning-work-activities-elementary                            642 B         109 kB
+├ ○ /blog/my-evening-wind-down-routine-with-coloring-pages              642 B         109 kB
+├ ○ /blog/my-homeschool-daily-routine-using-printables                  642 B         109 kB
+├ ○ /blog/nature-outdoors-printable-word-search-wildlife-explore        642 B         109 kB
+├ ○ /blog/nature-outdoors-word-search                                   642 B         109 kB
+├ ○ /blog/orchard-harvest-printable-coloring-pages-kids                 642 B         109 kB
+├ ○ /blog/otter-riverside-coloring                                      642 B         109 kB
+├ ○ /blog/outdoor-reading-coloring                                      642 B         109 kB
+├ ○ /blog/prairie-grassland-animal-learning-printables                  642 B         109 kB
+├ ○ /blog/preschool-easy-animal-word-search-printable                   642 B         109 kB
+├ ○ /blog/printable-coloring-pages                                      642 B         109 kB
+├ ○ /blog/printable-coloring-pages-guide                                220 B         114 kB
+├ ○ /blog/printable-coloring-word-search-combo-activities               642 B         109 kB
+├ ○ /blog/printable-word-search-morning-work-elementary-classroom       642 B         109 kB
+├ ○ /blog/raccoon-market-coloring                                       642 B         109 kB
+├ ○ /blog/rainy-day-coloring-pages                                      642 B         109 kB
+├ ○ /blog/rainy-day-coloring-pages-guide                                220 B         114 kB
+├ ○ /blog/rainy-day-indoor-activities-printables                        642 B         109 kB
+├ ○ /blog/reading-practice-printable-worksheets-animal-word-search      642 B         109 kB
+├ ○ /blog/relaxing-coloring-pages                                       642 B         109 kB
+├ ○ /blog/ridge-mountain-educational-printables-teachers                642 B         109 kB
+├ ○ /blog/riverside-otter-coloring                                      642 B         109 kB
+├ ○ /blog/riverside-pond-life-coloring-pages                            642 B         109 kB
+├ ○ /blog/savanna-animal-learning-printables                            642 B         109 kB
+├ ○ /blog/science-printable-word-search-ecosystem-energy-kids           642 B         109 kB
+├ ○ /blog/screen-free-kids-activities-printable                         642 B         109 kB
+├ ○ /blog/screen-free-road-trip-printable-word-search                   642 B         109 kB
+├ ○ /blog/screen-free-road-trip-printable-word-search-family            642 B         109 kB
+├ ○ /blog/screen-free-summer-learning-activities-printable-kids         642 B         109 kB
+├ ○ /blog/seaside-ocean-printable-activities-elementary                 642 B         109 kB
+├ ○ /blog/seasonal-fun-word-search                                      642 B         109 kB
+├ ○ /blog/seasonal-learning-activities-printable-kids                   642 B         109 kB
+├ ○ /blog/seasonal-weather-coloring-pages                               642 B         109 kB
+├ ○ /blog/sports-games-printable-word-search-active-kids                642 B         109 kB
+├ ○ /blog/spring-animals-word-search                                    642 B         109 kB
+├ ○ /blog/spring-flower-garden-coloring-pages                           642 B         109 kB
+├ ○ /blog/spring-summer-printable-activities-kids                       642 B         109 kB
+├ ○ /blog/squirrel-acorn-coloring                                       642 B         109 kB
+├ ○ /blog/squirrel-acorn-coloring-pages                                 642 B         109 kB
+├ ○ /blog/stem-activities-printable-science-word-search-kids            642 B         109 kB
+├ ○ /blog/summer-learning-printable-word-search-coloring                642 B         109 kB
+├ ○ /blog/summer-printable-worksheets-kids-learning                     642 B         109 kB
+├ ○ /blog/swamp-wetland-animal-word-search-kids                         642 B         109 kB
+├ ○ /blog/sweet-treats-chocolate-coloring-pages                         642 B         109 kB
+├ ○ /blog/tea-party-coloring-pages                                      642 B         109 kB
+├ ○ /blog/teacher-approved-classroom-printables                         642 B         109 kB
+├ ○ /blog/teacher-recommended-free-classroom-resources                  642 B         109 kB
+├ ○ /blog/thicket-woodland-homeschool-printable-bundle                  642 B         109 kB
+├ ○ /blog/tiny-animal-coloring-pages                                    642 B         109 kB
+├ ○ /blog/tiny-animal-shops-coloring-pages                              642 B         109 kB
+├ ○ /blog/tiny-animal-vehicles-coloring-pages                           642 B         109 kB
+├ ○ /blog/tiny-animal-worlds-guide                                      220 B         114 kB
+├ ○ /blog/tiny-mouse-coloring-pages                                     642 B         109 kB
+├ ○ /blog/tiny-village-community-coloring-pages                         642 B         109 kB
+├ ○ /blog/tiny-woodland-workers                                         642 B         109 kB
+├ ○ /blog/valley-woods-animal-printable-learning-kids                   642 B         109 kB
+├ ○ /blog/vocabulary-building-word-search-kids                          642 B         109 kB
+├ ○ /blog/vocabulary-building-word-search-printable-worksheets          642 B         109 kB
+├ ○ /blog/wetlands-animal-vocabulary-printable-puzzles                  642 B         109 kB
+├ ○ /blog/what-happened-when-my-students-used-word-search-activities    642 B         109 kB
+├ ○ /blog/what-i-learned-from-a-year-of-free-educational-content        642 B         109 kB
+├ ○ /blog/why-i-started-creating-free-educational-printables            642 B         109 kB
+├ ○ /blog/why-printable-learning-works-better-than-screens-for-kids     642 B         109 kB
+├ ○ /blog/wildlife-habitats-printable-word-search-bundle                642 B         109 kB
+├ ○ /blog/winter-animals-word-search                                    642 B         109 kB
+├ ○ /blog/woodland-animal-coloring-pages                                642 B         109 kB
+├ ○ /blog/woodland-bakery-coloring                                      642 B         109 kB
+├ ○ /blog/woodland-building-scenes                                      642 B         109 kB
+├ ○ /blog/woodland-community-life                                       642 B         109 kB
+├ ○ /blog/woodland-cottage-life-coloring                                642 B         109 kB
+├ ○ /blog/woodland-friends-coloring                                     642 B         109 kB
+├ ○ /blog/woodland-maze-adventure-coloring-pages                        642 B         109 kB
+├ ○ /blog/woodland-music-scenes                                         642 B         109 kB
+├ ○ /blog/woodland-repair-crew                                          642 B         109 kB
+├ ○ /blog/woodland-secret-garden-coloring-pages                         642 B         109 kB
+├ ○ /blog/woodland-treasure-collectors                                  642 B         109 kB
+├ ○ /blog/woodland-treehouse-coloring                                   642 B         109 kB
+├ ○ /blog/word-search-kids-vocabulary-boost                             642 B         109 kB
+├ ○ /blog/world-wonders-printable-word-search-landmark-geography        642 B         109 kB
+├ ○ /categories                                                       1.99 kB         113 kB
+├ ● /category/[slug]/[[...pagination]]                                3.73 kB         115 kB
+├   ├ /category/word-search
+├   ├ /category/word-search/page/2
+├   ├ /category/word-search/page/3
+├   └ [+112 more paths]
+├ ○ /collections                                                      1.99 kB         108 kB
+├ ● /collections/[slug]/[[...pagination]]                             1.99 kB         108 kB
+├   ├ /collections/cute-fox-collection
+├   ├ /collections/cute-fox-collection/page/2
+├   ├ /collections/cute-fox-collection/page/3
+├   └ [+160 more paths]
+├ ● /coloring-pages/[[...pagination]]                                 2.52 kB         114 kB
+├   ├ /coloring-pages
+├   ├ /coloring-pages/page/2
+├   ├ /coloring-pages/page/3
+├   └ [+82 more paths]
+├ ● /coloring/[slug]                                                  3.21 kB         114 kB
+├   ├ /coloring/cute-frog-fishing-village-colo
+├   ├ /coloring/cute-squirrel-tea-party-colori
+├   ├ /coloring/cute-cat-flower-greenhouse-col
+├   └ [+2023 more paths]
+├ ○ /contact                                                            198 B         106 kB
+├ ○ /cookie-policy                                                      198 B         106 kB
+├ ○ /editorial-policy                                                   198 B         106 kB
+├ ○ /educational-purpose                                                198 B         106 kB
+├ ● /faq/[slug]                                                       1.99 kB         108 kB
+├   ├ /faq/faq-how-do-i-print-coloring-pages-at-home
+├   ├ /faq/faq-what-paper-is-best-for-coloring-pages
+├   └ /faq/faq-are-these-coloring-pages-really-free
+├ ○ /free-100-coloring-pages                                            176 B         111 kB
+├ ○ /free-100-coloring-pages/thank-you                                  172 B         106 kB
+├ ○ /how-we-create-content                                              198 B         106 kB
+├ ○ /html-sitemap                                                       172 B         106 kB
+├ ○ /privacy-policy                                                     198 B         106 kB
+├ ○ /robots.txt                                                         135 B         103 kB
+├ ○ /sitemap.xml                                                        135 B         103 kB
+├ ● /tag/[slug]/[[...pagination]]                                     1.99 kB         108 kB
+├   ├ /tag/tag-printable
+├   ├ /tag/tag-printable/page/2
+├   ├ /tag/tag-printable/page/3
+├   └ [+262 more paths]
+├ ○ /terms                                                              198 B         106 kB
+├ ○ /terms-of-service                                                   198 B         106 kB
+├ ● /word-search/[[...pagination]]                                      198 B         106 kB
+├   ├ /word-search
+├   ├ /word-search/page/2
+├   ├ /word-search/page/3
+├   └ [+62 more paths]
+└ ● /word-search/[slug]                                               3.29 kB         109 kB
+    ├ /word-search/fox-habitats-word-search
+    ├ /word-search/fox-easy-word-search
+    ├ /word-search/fox-friends-word-search
+    └ [+2096 more paths]
++ First Load JS shared by all                                          103 kB
+  ├ chunks/1255-793faf571990a282.js                                   46.4 kB
+  ├ chunks/4bd1b696-f785427dddbba9fb.js                               54.2 kB
+  └ other shared chunks (total)                                       1.93 kB
+
+
+○  (Static)  prerendered as static content
+●  (SSG)     prerendered as static HTML (uses generateStaticParams)
+
+[free-coloring-pages] Moved /Users/yuanfeng/Documents/建网站/cozy-coloring-world/out/free-100-coloring-pages.html to /Users/yuanfeng/Documents/建网站/cozy-coloring-world/out/free-100-coloring-pages/index.html

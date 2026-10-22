@@ -1,6 +1,8 @@
 const { root, load } = require('./load-project.cjs');
 const fs = require('node:fs');
 const path = require('node:path');
+const reportDir=process.env.QUALITY_REPORT_DIR?path.resolve(root,process.env.QUALITY_REPORT_DIR):path.join(root,'reports/quality');
+fs.mkdirSync(reportDir,{recursive:true});
 const crypto = require('node:crypto');
 const sharp = require('sharp');
 const { execFileSync } = require('node:child_process');
@@ -36,7 +38,7 @@ async function inspect(file) {
   const failures = records.filter(r => r.error && !r.url.endsWith('.ico'));
   const manifest = Object.fromEntries(records.filter(r => r.referenced).map(r => [r.url, { format: r.format || 'unknown', width: r.width || 0, height: r.height || 0, bytes: r.bytes, available: !!r.decoded && !r.placeholder, ...(r.placeholder ? { reason: 'Existing emoji placeholder; printable illustration unavailable.' } : {}) }]));
   const summary = { checked: records.length, referencedUnique: referenced.size, missing, decodeFailures: failures.length, extensionMismatches: records.filter(r => r.decoded && !r.extensionMatches).length, placeholders: records.filter(r => r.placeholder).length, referencedFormats: Object.fromEntries([...Map.groupBy(records.filter(r=>r.referenced),r=>r.format)].map(([k,v])=>[k,v.length])) };
-  fs.writeFileSync(path.join(root,'reports/quality/assets.json'), JSON.stringify({ summary, records },null,2)+'\n');
+  fs.writeFileSync(path.join(reportDir,'assets.json'), JSON.stringify({ summary, records },null,2)+'\n');
   if (process.argv.includes('--write')) fs.writeFileSync(path.join(root,'data/coloring-assets.json'),JSON.stringify(manifest,null,2)+'\n');
   else {
     const saved = JSON.parse(fs.readFileSync(path.join(root,'data/coloring-assets.json'),'utf8'));

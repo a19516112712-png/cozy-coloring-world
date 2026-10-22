@@ -73,9 +73,9 @@ export default function BlogPost() {
               ))}
             </div>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore More Free Coloring Pages</h2>
-            <p className="text-cocoa/75 leading-relaxed mb-4">Beyond bears, our collection features over 180 free printable coloring pages across fifteen categories. If you enjoy bear coloring pages, you will also love our cute cat coloring pages, cozy reading nook scenes, and seasonal coloring collections. Every page is free to download as a image.</p>
+            <p className="text-cocoa/75 leading-relaxed mb-4">Browse by animal or theme to find another illustration. Open each coloring page to check its preview, artwork availability, and download format before printing.</p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Ready to start your coloring adventure? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 180+ free printable coloring pages</Link>, or explore our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> to find exactly what you are looking for. Every page is a free image download with no catch.
+              Explore the <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">coloring page collection</Link> or browse <Link prefetch={false} href="/categories" className="text-rose hover:underline">animal and theme categories</Link>. For available WebP downloads, use Fit to Page on US Letter or A4 paper and check the print preview.
             </p>
           </div>
 
@@ -107,7 +107,7 @@ export default function BlogPost() {
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-6">You May Also Like</h2>
             <RelatedArticles
-              currentSlug="cute-bear-coloring-pages"
+              currentSlug="tiny-mouse-coloring-pages"
               type="article"
               count={3}
               title="More Articles to Explore"

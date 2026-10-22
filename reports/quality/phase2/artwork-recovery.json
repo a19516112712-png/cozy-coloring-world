@@ -1,0 +1,507 @@
+{
+  "scope": {
+    "workspace": "/Users/yuanfeng/Documents/建网站",
+    "localPathsScanned": 3551,
+    "gitObjectsScanned": 8908,
+    "excluded": [
+      "node_modules",
+      ".git internals",
+      ".next",
+      "out",
+      ".wrangler"
+    ],
+    "limitations": "按 URL/资源名归一化匹配，并结合资源清单；并非逐张比对全部无关图像，也没有声称已搜索整台电脑或远程素材库。已找到的100页原始PDF缺少29个URL与页码的权威映射，不能认作这些占位页的恢复稿。",
+    "preservedBackupArchive": {
+      "membersScanned": 340,
+      "matchingArtworkNames": []
+    }
+  },
+  "records": [
+    {
+      "url": "/coloring/autumn-bakery-shop",
+      "title": "Autumn Bakery Shop Coloring Page",
+      "currentAsset": "/images/coloring/autumn-bakery-shop.svg",
+      "currentAssetSha256": "568f2cdf47f0af2d6dd858303f8b4ec3549fc0f4501d9a22bcfb45f4b0b53b5a",
+      "localExactFilenameMatches": [
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/images/coloring/autumn-bakery-shop.svg"
+      ],
+      "gitExactFilenameMatches": [
+        "a42448b1dcde93c29302b907debb759250788e14 public/images/coloring/autumn-bakery-shop.svg"
+      ],
+      "recoverableOriginalConfirmed": false,
+      "status": "NO_PROVEN_ORIGINAL_FOUND",
+      "unverifiedCandidates": [],
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。"
+    },
+    {
+      "url": "/coloring/bear-cabin-winter",
+      "title": "Bear Cabin Winter Coloring Page",
+      "currentAsset": "/images/coloring/bear-cabin-winter.svg",
+      "currentAssetSha256": "c400e964f4a3d88671f6372ade986443c7678ce773cfa7d2cd649e06c52d6ade",
+      "localExactFilenameMatches": [
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/images/coloring/bear-cabin-winter.svg"
+      ],
+      "gitExactFilenameMatches": [
+        "8b252e597af1f131a0f8b39683ee5949d8f32e93 public/images/coloring/bear-cabin-winter.svg"
+      ],
+      "recoverableOriginalConfirmed": false,
+      "status": "NO_PROVEN_ORIGINAL_FOUND",
+      "unverifiedCandidates": [],
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。"
+    },
+    {
+      "url": "/coloring/bunny-cottage-garden",
+      "title": "Bunny Cottage Garden Coloring Page",
+      "currentAsset": "/images/coloring/bunny-cottage-garden.svg",
+      "currentAssetSha256": "40f940e6afc9f9488e104b32ace5f9d08af16203154320cd28d3001db599adc0",
+      "localExactFilenameMatches": [
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/images/coloring/bunny-cottage-garden.svg"
+      ],
+      "gitExactFilenameMatches": [
+        "d77060d2e57dd60eb636157b50b352635e0ab59a public/images/coloring/bunny-cottage-garden.svg"
+      ],
+      "recoverableOriginalConfirmed": false,
+      "status": "NO_PROVEN_ORIGINAL_FOUND",
+      "unverifiedCandidates": [],
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。"
+    },
+    {
+      "url": "/coloring/christmas-coloring-cottage",
+      "title": "Christmas Coloring Cottage Coloring Page",
+      "currentAsset": "/images/coloring/christmas-coloring-cottage.svg",
+      "currentAssetSha256": "788a73c6b5856a20818a702fc7ab6179302cf29a57e7b5a305b497f09d9dd860",
+      "localExactFilenameMatches": [
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/images/coloring/christmas-coloring-cottage.svg"
+      ],
+      "gitExactFilenameMatches": [
+        "8c4772b10b9c05eaa170bf7b1d7ad74c1009954c public/images/coloring/christmas-coloring-cottage.svg"
+      ],
+      "recoverableOriginalConfirmed": false,
+      "status": "NO_PROVEN_ORIGINAL_FOUND",
+      "unverifiedCandidates": [],
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。"
+    },
+    {
+      "url": "/coloring/cozy-cat-cafe",
+      "title": "Cozy Cat Cafe Coloring Page",
+      "currentAsset": "/images/coloring/cozy-cat-cafe.svg",
+      "currentAssetSha256": "599b79581b253af56ccb328caf9b3fcd19eb906f80844f398fb86415845a974e",
+      "localExactFilenameMatches": [
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/images/coloring/cozy-cat-cafe.svg"
+      ],
+      "gitExactFilenameMatches": [
+        "2bec2aaaeb57147c10e868adaa28e84827f647af public/images/coloring/cozy-cat-cafe.svg"
+      ],
+      "recoverableOriginalConfirmed": false,
+      "status": "NO_PROVEN_ORIGINAL_FOUND",
+      "unverifiedCandidates": [],
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。"
+    },
+    {
+      "url": "/coloring/cozy-mushroom-village",
+      "title": "Cozy Mushroom Village Coloring Page",
+      "currentAsset": "/images/coloring/cozy-mushroom-village.svg",
+      "currentAssetSha256": "30a87248080c2f52f5ffa8d52b1e7e2e005556ec44ec9f3af05dbada0fd33f15",
+      "localExactFilenameMatches": [
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/images/coloring/cozy-mushroom-village.svg"
+      ],
+      "gitExactFilenameMatches": [
+        "5b1ed752dd592e0418d2008ba5378490ffc4b411 public/images/coloring/cozy-mushroom-village.svg"
+      ],
+      "recoverableOriginalConfirmed": false,
+      "status": "NO_PROVEN_ORIGINAL_FOUND",
+      "unverifiedCandidates": [],
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。"
+    },
+    {
+      "url": "/coloring/cozy-reading-room",
+      "title": "Cozy Reading Room Coloring Page",
+      "currentAsset": "/images/coloring/cozy-reading-room.svg",
+      "currentAssetSha256": "b47a57abd8806427a1b81542f813f107952349ed2a83649fbccf82aabcb7014b",
+      "localExactFilenameMatches": [
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/images/coloring/cozy-reading-room.svg"
+      ],
+      "gitExactFilenameMatches": [
+        "637140da40ad1d941f8a2d5c4ca3eb67dc9c04a0 public/images/coloring/cozy-reading-room.svg"
+      ],
+      "recoverableOriginalConfirmed": false,
+      "status": "NO_PROVEN_ORIGINAL_FOUND",
+      "unverifiedCandidates": [],
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。"
+    },
+    {
+      "url": "/coloring/cute-dragon-tea-party",
+      "title": "Cute Dragon Tea Party Coloring Page",
+      "currentAsset": "/images/coloring/cute-dragon-tea-party.svg",
+      "currentAssetSha256": "8e32ab7dd9640588bad30f3148924d466328ed05d69d3ae87a086728a335400a",
+      "localExactFilenameMatches": [
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/images/coloring/cute-dragon-tea-party.svg"
+      ],
+      "gitExactFilenameMatches": [
+        "f26b0785b01c6f7098eca401bb0c36a8e2a04c17 public/images/coloring/cute-dragon-tea-party.svg"
+      ],
+      "recoverableOriginalConfirmed": false,
+      "status": "NO_PROVEN_ORIGINAL_FOUND",
+      "unverifiedCandidates": [],
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。"
+    },
+    {
+      "url": "/coloring/cute-frog-bakery",
+      "title": "Cute Frog Bakery Coloring Page",
+      "currentAsset": "/images/coloring/cute-frog-bakery.svg",
+      "currentAssetSha256": "b481027f8ab56decec6518da19f0376f0d42ae21e47573399f7cdd8a56c767cb",
+      "localExactFilenameMatches": [
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/pinterest/cute-frog-bakery.webp",
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/images/coloring/cute-frog-bakery.svg"
+      ],
+      "gitExactFilenameMatches": [
+        "ac0a82b1dcaece983fac8fdb2185735af51ba536 public/images/coloring/cute-frog-bakery.svg",
+        "3a47bb8225d5ccabf7a2a4ce13403871b627a671 public/pinterest/cute-frog-bakery.webp",
+        "0cd0b5a9c1c26e6b9325a8d2fcfc37b5a6f97f78 public/pinterest/cute-frog-bakery.jpg"
+      ],
+      "recoverableOriginalConfirmed": true,
+      "status": "RECOVERY_SOURCE_IDENTIFIED_PENDING_APPROVAL",
+      "unverifiedCandidates": [
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/pinterest/cute-frog-bakery.webp"
+      ],
+      "recoveryPlan": "审批后可采用已存在的同幅1200x1552 WebP线稿，先确认与 cute-frog-bakery-2 的重复页面关系和历史路径兼容方案，再恢复预览/下载/广告及 sitemap。本轮仅提出方案，未更换资源、重定向或新增 noindex。",
+      "masterOriginalVerified": false,
+      "evidence": "已实际查看历史1000x1500 JPEG、当前600x900 Pinterest WebP与站内1200x1552线稿：同一青蛙厨师、面包刀、杯子蛋糕和花瓶构图。存在裁边/缩放差异；未确认最初生成母版。",
+      "existingArtworkUrl": "/coloring/cute-frog-bakery-2",
+      "historicalJpegBlob": "0cd0b5a9c1c26e6b9325a8d2fcfc37b5a6f97f78",
+      "files": [
+        {
+          "file": "public/pinterest/cute-frog-bakery.webp",
+          "sha256": "e407e4f1364a2753126e904d239e106a3abaf00bbb08cedd6e1f1d963e19e92d"
+        },
+        {
+          "file": "public/images/coloring/40_Cute_frog_bakery_coloring_page.webp",
+          "sha256": "66707c6cbe447f17a80c85606412310ba81601e83fd26f52c8133d22434b9637"
+        }
+      ]
+    },
+    {
+      "url": "/coloring/cute-hamster-home",
+      "title": "Cute Hamster Home Coloring Page",
+      "currentAsset": "/images/coloring/cute-hamster-home.svg",
+      "currentAssetSha256": "efe0a93ad9ccc0509e227e731f29b86e01d9faa34ece7f0993a849b9f152c0f3",
+      "localExactFilenameMatches": [
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/images/coloring/cute-hamster-home.svg"
+      ],
+      "gitExactFilenameMatches": [
+        "fd4e968297b790da8c8c022b17f9fe7df682b4d0 public/images/coloring/cute-hamster-home.svg"
+      ],
+      "recoverableOriginalConfirmed": false,
+      "status": "NO_PROVEN_ORIGINAL_FOUND",
+      "unverifiedCandidates": [],
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。"
+    },
+    {
+      "url": "/coloring/dinosaur-parade",
+      "title": "Dinosaur Parade Coloring Page",
+      "currentAsset": "/images/coloring/dinosaur-parade.svg",
+      "currentAssetSha256": "5877bdc72161e17dcc3dbd8682bc1673dfa9371f9cbe6d268ed91263664df839",
+      "localExactFilenameMatches": [
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/images/coloring/dinosaur-parade.svg"
+      ],
+      "gitExactFilenameMatches": [
+        "493f30c507992dac1321845f6a9e2c1c3fa121cc public/images/coloring/dinosaur-parade.svg"
+      ],
+      "recoverableOriginalConfirmed": false,
+      "status": "NO_PROVEN_ORIGINAL_FOUND",
+      "unverifiedCandidates": [],
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。"
+    },
+    {
+      "url": "/coloring/fairy-garden",
+      "title": "Fairy Garden Coloring Page",
+      "currentAsset": "/images/coloring/fairy-garden.svg",
+      "currentAssetSha256": "1364349aadb3870824cc59acdcbdcdc28974c52f5c67e3da42516e1df1675462",
+      "localExactFilenameMatches": [
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/images/coloring/fairy-garden.svg"
+      ],
+      "gitExactFilenameMatches": [
+        "d12564ad79e1099ebc6bb26a79b35d14fe864ed0 public/images/coloring/fairy-garden.svg"
+      ],
+      "recoverableOriginalConfirmed": false,
+      "status": "NO_PROVEN_ORIGINAL_FOUND",
+      "unverifiedCandidates": [],
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。"
+    },
+    {
+      "url": "/coloring/fantasy-castle-garden",
+      "title": "Fantasy Castle Garden Coloring Page",
+      "currentAsset": "/images/coloring/fantasy-castle-garden.svg",
+      "currentAssetSha256": "663e3f1b80c2b8b405404db80a8c9730912d096cf86a58daeb8422965e9ae837",
+      "localExactFilenameMatches": [
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/images/coloring/fantasy-castle-garden.svg"
+      ],
+      "gitExactFilenameMatches": [
+        "f99dba12f15e0c42dd31199ee953c3eb9eccf048 public/images/coloring/fantasy-castle-garden.svg"
+      ],
+      "recoverableOriginalConfirmed": false,
+      "status": "NO_PROVEN_ORIGINAL_FOUND",
+      "unverifiedCandidates": [],
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。"
+    },
+    {
+      "url": "/coloring/forest-animals-gathering",
+      "title": "Forest Animals Gathering Coloring Page",
+      "currentAsset": "/images/coloring/forest-animals-gathering.svg",
+      "currentAssetSha256": "1cf8b6c4f3d9c9c8ce204e01de2230c97c4e84e5d25f587997f01ce002bc8d11",
+      "localExactFilenameMatches": [
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/images/coloring/forest-animals-gathering.svg"
+      ],
+      "gitExactFilenameMatches": [
+        "6be869cea7553699c9c35abbfb72be66b4ab4d50 public/images/coloring/forest-animals-gathering.svg"
+      ],
+      "recoverableOriginalConfirmed": false,
+      "status": "NO_PROVEN_ORIGINAL_FOUND",
+      "unverifiedCandidates": [],
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。"
+    },
+    {
+      "url": "/coloring/fox-mushroom-house",
+      "title": "Fox Mushroom House Coloring Page",
+      "currentAsset": "/images/coloring/fox-mushroom-house.svg",
+      "currentAssetSha256": "d0b8df88a3e739086f70865eb2176cb6a784115fd24816cbb5b3d8e5bdecd08a",
+      "localExactFilenameMatches": [
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/images/coloring/fox-mushroom-house.svg"
+      ],
+      "gitExactFilenameMatches": [
+        "024e264ffda8f21a32b5e6a3ebe04c3cd4540b73 public/images/coloring/fox-mushroom-house.svg"
+      ],
+      "recoverableOriginalConfirmed": false,
+      "status": "NO_PROVEN_ORIGINAL_FOUND",
+      "unverifiedCandidates": [],
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。"
+    },
+    {
+      "url": "/coloring/kawaii-animal-friends",
+      "title": "Kawaii Animal Friends Coloring Page",
+      "currentAsset": "/images/coloring/kawaii-animal-friends.svg",
+      "currentAssetSha256": "c642dd74658bc29db8736e707be5f5af387617a75b493639d79ce174b0503d57",
+      "localExactFilenameMatches": [
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/pinterest/day16/kawaii-animal-friends.svg",
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/images/coloring/kawaii-animal-friends.svg"
+      ],
+      "gitExactFilenameMatches": [
+        "8df81ffbd7176388cf886ba1189931c859c62ca4 public/images/coloring/kawaii-animal-friends.svg"
+      ],
+      "recoverableOriginalConfirmed": false,
+      "status": "NO_PROVEN_ORIGINAL_FOUND",
+      "unverifiedCandidates": [],
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。"
+    },
+    {
+      "url": "/coloring/kawaii-ice-cream-parlor",
+      "title": "Kawaii Ice Cream Parlor Coloring Page",
+      "currentAsset": "/images/coloring/kawaii-ice-cream-parlor.svg",
+      "currentAssetSha256": "21ba20e91a9b6cc070046388dd12cfc07a6b1f55e1b50cf85cd5e244685c8974",
+      "localExactFilenameMatches": [
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/images/coloring/kawaii-ice-cream-parlor.svg"
+      ],
+      "gitExactFilenameMatches": [
+        "edf5934006f2397b1f843418c798b1b85d37630a public/images/coloring/kawaii-ice-cream-parlor.svg"
+      ],
+      "recoverableOriginalConfirmed": false,
+      "status": "NO_PROVEN_ORIGINAL_FOUND",
+      "unverifiedCandidates": [],
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。"
+    },
+    {
+      "url": "/coloring/kawaii-sleepover",
+      "title": "Kawaii Sleepover Coloring Page",
+      "currentAsset": "/images/coloring/kawaii-sleepover.svg",
+      "currentAssetSha256": "0e5bad65e9c5bf5c69e4055df826b0e444edd4d9f2f408a78beaec5ee7750215",
+      "localExactFilenameMatches": [
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/pinterest/day15/kawaii-sleepover.svg",
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/images/coloring/kawaii-sleepover.svg"
+      ],
+      "gitExactFilenameMatches": [
+        "3ab17546c243c427bad2314e247e6d2abe9d839e public/images/coloring/kawaii-sleepover.svg"
+      ],
+      "recoverableOriginalConfirmed": false,
+      "status": "NO_PROVEN_ORIGINAL_FOUND",
+      "unverifiedCandidates": [],
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。"
+    },
+    {
+      "url": "/coloring/kawaii-sweets-shop",
+      "title": "Kawaii Sweets Shop Coloring Page",
+      "currentAsset": "/images/coloring/kawaii-sweets-shop.svg",
+      "currentAssetSha256": "5a6857f0f57532dfcfeeb0d01a6ced82a0a184dd84b2e9f5b6d31fe2c5d50405",
+      "localExactFilenameMatches": [
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/pinterest/day18/kawaii-sweets-shop.svg",
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/images/coloring/kawaii-sweets-shop.svg"
+      ],
+      "gitExactFilenameMatches": [
+        "b06ae40a0024f326626f5de7cbd9b1c0a1b95685 public/images/coloring/kawaii-sweets-shop.svg"
+      ],
+      "recoverableOriginalConfirmed": false,
+      "status": "NO_PROVEN_ORIGINAL_FOUND",
+      "unverifiedCandidates": [],
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。"
+    },
+    {
+      "url": "/coloring/magic-library",
+      "title": "Magic Library Coloring Page",
+      "currentAsset": "/images/coloring/magic-library.svg",
+      "currentAssetSha256": "ddf2c26aa037224562e96910b007c309c0c365226e6113667f035db6a62b65a4",
+      "localExactFilenameMatches": [
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/images/coloring/magic-library.svg"
+      ],
+      "gitExactFilenameMatches": [
+        "7552e92385328c33b787198bbc9e8dd31f484450 public/images/coloring/magic-library.svg"
+      ],
+      "recoverableOriginalConfirmed": false,
+      "status": "NO_PROVEN_ORIGINAL_FOUND",
+      "unverifiedCandidates": [],
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。"
+    },
+    {
+      "url": "/coloring/penguin-winter-wonderland",
+      "title": "Penguin Winter Wonderland Coloring Page",
+      "currentAsset": "/images/coloring/penguin-winter-wonderland.svg",
+      "currentAssetSha256": "fd01df7f573322b6d08ecd34ca9c5128287577e365f139573a4b8b432016c5e2",
+      "localExactFilenameMatches": [
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/images/coloring/penguin-winter-wonderland.svg"
+      ],
+      "gitExactFilenameMatches": [
+        "89092e863c94140c6edb20f39fecde2d66bb375a public/images/coloring/penguin-winter-wonderland.svg"
+      ],
+      "recoverableOriginalConfirmed": false,
+      "status": "NO_PROVEN_ORIGINAL_FOUND",
+      "unverifiedCandidates": [],
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。"
+    },
+    {
+      "url": "/coloring/puppy-tea-party-garden",
+      "title": "Puppy Tea Party Garden Coloring Page",
+      "currentAsset": "/images/coloring/puppy-tea-party-garden.svg",
+      "currentAssetSha256": "ee58e313cb3fefaf2104f59a6890734aca1de7f98cc79a8dd14ab268dacf3ea5",
+      "localExactFilenameMatches": [
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/images/coloring/puppy-tea-party-garden.svg"
+      ],
+      "gitExactFilenameMatches": [
+        "753927f02229829bcda94d02ddcbcf106ad93ee2 public/images/coloring/puppy-tea-party-garden.svg"
+      ],
+      "recoverableOriginalConfirmed": false,
+      "status": "NO_PROVEN_ORIGINAL_FOUND",
+      "unverifiedCandidates": [],
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。"
+    },
+    {
+      "url": "/coloring/rabbit-tea-party",
+      "title": "Rabbit Tea Party Coloring Page",
+      "currentAsset": "/images/coloring/rabbit-tea-party.svg",
+      "currentAssetSha256": "ae6b74c6662219ceae05695c2b8ce4ed9a4519eca2b7438a6b1024068204c7e6",
+      "localExactFilenameMatches": [
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/images/coloring/rabbit-tea-party.svg"
+      ],
+      "gitExactFilenameMatches": [
+        "cbae75dcadce16bf92381825fd4d064f3de3f93c public/images/coloring/rabbit-tea-party.svg"
+      ],
+      "recoverableOriginalConfirmed": false,
+      "status": "NO_PROVEN_ORIGINAL_FOUND",
+      "unverifiedCandidates": [],
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。"
+    },
+    {
+      "url": "/coloring/rainbow-unicorn-simple",
+      "title": "Rainbow Unicorn Simple Coloring Page",
+      "currentAsset": "/images/coloring/rainbow-unicorn-simple.svg",
+      "currentAssetSha256": "4fdb6d767b80172d38f69c82ef5f129d0189756226ddc41f45e1812f06c49658",
+      "localExactFilenameMatches": [
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/images/coloring/rainbow-unicorn-simple.svg"
+      ],
+      "gitExactFilenameMatches": [
+        "b14d2d4d5b5bfcbf6c82d2ff36e6246c068ef888 public/images/coloring/rainbow-unicorn-simple.svg"
+      ],
+      "recoverableOriginalConfirmed": false,
+      "status": "NO_PROVEN_ORIGINAL_FOUND",
+      "unverifiedCandidates": [],
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。"
+    },
+    {
+      "url": "/coloring/simple-farm-animals",
+      "title": "Simple Farm Animals Coloring Page",
+      "currentAsset": "/images/coloring/simple-farm-animals.svg",
+      "currentAssetSha256": "51a4b9c50704d7019cd64513641b000f26189326a339fa6b4dfa67be144ef3cb",
+      "localExactFilenameMatches": [
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/images/coloring/simple-farm-animals.svg"
+      ],
+      "gitExactFilenameMatches": [
+        "1b19d2f6e04234e98b4bbdf57e58eaa7eeffc15b public/images/coloring/simple-farm-animals.svg"
+      ],
+      "recoverableOriginalConfirmed": false,
+      "status": "NO_PROVEN_ORIGINAL_FOUND",
+      "unverifiedCandidates": [],
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。"
+    },
+    {
+      "url": "/coloring/sleeping-kitten-basket",
+      "title": "Sleeping Kitten Basket Coloring Page",
+      "currentAsset": "/images/coloring/sleeping-kitten-basket.svg",
+      "currentAssetSha256": "72cf56f4cb203acbb2ae8b2c543bc1e630f01559233cfecf6f1826a6523405f9",
+      "localExactFilenameMatches": [
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/images/coloring/sleeping-kitten-basket.svg"
+      ],
+      "gitExactFilenameMatches": [
+        "09abe109df6b6262554ea0b739b33a3dc58d3506 public/images/coloring/sleeping-kitten-basket.svg"
+      ],
+      "recoverableOriginalConfirmed": false,
+      "status": "NO_PROVEN_ORIGINAL_FOUND",
+      "unverifiedCandidates": [],
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。"
+    },
+    {
+      "url": "/coloring/tiny-animal-village",
+      "title": "Tiny Animal Village Coloring Page",
+      "currentAsset": "/images/coloring/tiny-animal-village.svg",
+      "currentAssetSha256": "f40c542184b961764ab705d3da1d58a2c21b1e7da1117c475cc01fd79032b8bd",
+      "localExactFilenameMatches": [
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/images/coloring/tiny-animal-village.svg"
+      ],
+      "gitExactFilenameMatches": [
+        "033d26a67c4f31fdbbaf91755ac792bff22865fa public/images/coloring/tiny-animal-village.svg"
+      ],
+      "recoverableOriginalConfirmed": false,
+      "status": "NO_PROVEN_ORIGINAL_FOUND",
+      "unverifiedCandidates": [],
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。"
+    },
+    {
+      "url": "/coloring/underwater-friends",
+      "title": "Underwater Friends Coloring Page",
+      "currentAsset": "/images/coloring/underwater-friends.svg",
+      "currentAssetSha256": "b263e6b7aea20d15a1dc83fd3eb9c00d0d57e1bcf02a8712aea4c6460d7960cb",
+      "localExactFilenameMatches": [
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/images/coloring/underwater-friends.svg"
+      ],
+      "gitExactFilenameMatches": [
+        "997e801f0dfe920b720045122436c9ed7e99fed7 public/images/coloring/underwater-friends.svg"
+      ],
+      "recoverableOriginalConfirmed": false,
+      "status": "NO_PROVEN_ORIGINAL_FOUND",
+      "unverifiedCandidates": [],
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。"
+    },
+    {
+      "url": "/coloring/unicorn-fairy-forest",
+      "title": "Unicorn Fairy Forest Coloring Page",
+      "currentAsset": "/images/coloring/unicorn-fairy-forest.svg",
+      "currentAssetSha256": "eb1c120e8b04ca4e512d9ac579fdaaf0b4615a396387134b491926c2cdae61ca",
+      "localExactFilenameMatches": [
+        "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/public/images/coloring/unicorn-fairy-forest.svg"
+      ],
+      "gitExactFilenameMatches": [
+        "f5d6e4104fd149ad70802c3a3aba2242a19c7b6c public/images/coloring/unicorn-fairy-forest.svg"
+      ],
+      "recoverableOriginalConfirmed": false,
+      "status": "NO_PROVEN_ORIGINAL_FOUND",
+      "unverifiedCandidates": [],
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。"
+    }
+  ]
+}

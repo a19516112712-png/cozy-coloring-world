@@ -2,8 +2,9 @@
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlparse, unquote
-import json, hashlib, re, xml.etree.ElementTree as ET
-ROOT=Path(__file__).resolve().parents[2]; OUT=ROOT/'out'; REPORT=ROOT/'reports/quality'
+import json, hashlib, re, os, xml.etree.ElementTree as ET
+ROOT=Path(__file__).resolve().parents[2]; OUT=ROOT/'out'; REPORT=ROOT/os.environ.get('QUALITY_REPORT_DIR','reports/quality')
+REPORT.mkdir(parents=True,exist_ok=True)
 BASE='https://tinyanimalworlds.com'
 class Page(HTMLParser):
  def __init__(self):

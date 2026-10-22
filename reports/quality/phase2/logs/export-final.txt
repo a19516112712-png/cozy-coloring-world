@@ -1,0 +1,22 @@
+
+> cozy-coloring-world@1.0.0 check:export
+> node scripts/quality/check-export.cjs
+
+{
+  "htmlFiles": 5046,
+  "indexAllowedHtml": 4487,
+  "sitemapUrls": 3898,
+  "coloringHtml": 2026,
+  "wordSearchDetailHtml": 2099,
+  "verifiedBuiltPuzzles": 2099,
+  "brokenInternalTargets": 0,
+  "missingImageTargets": 0,
+  "metadataIssues": 0,
+  "schemaIssues": 0,
+  "sitemapIssues": 0,
+  "adMarkedHtml": 4378,
+  "forbiddenAdHtml": 0,
+  "robotsValid": true,
+  "assetFiles": 13367,
+  "largestFileBytes": 1342494
+}

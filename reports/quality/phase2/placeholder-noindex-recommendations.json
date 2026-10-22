@@ -1,0 +1,296 @@
+{
+  "scope": "仅原 approval-urls.json 的29个占位页面；待恢复期间的建议，不是已执行策略",
+  "newNoindexApplied": 0,
+  "records": [
+    {
+      "url": "/coloring/autumn-bakery-shop",
+      "request": "仅建议对当前仍不可用的29个占位页设 noindex,follow；cute-frog-bakery 优先审批已找到的同幅线稿恢复方案，实际恢复后撤销此项建议",
+      "proposedRobots": {
+        "index": false,
+        "follow": true
+      },
+      "approved": false,
+      "applied": false
+    },
+    {
+      "url": "/coloring/bear-cabin-winter",
+      "request": "仅建议对当前仍不可用的29个占位页设 noindex,follow；cute-frog-bakery 优先审批已找到的同幅线稿恢复方案，实际恢复后撤销此项建议",
+      "proposedRobots": {
+        "index": false,
+        "follow": true
+      },
+      "approved": false,
+      "applied": false
+    },
+    {
+      "url": "/coloring/bunny-cottage-garden",
+      "request": "仅建议对当前仍不可用的29个占位页设 noindex,follow；cute-frog-bakery 优先审批已找到的同幅线稿恢复方案，实际恢复后撤销此项建议",
+      "proposedRobots": {
+        "index": false,
+        "follow": true
+      },
+      "approved": false,
+      "applied": false
+    },
+    {
+      "url": "/coloring/christmas-coloring-cottage",
+      "request": "仅建议对当前仍不可用的29个占位页设 noindex,follow；cute-frog-bakery 优先审批已找到的同幅线稿恢复方案，实际恢复后撤销此项建议",
+      "proposedRobots": {
+        "index": false,
+        "follow": true
+      },
+      "approved": false,
+      "applied": false
+    },
+    {
+      "url": "/coloring/cozy-cat-cafe",
+      "request": "仅建议对当前仍不可用的29个占位页设 noindex,follow；cute-frog-bakery 优先审批已找到的同幅线稿恢复方案，实际恢复后撤销此项建议",
+      "proposedRobots": {
+        "index": false,
+        "follow": true
+      },
+      "approved": false,
+      "applied": false
+    },
+    {
+      "url": "/coloring/cozy-mushroom-village",
+      "request": "仅建议对当前仍不可用的29个占位页设 noindex,follow；cute-frog-bakery 优先审批已找到的同幅线稿恢复方案，实际恢复后撤销此项建议",
+      "proposedRobots": {
+        "index": false,
+        "follow": true
+      },
+      "approved": false,
+      "applied": false
+    },
+    {
+      "url": "/coloring/cozy-reading-room",
+      "request": "仅建议对当前仍不可用的29个占位页设 noindex,follow；cute-frog-bakery 优先审批已找到的同幅线稿恢复方案，实际恢复后撤销此项建议",
+      "proposedRobots": {
+        "index": false,
+        "follow": true
+      },
+      "approved": false,
+      "applied": false
+    },
+    {
+      "url": "/coloring/cute-dragon-tea-party",
+      "request": "仅建议对当前仍不可用的29个占位页设 noindex,follow；cute-frog-bakery 优先审批已找到的同幅线稿恢复方案，实际恢复后撤销此项建议",
+      "proposedRobots": {
+        "index": false,
+        "follow": true
+      },
+      "approved": false,
+      "applied": false
+    },
+    {
+      "url": "/coloring/cute-frog-bakery",
+      "request": "仅建议对当前仍不可用的29个占位页设 noindex,follow；cute-frog-bakery 优先审批已找到的同幅线稿恢复方案，实际恢复后撤销此项建议",
+      "proposedRobots": {
+        "index": false,
+        "follow": true
+      },
+      "approved": false,
+      "applied": false
+    },
+    {
+      "url": "/coloring/cute-hamster-home",
+      "request": "仅建议对当前仍不可用的29个占位页设 noindex,follow；cute-frog-bakery 优先审批已找到的同幅线稿恢复方案，实际恢复后撤销此项建议",
+      "proposedRobots": {
+        "index": false,
+        "follow": true
+      },
+      "approved": false,
+      "applied": false
+    },
+    {
+      "url": "/coloring/dinosaur-parade",
+      "request": "仅建议对当前仍不可用的29个占位页设 noindex,follow；cute-frog-bakery 优先审批已找到的同幅线稿恢复方案，实际恢复后撤销此项建议",
+      "proposedRobots": {
+        "index": false,
+        "follow": true
+      },
+      "approved": false,
+      "applied": false
+    },
+    {
+      "url": "/coloring/fairy-garden",
+      "request": "仅建议对当前仍不可用的29个占位页设 noindex,follow；cute-frog-bakery 优先审批已找到的同幅线稿恢复方案，实际恢复后撤销此项建议",
+      "proposedRobots": {
+        "index": false,
+        "follow": true
+      },
+      "approved": false,
+      "applied": false
+    },
+    {
+      "url": "/coloring/fantasy-castle-garden",
+      "request": "仅建议对当前仍不可用的29个占位页设 noindex,follow；cute-frog-bakery 优先审批已找到的同幅线稿恢复方案，实际恢复后撤销此项建议",
+      "proposedRobots": {
+        "index": false,
+        "follow": true
+      },
+      "approved": false,
+      "applied": false
+    },
+    {
+      "url": "/coloring/forest-animals-gathering",
+      "request": "仅建议对当前仍不可用的29个占位页设 noindex,follow；cute-frog-bakery 优先审批已找到的同幅线稿恢复方案，实际恢复后撤销此项建议",
+      "proposedRobots": {
+        "index": false,
+        "follow": true
+      },
+      "approved": false,
+      "applied": false
+    },
+    {
+      "url": "/coloring/fox-mushroom-house",
+      "request": "仅建议对当前仍不可用的29个占位页设 noindex,follow；cute-frog-bakery 优先审批已找到的同幅线稿恢复方案，实际恢复后撤销此项建议",
+      "proposedRobots": {
+        "index": false,
+        "follow": true
+      },
+      "approved": false,
+      "applied": false
+    },
+    {
+      "url": "/coloring/kawaii-animal-friends",
+      "request": "仅建议对当前仍不可用的29个占位页设 noindex,follow；cute-frog-bakery 优先审批已找到的同幅线稿恢复方案，实际恢复后撤销此项建议",
+      "proposedRobots": {
+        "index": false,
+        "follow": true
+      },
+      "approved": false,
+      "applied": false
+    },
+    {
+      "url": "/coloring/kawaii-ice-cream-parlor",
+      "request": "仅建议对当前仍不可用的29个占位页设 noindex,follow；cute-frog-bakery 优先审批已找到的同幅线稿恢复方案，实际恢复后撤销此项建议",
+      "proposedRobots": {
+        "index": false,
+        "follow": true
+      },
+      "approved": false,
+      "applied": false
+    },
+    {
+      "url": "/coloring/kawaii-sleepover",
+      "request": "仅建议对当前仍不可用的29个占位页设 noindex,follow；cute-frog-bakery 优先审批已找到的同幅线稿恢复方案，实际恢复后撤销此项建议",
+      "proposedRobots": {
+        "index": false,
+        "follow": true
+      },
+      "approved": false,
+      "applied": false
+    },
+    {
+      "url": "/coloring/kawaii-sweets-shop",
+      "request": "仅建议对当前仍不可用的29个占位页设 noindex,follow；cute-frog-bakery 优先审批已找到的同幅线稿恢复方案，实际恢复后撤销此项建议",
+      "proposedRobots": {
+        "index": false,
+        "follow": true
+      },
+      "approved": false,
+      "applied": false
+    },
+    {
+      "url": "/coloring/magic-library",
+      "request": "仅建议对当前仍不可用的29个占位页设 noindex,follow；cute-frog-bakery 优先审批已找到的同幅线稿恢复方案，实际恢复后撤销此项建议",
+      "proposedRobots": {
+        "index": false,
+        "follow": true
+      },
+      "approved": false,
+      "applied": false
+    },
+    {
+      "url": "/coloring/penguin-winter-wonderland",
+      "request": "仅建议对当前仍不可用的29个占位页设 noindex,follow；cute-frog-bakery 优先审批已找到的同幅线稿恢复方案，实际恢复后撤销此项建议",
+      "proposedRobots": {
+        "index": false,
+        "follow": true
+      },
+      "approved": false,
+      "applied": false
+    },
+    {
+      "url": "/coloring/puppy-tea-party-garden",
+      "request": "仅建议对当前仍不可用的29个占位页设 noindex,follow；cute-frog-bakery 优先审批已找到的同幅线稿恢复方案，实际恢复后撤销此项建议",
+      "proposedRobots": {
+        "index": false,
+        "follow": true
+      },
+      "approved": false,
+      "applied": false
+    },
+    {
+      "url": "/coloring/rabbit-tea-party",
+      "request": "仅建议对当前仍不可用的29个占位页设 noindex,follow；cute-frog-bakery 优先审批已找到的同幅线稿恢复方案，实际恢复后撤销此项建议",
+      "proposedRobots": {
+        "index": false,
+        "follow": true
+      },
+      "approved": false,
+      "applied": false
+    },
+    {
+      "url": "/coloring/rainbow-unicorn-simple",
+      "request": "仅建议对当前仍不可用的29个占位页设 noindex,follow；cute-frog-bakery 优先审批已找到的同幅线稿恢复方案，实际恢复后撤销此项建议",
+      "proposedRobots": {
+        "index": false,
+        "follow": true
+      },
+      "approved": false,
+      "applied": false
+    },
+    {
+      "url": "/coloring/simple-farm-animals",
+      "request": "仅建议对当前仍不可用的29个占位页设 noindex,follow；cute-frog-bakery 优先审批已找到的同幅线稿恢复方案，实际恢复后撤销此项建议",
+      "proposedRobots": {
+        "index": false,
+        "follow": true
+      },
+      "approved": false,
+      "applied": false
+    },
+    {
+      "url": "/coloring/sleeping-kitten-basket",
+      "request": "仅建议对当前仍不可用的29个占位页设 noindex,follow；cute-frog-bakery 优先审批已找到的同幅线稿恢复方案，实际恢复后撤销此项建议",
+      "proposedRobots": {
+        "index": false,
+        "follow": true
+      },
+      "approved": false,
+      "applied": false
+    },
+    {
+      "url": "/coloring/tiny-animal-village",
+      "request": "仅建议对当前仍不可用的29个占位页设 noindex,follow；cute-frog-bakery 优先审批已找到的同幅线稿恢复方案，实际恢复后撤销此项建议",
+      "proposedRobots": {
+        "index": false,
+        "follow": true
+      },
+      "approved": false,
+      "applied": false
+    },
+    {
+      "url": "/coloring/underwater-friends",
+      "request": "仅建议对当前仍不可用的29个占位页设 noindex,follow；cute-frog-bakery 优先审批已找到的同幅线稿恢复方案，实际恢复后撤销此项建议",
+      "proposedRobots": {
+        "index": false,
+        "follow": true
+      },
+      "approved": false,
+      "applied": false
+    },
+    {
+      "url": "/coloring/unicorn-fairy-forest",
+      "request": "仅建议对当前仍不可用的29个占位页设 noindex,follow；cute-frog-bakery 优先审批已找到的同幅线稿恢复方案，实际恢复后撤销此项建议",
+      "proposedRobots": {
+        "index": false,
+        "follow": true
+      },
+      "approved": false,
+      "applied": false
+    }
+  ]
+}

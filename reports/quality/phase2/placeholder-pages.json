@@ -1,0 +1,1724 @@
+{
+  "summary": {
+    "pages": 29,
+    "unavailable": 29,
+    "indexAllowed": 29,
+    "inSitemap": 0,
+    "downloadEnabled": 0,
+    "adMarked": 0,
+    "withIncomingLinks": 29,
+    "recoverySourceIdentified": 1
+  },
+  "records": [
+    {
+      "url": "/coloring/autumn-bakery-shop",
+      "generated": true,
+      "h1": [
+        "Autumn Bakery Shop Coloring Page — Artwork Unavailable"
+      ],
+      "artworkUnavailableVisible": true,
+      "robots": "index, follow",
+      "indexAllowed": true,
+      "canonical": [
+        "https://tinyanimalworlds.com/coloring/autumn-bakery-shop"
+      ],
+      "inSitemap": false,
+      "hasArtDownloadButton": false,
+      "adLoaderMarker": false,
+      "incomingHtmlPages": [
+        "/category/food-bakery/page/4",
+        "/category/seasonal-coloring/page/3",
+        "/collections/bakery-coloring-collection/page/2",
+        "/collections/shop-coloring-collection/page/4",
+        "/coloring-pages/page/74",
+        "/coloring/bear-selling-pastries-in-baker",
+        "/coloring/cute-hamster-bakery-truck-colo",
+        "/coloring/cute-mouse-bakery",
+        "/coloring/cute-penguin-bakery",
+        "/html-sitemap",
+        "/tag/tag-coloring-page/page/40",
+        "/tag/tag-free/page/40",
+        "/tag/tag-printable/page/40",
+        "/tag/tag-svg"
+      ],
+      "incomingCount": 14,
+      "entryTypes": {
+        "blog": [],
+        "category": [
+          "/category/food-bakery/page/4",
+          "/category/seasonal-coloring/page/3"
+        ],
+        "coloringDetailRelatedLinks": [
+          "/coloring/bear-selling-pastries-in-baker",
+          "/coloring/cute-hamster-bakery-truck-colo",
+          "/coloring/cute-mouse-bakery",
+          "/coloring/cute-penguin-bakery"
+        ],
+        "other": [
+          "/collections/bakery-coloring-collection/page/2",
+          "/collections/shop-coloring-collection/page/4",
+          "/coloring-pages/page/74",
+          "/html-sitemap",
+          "/tag/tag-coloring-page/page/40",
+          "/tag/tag-free/page/40",
+          "/tag/tag-printable/page/40",
+          "/tag/tag-svg"
+        ]
+      },
+      "recoveryStatus": "NO_PROVEN_ORIGINAL_FOUND",
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。",
+      "proposedNoindexApplied": false,
+      "remainingRisk": "当前仍允许索引；移出 sitemap 不会阻止从内部链接发现。建议仅审批当前29页的临时 noindex,follow。"
+    },
+    {
+      "url": "/coloring/bear-cabin-winter",
+      "generated": true,
+      "h1": [
+        "Bear Cabin Winter Coloring Page — Artwork Unavailable"
+      ],
+      "artworkUnavailableVisible": true,
+      "robots": "index, follow",
+      "indexAllowed": true,
+      "canonical": [
+        "https://tinyanimalworlds.com/coloring/bear-cabin-winter"
+      ],
+      "inSitemap": false,
+      "hasArtDownloadButton": false,
+      "adLoaderMarker": false,
+      "incomingHtmlPages": [
+        "/category/cute-animals/page/29",
+        "/category/seasonal-coloring/page/3",
+        "/collections/cute-bear-collection/page/3",
+        "/collections/winter-coloring-collection",
+        "/coloring-pages/page/74",
+        "/html-sitemap",
+        "/tag/tag-coloring-page/page/40",
+        "/tag/tag-free/page/40",
+        "/tag/tag-printable/page/40",
+        "/tag/tag-svg"
+      ],
+      "incomingCount": 10,
+      "entryTypes": {
+        "blog": [],
+        "category": [
+          "/category/cute-animals/page/29",
+          "/category/seasonal-coloring/page/3"
+        ],
+        "coloringDetailRelatedLinks": [],
+        "other": [
+          "/collections/cute-bear-collection/page/3",
+          "/collections/winter-coloring-collection",
+          "/coloring-pages/page/74",
+          "/html-sitemap",
+          "/tag/tag-coloring-page/page/40",
+          "/tag/tag-free/page/40",
+          "/tag/tag-printable/page/40",
+          "/tag/tag-svg"
+        ]
+      },
+      "recoveryStatus": "NO_PROVEN_ORIGINAL_FOUND",
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。",
+      "proposedNoindexApplied": false,
+      "remainingRisk": "当前仍允许索引；移出 sitemap 不会阻止从内部链接发现。建议仅审批当前29页的临时 noindex,follow。"
+    },
+    {
+      "url": "/coloring/bunny-cottage-garden",
+      "generated": true,
+      "h1": [
+        "Bunny Cottage Garden Coloring Page — Artwork Unavailable"
+      ],
+      "artworkUnavailableVisible": true,
+      "robots": "index, follow",
+      "indexAllowed": true,
+      "canonical": [
+        "https://tinyanimalworlds.com/coloring/bunny-cottage-garden"
+      ],
+      "inSitemap": false,
+      "hasArtDownloadButton": false,
+      "adLoaderMarker": false,
+      "incomingHtmlPages": [
+        "/category/cottagecore-coloring/page/5",
+        "/category/cute-animals/page/29",
+        "/category/garden-coloring/page/3",
+        "/collections/cottage-coloring-collection/page/3",
+        "/collections/cute-bunny-collection/page/6",
+        "/collections/garden-coloring-collection/page/4",
+        "/coloring-pages/page/74",
+        "/html-sitemap",
+        "/tag/tag-coloring-page/page/40",
+        "/tag/tag-free/page/40",
+        "/tag/tag-printable/page/40",
+        "/tag/tag-svg"
+      ],
+      "incomingCount": 12,
+      "entryTypes": {
+        "blog": [],
+        "category": [
+          "/category/cottagecore-coloring/page/5",
+          "/category/cute-animals/page/29",
+          "/category/garden-coloring/page/3"
+        ],
+        "coloringDetailRelatedLinks": [],
+        "other": [
+          "/collections/cottage-coloring-collection/page/3",
+          "/collections/cute-bunny-collection/page/6",
+          "/collections/garden-coloring-collection/page/4",
+          "/coloring-pages/page/74",
+          "/html-sitemap",
+          "/tag/tag-coloring-page/page/40",
+          "/tag/tag-free/page/40",
+          "/tag/tag-printable/page/40",
+          "/tag/tag-svg"
+        ]
+      },
+      "recoveryStatus": "NO_PROVEN_ORIGINAL_FOUND",
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。",
+      "proposedNoindexApplied": false,
+      "remainingRisk": "当前仍允许索引；移出 sitemap 不会阻止从内部链接发现。建议仅审批当前29页的临时 noindex,follow。"
+    },
+    {
+      "url": "/coloring/christmas-coloring-cottage",
+      "generated": true,
+      "h1": [
+        "Christmas Coloring Cottage Coloring Page — Artwork Unavailable"
+      ],
+      "artworkUnavailableVisible": true,
+      "robots": "index, follow",
+      "indexAllowed": true,
+      "canonical": [
+        "https://tinyanimalworlds.com/coloring/christmas-coloring-cottage"
+      ],
+      "inSitemap": false,
+      "hasArtDownloadButton": false,
+      "adLoaderMarker": false,
+      "incomingHtmlPages": [
+        "/category/christmas-coloring",
+        "/category/cottagecore-coloring/page/5",
+        "/category/seasonal-coloring/page/3",
+        "/collections/cottage-coloring-collection/page/4",
+        "/coloring-pages/page/74",
+        "/html-sitemap",
+        "/tag/tag-coloring-page/page/40",
+        "/tag/tag-free/page/40",
+        "/tag/tag-printable/page/40",
+        "/tag/tag-svg"
+      ],
+      "incomingCount": 10,
+      "entryTypes": {
+        "blog": [],
+        "category": [
+          "/category/christmas-coloring",
+          "/category/cottagecore-coloring/page/5",
+          "/category/seasonal-coloring/page/3"
+        ],
+        "coloringDetailRelatedLinks": [],
+        "other": [
+          "/collections/cottage-coloring-collection/page/4",
+          "/coloring-pages/page/74",
+          "/html-sitemap",
+          "/tag/tag-coloring-page/page/40",
+          "/tag/tag-free/page/40",
+          "/tag/tag-printable/page/40",
+          "/tag/tag-svg"
+        ]
+      },
+      "recoveryStatus": "NO_PROVEN_ORIGINAL_FOUND",
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。",
+      "proposedNoindexApplied": false,
+      "remainingRisk": "当前仍允许索引；移出 sitemap 不会阻止从内部链接发现。建议仅审批当前29页的临时 noindex,follow。"
+    },
+    {
+      "url": "/coloring/cozy-cat-cafe",
+      "generated": true,
+      "h1": [
+        "Cozy Cat Cafe Coloring Page — Artwork Unavailable"
+      ],
+      "artworkUnavailableVisible": true,
+      "robots": "index, follow",
+      "indexAllowed": true,
+      "canonical": [
+        "https://tinyanimalworlds.com/coloring/cozy-cat-cafe"
+      ],
+      "inSitemap": false,
+      "hasArtDownloadButton": false,
+      "adLoaderMarker": false,
+      "incomingHtmlPages": [
+        "/category/coffee-shop-scenes",
+        "/category/cute-animals/page/29",
+        "/collections/cozy-home-collection/page/12",
+        "/collections/cute-cat-collection/page/3",
+        "/coloring-pages/page/74",
+        "/html-sitemap",
+        "/tag/tag-coloring-page/page/40",
+        "/tag/tag-free/page/40",
+        "/tag/tag-printable/page/40",
+        "/tag/tag-svg"
+      ],
+      "incomingCount": 10,
+      "entryTypes": {
+        "blog": [],
+        "category": [
+          "/category/coffee-shop-scenes",
+          "/category/cute-animals/page/29"
+        ],
+        "coloringDetailRelatedLinks": [],
+        "other": [
+          "/collections/cozy-home-collection/page/12",
+          "/collections/cute-cat-collection/page/3",
+          "/coloring-pages/page/74",
+          "/html-sitemap",
+          "/tag/tag-coloring-page/page/40",
+          "/tag/tag-free/page/40",
+          "/tag/tag-printable/page/40",
+          "/tag/tag-svg"
+        ]
+      },
+      "recoveryStatus": "NO_PROVEN_ORIGINAL_FOUND",
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。",
+      "proposedNoindexApplied": false,
+      "remainingRisk": "当前仍允许索引；移出 sitemap 不会阻止从内部链接发现。建议仅审批当前29页的临时 noindex,follow。"
+    },
+    {
+      "url": "/coloring/cozy-mushroom-village",
+      "generated": true,
+      "h1": [
+        "Cozy Mushroom Village Coloring Page — Artwork Unavailable"
+      ],
+      "artworkUnavailableVisible": true,
+      "robots": "index, follow",
+      "indexAllowed": true,
+      "canonical": [
+        "https://tinyanimalworlds.com/coloring/cozy-mushroom-village"
+      ],
+      "inSitemap": false,
+      "hasArtDownloadButton": false,
+      "adLoaderMarker": false,
+      "incomingHtmlPages": [
+        "/category/cute-animals/page/29",
+        "/category/village-life/page/8",
+        "/collections/cozy-home-collection/page/12",
+        "/collections/mushroom-coloring-collection",
+        "/collections/village-coloring-collection/page/3",
+        "/coloring-pages/page/74",
+        "/html-sitemap",
+        "/tag/tag-coloring-page/page/40",
+        "/tag/tag-free/page/40",
+        "/tag/tag-printable/page/40",
+        "/tag/tag-svg"
+      ],
+      "incomingCount": 11,
+      "entryTypes": {
+        "blog": [],
+        "category": [
+          "/category/cute-animals/page/29",
+          "/category/village-life/page/8"
+        ],
+        "coloringDetailRelatedLinks": [],
+        "other": [
+          "/collections/cozy-home-collection/page/12",
+          "/collections/mushroom-coloring-collection",
+          "/collections/village-coloring-collection/page/3",
+          "/coloring-pages/page/74",
+          "/html-sitemap",
+          "/tag/tag-coloring-page/page/40",
+          "/tag/tag-free/page/40",
+          "/tag/tag-printable/page/40",
+          "/tag/tag-svg"
+        ]
+      },
+      "recoveryStatus": "NO_PROVEN_ORIGINAL_FOUND",
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。",
+      "proposedNoindexApplied": false,
+      "remainingRisk": "当前仍允许索引；移出 sitemap 不会阻止从内部链接发现。建议仅审批当前29页的临时 noindex,follow。"
+    },
+    {
+      "url": "/coloring/cozy-reading-room",
+      "generated": true,
+      "h1": [
+        "Cozy Reading Room Coloring Page — Artwork Unavailable"
+      ],
+      "artworkUnavailableVisible": true,
+      "robots": "index, follow",
+      "indexAllowed": true,
+      "canonical": [
+        "https://tinyanimalworlds.com/coloring/cozy-reading-room"
+      ],
+      "inSitemap": false,
+      "hasArtDownloadButton": false,
+      "adLoaderMarker": false,
+      "incomingHtmlPages": [
+        "/category/bookstore-coloring/page/3",
+        "/category/reading-coloring/page/3",
+        "/collections/cozy-home-collection/page/12",
+        "/collections/reading-coloring-collection/page/4",
+        "/coloring-pages/page/74",
+        "/html-sitemap",
+        "/tag/tag-coloring-page/page/40",
+        "/tag/tag-free/page/40",
+        "/tag/tag-printable/page/40",
+        "/tag/tag-svg"
+      ],
+      "incomingCount": 10,
+      "entryTypes": {
+        "blog": [],
+        "category": [
+          "/category/bookstore-coloring/page/3",
+          "/category/reading-coloring/page/3"
+        ],
+        "coloringDetailRelatedLinks": [],
+        "other": [
+          "/collections/cozy-home-collection/page/12",
+          "/collections/reading-coloring-collection/page/4",
+          "/coloring-pages/page/74",
+          "/html-sitemap",
+          "/tag/tag-coloring-page/page/40",
+          "/tag/tag-free/page/40",
+          "/tag/tag-printable/page/40",
+          "/tag/tag-svg"
+        ]
+      },
+      "recoveryStatus": "NO_PROVEN_ORIGINAL_FOUND",
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。",
+      "proposedNoindexApplied": false,
+      "remainingRisk": "当前仍允许索引；移出 sitemap 不会阻止从内部链接发现。建议仅审批当前29页的临时 noindex,follow。"
+    },
+    {
+      "url": "/coloring/cute-dragon-tea-party",
+      "generated": true,
+      "h1": [
+        "Cute Dragon Tea Party Coloring Page — Artwork Unavailable"
+      ],
+      "artworkUnavailableVisible": true,
+      "robots": "index, follow",
+      "indexAllowed": true,
+      "canonical": [
+        "https://tinyanimalworlds.com/coloring/cute-dragon-tea-party"
+      ],
+      "inSitemap": false,
+      "hasArtDownloadButton": false,
+      "adLoaderMarker": false,
+      "incomingHtmlPages": [
+        "/category/fantasy-coloring",
+        "/category/tea-party-scenes/page/3",
+        "/collections/cute-dragon-collection",
+        "/collections/tea-party-collection/page/4",
+        "/coloring-pages/page/74",
+        "/coloring/bold-easy-dragonfly",
+        "/coloring/cute-baby-otter-building-a-tre",
+        "/coloring/cute-bear-apple-orchard-colori",
+        "/coloring/cute-bear-drinking-hot-chocola",
+        "/coloring/cute-bear-honey-farm",
+        "/coloring/cute-bunny-assembling-toy-wago",
+        "/coloring/cute-bunny-baking-fresh-bread",
+        "/coloring/cute-bunny-harvesting-strawber",
+        "/coloring/cute-cat-bookshop",
+        "/coloring/cute-cat-greenhouse",
+        "/coloring/cute-chinchilla-making-candles",
+        "/coloring/cute-deer-browsing-books-in-wo",
+        "/coloring/cute-deer-watering-plants-in-g",
+        "/coloring/cute-duck-farmer-market-colori",
+        "/coloring/cute-duck-ice-cream-stand-colo",
+        "/coloring/cute-fox-bookstore",
+        "/coloring/cute-frog-fishing-from-wooden",
+        "/coloring/cute-frog-playing-guitar-at-wo",
+        "/coloring/cute-frog-post-office",
+        "/coloring/cute-frog-serving-tea-inside-m",
+        "/coloring/cute-hamster-arranging-flowers",
+        "/coloring/cute-hamster-bookstore-colorin",
+        "/coloring/cute-hamster-candy-cart-colori",
+        "/coloring/cute-hamster-decorating-giant",
+        "/coloring/cute-hamster-having-tea-in-flo",
+        "/coloring/cute-hamster-running-a-miniatu",
+        "/coloring/cute-hamster-train-station-col",
+        "/coloring/cute-hedgehog-collecting-pumpk",
+        "/coloring/cute-hedgehog-exploring-librar",
+        "/coloring/cute-hedgehog-library",
+        "/coloring/cute-hedgehog-managing-a-minia",
+        "/coloring/cute-hedgehog-pumpkin-farm-col",
+        "/coloring/cute-mole-constructing-tiny-ho",
+        "/coloring/cute-mole-exploring-undergroun",
+        "/coloring/cute-mouse-arranging-seashell-",
+        "/coloring/cute-mouse-cooking-in-tiny-cot",
+        "/coloring/cute-mouse-running-tiny-booksh",
+        "/coloring/cute-otter-exploring-a-crystal",
+        "/coloring/cute-penguin-snow-caf-colorin",
+        "/coloring/cute-penguin-winter-wonderland",
+        "/coloring/cute-rabbit-creating-stained-g",
+        "/coloring/cute-rabbit-tea-party",
+        "/coloring/cute-raccoon-carrying-lanterns",
+        "/coloring/cute-raccoon-discovering-ancie",
+        "/coloring/cute-raccoon-managing-a-dragon",
+        "/coloring/cute-squirrel-tea-party-colori",
+        "/coloring/dragon-bakery-village",
+        "/coloring/dragon-perch-view",
+        "/coloring/mouse-tea-party-under-lanterns",
+        "/coloring/tiny-dragon-tea-shop",
+        "/html-sitemap",
+        "/tag/tag-coloring-page/page/40",
+        "/tag/tag-free/page/40",
+        "/tag/tag-printable/page/40",
+        "/tag/tag-svg"
+      ],
+      "incomingCount": 60,
+      "entryTypes": {
+        "blog": [],
+        "category": [
+          "/category/fantasy-coloring",
+          "/category/tea-party-scenes/page/3"
+        ],
+        "coloringDetailRelatedLinks": [
+          "/coloring/bold-easy-dragonfly",
+          "/coloring/cute-baby-otter-building-a-tre",
+          "/coloring/cute-bear-apple-orchard-colori",
+          "/coloring/cute-bear-drinking-hot-chocola",
+          "/coloring/cute-bear-honey-farm",
+          "/coloring/cute-bunny-assembling-toy-wago",
+          "/coloring/cute-bunny-baking-fresh-bread",
+          "/coloring/cute-bunny-harvesting-strawber",
+          "/coloring/cute-cat-bookshop",
+          "/coloring/cute-cat-greenhouse",
+          "/coloring/cute-chinchilla-making-candles",
+          "/coloring/cute-deer-browsing-books-in-wo",
+          "/coloring/cute-deer-watering-plants-in-g",
+          "/coloring/cute-duck-farmer-market-colori",
+          "/coloring/cute-duck-ice-cream-stand-colo",
+          "/coloring/cute-fox-bookstore",
+          "/coloring/cute-frog-fishing-from-wooden",
+          "/coloring/cute-frog-playing-guitar-at-wo",
+          "/coloring/cute-frog-post-office",
+          "/coloring/cute-frog-serving-tea-inside-m",
+          "/coloring/cute-hamster-arranging-flowers",
+          "/coloring/cute-hamster-bookstore-colorin",
+          "/coloring/cute-hamster-candy-cart-colori",
+          "/coloring/cute-hamster-decorating-giant",
+          "/coloring/cute-hamster-having-tea-in-flo",
+          "/coloring/cute-hamster-running-a-miniatu",
+          "/coloring/cute-hamster-train-station-col",
+          "/coloring/cute-hedgehog-collecting-pumpk",
+          "/coloring/cute-hedgehog-exploring-librar",
+          "/coloring/cute-hedgehog-library",
+          "/coloring/cute-hedgehog-managing-a-minia",
+          "/coloring/cute-hedgehog-pumpkin-farm-col",
+          "/coloring/cute-mole-constructing-tiny-ho",
+          "/coloring/cute-mole-exploring-undergroun",
+          "/coloring/cute-mouse-arranging-seashell-",
+          "/coloring/cute-mouse-cooking-in-tiny-cot",
+          "/coloring/cute-mouse-running-tiny-booksh",
+          "/coloring/cute-otter-exploring-a-crystal",
+          "/coloring/cute-penguin-snow-caf-colorin",
+          "/coloring/cute-penguin-winter-wonderland",
+          "/coloring/cute-rabbit-creating-stained-g",
+          "/coloring/cute-rabbit-tea-party",
+          "/coloring/cute-raccoon-carrying-lanterns",
+          "/coloring/cute-raccoon-discovering-ancie",
+          "/coloring/cute-raccoon-managing-a-dragon",
+          "/coloring/cute-squirrel-tea-party-colori",
+          "/coloring/dragon-bakery-village",
+          "/coloring/dragon-perch-view",
+          "/coloring/mouse-tea-party-under-lanterns",
+          "/coloring/tiny-dragon-tea-shop"
+        ],
+        "other": [
+          "/collections/cute-dragon-collection",
+          "/collections/tea-party-collection/page/4",
+          "/coloring-pages/page/74",
+          "/html-sitemap",
+          "/tag/tag-coloring-page/page/40",
+          "/tag/tag-free/page/40",
+          "/tag/tag-printable/page/40",
+          "/tag/tag-svg"
+        ]
+      },
+      "recoveryStatus": "NO_PROVEN_ORIGINAL_FOUND",
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。",
+      "proposedNoindexApplied": false,
+      "remainingRisk": "当前仍允许索引；移出 sitemap 不会阻止从内部链接发现。建议仅审批当前29页的临时 noindex,follow。"
+    },
+    {
+      "url": "/coloring/cute-frog-bakery",
+      "generated": true,
+      "h1": [
+        "Cute Frog Bakery Coloring Page — Artwork Unavailable"
+      ],
+      "artworkUnavailableVisible": true,
+      "robots": "index, follow",
+      "indexAllowed": true,
+      "canonical": [
+        "https://tinyanimalworlds.com/coloring/cute-frog-bakery"
+      ],
+      "inSitemap": false,
+      "hasArtDownloadButton": false,
+      "adLoaderMarker": false,
+      "incomingHtmlPages": [
+        "/category/cute-animals/page/29",
+        "/category/food-bakery/page/4",
+        "/collections/bakery-coloring-collection/page/2",
+        "/collections/cute-frog-collection/page/3",
+        "/coloring-pages/page/74",
+        "/html-sitemap",
+        "/tag/tag-coloring-page/page/40",
+        "/tag/tag-free/page/40",
+        "/tag/tag-printable/page/40",
+        "/tag/tag-svg"
+      ],
+      "incomingCount": 10,
+      "entryTypes": {
+        "blog": [],
+        "category": [
+          "/category/cute-animals/page/29",
+          "/category/food-bakery/page/4"
+        ],
+        "coloringDetailRelatedLinks": [],
+        "other": [
+          "/collections/bakery-coloring-collection/page/2",
+          "/collections/cute-frog-collection/page/3",
+          "/coloring-pages/page/74",
+          "/html-sitemap",
+          "/tag/tag-coloring-page/page/40",
+          "/tag/tag-free/page/40",
+          "/tag/tag-printable/page/40",
+          "/tag/tag-svg"
+        ]
+      },
+      "recoveryStatus": "RECOVERY_SOURCE_IDENTIFIED_PENDING_APPROVAL",
+      "recoveryPlan": "审批后可采用已存在的同幅1200x1552 WebP线稿，先确认与 cute-frog-bakery-2 的重复页面关系和历史路径兼容方案，再恢复预览/下载/广告及 sitemap。本轮仅提出方案，未更换资源、重定向或新增 noindex。",
+      "proposedNoindexApplied": false,
+      "remainingRisk": "当前仍允许索引；移出 sitemap 不会阻止从内部链接发现。建议仅审批当前29页的临时 noindex,follow。"
+    },
+    {
+      "url": "/coloring/cute-hamster-home",
+      "generated": true,
+      "h1": [
+        "Cute Hamster Home Coloring Page — Artwork Unavailable"
+      ],
+      "artworkUnavailableVisible": true,
+      "robots": "index, follow",
+      "indexAllowed": true,
+      "canonical": [
+        "https://tinyanimalworlds.com/coloring/cute-hamster-home"
+      ],
+      "inSitemap": false,
+      "hasArtDownloadButton": false,
+      "adLoaderMarker": false,
+      "incomingHtmlPages": [
+        "/category/cute-animals/page/29",
+        "/collections/cute-hamster-collection/page/4",
+        "/coloring-pages/page/74",
+        "/html-sitemap",
+        "/tag/tag-coloring-page/page/40",
+        "/tag/tag-free/page/40",
+        "/tag/tag-printable/page/40",
+        "/tag/tag-svg"
+      ],
+      "incomingCount": 8,
+      "entryTypes": {
+        "blog": [],
+        "category": [
+          "/category/cute-animals/page/29"
+        ],
+        "coloringDetailRelatedLinks": [],
+        "other": [
+          "/collections/cute-hamster-collection/page/4",
+          "/coloring-pages/page/74",
+          "/html-sitemap",
+          "/tag/tag-coloring-page/page/40",
+          "/tag/tag-free/page/40",
+          "/tag/tag-printable/page/40",
+          "/tag/tag-svg"
+        ]
+      },
+      "recoveryStatus": "NO_PROVEN_ORIGINAL_FOUND",
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。",
+      "proposedNoindexApplied": false,
+      "remainingRisk": "当前仍允许索引；移出 sitemap 不会阻止从内部链接发现。建议仅审批当前29页的临时 noindex,follow。"
+    },
+    {
+      "url": "/coloring/dinosaur-parade",
+      "generated": true,
+      "h1": [
+        "Dinosaur Parade Coloring Page — Artwork Unavailable"
+      ],
+      "artworkUnavailableVisible": true,
+      "robots": "index, follow",
+      "indexAllowed": true,
+      "canonical": [
+        "https://tinyanimalworlds.com/coloring/dinosaur-parade"
+      ],
+      "inSitemap": false,
+      "hasArtDownloadButton": false,
+      "adLoaderMarker": false,
+      "incomingHtmlPages": [
+        "/category/fantasy-coloring",
+        "/coloring-pages/page/74",
+        "/html-sitemap",
+        "/tag/tag-coloring-page/page/40",
+        "/tag/tag-free/page/40",
+        "/tag/tag-printable/page/40",
+        "/tag/tag-svg"
+      ],
+      "incomingCount": 7,
+      "entryTypes": {
+        "blog": [],
+        "category": [
+          "/category/fantasy-coloring"
+        ],
+        "coloringDetailRelatedLinks": [],
+        "other": [
+          "/coloring-pages/page/74",
+          "/html-sitemap",
+          "/tag/tag-coloring-page/page/40",
+          "/tag/tag-free/page/40",
+          "/tag/tag-printable/page/40",
+          "/tag/tag-svg"
+        ]
+      },
+      "recoveryStatus": "NO_PROVEN_ORIGINAL_FOUND",
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。",
+      "proposedNoindexApplied": false,
+      "remainingRisk": "当前仍允许索引；移出 sitemap 不会阻止从内部链接发现。建议仅审批当前29页的临时 noindex,follow。"
+    },
+    {
+      "url": "/coloring/fairy-garden",
+      "generated": true,
+      "h1": [
+        "Fairy Garden Coloring Page — Artwork Unavailable"
+      ],
+      "artworkUnavailableVisible": true,
+      "robots": "index, follow",
+      "indexAllowed": true,
+      "canonical": [
+        "https://tinyanimalworlds.com/coloring/fairy-garden"
+      ],
+      "inSitemap": false,
+      "hasArtDownloadButton": false,
+      "adLoaderMarker": false,
+      "incomingHtmlPages": [
+        "/category/fantasy-coloring",
+        "/category/garden-coloring/page/3",
+        "/collections/garden-coloring-collection/page/4",
+        "/coloring-pages/page/75",
+        "/html-sitemap",
+        "/tag/tag-coloring-page/page/40",
+        "/tag/tag-free/page/40",
+        "/tag/tag-printable/page/40",
+        "/tag/tag-svg"
+      ],
+      "incomingCount": 9,
+      "entryTypes": {
+        "blog": [],
+        "category": [
+          "/category/fantasy-coloring",
+          "/category/garden-coloring/page/3"
+        ],
+        "coloringDetailRelatedLinks": [],
+        "other": [
+          "/collections/garden-coloring-collection/page/4",
+          "/coloring-pages/page/75",
+          "/html-sitemap",
+          "/tag/tag-coloring-page/page/40",
+          "/tag/tag-free/page/40",
+          "/tag/tag-printable/page/40",
+          "/tag/tag-svg"
+        ]
+      },
+      "recoveryStatus": "NO_PROVEN_ORIGINAL_FOUND",
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。",
+      "proposedNoindexApplied": false,
+      "remainingRisk": "当前仍允许索引；移出 sitemap 不会阻止从内部链接发现。建议仅审批当前29页的临时 noindex,follow。"
+    },
+    {
+      "url": "/coloring/fantasy-castle-garden",
+      "generated": true,
+      "h1": [
+        "Fantasy Castle Garden Coloring Page — Artwork Unavailable"
+      ],
+      "artworkUnavailableVisible": true,
+      "robots": "index, follow",
+      "indexAllowed": true,
+      "canonical": [
+        "https://tinyanimalworlds.com/coloring/fantasy-castle-garden"
+      ],
+      "inSitemap": false,
+      "hasArtDownloadButton": false,
+      "adLoaderMarker": false,
+      "incomingHtmlPages": [
+        "/category/fantasy-coloring",
+        "/category/garden-coloring/page/3",
+        "/collections/garden-coloring-collection/page/4",
+        "/coloring-pages/page/75",
+        "/html-sitemap",
+        "/tag/tag-coloring-page/page/40",
+        "/tag/tag-free/page/40",
+        "/tag/tag-printable/page/40",
+        "/tag/tag-svg"
+      ],
+      "incomingCount": 9,
+      "entryTypes": {
+        "blog": [],
+        "category": [
+          "/category/fantasy-coloring",
+          "/category/garden-coloring/page/3"
+        ],
+        "coloringDetailRelatedLinks": [],
+        "other": [
+          "/collections/garden-coloring-collection/page/4",
+          "/coloring-pages/page/75",
+          "/html-sitemap",
+          "/tag/tag-coloring-page/page/40",
+          "/tag/tag-free/page/40",
+          "/tag/tag-printable/page/40",
+          "/tag/tag-svg"
+        ]
+      },
+      "recoveryStatus": "NO_PROVEN_ORIGINAL_FOUND",
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。",
+      "proposedNoindexApplied": false,
+      "remainingRisk": "当前仍允许索引；移出 sitemap 不会阻止从内部链接发现。建议仅审批当前29页的临时 noindex,follow。"
+    },
+    {
+      "url": "/coloring/forest-animals-gathering",
+      "generated": true,
+      "h1": [
+        "Forest Animals Gathering Coloring Page — Artwork Unavailable"
+      ],
+      "artworkUnavailableVisible": true,
+      "robots": "index, follow",
+      "indexAllowed": true,
+      "canonical": [
+        "https://tinyanimalworlds.com/coloring/forest-animals-gathering"
+      ],
+      "inSitemap": false,
+      "hasArtDownloadButton": false,
+      "adLoaderMarker": false,
+      "incomingHtmlPages": [
+        "/category/cute-animals/page/29",
+        "/collections/forest-coloring-collection/page/3",
+        "/coloring-pages/page/75",
+        "/html-sitemap",
+        "/tag/tag-coloring-page/page/40",
+        "/tag/tag-free/page/40",
+        "/tag/tag-printable/page/40",
+        "/tag/tag-svg"
+      ],
+      "incomingCount": 8,
+      "entryTypes": {
+        "blog": [],
+        "category": [
+          "/category/cute-animals/page/29"
+        ],
+        "coloringDetailRelatedLinks": [],
+        "other": [
+          "/collections/forest-coloring-collection/page/3",
+          "/coloring-pages/page/75",
+          "/html-sitemap",
+          "/tag/tag-coloring-page/page/40",
+          "/tag/tag-free/page/40",
+          "/tag/tag-printable/page/40",
+          "/tag/tag-svg"
+        ]
+      },
+      "recoveryStatus": "NO_PROVEN_ORIGINAL_FOUND",
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。",
+      "proposedNoindexApplied": false,
+      "remainingRisk": "当前仍允许索引；移出 sitemap 不会阻止从内部链接发现。建议仅审批当前29页的临时 noindex,follow。"
+    },
+    {
+      "url": "/coloring/fox-mushroom-house",
+      "generated": true,
+      "h1": [
+        "Fox Mushroom House Coloring Page — Artwork Unavailable"
+      ],
+      "artworkUnavailableVisible": true,
+      "robots": "index, follow",
+      "indexAllowed": true,
+      "canonical": [
+        "https://tinyanimalworlds.com/coloring/fox-mushroom-house"
+      ],
+      "inSitemap": false,
+      "hasArtDownloadButton": false,
+      "adLoaderMarker": false,
+      "incomingHtmlPages": [
+        "/blog/screen-free-kids-activities-printable",
+        "/category/cute-animals/page/29",
+        "/collections/cute-fox-collection/page/4",
+        "/collections/mushroom-coloring-collection",
+        "/coloring-pages/page/75",
+        "/html-sitemap",
+        "/tag/tag-coloring-page/page/40",
+        "/tag/tag-free/page/40",
+        "/tag/tag-printable/page/40",
+        "/tag/tag-svg"
+      ],
+      "incomingCount": 10,
+      "entryTypes": {
+        "blog": [
+          "/blog/screen-free-kids-activities-printable"
+        ],
+        "category": [
+          "/category/cute-animals/page/29"
+        ],
+        "coloringDetailRelatedLinks": [],
+        "other": [
+          "/collections/cute-fox-collection/page/4",
+          "/collections/mushroom-coloring-collection",
+          "/coloring-pages/page/75",
+          "/html-sitemap",
+          "/tag/tag-coloring-page/page/40",
+          "/tag/tag-free/page/40",
+          "/tag/tag-printable/page/40",
+          "/tag/tag-svg"
+        ]
+      },
+      "recoveryStatus": "NO_PROVEN_ORIGINAL_FOUND",
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。",
+      "proposedNoindexApplied": false,
+      "remainingRisk": "当前仍允许索引；移出 sitemap 不会阻止从内部链接发现。建议仅审批当前29页的临时 noindex,follow。"
+    },
+    {
+      "url": "/coloring/kawaii-animal-friends",
+      "generated": true,
+      "h1": [
+        "Kawaii Animal Friends Coloring Page — Artwork Unavailable"
+      ],
+      "artworkUnavailableVisible": true,
+      "robots": "index, follow",
+      "indexAllowed": true,
+      "canonical": [
+        "https://tinyanimalworlds.com/coloring/kawaii-animal-friends"
+      ],
+      "inSitemap": false,
+      "hasArtDownloadButton": false,
+      "adLoaderMarker": false,
+      "incomingHtmlPages": [
+        "/category/cute-animals/page/29",
+        "/coloring-pages/page/75",
+        "/html-sitemap",
+        "/tag/tag-coloring-page/page/40",
+        "/tag/tag-free/page/40",
+        "/tag/tag-printable/page/40",
+        "/tag/tag-svg"
+      ],
+      "incomingCount": 7,
+      "entryTypes": {
+        "blog": [],
+        "category": [
+          "/category/cute-animals/page/29"
+        ],
+        "coloringDetailRelatedLinks": [],
+        "other": [
+          "/coloring-pages/page/75",
+          "/html-sitemap",
+          "/tag/tag-coloring-page/page/40",
+          "/tag/tag-free/page/40",
+          "/tag/tag-printable/page/40",
+          "/tag/tag-svg"
+        ]
+      },
+      "recoveryStatus": "NO_PROVEN_ORIGINAL_FOUND",
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。",
+      "proposedNoindexApplied": false,
+      "remainingRisk": "当前仍允许索引；移出 sitemap 不会阻止从内部链接发现。建议仅审批当前29页的临时 noindex,follow。"
+    },
+    {
+      "url": "/coloring/kawaii-ice-cream-parlor",
+      "generated": true,
+      "h1": [
+        "Kawaii Ice Cream Parlor Coloring Page — Artwork Unavailable"
+      ],
+      "artworkUnavailableVisible": true,
+      "robots": "index, follow",
+      "indexAllowed": true,
+      "canonical": [
+        "https://tinyanimalworlds.com/coloring/kawaii-ice-cream-parlor"
+      ],
+      "inSitemap": false,
+      "hasArtDownloadButton": false,
+      "adLoaderMarker": false,
+      "incomingHtmlPages": [
+        "/category/cute-animals/page/29",
+        "/coloring-pages/page/75",
+        "/html-sitemap",
+        "/tag/tag-coloring-page/page/40",
+        "/tag/tag-free/page/40",
+        "/tag/tag-printable/page/40",
+        "/tag/tag-svg"
+      ],
+      "incomingCount": 7,
+      "entryTypes": {
+        "blog": [],
+        "category": [
+          "/category/cute-animals/page/29"
+        ],
+        "coloringDetailRelatedLinks": [],
+        "other": [
+          "/coloring-pages/page/75",
+          "/html-sitemap",
+          "/tag/tag-coloring-page/page/40",
+          "/tag/tag-free/page/40",
+          "/tag/tag-printable/page/40",
+          "/tag/tag-svg"
+        ]
+      },
+      "recoveryStatus": "NO_PROVEN_ORIGINAL_FOUND",
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。",
+      "proposedNoindexApplied": false,
+      "remainingRisk": "当前仍允许索引；移出 sitemap 不会阻止从内部链接发现。建议仅审批当前29页的临时 noindex,follow。"
+    },
+    {
+      "url": "/coloring/kawaii-sleepover",
+      "generated": true,
+      "h1": [
+        "Kawaii Sleepover Coloring Page — Artwork Unavailable"
+      ],
+      "artworkUnavailableVisible": true,
+      "robots": "index, follow",
+      "indexAllowed": true,
+      "canonical": [
+        "https://tinyanimalworlds.com/coloring/kawaii-sleepover"
+      ],
+      "inSitemap": false,
+      "hasArtDownloadButton": false,
+      "adLoaderMarker": false,
+      "incomingHtmlPages": [
+        "/category/cute-animals/page/29",
+        "/coloring-pages/page/75",
+        "/html-sitemap",
+        "/tag/tag-coloring-page/page/40",
+        "/tag/tag-free/page/40",
+        "/tag/tag-printable/page/40",
+        "/tag/tag-svg"
+      ],
+      "incomingCount": 7,
+      "entryTypes": {
+        "blog": [],
+        "category": [
+          "/category/cute-animals/page/29"
+        ],
+        "coloringDetailRelatedLinks": [],
+        "other": [
+          "/coloring-pages/page/75",
+          "/html-sitemap",
+          "/tag/tag-coloring-page/page/40",
+          "/tag/tag-free/page/40",
+          "/tag/tag-printable/page/40",
+          "/tag/tag-svg"
+        ]
+      },
+      "recoveryStatus": "NO_PROVEN_ORIGINAL_FOUND",
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。",
+      "proposedNoindexApplied": false,
+      "remainingRisk": "当前仍允许索引；移出 sitemap 不会阻止从内部链接发现。建议仅审批当前29页的临时 noindex,follow。"
+    },
+    {
+      "url": "/coloring/kawaii-sweets-shop",
+      "generated": true,
+      "h1": [
+        "Kawaii Sweets Shop Coloring Page — Artwork Unavailable"
+      ],
+      "artworkUnavailableVisible": true,
+      "robots": "index, follow",
+      "indexAllowed": true,
+      "canonical": [
+        "https://tinyanimalworlds.com/coloring/kawaii-sweets-shop"
+      ],
+      "inSitemap": false,
+      "hasArtDownloadButton": false,
+      "adLoaderMarker": false,
+      "incomingHtmlPages": [
+        "/category/cute-animals/page/29",
+        "/collections/shop-coloring-collection/page/4",
+        "/coloring-pages/page/75",
+        "/html-sitemap",
+        "/tag/tag-coloring-page/page/40",
+        "/tag/tag-free/page/40",
+        "/tag/tag-printable/page/40",
+        "/tag/tag-svg"
+      ],
+      "incomingCount": 8,
+      "entryTypes": {
+        "blog": [],
+        "category": [
+          "/category/cute-animals/page/29"
+        ],
+        "coloringDetailRelatedLinks": [],
+        "other": [
+          "/collections/shop-coloring-collection/page/4",
+          "/coloring-pages/page/75",
+          "/html-sitemap",
+          "/tag/tag-coloring-page/page/40",
+          "/tag/tag-free/page/40",
+          "/tag/tag-printable/page/40",
+          "/tag/tag-svg"
+        ]
+      },
+      "recoveryStatus": "NO_PROVEN_ORIGINAL_FOUND",
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。",
+      "proposedNoindexApplied": false,
+      "remainingRisk": "当前仍允许索引；移出 sitemap 不会阻止从内部链接发现。建议仅审批当前29页的临时 noindex,follow。"
+    },
+    {
+      "url": "/coloring/magic-library",
+      "generated": true,
+      "h1": [
+        "Magic Library Coloring Page — Artwork Unavailable"
+      ],
+      "artworkUnavailableVisible": true,
+      "robots": "index, follow",
+      "indexAllowed": true,
+      "canonical": [
+        "https://tinyanimalworlds.com/coloring/magic-library"
+      ],
+      "inSitemap": false,
+      "hasArtDownloadButton": false,
+      "adLoaderMarker": false,
+      "incomingHtmlPages": [
+        "/category/bookstore-coloring/page/3",
+        "/category/reading-coloring/page/3",
+        "/coloring-pages/page/75",
+        "/coloring/cute-hedgehog-exploring-librar",
+        "/coloring/cute-hedgehog-library",
+        "/coloring/fox-organizing-library-shelves",
+        "/coloring/grand-fox-library-celebration",
+        "/coloring/little-mouse-organizing-a-seed",
+        "/html-sitemap",
+        "/tag/tag-coloring-page/page/40",
+        "/tag/tag-free/page/40",
+        "/tag/tag-printable/page/40",
+        "/tag/tag-svg"
+      ],
+      "incomingCount": 13,
+      "entryTypes": {
+        "blog": [],
+        "category": [
+          "/category/bookstore-coloring/page/3",
+          "/category/reading-coloring/page/3"
+        ],
+        "coloringDetailRelatedLinks": [
+          "/coloring/cute-hedgehog-exploring-librar",
+          "/coloring/cute-hedgehog-library",
+          "/coloring/fox-organizing-library-shelves",
+          "/coloring/grand-fox-library-celebration",
+          "/coloring/little-mouse-organizing-a-seed"
+        ],
+        "other": [
+          "/coloring-pages/page/75",
+          "/html-sitemap",
+          "/tag/tag-coloring-page/page/40",
+          "/tag/tag-free/page/40",
+          "/tag/tag-printable/page/40",
+          "/tag/tag-svg"
+        ]
+      },
+      "recoveryStatus": "NO_PROVEN_ORIGINAL_FOUND",
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。",
+      "proposedNoindexApplied": false,
+      "remainingRisk": "当前仍允许索引；移出 sitemap 不会阻止从内部链接发现。建议仅审批当前29页的临时 noindex,follow。"
+    },
+    {
+      "url": "/coloring/penguin-winter-wonderland",
+      "generated": true,
+      "h1": [
+        "Penguin Winter Wonderland Coloring Page — Artwork Unavailable"
+      ],
+      "artworkUnavailableVisible": true,
+      "robots": "index, follow",
+      "indexAllowed": true,
+      "canonical": [
+        "https://tinyanimalworlds.com/coloring/penguin-winter-wonderland"
+      ],
+      "inSitemap": false,
+      "hasArtDownloadButton": false,
+      "adLoaderMarker": false,
+      "incomingHtmlPages": [
+        "/category/christmas-coloring",
+        "/category/cute-animals/page/29",
+        "/category/seasonal-coloring/page/3",
+        "/collections/winter-coloring-collection",
+        "/coloring-pages/page/75",
+        "/coloring/cute-penguin-bakery",
+        "/coloring/cute-penguin-ice-cream-shop-co",
+        "/coloring/cute-penguin-reading-room-colo",
+        "/coloring/cute-penguin-snow-caf-colorin",
+        "/coloring/cute-penguin-winter-wonderland",
+        "/html-sitemap",
+        "/tag/tag-coloring-page/page/40",
+        "/tag/tag-free/page/40",
+        "/tag/tag-printable/page/40",
+        "/tag/tag-svg",
+        "/word-search/penguin-adventure-quest-easy-word-search",
+        "/word-search/penguin-adventure-quest-medium-word-search",
+        "/word-search/penguin-adventure-quest-word-search",
+        "/word-search/penguin-adventure-word-search",
+        "/word-search/penguin-baby-animals-word-search",
+        "/word-search/penguin-bead-craft-word-search",
+        "/word-search/penguin-bird-store-word-search",
+        "/word-search/penguin-birds-word-search",
+        "/word-search/penguin-breakfast-nook-word-search",
+        "/word-search/penguin-coffee-roastery-word-search",
+        "/word-search/penguin-cozy-village-easy-word-search",
+        "/word-search/penguin-cozy-village-hard-word-search",
+        "/word-search/penguin-cozy-village-word-search",
+        "/word-search/penguin-dentist-trip-word-search",
+        "/word-search/penguin-easy-word-search",
+        "/word-search/penguin-fish-store-word-search",
+        "/word-search/penguin-forest-animals-word-search",
+        "/word-search/penguin-forest-life-word-search",
+        "/word-search/penguin-friends-family-hard-word-search",
+        "/word-search/penguin-friends-family-medium-word-search",
+        "/word-search/penguin-friends-family-word-search",
+        "/word-search/penguin-friends-word-search",
+        "/word-search/penguin-garden-friends-hard-word-search",
+        "/word-search/penguin-garden-friends-word-search",
+        "/word-search/penguin-gray-whale-word-search",
+        "/word-search/penguin-habitats-homes-easy-word-search",
+        "/word-search/penguin-habitats-homes-hard-word-search",
+        "/word-search/penguin-habitats-homes-word-search",
+        "/word-search/penguin-habitats-word-search",
+        "/word-search/penguin-haircut-day-word-search",
+        "/word-search/penguin-humpback-song-word-search",
+        "/word-search/penguin-migration-journey-word-search",
+        "/word-search/penguin-minke-whale-word-search",
+        "/word-search/penguin-nature-outdoors-word-search",
+        "/word-search/penguin-nature-word-search",
+        "/word-search/penguin-ocean-animals-word-search",
+        "/word-search/penguin-pet-care-word-search",
+        "/word-search/penguin-photography-walk-word-search",
+        "/word-search/penguin-reading-corner-word-search",
+        "/word-search/penguin-reptile-shop-word-search",
+        "/word-search/penguin-seasonal-fun-easy-word-search",
+        "/word-search/penguin-seasonal-fun-hard-word-search",
+        "/word-search/penguin-seasonal-fun-word-search",
+        "/word-search/penguin-spring-animals-medium-word-search",
+        "/word-search/penguin-spring-animals-word-search",
+        "/word-search/penguin-star-wars-day-word-search",
+        "/word-search/penguin-winter-animals-easy-word-search",
+        "/word-search/penguin-winter-animals-hard-word-search",
+        "/word-search/penguin-winter-animals-word-search",
+        "/word-search/penguin-woodland-animals-word-search"
+      ],
+      "incomingCount": 65,
+      "entryTypes": {
+        "blog": [],
+        "category": [
+          "/category/christmas-coloring",
+          "/category/cute-animals/page/29",
+          "/category/seasonal-coloring/page/3"
+        ],
+        "coloringDetailRelatedLinks": [
+          "/coloring/cute-penguin-bakery",
+          "/coloring/cute-penguin-ice-cream-shop-co",
+          "/coloring/cute-penguin-reading-room-colo",
+          "/coloring/cute-penguin-snow-caf-colorin",
+          "/coloring/cute-penguin-winter-wonderland"
+        ],
+        "other": [
+          "/collections/winter-coloring-collection",
+          "/coloring-pages/page/75",
+          "/html-sitemap",
+          "/tag/tag-coloring-page/page/40",
+          "/tag/tag-free/page/40",
+          "/tag/tag-printable/page/40",
+          "/tag/tag-svg",
+          "/word-search/penguin-adventure-quest-easy-word-search",
+          "/word-search/penguin-adventure-quest-medium-word-search",
+          "/word-search/penguin-adventure-quest-word-search",
+          "/word-search/penguin-adventure-word-search",
+          "/word-search/penguin-baby-animals-word-search",
+          "/word-search/penguin-bead-craft-word-search",
+          "/word-search/penguin-bird-store-word-search",
+          "/word-search/penguin-birds-word-search",
+          "/word-search/penguin-breakfast-nook-word-search",
+          "/word-search/penguin-coffee-roastery-word-search",
+          "/word-search/penguin-cozy-village-easy-word-search",
+          "/word-search/penguin-cozy-village-hard-word-search",
+          "/word-search/penguin-cozy-village-word-search",
+          "/word-search/penguin-dentist-trip-word-search",
+          "/word-search/penguin-easy-word-search",
+          "/word-search/penguin-fish-store-word-search",
+          "/word-search/penguin-forest-animals-word-search",
+          "/word-search/penguin-forest-life-word-search",
+          "/word-search/penguin-friends-family-hard-word-search",
+          "/word-search/penguin-friends-family-medium-word-search",
+          "/word-search/penguin-friends-family-word-search",
+          "/word-search/penguin-friends-word-search",
+          "/word-search/penguin-garden-friends-hard-word-search",
+          "/word-search/penguin-garden-friends-word-search",
+          "/word-search/penguin-gray-whale-word-search",
+          "/word-search/penguin-habitats-homes-easy-word-search",
+          "/word-search/penguin-habitats-homes-hard-word-search",
+          "/word-search/penguin-habitats-homes-word-search",
+          "/word-search/penguin-habitats-word-search",
+          "/word-search/penguin-haircut-day-word-search",
+          "/word-search/penguin-humpback-song-word-search",
+          "/word-search/penguin-migration-journey-word-search",
+          "/word-search/penguin-minke-whale-word-search",
+          "/word-search/penguin-nature-outdoors-word-search",
+          "/word-search/penguin-nature-word-search",
+          "/word-search/penguin-ocean-animals-word-search",
+          "/word-search/penguin-pet-care-word-search",
+          "/word-search/penguin-photography-walk-word-search",
+          "/word-search/penguin-reading-corner-word-search",
+          "/word-search/penguin-reptile-shop-word-search",
+          "/word-search/penguin-seasonal-fun-easy-word-search",
+          "/word-search/penguin-seasonal-fun-hard-word-search",
+          "/word-search/penguin-seasonal-fun-word-search",
+          "/word-search/penguin-spring-animals-medium-word-search",
+          "/word-search/penguin-spring-animals-word-search",
+          "/word-search/penguin-star-wars-day-word-search",
+          "/word-search/penguin-winter-animals-easy-word-search",
+          "/word-search/penguin-winter-animals-hard-word-search",
+          "/word-search/penguin-winter-animals-word-search",
+          "/word-search/penguin-woodland-animals-word-search"
+        ]
+      },
+      "recoveryStatus": "NO_PROVEN_ORIGINAL_FOUND",
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。",
+      "proposedNoindexApplied": false,
+      "remainingRisk": "当前仍允许索引；移出 sitemap 不会阻止从内部链接发现。建议仅审批当前29页的临时 noindex,follow。"
+    },
+    {
+      "url": "/coloring/puppy-tea-party-garden",
+      "generated": true,
+      "h1": [
+        "Puppy Tea Party Garden Coloring Page — Artwork Unavailable"
+      ],
+      "artworkUnavailableVisible": true,
+      "robots": "index, follow",
+      "indexAllowed": true,
+      "canonical": [
+        "https://tinyanimalworlds.com/coloring/puppy-tea-party-garden"
+      ],
+      "inSitemap": false,
+      "hasArtDownloadButton": false,
+      "adLoaderMarker": false,
+      "incomingHtmlPages": [
+        "/category/cute-animals/page/29",
+        "/category/garden-coloring/page/3",
+        "/category/tea-party-scenes/page/3",
+        "/collections/garden-coloring-collection/page/4",
+        "/collections/tea-party-collection/page/4",
+        "/coloring-pages/page/75",
+        "/html-sitemap",
+        "/tag/tag-coloring-page/page/40",
+        "/tag/tag-free/page/40",
+        "/tag/tag-printable/page/40",
+        "/tag/tag-svg",
+        "/word-search/puppy-bedtime-story-word-search",
+        "/word-search/puppy-breakfast-time-word-search",
+        "/word-search/puppy-cliff-walk-word-search",
+        "/word-search/puppy-fire-station-word-search",
+        "/word-search/puppy-lunch-box-word-search",
+        "/word-search/puppy-moon-magic-word-search",
+        "/word-search/puppy-morning-routine-word-search",
+        "/word-search/puppy-police-station-word-search",
+        "/word-search/puppy-post-office-word-search",
+        "/word-search/puppy-rock-pool-word-search",
+        "/word-search/puppy-teddy-bear-picnic-word-search",
+        "/word-search/puppy-tide-coming-in-word-search"
+      ],
+      "incomingCount": 23,
+      "entryTypes": {
+        "blog": [],
+        "category": [
+          "/category/cute-animals/page/29",
+          "/category/garden-coloring/page/3",
+          "/category/tea-party-scenes/page/3"
+        ],
+        "coloringDetailRelatedLinks": [],
+        "other": [
+          "/collections/garden-coloring-collection/page/4",
+          "/collections/tea-party-collection/page/4",
+          "/coloring-pages/page/75",
+          "/html-sitemap",
+          "/tag/tag-coloring-page/page/40",
+          "/tag/tag-free/page/40",
+          "/tag/tag-printable/page/40",
+          "/tag/tag-svg",
+          "/word-search/puppy-bedtime-story-word-search",
+          "/word-search/puppy-breakfast-time-word-search",
+          "/word-search/puppy-cliff-walk-word-search",
+          "/word-search/puppy-fire-station-word-search",
+          "/word-search/puppy-lunch-box-word-search",
+          "/word-search/puppy-moon-magic-word-search",
+          "/word-search/puppy-morning-routine-word-search",
+          "/word-search/puppy-police-station-word-search",
+          "/word-search/puppy-post-office-word-search",
+          "/word-search/puppy-rock-pool-word-search",
+          "/word-search/puppy-teddy-bear-picnic-word-search",
+          "/word-search/puppy-tide-coming-in-word-search"
+        ]
+      },
+      "recoveryStatus": "NO_PROVEN_ORIGINAL_FOUND",
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。",
+      "proposedNoindexApplied": false,
+      "remainingRisk": "当前仍允许索引；移出 sitemap 不会阻止从内部链接发现。建议仅审批当前29页的临时 noindex,follow。"
+    },
+    {
+      "url": "/coloring/rabbit-tea-party",
+      "generated": true,
+      "h1": [
+        "Rabbit Tea Party Coloring Page — Artwork Unavailable"
+      ],
+      "artworkUnavailableVisible": true,
+      "robots": "index, follow",
+      "indexAllowed": true,
+      "canonical": [
+        "https://tinyanimalworlds.com/coloring/rabbit-tea-party"
+      ],
+      "inSitemap": false,
+      "hasArtDownloadButton": false,
+      "adLoaderMarker": false,
+      "incomingHtmlPages": [
+        "/category/cute-animals/page/29",
+        "/category/tea-party-scenes/page/3",
+        "/collections/cute-rabbit-collection/page/2",
+        "/collections/tea-party-collection/page/4",
+        "/coloring-pages/page/75",
+        "/html-sitemap",
+        "/tag/tag-coloring-page/page/40",
+        "/tag/tag-free/page/40",
+        "/tag/tag-printable/page/40",
+        "/tag/tag-svg"
+      ],
+      "incomingCount": 10,
+      "entryTypes": {
+        "blog": [],
+        "category": [
+          "/category/cute-animals/page/29",
+          "/category/tea-party-scenes/page/3"
+        ],
+        "coloringDetailRelatedLinks": [],
+        "other": [
+          "/collections/cute-rabbit-collection/page/2",
+          "/collections/tea-party-collection/page/4",
+          "/coloring-pages/page/75",
+          "/html-sitemap",
+          "/tag/tag-coloring-page/page/40",
+          "/tag/tag-free/page/40",
+          "/tag/tag-printable/page/40",
+          "/tag/tag-svg"
+        ]
+      },
+      "recoveryStatus": "NO_PROVEN_ORIGINAL_FOUND",
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。",
+      "proposedNoindexApplied": false,
+      "remainingRisk": "当前仍允许索引；移出 sitemap 不会阻止从内部链接发现。建议仅审批当前29页的临时 noindex,follow。"
+    },
+    {
+      "url": "/coloring/rainbow-unicorn-simple",
+      "generated": true,
+      "h1": [
+        "Rainbow Unicorn Simple Coloring Page — Artwork Unavailable"
+      ],
+      "artworkUnavailableVisible": true,
+      "robots": "index, follow",
+      "indexAllowed": true,
+      "canonical": [
+        "https://tinyanimalworlds.com/coloring/rainbow-unicorn-simple"
+      ],
+      "inSitemap": false,
+      "hasArtDownloadButton": false,
+      "adLoaderMarker": false,
+      "incomingHtmlPages": [
+        "/category/fantasy-coloring",
+        "/collections/cute-unicorn-collection",
+        "/collections/rainy-day-collection/page/2",
+        "/coloring-pages/page/75",
+        "/coloring/cute-unicorn-fairy-forest-colo",
+        "/html-sitemap",
+        "/tag/tag-coloring-page/page/40",
+        "/tag/tag-free/page/40",
+        "/tag/tag-printable/page/40",
+        "/tag/tag-svg"
+      ],
+      "incomingCount": 10,
+      "entryTypes": {
+        "blog": [],
+        "category": [
+          "/category/fantasy-coloring"
+        ],
+        "coloringDetailRelatedLinks": [
+          "/coloring/cute-unicorn-fairy-forest-colo"
+        ],
+        "other": [
+          "/collections/cute-unicorn-collection",
+          "/collections/rainy-day-collection/page/2",
+          "/coloring-pages/page/75",
+          "/html-sitemap",
+          "/tag/tag-coloring-page/page/40",
+          "/tag/tag-free/page/40",
+          "/tag/tag-printable/page/40",
+          "/tag/tag-svg"
+        ]
+      },
+      "recoveryStatus": "NO_PROVEN_ORIGINAL_FOUND",
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。",
+      "proposedNoindexApplied": false,
+      "remainingRisk": "当前仍允许索引；移出 sitemap 不会阻止从内部链接发现。建议仅审批当前29页的临时 noindex,follow。"
+    },
+    {
+      "url": "/coloring/simple-farm-animals",
+      "generated": true,
+      "h1": [
+        "Simple Farm Animals Coloring Page — Artwork Unavailable"
+      ],
+      "artworkUnavailableVisible": true,
+      "robots": "index, follow",
+      "indexAllowed": true,
+      "canonical": [
+        "https://tinyanimalworlds.com/coloring/simple-farm-animals"
+      ],
+      "inSitemap": false,
+      "hasArtDownloadButton": false,
+      "adLoaderMarker": false,
+      "incomingHtmlPages": [
+        "/category/cute-animals/page/29",
+        "/coloring-pages/page/75",
+        "/html-sitemap",
+        "/tag/tag-coloring-page/page/41",
+        "/tag/tag-free/page/41",
+        "/tag/tag-printable/page/41",
+        "/tag/tag-svg/page/2"
+      ],
+      "incomingCount": 7,
+      "entryTypes": {
+        "blog": [],
+        "category": [
+          "/category/cute-animals/page/29"
+        ],
+        "coloringDetailRelatedLinks": [],
+        "other": [
+          "/coloring-pages/page/75",
+          "/html-sitemap",
+          "/tag/tag-coloring-page/page/41",
+          "/tag/tag-free/page/41",
+          "/tag/tag-printable/page/41",
+          "/tag/tag-svg/page/2"
+        ]
+      },
+      "recoveryStatus": "NO_PROVEN_ORIGINAL_FOUND",
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。",
+      "proposedNoindexApplied": false,
+      "remainingRisk": "当前仍允许索引；移出 sitemap 不会阻止从内部链接发现。建议仅审批当前29页的临时 noindex,follow。"
+    },
+    {
+      "url": "/coloring/sleeping-kitten-basket",
+      "generated": true,
+      "h1": [
+        "Sleeping Kitten Basket Coloring Page — Artwork Unavailable"
+      ],
+      "artworkUnavailableVisible": true,
+      "robots": "index, follow",
+      "indexAllowed": true,
+      "canonical": [
+        "https://tinyanimalworlds.com/coloring/sleeping-kitten-basket"
+      ],
+      "inSitemap": false,
+      "hasArtDownloadButton": false,
+      "adLoaderMarker": false,
+      "incomingHtmlPages": [
+        "/category/cute-animals/page/29",
+        "/category/reading-coloring/page/3",
+        "/coloring-pages/page/75",
+        "/html-sitemap",
+        "/tag/tag-coloring-page/page/41",
+        "/tag/tag-free/page/41",
+        "/tag/tag-printable/page/41",
+        "/tag/tag-svg/page/2",
+        "/word-search/kitten-afternoon-nap-word-search",
+        "/word-search/kitten-candy-land-word-search",
+        "/word-search/kitten-crossing-guard-word-search",
+        "/word-search/kitten-dreamy-clouds-word-search",
+        "/word-search/kitten-evening-walk-word-search",
+        "/word-search/kitten-hospital-word-search",
+        "/word-search/kitten-rainbow-bridge-word-search",
+        "/word-search/kitten-salt-marsh-word-search",
+        "/word-search/kitten-sand-dune-word-search",
+        "/word-search/kitten-school-bus-word-search",
+        "/word-search/kitten-seagrass-bed-word-search",
+        "/word-search/kitten-weekend-fun-word-search"
+      ],
+      "incomingCount": 20,
+      "entryTypes": {
+        "blog": [],
+        "category": [
+          "/category/cute-animals/page/29",
+          "/category/reading-coloring/page/3"
+        ],
+        "coloringDetailRelatedLinks": [],
+        "other": [
+          "/coloring-pages/page/75",
+          "/html-sitemap",
+          "/tag/tag-coloring-page/page/41",
+          "/tag/tag-free/page/41",
+          "/tag/tag-printable/page/41",
+          "/tag/tag-svg/page/2",
+          "/word-search/kitten-afternoon-nap-word-search",
+          "/word-search/kitten-candy-land-word-search",
+          "/word-search/kitten-crossing-guard-word-search",
+          "/word-search/kitten-dreamy-clouds-word-search",
+          "/word-search/kitten-evening-walk-word-search",
+          "/word-search/kitten-hospital-word-search",
+          "/word-search/kitten-rainbow-bridge-word-search",
+          "/word-search/kitten-salt-marsh-word-search",
+          "/word-search/kitten-sand-dune-word-search",
+          "/word-search/kitten-school-bus-word-search",
+          "/word-search/kitten-seagrass-bed-word-search",
+          "/word-search/kitten-weekend-fun-word-search"
+        ]
+      },
+      "recoveryStatus": "NO_PROVEN_ORIGINAL_FOUND",
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。",
+      "proposedNoindexApplied": false,
+      "remainingRisk": "当前仍允许索引；移出 sitemap 不会阻止从内部链接发现。建议仅审批当前29页的临时 noindex,follow。"
+    },
+    {
+      "url": "/coloring/tiny-animal-village",
+      "generated": true,
+      "h1": [
+        "Tiny Animal Village Coloring Page — Artwork Unavailable"
+      ],
+      "artworkUnavailableVisible": true,
+      "robots": "index, follow",
+      "indexAllowed": true,
+      "canonical": [
+        "https://tinyanimalworlds.com/coloring/tiny-animal-village"
+      ],
+      "inSitemap": false,
+      "hasArtDownloadButton": false,
+      "adLoaderMarker": false,
+      "incomingHtmlPages": [
+        "/category/cute-animals/page/29",
+        "/category/tiny-animal-worlds/page/14",
+        "/category/village-life/page/8",
+        "/collections/village-coloring-collection/page/3",
+        "/coloring-pages/page/75",
+        "/html-sitemap",
+        "/tag/tag-coloring-page/page/41",
+        "/tag/tag-free/page/41",
+        "/tag/tag-printable/page/41",
+        "/tag/tag-svg/page/2"
+      ],
+      "incomingCount": 10,
+      "entryTypes": {
+        "blog": [],
+        "category": [
+          "/category/cute-animals/page/29",
+          "/category/tiny-animal-worlds/page/14",
+          "/category/village-life/page/8"
+        ],
+        "coloringDetailRelatedLinks": [],
+        "other": [
+          "/collections/village-coloring-collection/page/3",
+          "/coloring-pages/page/75",
+          "/html-sitemap",
+          "/tag/tag-coloring-page/page/41",
+          "/tag/tag-free/page/41",
+          "/tag/tag-printable/page/41",
+          "/tag/tag-svg/page/2"
+        ]
+      },
+      "recoveryStatus": "NO_PROVEN_ORIGINAL_FOUND",
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。",
+      "proposedNoindexApplied": false,
+      "remainingRisk": "当前仍允许索引；移出 sitemap 不会阻止从内部链接发现。建议仅审批当前29页的临时 noindex,follow。"
+    },
+    {
+      "url": "/coloring/underwater-friends",
+      "generated": true,
+      "h1": [
+        "Underwater Friends Coloring Page — Artwork Unavailable"
+      ],
+      "artworkUnavailableVisible": true,
+      "robots": "index, follow",
+      "indexAllowed": true,
+      "canonical": [
+        "https://tinyanimalworlds.com/coloring/underwater-friends"
+      ],
+      "inSitemap": false,
+      "hasArtDownloadButton": false,
+      "adLoaderMarker": false,
+      "incomingHtmlPages": [
+        "/category/cute-animals/page/29",
+        "/coloring-pages/page/75",
+        "/html-sitemap",
+        "/tag/tag-coloring-page/page/41",
+        "/tag/tag-free/page/41",
+        "/tag/tag-printable/page/41",
+        "/tag/tag-svg/page/2"
+      ],
+      "incomingCount": 7,
+      "entryTypes": {
+        "blog": [],
+        "category": [
+          "/category/cute-animals/page/29"
+        ],
+        "coloringDetailRelatedLinks": [],
+        "other": [
+          "/coloring-pages/page/75",
+          "/html-sitemap",
+          "/tag/tag-coloring-page/page/41",
+          "/tag/tag-free/page/41",
+          "/tag/tag-printable/page/41",
+          "/tag/tag-svg/page/2"
+        ]
+      },
+      "recoveryStatus": "NO_PROVEN_ORIGINAL_FOUND",
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。",
+      "proposedNoindexApplied": false,
+      "remainingRisk": "当前仍允许索引；移出 sitemap 不会阻止从内部链接发现。建议仅审批当前29页的临时 noindex,follow。"
+    },
+    {
+      "url": "/coloring/unicorn-fairy-forest",
+      "generated": true,
+      "h1": [
+        "Unicorn Fairy Forest Coloring Page — Artwork Unavailable"
+      ],
+      "artworkUnavailableVisible": true,
+      "robots": "index, follow",
+      "indexAllowed": true,
+      "canonical": [
+        "https://tinyanimalworlds.com/coloring/unicorn-fairy-forest"
+      ],
+      "inSitemap": false,
+      "hasArtDownloadButton": false,
+      "adLoaderMarker": false,
+      "incomingHtmlPages": [
+        "/category/fantasy-coloring",
+        "/collections/cute-unicorn-collection",
+        "/collections/forest-coloring-collection/page/3",
+        "/coloring-pages/page/75",
+        "/coloring/cute-unicorn-fairy-forest-colo",
+        "/html-sitemap",
+        "/tag/tag-coloring-page/page/41",
+        "/tag/tag-free/page/41",
+        "/tag/tag-printable/page/41",
+        "/tag/tag-svg/page/2"
+      ],
+      "incomingCount": 10,
+      "entryTypes": {
+        "blog": [],
+        "category": [
+          "/category/fantasy-coloring"
+        ],
+        "coloringDetailRelatedLinks": [
+          "/coloring/cute-unicorn-fairy-forest-colo"
+        ],
+        "other": [
+          "/collections/cute-unicorn-collection",
+          "/collections/forest-coloring-collection/page/3",
+          "/coloring-pages/page/75",
+          "/html-sitemap",
+          "/tag/tag-coloring-page/page/41",
+          "/tag/tag-free/page/41",
+          "/tag/tag-printable/page/41",
+          "/tag/tag-svg/page/2"
+        ]
+      },
+      "recoveryStatus": "NO_PROVEN_ORIGINAL_FOUND",
+      "recoveryPlan": "本地精确文件名搜索及 Git 可达历史只发现占位资源，尚无此 URL 的真实原稿证据。保留 URL，等待提供原稿及对应关系；不挪用相似主题作品。",
+      "proposedNoindexApplied": false,
+      "remainingRisk": "当前仍允许索引；移出 sitemap 不会阻止从内部链接发现。建议仅审批当前29页的临时 noindex,follow。"
+    }
+  ]
+}

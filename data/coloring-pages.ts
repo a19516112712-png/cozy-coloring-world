@@ -83,11 +83,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: 'An adorable frog in a charming village scene — download this cute coloring page for free!',
+    description: "Two frogs fish beside a village stream, with small boats, cottages, and trees in the background.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Frog Fishing Village illustration! The design features an adorable frog in a cozy village setting with delightful details throughout. Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "Two frogs fish beside a village stream, with small boats, cottages, and trees in the background. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -103,11 +103,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute frog fishing village coloring page","free printable frog fishing village","cute frog fishing village coloring printable","cozy coloring pages free","cute frog fishing village WebP download","printable frog fishing village for kids"],
+    keywords: ["cute frog fishing village coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Frog Fishing Village — free printable cozy coloring page for kids and adults",
+    altText: "Two frogs fish beside a village stream, with small boats, cottages, and trees in the background.",
 
 
 
@@ -197,11 +197,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: 'An adorable cat in a charming flower scene — download this cute coloring page for free!',
+    description: "A cat holds a plant inside a glass greenhouse filled with flowers and potted greenery.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Cat Flower Greenhouse Col illustration! The design features an adorable cat in a cozy flower setting with delightful details throughout. Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "A cat holds a plant inside a glass greenhouse filled with flowers and potted greenery. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -217,11 +217,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute cat flower greenhouse col coloring page","free printable cat flower greenhouse","cute cat flower greenhouse col coloring printable","cozy coloring pages free","cute cat flower greenhouse WebP download","printable cat flower greenhouse for kids"],
+    keywords: ["cute cat flower greenhouse col coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Cat Flower Greenhouse Col — free printable cozy coloring page for kids and adults",
+    altText: "A cat holds a plant inside a glass greenhouse filled with flowers and potted greenery.",
 
 
 
@@ -246,7 +246,7 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    title: 'Cute Hamster Sewing Cottage Co',
+    title: "Hamster Sewing beside a Basket of Fabric Coloring Page",
 
 
 
@@ -254,11 +254,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: 'An adorable hamster in a charming sewing scene — download this cute coloring page for free!',
+    description: "A hamster holds a piece of fabric beside a sewing basket, a lamp, and leafy plants.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Hamster Sewing Cottage Co illustration! The design features an adorable hamster in a cozy sewing setting with delightful details throughout. Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "A hamster holds a piece of fabric beside a sewing basket, a lamp, and leafy plants. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -274,11 +274,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute hamster sewing cottage co coloring page","free printable hamster sewing cottage","cute hamster sewing cottage co coloring printable","cozy coloring pages free","cute hamster sewing cottage WebP download","printable hamster sewing cottage for kids"],
+    keywords: ["hamster sewing beside a basket of fabric coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Hamster Sewing Cottage Co — free printable cozy coloring page for kids and adults",
+    altText: "A hamster holds a piece of fabric beside a sewing basket, a lamp, and leafy plants.",
 
 
 
@@ -531,7 +531,7 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    title: 'Cute Mouse Lantern Festival Co',
+    title: "Mouse at a Lantern Festival Coloring Page",
 
 
 
@@ -539,11 +539,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: 'An adorable mouse in a charming lantern scene — download this cute coloring page for free!',
+    description: "A mouse stands among hanging paper lanterns and flowers, with decorative tassels around the scene.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Mouse Lantern Festival Co illustration! The design features an adorable mouse in a cozy lantern setting with delightful details throughout. Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "A mouse stands among hanging paper lanterns and flowers, with decorative tassels around the scene. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -559,11 +559,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute mouse lantern festival co coloring page","free printable mouse lantern festival","cute mouse lantern festival co coloring printable","cozy coloring pages free","cute mouse lantern festival WebP download","printable mouse lantern festival for kids"],
+    keywords: ["mouse at a lantern festival coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Mouse Lantern Festival Co — free printable cozy coloring page for kids and adults",
+    altText: "A mouse stands among hanging paper lanterns and flowers, with decorative tassels around the scene.",
 
 
 
@@ -653,11 +653,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: 'An adorable duck in a charming bakery scene — download this cute coloring page for free!',
+    description: "A duck in an apron stands at a bakery window with a tray of pastries and a mixing tool.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Duck Bakery Cottage Color illustration! The design features an adorable duck in a cozy bakery setting with delightful details throughout. Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "A duck in an apron stands at a bakery window with a tray of pastries and a mixing tool. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -673,11 +673,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute duck bakery cottage color coloring page","free printable duck bakery cottage","cute duck bakery cottage color coloring printable","cozy coloring pages free","cute duck bakery cottage WebP download","printable duck bakery cottage for kids"],
+    keywords: ["cute duck bakery cottage color coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Duck Bakery Cottage Color — free printable cozy coloring page for kids and adults",
+    altText: "A duck in an apron stands at a bakery window with a tray of pastries and a mixing tool.",
 
 
 
@@ -767,11 +767,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: "A super cute bear coloring page with cozy details. Free printable WebP for kids and adults who love adorable coloring pages.",
+    description: "A bear gathers apples beside an apple tree and a large basket of fruit.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Bear Apple Orchard illustration! Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "A bear gathers apples beside an apple tree and a large basket of fruit. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -787,11 +787,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute bear apple orchard coloring page","free printable bear apple orchard","cute bear apple orchard coloring printable","cute animals coloring pages free","cute bear apple orchard WebP download","printable bear apple orchard for kids"],
+    keywords: ["cute bear apple orchard coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Bear Apple Orchard — free printable cute animals coloring page for kids and adults",
+    altText: "A bear gathers apples beside an apple tree and a large basket of fruit.",
 
 
 
@@ -930,7 +930,7 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    title: 'Cute Penguin Ice Cream Shop Co',
+    title: "Penguins in an Ice Cream Shop Coloring Page",
 
 
 
@@ -938,11 +938,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: 'An adorable penguin in a charming shop scene — download this cute coloring page for free!',
+    description: "Two penguins share an ice-cream cone at a counter, with an ice-cream machine behind them.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Penguin Ice Cream Shop Co illustration! The design features an adorable penguin in a cozy shop setting with delightful details throughout. Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "Two penguins share an ice-cream cone at a counter, with an ice-cream machine behind them. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -958,11 +958,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute penguin ice cream shop co coloring page","free printable penguin ice cream","cute penguin ice cream shop co coloring printable","cozy coloring pages free","cute penguin ice cream WebP download","printable penguin ice cream for kids"],
+    keywords: ["penguins in an ice cream shop coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Penguin Ice Cream Shop Co — free printable cozy coloring page for kids and adults",
+    altText: "Two penguins share an ice-cream cone at a counter, with an ice-cream machine behind them.",
 
 
 
@@ -1052,11 +1052,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: 'An adorable duck in a charming bakery scene — download this cute coloring page for free!',
+    description: "A duck stands beside a wheeled bakery cart filled with bread and pastries.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Duck Bakery Wagon illustration! The design features an adorable duck in a cozy bakery setting with delightful details throughout. Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "A duck stands beside a wheeled bakery cart filled with bread and pastries. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -1072,11 +1072,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute duck bakery wagon coloring page","free printable duck bakery wagon","cute duck bakery wagon coloring printable","cozy coloring pages free","cute duck bakery wagon WebP download","printable duck bakery wagon for kids"],
+    keywords: ["cute duck bakery wagon coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Duck Bakery Wagon — free printable cozy coloring page for kids and adults",
+    altText: "A duck stands beside a wheeled bakery cart filled with bread and pastries.",
 
 
 
@@ -1109,11 +1109,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: 'An adorable bear in a charming honey scene — download this cute coloring page for free!',
+    description: "A bear stands behind a shop counter lined with jars of honey, with more jars on the shelves behind it.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Bear Honey Shop illustration! The design features an adorable bear in a cozy honey setting with delightful details throughout. Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "A bear stands behind a shop counter lined with jars of honey, with more jars on the shelves behind it. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -1129,11 +1129,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute bear honey shop coloring page","free printable bear honey shop","cute bear honey shop coloring printable","cozy coloring pages free","cute bear honey shop WebP download","printable bear honey shop for kids"],
+    keywords: ["cute bear honey shop coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Bear Honey Shop — free printable cozy coloring page for kids and adults",
+    altText: "A bear stands behind a shop counter lined with jars of honey, with more jars on the shelves behind it.",
 
 
 
@@ -1215,7 +1215,7 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    title: 'Cute Animal Fantasy Village Co',
+    title: "Tiny Animal Village with a Winding Path Coloring Page",
 
 
 
@@ -1223,11 +1223,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: 'An adorable animal in a charming village scene — download this cute coloring page for free!',
+    description: "Small animals gather among clustered village cottages along a winding path bordered by trees and flowers.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Animal Fantasy Village Co illustration! The design features an adorable animal in a cozy village setting with delightful details throughout. Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "Small animals gather among clustered village cottages along a winding path bordered by trees and flowers. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -1243,11 +1243,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute animal fantasy village co coloring page","free printable animal fantasy village","cute animal fantasy village co coloring printable","cozy coloring pages free","cute animal fantasy village WebP download","printable animal fantasy village for kids"],
+    keywords: ["tiny animal village with a winding path coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Animal Fantasy Village Co — free printable cozy coloring page for kids and adults",
+    altText: "Small animals gather among clustered village cottages along a winding path bordered by trees and flowers.",
 
 
 
@@ -1280,11 +1280,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: 'An adorable animal in a charming village scene — download this cute coloring page for free!',
+    description: "A winding cobblestone path leads between decorated village shops and cottages, with small animals near the entrances.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Animal Village illustration! The design features an adorable animal in a cozy village setting with delightful details throughout. Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "A winding cobblestone path leads between decorated village shops and cottages, with small animals near the entrances. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -1300,11 +1300,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute animal village coloring page","free printable animal village","cute animal village coloring printable","cozy coloring pages free","cute animal village WebP download","printable animal village for kids"],
+    keywords: ["cute animal village coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Animal Village — free printable cozy coloring page for kids and adults",
+    altText: "A winding cobblestone path leads between decorated village shops and cottages, with small animals near the entrances.",
 
 
 
@@ -1337,11 +1337,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: "A super cute cat coloring page with cozy details. Free printable WebP for kids and adults who love adorable coloring pages.",
+    description: "A cat holds an open book in front of library shelves, with additional books stacked on the floor.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Cat Bookshop illustration! Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "A cat holds an open book in front of library shelves, with additional books stacked on the floor. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -1357,11 +1357,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute cat bookshop coloring page","free printable cat bookshop","cute cat bookshop coloring printable","cozy coloring pages free","cute cat bookshop WebP download","printable cat bookshop for kids"],
+    keywords: ["cute cat bookshop coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Cat Bookshop — free printable cozy coloring page for kids and adults",
+    altText: "A cat holds an open book in front of library shelves, with additional books stacked on the floor.",
 
 
 
@@ -1394,11 +1394,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: 'An adorable hamster in a charming candy scene — download this cute coloring page for free!',
+    description: "A hamster stands beside a candy cart outside a cottage, with jars and treats on the cart.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Hamster Candy Cart illustration! The design features an adorable hamster in a cozy candy setting with delightful details throughout. Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "A hamster stands beside a candy cart outside a cottage, with jars and treats on the cart. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -1414,11 +1414,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute hamster candy cart coloring page","free printable hamster candy cart","cute hamster candy cart coloring printable","cozy coloring pages free","cute hamster candy cart WebP download","printable hamster candy cart for kids"],
+    keywords: ["cute hamster candy cart coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Hamster Candy Cart — free printable cozy coloring page for kids and adults",
+    altText: "A hamster stands beside a candy cart outside a cottage, with jars and treats on the cart.",
 
 
 
@@ -1443,7 +1443,7 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    title: 'Cute Bunny Strawberry Farm Col',
+    title: "Bunny Family Picking Strawberries Coloring Page",
 
 
 
@@ -1451,11 +1451,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: 'An adorable bunny in a charming strawberry scene — download this cute coloring page for free!',
+    description: "A bunny family gathers strawberries in a garden, with baskets of berries and leafy plants around them.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Bunny Strawberry Farm Col illustration! The design features an adorable bunny in a cozy strawberry setting with delightful details throughout. Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "A bunny family gathers strawberries in a garden, with baskets of berries and leafy plants around them. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -1471,11 +1471,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute bunny strawberry farm col coloring page","free printable bunny strawberry farm","cute bunny strawberry farm col coloring printable","cozy coloring pages free","cute bunny strawberry farm WebP download","printable bunny strawberry farm for kids"],
+    keywords: ["bunny family picking strawberries coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Bunny Strawberry Farm Col — free printable cozy coloring page for kids and adults",
+    altText: "A bunny family gathers strawberries in a garden, with baskets of berries and leafy plants around them.",
 
 
 
@@ -1565,11 +1565,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: 'An adorable cat in a charming knitting scene — download this cute coloring page for free!',
+    description: "A cat knits in a chair with balls of yarn, baskets, and knitting tools around the room.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Cat Knitting Room illustration! The design features an adorable cat in a cozy knitting setting with delightful details throughout. Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "A cat knits in a chair with balls of yarn, baskets, and knitting tools around the room. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -1585,11 +1585,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute cat knitting room coloring page","free printable cat knitting room","cute cat knitting room coloring printable","cozy coloring pages free","cute cat knitting room WebP download","printable cat knitting room for kids"],
+    keywords: ["cute cat knitting room coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Cat Knitting Room — free printable cozy coloring page for kids and adults",
+    altText: "A cat knits in a chair with balls of yarn, baskets, and knitting tools around the room.",
 
 
 
@@ -1679,11 +1679,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: 'An adorable frog in a charming flower scene — download this cute coloring page for free!',
+    description: "Two frogs stand behind a flower-market counter surrounded by pots of blooms.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Frog Flower Market illustration! The design features an adorable frog in a cozy flower setting with delightful details throughout. Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "Two frogs stand behind a flower-market counter surrounded by pots of blooms. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -1699,11 +1699,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute frog flower market coloring page","free printable frog flower market","cute frog flower market coloring printable","cozy coloring pages free","cute frog flower market WebP download","printable frog flower market for kids"],
+    keywords: ["cute frog flower market coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Frog Flower Market — free printable cozy coloring page for kids and adults",
+    altText: "Two frogs stand behind a flower-market counter surrounded by pots of blooms.",
 
 
 
@@ -1793,11 +1793,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: 'An adorable fox in a charming bookstore scene — download this cute coloring page for free!',
+    description: "A fox reads a book beside tall book stacks, shelves, and a large standing clock.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Fox Bookstore illustration! The design features an adorable fox in a cozy bookstore setting with delightful details throughout. Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "A fox reads a book beside tall book stacks, shelves, and a large standing clock. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -1813,11 +1813,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute fox bookstore coloring page","free printable fox bookstore","cute fox bookstore coloring printable","cozy coloring pages free","cute fox bookstore WebP download","printable fox bookstore for kids"],
+    keywords: ["cute fox bookstore coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Fox Bookstore — free printable cozy coloring page for kids and adults",
+    altText: "A fox reads a book beside tall book stacks, shelves, and a large standing clock.",
 
 
 
@@ -1956,7 +1956,7 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    title: 'Cute Duck Flower Greenhouse Co',
+    title: "Duck in a Flower Greenhouse Coloring Page",
 
 
 
@@ -1964,11 +1964,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: 'An adorable duck in a charming flower scene — download this cute coloring page for free!',
+    description: "A duck stands inside a glass greenhouse surrounded by pots and hanging baskets of flowers.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Duck Flower Greenhouse Co illustration! The design features an adorable duck in a cozy flower setting with delightful details throughout. Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "A duck stands inside a glass greenhouse surrounded by pots and hanging baskets of flowers. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -1984,11 +1984,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute duck flower greenhouse co coloring page","free printable duck flower greenhouse","cute duck flower greenhouse co coloring printable","cozy coloring pages free","cute duck flower greenhouse WebP download","printable duck flower greenhouse for kids"],
+    keywords: ["duck in a flower greenhouse coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Duck Flower Greenhouse Co — free printable cozy coloring page for kids and adults",
+    altText: "A duck stands inside a glass greenhouse surrounded by pots and hanging baskets of flowers.",
 
 
 
@@ -2591,11 +2591,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: 'An adorable frog in a charming flower scene — download this cute coloring page for free!',
+    description: "A frog sits behind plates of pastries decorated with flowers, with leaves and blossoms framing the scene.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Frog Flower Bakery illustration! The design features an adorable frog in a cozy flower setting with delightful details throughout. Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "A frog sits behind plates of pastries decorated with flowers, with leaves and blossoms framing the scene. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -2611,11 +2611,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute frog flower bakery coloring page","free printable frog flower bakery","cute frog flower bakery coloring printable","cozy coloring pages free","cute frog flower bakery WebP download","printable frog flower bakery for kids"],
+    keywords: ["cute frog flower bakery coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Frog Flower Bakery — free printable cozy coloring page for kids and adults",
+    altText: "A frog sits behind plates of pastries decorated with flowers, with leaves and blossoms framing the scene.",
 
 
 
@@ -2705,11 +2705,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: 'An adorable duck in a charming flower scene — download this cute coloring page for free!',
+    description: "A duck holds a basket of flowers beside a flower-shop display under a striped awning.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Duck Flower Shop illustration! The design features an adorable duck in a cozy flower setting with delightful details throughout. Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "A duck holds a basket of flowers beside a flower-shop display under a striped awning. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -2725,11 +2725,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute duck flower shop coloring page","free printable duck flower shop","cute duck flower shop coloring printable","cozy coloring pages free","cute duck flower shop WebP download","printable duck flower shop for kids"],
+    keywords: ["cute duck flower shop coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Duck Flower Shop — free printable cozy coloring page for kids and adults",
+    altText: "A duck holds a basket of flowers beside a flower-shop display under a striped awning.",
 
 
 
@@ -2762,11 +2762,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: 'An adorable fox in a charming bookstore scene — download this cute coloring page for free!',
+    description: "A fox reads among piles of books in a book-filled room with a window and a potted plant.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Fox Forest Bookstore illustration! The design features an adorable fox in a cozy bookstore setting with delightful details throughout. Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "A fox reads among piles of books in a book-filled room with a window and a potted plant. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -2782,11 +2782,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute fox forest bookstore coloring page","free printable fox forest bookstore","cute fox forest bookstore coloring printable","cozy coloring pages free","cute fox forest bookstore WebP download","printable fox forest bookstore for kids"],
+    keywords: ["cute fox forest bookstore coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Fox Forest Bookstore — free printable cozy coloring page for kids and adults",
+    altText: "A fox reads among piles of books in a book-filled room with a window and a potted plant.",
 
 
 
@@ -2811,7 +2811,7 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    title: 'Cute Bunny Strawberry Cafe Col',
+    title: "Bunny at a Strawberry Cafe Coloring Page",
 
 
 
@@ -2819,11 +2819,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: 'An adorable bunny in a charming strawberry scene — download this cute coloring page for free!',
+    description: "A bunny sits behind a cafe table with strawberry-topped pastries, a cupcake, a teapot, and a cup.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Bunny Strawberry Cafe Col illustration! The design features an adorable bunny in a cozy strawberry setting with delightful details throughout. Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "A bunny sits behind a cafe table with strawberry-topped pastries, a cupcake, a teapot, and a cup. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -2839,11 +2839,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute bunny strawberry cafe col coloring page","free printable bunny strawberry caf","cute bunny strawberry caf col coloring printable","cozy coloring pages free","cute bunny strawberry caf WebP download","printable bunny strawberry caf for kids"],
+    keywords: ["bunny at a strawberry cafe coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Bunny Strawberry Cafe Col — free printable cozy coloring page for kids and adults",
+    altText: "A bunny sits behind a cafe table with strawberry-topped pastries, a cupcake, a teapot, and a cup.",
 
 
 
@@ -2876,11 +2876,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: 'An adorable mouse in a charming bakery scene — download this cute coloring page for free!',
+    description: "A mouse decorates a cake at a bakery counter, with shelves of cakes and pastries behind it.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Mouse Bakery illustration! The design features an adorable mouse in a cozy bakery setting with delightful details throughout. Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "A mouse decorates a cake at a bakery counter, with shelves of cakes and pastries behind it. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -2896,11 +2896,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute mouse bakery coloring page","free printable mouse bakery","cute mouse bakery coloring printable","cozy coloring pages free","cute mouse bakery WebP download","printable mouse bakery for kids"],
+    keywords: ["cute mouse bakery coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Mouse Bakery — free printable cozy coloring page for kids and adults",
+    altText: "A mouse decorates a cake at a bakery counter, with shelves of cakes and pastries behind it.",
 
 
 
@@ -3218,11 +3218,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: 'An adorable cat in a charming greenhouse scene — download this cute coloring page for free!',
+    description: "A cat tends plants in a glass greenhouse with tall leaves and several potted flowers.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Cat Greenhouse illustration! The design features an adorable cat in a cozy greenhouse setting with delightful details throughout. Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "A cat tends plants in a glass greenhouse with tall leaves and several potted flowers. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -3238,11 +3238,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute cat greenhouse coloring page","free printable cat greenhouse","cute cat greenhouse coloring printable","cozy coloring pages free","cute cat greenhouse WebP download","printable cat greenhouse for kids"],
+    keywords: ["cute cat greenhouse coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Cat Greenhouse — free printable cozy coloring page for kids and adults",
+    altText: "A cat tends plants in a glass greenhouse with tall leaves and several potted flowers.",
 
 
 
@@ -3389,11 +3389,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: 'An adorable bear in a charming honey scene — download this cute coloring page for free!',
+    description: "A bear tends a beehive beside a cottage, with bees and flowers around the hive.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Bear Honey Farm illustration! The design features an adorable bear in a cozy honey setting with delightful details throughout. Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "A bear tends a beehive beside a cottage, with bees and flowers around the hive. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -3409,11 +3409,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute bear honey farm coloring page","free printable bear honey farm","cute bear honey farm coloring printable","cozy coloring pages free","cute bear honey farm WebP download","printable bear honey farm for kids"],
+    keywords: ["cute bear honey farm coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Bear Honey Farm — free printable cozy coloring page for kids and adults",
+    altText: "A bear tends a beehive beside a cottage, with bees and flowers around the hive.",
 
 
 
@@ -3438,7 +3438,7 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    title: 'Cute Cat Caf',
+    title: "Cats Sharing Tea in a Cafe Coloring Page",
 
 
 
@@ -3446,11 +3446,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: "A super cute cat coloring page with cozy details. Free printable WebP for kids and adults who love adorable coloring pages.",
+    description: "Two cats sit together at a cafe table, with cups, bookshelves, and leafy plants around them.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Cat Caf illustration! Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "Two cats sit together at a cafe table, with cups, bookshelves, and leafy plants around them. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -3466,11 +3466,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute cat caf coloring page","free printable cat caf","cute cat caf coloring printable","cute animals coloring pages free","cute cat caf WebP download","printable cat caf for kids"],
+    keywords: ["cats sharing tea in a cafe coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: 'Cute Cat Caf — free printable cute animals coloring page for kids and adults',
+    altText: "Two cats sit together at a cafe table, with cups, bookshelves, and leafy plants around them.",
 
 
 
@@ -3837,7 +3837,7 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    title: 'Cute Fox Book Caf',
+    title: "Fox Reading in a Book Cafe Coloring Page",
 
 
 
@@ -3845,11 +3845,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: 'An adorable fox in a charming book scene — download this cute coloring page for free!',
+    description: "A fox reads an open book at a cafe table with cups, stacked books, and bookshelves behind it.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Fox Book Caf illustration! The design features an adorable fox in a cozy book setting with delightful details throughout. Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "A fox reads an open book at a cafe table with cups, stacked books, and bookshelves behind it. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -3865,11 +3865,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute fox book caf coloring page","free printable fox book caf","cute fox book caf coloring printable","cozy coloring pages free","cute fox book caf WebP download","printable fox book caf for kids"],
+    keywords: ["fox reading in a book cafe coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Fox Book Caf — free printable cozy coloring page for kids and adults",
+    altText: "A fox reads an open book at a cafe table with cups, stacked books, and bookshelves behind it.",
 
 
 
@@ -4130,11 +4130,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: 'An adorable squirrel in a charming shop scene — download this cute coloring page for free!',
+    description: "A squirrel works at a counter with cookies, mixing tools, and shelves of jars behind it.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Squirrel Cookie Shop illustration! The design features an adorable squirrel in a cozy shop setting with delightful details throughout. Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "A squirrel works at a counter with cookies, mixing tools, and shelves of jars behind it. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -4150,11 +4150,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute squirrel cookie shop coloring page","free printable squirrel cookie shop","cute squirrel cookie shop coloring printable","cozy coloring pages free","cute squirrel cookie shop WebP download","printable squirrel cookie shop for kids"],
+    keywords: ["cute squirrel cookie shop coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Squirrel Cookie Shop — free printable cozy coloring page for kids and adults",
+    altText: "A squirrel works at a counter with cookies, mixing tools, and shelves of jars behind it.",
 
 
 
@@ -4350,7 +4350,7 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    title: 'Cute Frog Mushroom Village Col',
+    title: "Frogs Beside a Mushroom Cottage Coloring Page",
 
 
 
@@ -4358,11 +4358,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: 'An adorable frog in a charming village scene — download this cute coloring page for free!',
+    description: "Small frogs sit around the entrance of a mushroom-shaped cottage with a spotted roof and round windows.",
 
 
 
-    longDescription: 'A whimsical frog village featuring mushroom-shaped houses, winding paths, tiny lily pad bridges, and a peaceful pond surrounded by cattails and blooming flowers. This medium-difficulty coloring page for ages 5-10 combines nature study with imaginative storytelling. The scene combines a frog village, pond plants, and fairy-tale mushroom houses with circular doors, curved roofs, and spotted caps. This page works wonderfully alongside science units on amphibians, pond ecosystems, and wetland habitats.',
+    longDescription: "Small frogs sit around the entrance of a mushroom-shaped cottage with a spotted roof and round windows. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -4378,11 +4378,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute frog mushroom village col coloring page","free printable frog mushroom village","cute frog mushroom village col coloring printable","cozy coloring pages free","cute frog mushroom village WebP download","printable frog mushroom village for kids"],
+    keywords: ["frogs beside a mushroom cottage coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Frog Mushroom Village Col — free printable cozy coloring page for kids and adults",
+    altText: "Small frogs sit around the entrance of a mushroom-shaped cottage with a spotted roof and round windows.",
 
 
 
@@ -4472,11 +4472,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: 'An adorable bunny in a charming picnic scene — download this cute coloring page for free!',
+    description: "Two bunnies sit at a picnic table with a cake, teacups, and pastries beneath a string of pennants.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Bunny Picnic Party illustration! The design features an adorable bunny in a cozy picnic setting with delightful details throughout. Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "Two bunnies sit at a picnic table with a cake, teacups, and pastries beneath a string of pennants. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -4492,11 +4492,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute bunny picnic party coloring page","free printable bunny picnic party","cute bunny picnic party coloring printable","cozy coloring pages free","cute bunny picnic party WebP download","printable bunny picnic party for kids"],
+    keywords: ["cute bunny picnic party coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Bunny Picnic Party — free printable cozy coloring page for kids and adults",
+    altText: "Two bunnies sit at a picnic table with a cake, teacups, and pastries beneath a string of pennants.",
 
 
 
@@ -4521,7 +4521,7 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    title: 'Cute Mouse Mushroom Bakery Col',
+    title: "Mouse in a Mushroom Bakery Coloring Page",
 
 
 
@@ -4529,11 +4529,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: 'An adorable mouse in a charming bakery scene — download this cute coloring page for free!',
+    description: "A mouse stands in the doorway of a mushroom-shaped bakery, with bread and pastries arranged outside.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Mouse Mushroom Bakery Col illustration! The design features an adorable mouse in a cozy bakery setting with delightful details throughout. Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "A mouse stands in the doorway of a mushroom-shaped bakery, with bread and pastries arranged outside. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -4549,11 +4549,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute mouse mushroom bakery col coloring page","free printable mouse mushroom bakery","cute mouse mushroom bakery col coloring printable","cozy coloring pages free","cute mouse mushroom bakery WebP download","printable mouse mushroom bakery for kids"],
+    keywords: ["mouse in a mushroom bakery coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Mouse Mushroom Bakery Col — free printable cozy coloring page for kids and adults",
+    altText: "A mouse stands in the doorway of a mushroom-shaped bakery, with bread and pastries arranged outside.",
 
 
 
@@ -4871,11 +4871,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: 'An adorable squirrel in a charming shop scene — download this cute coloring page for free!',
+    description: "A squirrel holds a jar beside stacks of preserve jars in a shop with a large window.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Squirrel Jam Shop illustration! The design features an adorable squirrel in a cozy shop setting with delightful details throughout. Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "A squirrel holds a jar beside stacks of preserve jars in a shop with a large window. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -4891,11 +4891,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute squirrel jam shop coloring page","free printable squirrel jam shop","cute squirrel jam shop coloring printable","cozy coloring pages free","cute squirrel jam shop WebP download","printable squirrel jam shop for kids"],
+    keywords: ["cute squirrel jam shop coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Squirrel Jam Shop — free printable cozy coloring page for kids and adults",
+    altText: "A squirrel holds a jar beside stacks of preserve jars in a shop with a large window.",
 
 
 
@@ -5034,7 +5034,7 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    title: 'Cute Fox Pancake Caf',
+    title: "Fox at a Pancake Cafe Coloring Page",
 
 
 
@@ -5042,11 +5042,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: "A super cute fox coloring page with cozy details. Free printable WebP for kids and adults who love adorable coloring pages.",
+    description: "A fox sits behind a stack of pancakes at a cafe table with a cup and flowers.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Fox Pancake Caf illustration! Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "A fox sits behind a stack of pancakes at a cafe table with a cup and flowers. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -5062,11 +5062,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute fox pancake caf coloring page","free printable fox pancake caf","cute fox pancake caf coloring printable","cute animals coloring pages free","cute fox pancake caf WebP download","printable fox pancake caf for kids"],
+    keywords: ["fox at a pancake cafe coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: 'Cute Fox Pancake Caf — free printable cute animals coloring page for kids and adults',
+    altText: "A fox sits behind a stack of pancakes at a cafe table with a cup and flowers.",
 
 
 
@@ -5156,11 +5156,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: 'An adorable bunny in a charming picnic scene — download this cute coloring page for free!',
+    description: "Bunnies sit on a picnic blanket in a flower meadow beside an open picnic basket.",
 
 
 
-    longDescription: 'A sweet bunny enjoying a picnic blanket spread in a sunny meadow surrounded by daisies, butterflies, and gently rolling hills. This easy-difficulty coloring page uses bold, simple outlines and ample coloring spaces. It can be printed for a spring-themed art center, homeschool lesson, or at-home coloring activity.',
+    longDescription: "Bunnies sit on a picnic blanket in a flower meadow beside an open picnic basket. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -5176,11 +5176,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute bunny picnic meadow color coloring page","free printable bunny picnic meadow","cute bunny picnic meadow color coloring printable","cozy coloring pages free","cute bunny picnic meadow WebP download","printable bunny picnic meadow for kids"],
+    keywords: ["cute bunny picnic meadow color coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Bunny Picnic Meadow Color — free printable cozy coloring page for kids and adults",
+    altText: "Bunnies sit on a picnic blanket in a flower meadow beside an open picnic basket.",
 
 
 
@@ -5604,7 +5604,7 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    title: 'Cute Hedgehog Autumn Bakery Co',
+    title: "Hedgehog Baking a Pie with Pumpkins Coloring Page",
 
 
 
@@ -5612,11 +5612,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: 'An adorable hedgehog in a charming autumn scene — download this cute coloring page for free!',
+    description: "A hedgehog stands behind a pie in a kitchen with pumpkins, jars, and baking tools.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Hedgehog Autumn Bakery Co illustration! The design features an adorable hedgehog in a cozy autumn setting with delightful details throughout. Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "A hedgehog stands behind a pie in a kitchen with pumpkins, jars, and baking tools. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -5632,11 +5632,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute hedgehog autumn bakery co coloring page","free printable hedgehog autumn bakery","cute hedgehog autumn bakery co coloring printable","cozy coloring pages free","cute hedgehog autumn bakery WebP download","printable hedgehog autumn bakery for kids"],
+    keywords: ["hedgehog baking a pie with pumpkins coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Hedgehog Autumn Bakery Co — free printable cozy coloring page for kids and adults",
+    altText: "A hedgehog stands behind a pie in a kitchen with pumpkins, jars, and baking tools.",
 
 
 
@@ -5669,11 +5669,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    description: "A super cute bear coloring page with cozy details. Free printable WebP for kids and adults who love adorable coloring pages.",
+    description: "A bear sits beside a tent and a small campfire in a forest clearing, with a backpack and bottle nearby.",
 
 
 
-    longDescription: "Enjoy coloring this charming Cute Bear Camping Scene illustration! Clear, bold outlines make this coloring page work beautifully with crayons, colored pencils, markers, or gel pens. Download the free WebP, print as many copies as you want, and bring this cute scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for all ages.",
+    longDescription: "A bear sits beside a tent and a small campfire in a forest clearing, with a backpack and bottle nearby. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
 
 
@@ -5689,11 +5689,11 @@ export const coloringPages: ColoringPage[] = [
 
 
 
-    keywords: ["cute bear camping scene coloring page","free printable bear camping scene","cute bear camping scene coloring printable","cozy coloring pages free","cute bear camping scene WebP download","printable bear camping scene for kids"],
+    keywords: ["cute bear camping scene coloring page","free printable coloring page","WebP download"],
 
 
 
-    altText: "Cute Bear Camping Scene — free printable cozy coloring page for kids and adults",
+    altText: "A bear sits beside a tent and a small campfire in a forest clearing, with a backpack and bottle nearby.",
 
 
 
@@ -5856,13 +5856,13 @@ export const coloringPages: ColoringPage[] = [
 
     slug: "cat-coffee-shop-with-outdoor-s",
 
-    title: 'Cat Coffee Shop With Outdoor S',
+    title: "Cat Coffee Shop with Outdoor Seating Coloring Page",
 
     category: "cozy-coloring",
 
-    description: 'An adorable cat in a charming shop scene — download this cute coloring page for free!',
+    description: "A small coffee shop has outdoor tables and chairs, a striped awning, and a cat at the window.",
 
-    longDescription: "Enjoy coloring this charming Cat Coffee Shop With Outdoor S illustration! The design features an adorable cat in a cozy shop setting. Clear bold outlines work with crayons, pencils, markers, or gel pens. Download the free WebP, print as many copies as you want! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity.",
+    longDescription: "A small coffee shop has outdoor tables and chairs, a striped awning, and a cat at the window. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
     difficulty: "Medium",
 
@@ -5870,9 +5870,9 @@ export const coloringPages: ColoringPage[] = [
 
     tags: ["cat", "coffee", "shop", "with", "outdoor"],
 
-    keywords: ["cat coffee shop with outdoor s coloring page","free printable cat coffee shop","cat coffee shop with outdoor s coloring printable","cozy coloring pages free","cute cat coffee shop WebP download"],
+    keywords: ["cat coffee shop with outdoor seating coloring page","free printable coloring page","WebP download"],
 
-    altText: "Cat Coffee Shop With Outdoor S — free printable cozy coloring page for kids and adults",
+    altText: "A small coffee shop has outdoor tables and chairs, a striped awning, and a cat at the window.",
 
     updatedAt: "2026-10-21",
     createdAt: "2026-06-14",
@@ -5889,9 +5889,9 @@ export const coloringPages: ColoringPage[] = [
 
     category: "cozy-coloring",
 
-    description: "A super cute cat coloring page with cozy details. Free printable WebP for all ages.",
+    description: "A cat stands beside pots, a flower bed, and gardening tools in a backyard garden.",
 
-    longDescription: "Enjoy coloring this charming Cat Gardening In Backyard illustration! Clear bold outlines work with crayons, pencils, markers, or gel pens. Download the free WebP, print as many copies as you want! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity.",
+    longDescription: "A cat stands beside pots, a flower bed, and gardening tools in a backyard garden. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
     difficulty: "Medium",
 
@@ -5899,9 +5899,9 @@ export const coloringPages: ColoringPage[] = [
 
     tags: ["cat", "gardening", "backyard"],
 
-    keywords: ["cat gardening in backyard coloring page","free printable cat gardening in","cat gardening in backyard coloring printable","cozy coloring pages free","cute cat gardening in WebP download"],
+    keywords: ["cat gardening in backyard coloring page","free printable coloring page","WebP download"],
 
-    altText: "Cat Gardening In Backyard — free printable cozy coloring page for kids and adults",
+    altText: "A cat stands beside pots, a flower bed, and gardening tools in a backyard garden.",
 
     updatedAt: "2026-10-21",
     createdAt: "2026-06-15",
@@ -5918,9 +5918,9 @@ export const coloringPages: ColoringPage[] = [
 
     category: "cozy-coloring",
 
-    description: "A super cute cat coloring page with cozy details. Free printable WebP for all ages.",
+    description: "A cat rests in a bed with pillows and a blanket, beside a lamp, bookshelf, and window.",
 
-    longDescription: "Enjoy coloring this charming Cat Bedroom With Blankets And illustration! Clear bold outlines work with crayons, pencils, markers, or gel pens. Download the free WebP, print as many copies as you want! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity.",
+    longDescription: "A cat rests in a bed with pillows and a blanket, beside a lamp, bookshelf, and window. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
     difficulty: "Easy",
 
@@ -5928,9 +5928,9 @@ export const coloringPages: ColoringPage[] = [
 
     tags: ["cat", "bedroom", "with", "blankets"],
 
-    keywords: ["cat bedroom with blankets and coloring page","free printable cat bedroom with","cat bedroom with blankets and coloring printable","cozy coloring pages free","cute cat bedroom with WebP download"],
+    keywords: ["cat bedroom with blankets and coloring page","free printable coloring page","WebP download"],
 
-    altText: "Cat Bedroom With Blankets And — free printable cozy coloring page for kids and adults",
+    altText: "A cat rests in a bed with pillows and a blanket, beside a lamp, bookshelf, and window.",
 
     updatedAt: "2026-10-21",
     createdAt: "2026-06-16",
@@ -6059,13 +6059,13 @@ export const coloringPages: ColoringPage[] = [
 
     slug: "all-village-cats-celebrating-t",
 
-    title: 'All Village Cats Celebrating T',
+    title: "Village Cats Celebrating Together Coloring Page",
 
     category: "cozy-coloring",
 
-    description: 'An adorable cat in a charming village scene — download this cute coloring page for free!',
+    description: "A group of cats gathers beneath bunting with party decorations and scattered confetti.",
 
-    longDescription: "Enjoy coloring this charming All Village Cats Celebrating T illustration! The design features an adorable cat in a cozy village setting. Clear bold outlines work with crayons, pencils, markers, or gel pens. Download the free WebP, print as many copies as you want! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity.",
+    longDescription: "A group of cats gathers beneath bunting with party decorations and scattered confetti. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
     difficulty: "Medium",
 
@@ -6073,9 +6073,9 @@ export const coloringPages: ColoringPage[] = [
 
     tags: ["all", "village", "cats", "celebrating"],
 
-    keywords: ["all village cats celebrating t coloring page","free printable all village cats","all village cats celebrating t coloring printable","cozy coloring pages free","cute all village cats WebP download"],
+    keywords: ["village cats celebrating together coloring page","free printable coloring page","WebP download"],
 
-    altText: "All Village Cats Celebrating T — free printable cozy coloring page for kids and adults",
+    altText: "A group of cats gathers beneath bunting with party decorations and scattered confetti.",
 
     updatedAt: "2026-10-21",
     createdAt: "2026-06-02",
@@ -6179,9 +6179,9 @@ export const coloringPages: ColoringPage[] = [
 
     category: "cozy-coloring",
 
-    description: 'An adorable cat in a charming flower scene — download this cute coloring page for free!',
+    description: "A cat stands outside a flower shop with a flower display along the front of the building.",
 
-    longDescription: "Enjoy coloring this charming Cat Flower Shop Village Street illustration! The design features an adorable cat in a cozy flower setting. Clear bold outlines work with crayons, pencils, markers, or gel pens. Download the free WebP, print as many copies as you want! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity.",
+    longDescription: "A cat stands outside a flower shop with a flower display along the front of the building. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
     difficulty: "Hard",
 
@@ -6189,9 +6189,9 @@ export const coloringPages: ColoringPage[] = [
 
     tags: ["cat", "flower", "shop", "village", "street"],
 
-    keywords: ["cat flower shop village street coloring page","free printable cat flower shop","cat flower shop village street coloring printable","cozy coloring pages free","cute cat flower shop WebP download"],
+    keywords: ["cat flower shop village street coloring page","free printable coloring page","WebP download"],
 
-    altText: "Cat Flower Shop Village Street — free printable cozy coloring page for kids and adults",
+    altText: "A cat stands outside a flower shop with a flower display along the front of the building.",
 
     updatedAt: "2026-10-21",
     createdAt: "2026-06-24",
@@ -6208,9 +6208,9 @@ export const coloringPages: ColoringPage[] = [
 
     category: "cozy-coloring",
 
-    description: 'An adorable cat in a charming knitting scene — download this cute coloring page for free!',
+    description: "A cat holds a knitting project in front of a fireplace, with a ball of yarn beside it.",
 
-    longDescription: "Enjoy coloring this charming Cat Knitting By Fireplace illustration! The design features an adorable cat in a cozy knitting setting. Clear bold outlines work with crayons, pencils, markers, or gel pens. Download the free WebP, print as many copies as you want! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity.",
+    longDescription: "A cat holds a knitting project in front of a fireplace, with a ball of yarn beside it. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
     difficulty: "Hard",
 
@@ -6218,9 +6218,9 @@ export const coloringPages: ColoringPage[] = [
 
     tags: ["cat", "knitting", "fireplace"],
 
-    keywords: ["cat knitting by fireplace coloring page","free printable cat knitting by","cat knitting by fireplace coloring printable","cozy coloring pages free","cute cat knitting by WebP download"],
+    keywords: ["cat knitting by fireplace coloring page","free printable coloring page","WebP download"],
 
-    altText: "Cat Knitting By Fireplace — free printable cozy coloring page for kids and adults",
+    altText: "A cat holds a knitting project in front of a fireplace, with a ball of yarn beside it.",
 
     updatedAt: "2026-10-21",
     createdAt: "2026-06-25",
@@ -6237,9 +6237,9 @@ export const coloringPages: ColoringPage[] = [
 
     category: "cozy-coloring",
 
-    description: 'An adorable cat in a charming greenhouse scene — download this cute coloring page for free!',
+    description: "A cat sits among large potted plants inside a greenhouse with a high glass roof.",
 
-    longDescription: "Enjoy coloring this charming Cat Greenhouse Full Of Plants illustration! The design features an adorable cat in a cozy greenhouse setting. Clear bold outlines work with crayons, pencils, markers, or gel pens. Download the free WebP, print as many copies as you want! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity.",
+    longDescription: "A cat sits among large potted plants inside a greenhouse with a high glass roof. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
     difficulty: "Hard",
 
@@ -6247,9 +6247,9 @@ export const coloringPages: ColoringPage[] = [
 
     tags: ["cat", "greenhouse", "full", "plants"],
 
-    keywords: ["cat greenhouse full of plants coloring page","free printable cat greenhouse full","cat greenhouse full of plants coloring printable","cozy coloring pages free","cute cat greenhouse full WebP download"],
+    keywords: ["cat greenhouse full of plants coloring page","free printable coloring page","WebP download"],
 
-    altText: "Cat Greenhouse Full Of Plants — free printable cozy coloring page for kids and adults",
+    altText: "A cat sits among large potted plants inside a greenhouse with a high glass roof.",
 
     updatedAt: "2026-10-21",
     createdAt: "2026-06-26",
@@ -6262,23 +6262,23 @@ export const coloringPages: ColoringPage[] = [
 
     slug: "cat-tea-room-with-pastries",
 
-    title: 'Cat Tea Room With Pastries',
+    title: "Bunny Enjoying Tea and Pastries Coloring Page",
 
     category: "cozy-coloring",
 
-    description: 'An adorable cat in a charming tea scene — download this cute coloring page for free!',
+    description: "A long-eared bunny sits behind a teapot, cup, and several plates of pastries and cupcakes.",
 
-    longDescription: "Enjoy coloring this charming Cat Tea Room With Pastries illustration! The design features an adorable cat in a cozy tea setting. Clear bold outlines work with crayons, pencils, markers, or gel pens. Download the free WebP, print as many copies as you want! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity.",
+    longDescription: "A long-eared bunny sits behind a teapot, cup, and several plates of pastries and cupcakes. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
     difficulty: "Hard",
 
     imageUrl: "/images/coloring/26_cat_tea_room_with_pastries.webp",
 
-    tags: ["cat", "tea", "room", "with", "pastries"],
+    tags: ["bunny","tea","room","with","pastries"],
 
-    keywords: ["cat tea room with pastries coloring page","free printable cat tea room","cat tea room with pastries coloring printable","cozy coloring pages free","cute cat tea room WebP download"],
+    keywords: ["bunny enjoying tea and pastries coloring page","free printable coloring page","WebP download"],
 
-    altText: "Cat Tea Room With Pastries — free printable cozy coloring page for kids and adults",
+    altText: "A long-eared bunny sits behind a teapot, cup, and several plates of pastries and cupcakes.",
 
     updatedAt: "2026-10-21",
     createdAt: "2026-06-27",
@@ -6320,13 +6320,13 @@ export const coloringPages: ColoringPage[] = [
 
     slug: "cat-bookstore-with-cozy-readin",
 
-    title: 'Cat Bookstore With Cozy Readin',
+    title: "Cats Reading in a Book-Filled Room Coloring Page",
 
     category: "cozy-coloring",
 
-    description: 'An adorable cat in a charming bookstore scene — download this cute coloring page for free!',
+    description: "Cats read in armchairs beside tall bookshelves, with books stacked around the room.",
 
-    longDescription: "Enjoy coloring this charming Cat Bookstore With Cozy Readin illustration! The design features an adorable cat in a cozy bookstore setting. Clear bold outlines work with crayons, pencils, markers, or gel pens. Download the free WebP, print as many copies as you want! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity.",
+    longDescription: "Cats read in armchairs beside tall bookshelves, with books stacked around the room. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
     difficulty: "Easy",
 
@@ -6334,9 +6334,9 @@ export const coloringPages: ColoringPage[] = [
 
     tags: ["cat", "bookstore", "with", "cozy", "readin"],
 
-    keywords: ["cat bookstore with cozy readin coloring page","free printable cat bookstore with","cat bookstore with cozy readin coloring printable","cozy coloring pages free","cute cat bookstore with WebP download"],
+    keywords: ["cats reading in a book-filled room coloring page","free printable coloring page","WebP download"],
 
-    altText: "Cat Bookstore With Cozy Readin — free printable cozy coloring page for kids and adults",
+    altText: "Cats read in armchairs beside tall bookshelves, with books stacked around the room.",
 
     updatedAt: "2026-10-21",
     createdAt: "2026-06-01",
@@ -6349,13 +6349,13 @@ export const coloringPages: ColoringPage[] = [
 
     slug: "cat-bakery-making-bread-and-cu",
 
-    title: 'Cat Bakery Making Bread And Cu',
+    title: "Cats Baking Bread in a Bakery Coloring Page",
 
     category: "cozy-coloring",
 
-    description: 'An adorable cat in a charming bakery scene — download this cute coloring page for free!',
+    description: "Cats prepare bread at a bakery counter with mixing bowls, rolling tools, and shelves of baked goods.",
 
-    longDescription: "Enjoy coloring this charming Cat Bakery Making Bread And Cu illustration! The design features an adorable cat in a cozy bakery setting. Clear bold outlines work with crayons, pencils, markers, or gel pens. Download the free WebP, print as many copies as you want! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity.",
+    longDescription: "Cats prepare bread at a bakery counter with mixing bowls, rolling tools, and shelves of baked goods. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
     difficulty: "Medium",
 
@@ -6363,9 +6363,9 @@ export const coloringPages: ColoringPage[] = [
 
     tags: ["cat", "bakery", "making", "bread"],
 
-    keywords: ["cat bakery making bread and cu coloring page","free printable cat bakery making","cat bakery making bread and cu coloring printable","cozy coloring pages free","cute cat bakery making WebP download"],
+    keywords: ["cats baking bread in a bakery coloring page","free printable coloring page","WebP download"],
 
-    altText: "Cat Bakery Making Bread And Cu — free printable cozy coloring page for kids and adults",
+    altText: "Cats prepare bread at a bakery counter with mixing bowls, rolling tools, and shelves of baked goods.",
 
     updatedAt: "2026-10-21",
     createdAt: "2026-06-02",
@@ -6382,9 +6382,9 @@ export const coloringPages: ColoringPage[] = [
 
     category: "cozy-coloring",
 
-    description: 'An adorable cat in a charming village scene — download this cute coloring page for free!',
+    description: "Cats walk along a village street between cottages, with hills and a bridge visible beyond the buildings.",
 
-    longDescription: "Enjoy coloring this charming Panoramic Cat Village Scene illustration! The design features an adorable cat in a cozy village setting. Clear bold outlines work with crayons, pencils, markers, or gel pens. Download the free WebP, print as many copies as you want! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity.",
+    longDescription: "Cats walk along a village street between cottages, with hills and a bridge visible beyond the buildings. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
     difficulty: "Medium",
 
@@ -6392,9 +6392,9 @@ export const coloringPages: ColoringPage[] = [
 
     tags: ["panoramic", "cat", "village", "scene"],
 
-    keywords: ["panoramic cat village scene coloring page","free printable panoramic cat village","panoramic cat village scene coloring printable","cozy coloring pages free","cute panoramic cat village WebP download"],
+    keywords: ["panoramic cat village scene coloring page","free printable coloring page","WebP download"],
 
-    altText: "Panoramic Cat Village Scene — free printable cozy coloring page for kids and adults",
+    altText: "Cats walk along a village street between cottages, with hills and a bridge visible beyond the buildings.",
 
     updatedAt: "2026-10-21",
     createdAt: "2026-06-03",
@@ -6440,9 +6440,9 @@ export const coloringPages: ColoringPage[] = [
 
     category: "cozy-coloring",
 
-    description: 'An adorable cat in a charming bookstore scene — download this cute coloring page for free!',
+    description: "A cat sits at the window of a bookstore cafe, with a striped awning and potted plants outside.",
 
-    longDescription: "Enjoy coloring this charming Cat Bookstore Cafe Combination illustration! The design features an adorable cat in a cozy bookstore setting. Clear bold outlines work with crayons, pencils, markers, or gel pens. Download the free WebP, print as many copies as you want! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity.",
+    longDescription: "A cat sits at the window of a bookstore cafe, with a striped awning and potted plants outside. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
     difficulty: "Hard",
 
@@ -6450,9 +6450,9 @@ export const coloringPages: ColoringPage[] = [
 
     tags: ["cat", "bookstore", "cafe", "combination"],
 
-    keywords: ["cat bookstore cafe combination coloring page","free printable cat bookstore cafe","cat bookstore cafe combination coloring printable","cozy coloring pages free","cute cat bookstore cafe WebP download"],
+    keywords: ["cat bookstore cafe combination coloring page","free printable coloring page","WebP download"],
 
-    altText: "Cat Bookstore Cafe Combination — free printable cozy coloring page for kids and adults",
+    altText: "A cat sits at the window of a bookstore cafe, with a striped awning and potted plants outside.",
 
     updatedAt: "2026-10-21",
     createdAt: "2026-06-04",
@@ -6527,9 +6527,9 @@ export const coloringPages: ColoringPage[] = [
 
     category: "cozy-coloring",
 
-    description: 'An adorable cat in a charming shop scene — download this cute coloring page for free!',
+    description: "A cat sits inside a small sweets shop with rows of pastries beneath a striped awning.",
 
-    longDescription: "Enjoy coloring this charming Cat Sweet Shop illustration! The design features an adorable cat in a cozy shop setting. Clear bold outlines work with crayons, pencils, markers, or gel pens. Download the free WebP, print as many copies as you want! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity.",
+    longDescription: "A cat sits inside a small sweets shop with rows of pastries beneath a striped awning. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
 
     difficulty: "Medium",
 
@@ -6537,9 +6537,9 @@ export const coloringPages: ColoringPage[] = [
 
     tags: ["cat", "sweet", "shop"],
 
-    keywords: ["cat sweet shop coloring page","free printable cat sweet shop","cat sweet shop coloring printable","cozy coloring pages free","cute cat sweet shop WebP download"],
+    keywords: ["cat sweet shop coloring page","free printable coloring page","WebP download"],
 
-    altText: "Cat Sweet Shop — free printable cozy coloring page for kids and adults",
+    altText: "A cat sits inside a small sweets shop with rows of pastries beneath a striped awning.",
 
     updatedAt: "2026-10-21",
     createdAt: "2026-06-07",
@@ -6636,15 +6636,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "mouse-family-treehouse",
     slug: "mouse-family-treehouse",
-    title: 'Mouse Family Treehouse',
+    title: "Hedgehog Baking a Pie with Pumpkins Coloring Page",
     category: "tiny-animal-worlds",
-    description: "A beautiful mouse family treehouse coloring page — miniature village coloring pages with adorable animals in cozy homes. Free printable WebP download for kids and adults who love tiny homes scenes.",
-    longDescription: "Welcome to this charming Mouse Family Treehouse coloring page! This detailed illustration is part of our Tiny Animal Worlds collection, featuring miniature village coloring pages with adorable animals in cozy homes. The design has clear, bold outlines that work wonderfully with crayons, colored pencils, markers, or gel pens. Each element is carefully drawn to create a satisfying coloring experience — from the smallest details to the largest shapes. Download the free WebP, print as many copies as you want, and bring this beautiful scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for children and adults alike.",
+    description: "A hedgehog stands behind a pie in a kitchen with pumpkins, jars, and baking tools.",
+    longDescription: "A hedgehog stands behind a pie in a kitchen with pumpkins, jars, and baking tools. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/8_Cute_hedgehog_autumn_bakery_co.webp",
-    tags: ["mouse", "family", "treehouse"],
-    keywords: ["mouse family treehouse coloring page","free printable tiny homes coloring","tiny animal worlds coloring pages","mouse family treehouse WebP download","tiny homes coloring page free","printable mouse family treehouse for kids"],
-    altText: 'Mouse Family Treehouse — free printable tiny animal worlds coloring page with tiny homes theme',
+    tags: ["hedgehog","pie","pumpkins","baking"],
+    keywords: ["hedgehog baking a pie with pumpkins coloring page","free printable coloring page","WebP download"],
+    altText: "A hedgehog stands behind a pie in a kitchen with pumpkins, jars, and baking tools.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-06",
   },
@@ -6666,45 +6666,45 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "rabbit-burrow-town",
     slug: "rabbit-burrow-town",
-    title: 'Rabbit Burrow Town',
+    title: "Fox Reading in a Book Cafe Coloring Page",
     category: "tiny-animal-worlds",
-    description: "A beautiful rabbit burrow town coloring page — miniature village coloring pages with adorable animals in cozy homes. Free printable WebP download for kids and adults who love village scenes.",
-    longDescription: "Welcome to this charming Rabbit Burrow Town coloring page! This detailed illustration is part of our Tiny Animal Worlds collection, featuring miniature village coloring pages with adorable animals in cozy homes. The design has clear, bold outlines that work wonderfully with crayons, colored pencils, markers, or gel pens. Each element is carefully drawn to create a satisfying coloring experience — from the smallest details to the largest shapes. Download the free WebP, print as many copies as you want, and bring this beautiful scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for children and adults alike.",
+    description: "A fox reads an open book at a cafe table with cups, stacked books, and bookshelves behind it.",
+    longDescription: "A fox reads an open book at a cafe table with cups, stacked books, and bookshelves behind it. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/40_Cute_fox_book_caf__coloring_pa.webp",
-    tags: ["rabbit", "burrow", "town"],
-    keywords: ["rabbit burrow town coloring page","free printable village coloring","tiny animal worlds coloring pages","rabbit burrow town WebP download","village coloring page free","printable rabbit burrow town for kids"],
-    altText: 'Rabbit Burrow Town — free printable tiny animal worlds coloring page with village theme',
+    tags: ["fox","book","cafe","reading"],
+    keywords: ["fox reading in a book cafe coloring page","free printable coloring page","WebP download"],
+    altText: "A fox reads an open book at a cafe table with cups, stacked books, and bookshelves behind it.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-16",
   },
   {
     id: "hedgehog-hollow-home",
     slug: "hedgehog-hollow-home",
-    title: 'Hedgehog Hollow Home',
+    title: "Animal Village with Shops and Cottages Coloring Page",
     category: "tiny-animal-worlds",
-    description: "A beautiful hedgehog hollow home coloring page — miniature village coloring pages with adorable animals in cozy homes. Free printable WebP download for kids and adults who love mouse house scenes.",
-    longDescription: "Welcome to this charming Hedgehog Hollow Home coloring page! This detailed illustration is part of our Tiny Animal Worlds collection, featuring miniature village coloring pages with adorable animals in cozy homes. The design has clear, bold outlines that work wonderfully with crayons, colored pencils, markers, or gel pens. Each element is carefully drawn to create a satisfying coloring experience — from the smallest details to the largest shapes. Download the free WebP, print as many copies as you want, and bring this beautiful scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for children and adults alike.",
+    description: "A winding cobblestone path leads between decorated village shops and cottages, with small animals near the entrances.",
+    longDescription: "A winding cobblestone path leads between decorated village shops and cottages, with small animals near the entrances. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/1_Cute_animal_village_coloring_p.webp",
-    tags: ["hedgehog", "hollow", "home"],
-    keywords: ["hedgehog hollow home coloring page","free printable mouse house coloring","tiny animal worlds coloring pages","hedgehog hollow home WebP download","mouse house coloring page free","printable hedgehog hollow home for kids"],
-    altText: 'Hedgehog Hollow Home — free printable tiny animal worlds coloring page with mouse house theme',
+    tags: ["animals","village","shops","cottages"],
+    keywords: ["animal village with shops and cottages coloring page","free printable coloring page","WebP download"],
+    altText: "A winding cobblestone path leads between decorated village shops and cottages, with small animals near the entrances.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-12",
   },
   {
     id: "frog-pond-community",
     slug: "frog-pond-community",
-    title: 'Frog Pond Community',
+    title: "Cat in a Sweets Shop Coloring Page",
     category: "tiny-animal-worlds",
-    description: "A beautiful frog pond community coloring page — miniature village coloring pages with adorable animals in cozy homes. Free printable WebP download for kids and adults who love fairy door scenes.",
-    longDescription: "Welcome to this charming Frog Pond Community coloring page! This detailed illustration is part of our Tiny Animal Worlds collection, featuring miniature village coloring pages with adorable animals in cozy homes. The design has clear, bold outlines that work wonderfully with crayons, colored pencils, markers, or gel pens. Each element is carefully drawn to create a satisfying coloring experience — from the smallest details to the largest shapes. Download the free WebP, print as many copies as you want, and bring this beautiful scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for children and adults alike.",
+    description: "A cat sits inside a small sweets shop with rows of pastries beneath a striped awning.",
+    longDescription: "A cat sits inside a small sweets shop with rows of pastries beneath a striped awning. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/6_cat_sweet_shop.webp",
-    tags: ["frog", "pond", "community"],
-    keywords: ["frog pond community coloring page","free printable fairy door coloring","tiny animal worlds coloring pages","frog pond community WebP download","fairy door coloring page free","printable frog pond community for kids"],
-    altText: 'Frog Pond Community — free printable tiny animal worlds coloring page with fairy door theme',
+    tags: ["cat","sweets","shop","pastries"],
+    keywords: ["cat in a sweets shop coloring page","free printable coloring page","WebP download"],
+    altText: "A cat sits inside a small sweets shop with rows of pastries beneath a striped awning.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-06",
   },
@@ -6726,15 +6726,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "countryside-farmhouse",
     slug: "countryside-farmhouse",
-    title: 'Countryside Farmhouse',
+    title: "Cat Knitting in a Room with Baskets of Yarn Coloring Page",
     category: "cottagecore-coloring",
-    description: "A beautiful countryside farmhouse coloring page — charming cottage and countryside coloring pages. Free printable WebP download for kids and adults who love countryside scenes.",
-    longDescription: "Welcome to this charming Countryside Farmhouse coloring page! This detailed illustration is part of our Cottagecore Coloring collection, featuring charming cottage and countryside coloring pages. The design has clear, bold outlines that work wonderfully with crayons, colored pencils, markers, or gel pens. Each element is carefully drawn to create a satisfying coloring experience — from the smallest details to the largest shapes. Download the free WebP, print as many copies as you want, and bring this beautiful scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for children and adults alike.",
+    description: "A cat knits in a chair with balls of yarn, baskets, and knitting tools around the room.",
+    longDescription: "A cat knits in a chair with balls of yarn, baskets, and knitting tools around the room. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/22_Cute_cat_knitting_room_colorin.webp",
-    tags: ["countryside", "farmhouse"],
-    keywords: ["countryside farmhouse coloring page","free printable countryside coloring","cottagecore coloring pages","countryside farmhouse WebP download","countryside coloring page free","printable countryside farmhouse for kids"],
-    altText: "Countryside Farmhouse — free printable cottagecore coloring page with countryside theme",
+    tags: ["cat","knitting","yarn","room"],
+    keywords: ["cat knitting in a room with baskets of yarn coloring page","free printable coloring page","WebP download"],
+    altText: "A cat knits in a chair with balls of yarn, baskets, and knitting tools around the room.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-08",
   },
@@ -6786,15 +6786,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "rainy-window-with-books",
     slug: "rainy-window-with-books",
-    title: 'Rainy Window with Books',
+    title: "Bear Camping Beside a Forest Tent Coloring Page",
     category: "rainy-day-coloring",
-    description: "A beautiful rainy window with books coloring page — cozy rainy day scenes for relaxing coloring time. Free printable WebP download for kids and adults who love rain scenes.",
-    longDescription: "Welcome to this charming Rainy Window with Books coloring page! This detailed illustration is part of our Rainy Day Coloring collection, featuring cozy rainy day scenes for relaxing coloring time. The design has clear, bold outlines that work wonderfully with crayons, colored pencils, markers, or gel pens. Each element is carefully drawn to create a satisfying coloring experience — from the smallest details to the largest shapes. Download the free WebP, print as many copies as you want, and bring this beautiful scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for children and adults alike.",
+    description: "A bear sits beside a tent and a small campfire in a forest clearing, with a backpack and bottle nearby.",
+    longDescription: "A bear sits beside a tent and a small campfire in a forest clearing, with a backpack and bottle nearby. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/9_Cute_bear_camping_scene_colori.webp",
-    tags: ["rainy", "window", "with", "books"],
-    keywords: ["rainy window with books coloring page","free printable rain coloring","rainy day coloring pages","rainy window with books WebP download","rain coloring page free","printable rainy window with books for kids"],
-    altText: "Rainy Window with Books — free printable rainy day coloring page with rain theme",
+    tags: ["bear","camping","tent","campfire","forest"],
+    keywords: ["bear camping beside a forest tent coloring page","free printable coloring page","WebP download"],
+    altText: "A bear sits beside a tent and a small campfire in a forest clearing, with a backpack and bottle nearby.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-15",
   },
@@ -6921,15 +6921,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "espresso-bar-scene",
     slug: "espresso-bar-scene",
-    title: 'Espresso Bar Scene',
+    title: "Cat in a Sweets Shop Coloring Page",
     category: "coffee-shop-scenes",
-    description: "A beautiful espresso bar scene coloring page — warm cafe and coffee shop coloring pages. Free printable WebP download for kids and adults who love espresso scenes.",
-    longDescription: "Welcome to this charming Espresso Bar Scene coloring page! This detailed illustration is part of our Coffee Shop Scenes collection, featuring warm cafe and coffee shop coloring pages. The design has clear, bold outlines that work wonderfully with crayons, colored pencils, markers, or gel pens. Each element is carefully drawn to create a satisfying coloring experience — from the smallest details to the largest shapes. Download the free WebP, print as many copies as you want, and bring this beautiful scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for children and adults alike.",
+    description: "A cat sits inside a small sweets shop with rows of pastries beneath a striped awning.",
+    longDescription: "A cat sits inside a small sweets shop with rows of pastries beneath a striped awning. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/6_cat_sweet_shop.webp",
-    tags: ["espresso", "bar", "scene"],
-    keywords: ["espresso bar scene coloring page","free printable espresso coloring","coffee shop scenes coloring pages","espresso bar scene WebP download","espresso coloring page free","printable espresso bar scene for kids"],
-    altText: 'Espresso Bar Scene — free printable coffee shop scenes coloring page with espresso theme',
+    tags: ["cat","sweets","shop","pastries"],
+    keywords: ["cat in a sweets shop coloring page","free printable coloring page","WebP download"],
+    altText: "A cat sits inside a small sweets shop with rows of pastries beneath a striped awning.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-02",
   },
@@ -6951,15 +6951,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "croissant-baking-day",
     slug: "croissant-baking-day",
-    title: 'Croissant Baking Day',
+    title: "Tiny Animal Village with a Winding Path Coloring Page",
     category: "food-bakery",
-    description: "A beautiful croissant baking day coloring page — sweet bakery and pastry shop coloring pages. Free printable WebP download for kids and adults who love bread scenes.",
-    longDescription: "Welcome to this charming Croissant Baking Day coloring page! This detailed illustration is part of our Bakery Coloring collection, featuring sweet bakery and pastry shop coloring pages. The design has clear, bold outlines that work wonderfully with crayons, colored pencils, markers, or gel pens. Each element is carefully drawn to create a satisfying coloring experience — from the smallest details to the largest shapes. Download the free WebP, print as many copies as you want, and bring this beautiful scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for children and adults alike.",
+    description: "Small animals gather among clustered village cottages along a winding path bordered by trees and flowers.",
+    longDescription: "Small animals gather among clustered village cottages along a winding path bordered by trees and flowers. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/1_Cute_animal_fantasy_village_co.webp",
-    tags: ["croissant", "baking", "day"],
-    keywords: ["croissant baking day coloring page","free printable bread coloring","bakery coloring pages","croissant baking day WebP download","bread coloring page free","printable croissant baking day for kids"],
-    altText: "Croissant Baking Day — free printable bakery coloring page with bread theme",
+    tags: ["animals","village","cottages","path"],
+    keywords: ["tiny animal village with a winding path coloring page","free printable coloring page","WebP download"],
+    altText: "Small animals gather among clustered village cottages along a winding path bordered by trees and flowers.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-01",
   },
@@ -6981,30 +6981,30 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "pie-cooling-on-windowsill",
     slug: "pie-cooling-on-windowsill",
-    title: 'Pie Cooling on Windowsill',
+    title: "Bear Camping Beside a Forest Tent Coloring Page",
     category: "food-bakery",
-    description: "A beautiful pie cooling on windowsill coloring page — sweet bakery and pastry shop coloring pages. Free printable WebP download for kids and adults who love cake scenes.",
-    longDescription: "Welcome to this charming Pie Cooling on Windowsill coloring page! This detailed illustration is part of our Bakery Coloring collection, featuring sweet bakery and pastry shop coloring pages. The design has clear, bold outlines that work wonderfully with crayons, colored pencils, markers, or gel pens. Each element is carefully drawn to create a satisfying coloring experience — from the smallest details to the largest shapes. Download the free WebP, print as many copies as you want, and bring this beautiful scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for children and adults alike.",
+    description: "A bear sits beside a tent and a small campfire in a forest clearing, with a backpack and bottle nearby.",
+    longDescription: "A bear sits beside a tent and a small campfire in a forest clearing, with a backpack and bottle nearby. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/9_Cute_bear_camping_scene_colori.webp",
-    tags: ["pie", "cooling", "windowsill"],
-    keywords: ["pie cooling on windowsill coloring page","free printable cake coloring","bakery coloring pages","pie cooling on windowsill WebP download","cake coloring page free","printable pie cooling on windowsill for kids"],
-    altText: "Pie Cooling on Windowsill — free printable bakery coloring page with cake theme",
+    tags: ["bear","camping","tent","campfire","forest"],
+    keywords: ["bear camping beside a forest tent coloring page","free printable coloring page","WebP download"],
+    altText: "A bear sits beside a tent and a small campfire in a forest clearing, with a backpack and bottle nearby.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-23",
   },
   {
     id: "cookie-jar-collection",
     slug: "cookie-jar-collection",
-    title: 'Cookie Jar Collection',
+    title: "Duck Holding Flowers Outside a Flower Shop Coloring Page",
     category: "food-bakery",
-    description: "A beautiful cookie jar collection coloring page — sweet bakery and pastry shop coloring pages. Free printable WebP download for kids and adults who love baking scenes.",
-    longDescription: "Welcome to this charming Cookie Jar Collection coloring page! This detailed illustration is part of our Bakery Coloring collection, featuring sweet bakery and pastry shop coloring pages. The design has clear, bold outlines that work wonderfully with crayons, colored pencils, markers, or gel pens. Each element is carefully drawn to create a satisfying coloring experience — from the smallest details to the largest shapes. Download the free WebP, print as many copies as you want, and bring this beautiful scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for children and adults alike.",
+    description: "A duck holds a basket of flowers beside a flower-shop display under a striped awning.",
+    longDescription: "A duck holds a basket of flowers beside a flower-shop display under a striped awning. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/31_Cute_duck_flower_shop_coloring.webp",
-    tags: ["cookie", "jar", "collection"],
-    keywords: ["cookie jar collection coloring page","free printable baking coloring","bakery coloring pages","cookie jar collection WebP download","baking coloring page free","printable cookie jar collection for kids"],
-    altText: "Cookie Jar Collection — free printable bakery coloring page with baking theme",
+    tags: ["duck","flowers","shop","basket"],
+    keywords: ["duck holding flowers outside a flower shop coloring page","free printable coloring page","WebP download"],
+    altText: "A duck holds a basket of flowers beside a flower-shop display under a striped awning.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-13",
   },
@@ -7056,15 +7056,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "bookshelf-organization",
     slug: "bookshelf-organization",
-    title: 'Bookshelf Organization',
+    title: "Bear Gathering Apples in an Orchard Coloring Page",
     category: "bookstore-coloring",
-    description: "A beautiful bookshelf organization coloring page — magical bookshops and library coloring pages. Free printable WebP download for kids and adults who love reading scenes.",
-    longDescription: "Welcome to this charming Bookshelf Organization coloring page! This detailed illustration is part of our Bookstore Coloring collection, featuring magical bookshops and library coloring pages. The design has clear, bold outlines that work wonderfully with crayons, colored pencils, markers, or gel pens. Each element is carefully drawn to create a satisfying coloring experience — from the smallest details to the largest shapes. Download the free WebP, print as many copies as you want, and bring this beautiful scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for children and adults alike.",
+    description: "A bear gathers apples beside an apple tree and a large basket of fruit.",
+    longDescription: "A bear gathers apples beside an apple tree and a large basket of fruit. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/16_Cute_bear_apple_orchard_colori.webp",
-    tags: ["bookshelf", "organization"],
-    keywords: ["bookshelf organization coloring page","free printable reading coloring","bookstore coloring pages","bookshelf organization WebP download","reading coloring page free","printable bookshelf organization for kids"],
-    altText: "Bookshelf Organization — free printable bookstore coloring page with reading theme",
+    tags: ["bear","apple","orchard"],
+    keywords: ["bear gathering apples in an orchard coloring page","free printable coloring page","WebP download"],
+    altText: "A bear gathers apples beside an apple tree and a large basket of fruit.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-14",
   },
@@ -7101,30 +7101,30 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "vintage-tea-set-display",
     slug: "vintage-tea-set-display",
-    title: 'Vintage Tea Set Display',
+    title: "Fox at a Pancake Cafe Coloring Page",
     category: "tea-party-scenes",
-    description: "A beautiful vintage tea set display coloring page — elegant tea party coloring pages with cute characters. Free printable WebP download for kids and adults who love teapot scenes.",
-    longDescription: "Welcome to this charming Vintage Tea Set Display coloring page! This detailed illustration is part of our Tea Party Scenes collection, featuring elegant tea party coloring pages with cute characters. The design has clear, bold outlines that work wonderfully with crayons, colored pencils, markers, or gel pens. Each element is carefully drawn to create a satisfying coloring experience — from the smallest details to the largest shapes. Download the free WebP, print as many copies as you want, and bring this beautiful scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for children and adults alike.",
+    description: "A fox sits behind a stack of pancakes at a cafe table with a cup and flowers.",
+    longDescription: "A fox sits behind a stack of pancakes at a cafe table with a cup and flowers. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/58_Cute_fox_pancake_caf__coloring.webp",
-    tags: ["vintage", "tea", "set", "display"],
-    keywords: ["vintage tea set display coloring page","free printable teapot coloring","tea party scenes coloring pages","vintage tea set display WebP download","teapot coloring page free","printable vintage tea set display for kids"],
-    altText: 'Vintage Tea Set Display — free printable tea party scenes coloring page with teapot theme',
+    tags: ["fox","pancakes","cafe"],
+    keywords: ["fox at a pancake cafe coloring page","free printable coloring page","WebP download"],
+    altText: "A fox sits behind a stack of pancakes at a cafe table with a cup and flowers.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-08",
   },
   {
     id: "afternoon-tea-tray",
     slug: "afternoon-tea-tray",
-    title: 'Afternoon Tea Tray',
+    title: "Bear Camping Beside a Forest Tent Coloring Page",
     category: "tea-party-scenes",
-    description: "A beautiful afternoon tea tray coloring page — elegant tea party coloring pages with cute characters. Free printable WebP download for kids and adults who love teacup scenes.",
-    longDescription: "Welcome to this charming Afternoon Tea Tray coloring page! This detailed illustration is part of our Tea Party Scenes collection, featuring elegant tea party coloring pages with cute characters. The design has clear, bold outlines that work wonderfully with crayons, colored pencils, markers, or gel pens. Each element is carefully drawn to create a satisfying coloring experience — from the smallest details to the largest shapes. Download the free WebP, print as many copies as you want, and bring this beautiful scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for children and adults alike.",
+    description: "A bear sits beside a tent and a small campfire in a forest clearing, with a backpack and bottle nearby.",
+    longDescription: "A bear sits beside a tent and a small campfire in a forest clearing, with a backpack and bottle nearby. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/9_Cute_bear_camping_scene_colori.webp",
-    tags: ["afternoon", "tea", "tray"],
-    keywords: ["afternoon tea tray coloring page","free printable teacup coloring","tea party scenes coloring pages","afternoon tea tray WebP download","teacup coloring page free","printable afternoon tea tray for kids"],
-    altText: 'Afternoon Tea Tray — free printable tea party scenes coloring page with teacup theme',
+    tags: ["bear","camping","tent","campfire","forest"],
+    keywords: ["bear camping beside a forest tent coloring page","free printable coloring page","WebP download"],
+    altText: "A bear sits beside a tent and a small campfire in a forest clearing, with a backpack and bottle nearby.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-13",
   },
@@ -7146,15 +7146,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "tea-cup-collection",
     slug: "tea-cup-collection",
-    title: 'Tea Cup Collection',
+    title: "Animal Village with Shops and Cottages Coloring Page",
     category: "tea-party-scenes",
-    description: "A beautiful tea cup collection coloring page — elegant tea party coloring pages with cute characters. Free printable WebP download for kids and adults who love scones scenes.",
-    longDescription: "Welcome to this charming Tea Cup Collection coloring page! This detailed illustration is part of our Tea Party Scenes collection, featuring elegant tea party coloring pages with cute characters. The design has clear, bold outlines that work wonderfully with crayons, colored pencils, markers, or gel pens. Each element is carefully drawn to create a satisfying coloring experience — from the smallest details to the largest shapes. Download the free WebP, print as many copies as you want, and bring this beautiful scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for children and adults alike.",
+    description: "A winding cobblestone path leads between decorated village shops and cottages, with small animals near the entrances.",
+    longDescription: "A winding cobblestone path leads between decorated village shops and cottages, with small animals near the entrances. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/1_Cute_animal_village_coloring_p.webp",
-    tags: ["tea", "cup", "collection"],
-    keywords: ["tea cup collection coloring page","free printable scones coloring","tea party scenes coloring pages","tea cup collection WebP download","scones coloring page free","printable tea cup collection for kids"],
-    altText: 'Tea Cup Collection — free printable tea party scenes coloring page with scones theme',
+    tags: ["animals","village","shops","cottages"],
+    keywords: ["animal village with shops and cottages coloring page","free printable coloring page","WebP download"],
+    altText: "A winding cobblestone path leads between decorated village shops and cottages, with small animals near the entrances.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-22",
   },
@@ -7176,15 +7176,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "fairy-door-discovery",
     slug: "fairy-door-discovery",
-    title: 'Fairy Door Discovery',
+    title: "Cat Knitting beside a Fireplace Coloring Page",
     category: "fantasy-coloring",
-    description: "A beautiful fairy door discovery coloring page — enchanted fantasy village coloring pages. Free printable WebP download for kids and adults who love magical scenes.",
-    longDescription: "Welcome to this charming Fairy Door Discovery coloring page! This detailed illustration is part of our Fantasy Village collection, featuring enchanted fantasy village coloring pages. The design has clear, bold outlines that work wonderfully with crayons, colored pencils, markers, or gel pens. Each element is carefully drawn to create a satisfying coloring experience — from the smallest details to the largest shapes. Download the free WebP, print as many copies as you want, and bring this beautiful scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for children and adults alike.",
+    description: "A cat holds a knitting project in front of a fireplace, with a ball of yarn beside it.",
+    longDescription: "A cat holds a knitting project in front of a fireplace, with a ball of yarn beside it. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/24_cat_knitting_by_fireplace.webp",
-    tags: ["fairy", "door", "discovery"],
-    keywords: ["fairy door discovery coloring page","free printable magical coloring","fantasy village coloring pages","fairy door discovery WebP download","magical coloring page free","printable fairy door discovery for kids"],
-    altText: 'Fairy Door Discovery — free printable fantasy village coloring page with magical theme',
+    tags: ["cat","knitting","fireplace","yarn"],
+    keywords: ["cat knitting beside a fireplace coloring page","free printable coloring page","WebP download"],
+    altText: "A cat holds a knitting project in front of a fireplace, with a ball of yarn beside it.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-14",
   },
@@ -7206,15 +7206,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "dragon-perch-view",
     slug: "dragon-perch-view",
-    title: 'Dragon Perch View',
+    title: "Squirrel in a Shop of Preserve Jars Coloring Page",
     category: "fantasy-coloring",
-    description: "A beautiful dragon perch view coloring page — enchanted fantasy village coloring pages. Free printable WebP download for kids and adults who love fairy tale scenes.",
-    longDescription: "Welcome to this charming Dragon Perch View coloring page! This detailed illustration is part of our Fantasy Village collection, featuring enchanted fantasy village coloring pages. The design has clear, bold outlines that work wonderfully with crayons, colored pencils, markers, or gel pens. Each element is carefully drawn to create a satisfying coloring experience — from the smallest details to the largest shapes. Download the free WebP, print as many copies as you want, and bring this beautiful scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for children and adults alike.",
+    description: "A squirrel holds a jar beside stacks of preserve jars in a shop with a large window.",
+    longDescription: "A squirrel holds a jar beside stacks of preserve jars in a shop with a large window. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/55_Cute_squirrel_jam_shop_colorin.webp",
-    tags: ["dragon", "perch", "view"],
-    keywords: ["dragon perch view coloring page","free printable fairy tale coloring","fantasy village coloring pages","dragon perch view WebP download","fairy tale coloring page free","printable dragon perch view for kids"],
-    altText: 'Dragon Perch View — free printable fantasy village coloring page with fairy tale theme',
+    tags: ["squirrel","jars","preserves","shop"],
+    keywords: ["squirrel in a shop of preserve jars coloring page","free printable coloring page","WebP download"],
+    altText: "A squirrel holds a jar beside stacks of preserve jars in a shop with a large window.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-03",
   },
@@ -7236,15 +7236,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "window-seat-reading",
     slug: "window-seat-reading",
-    title: 'Window Seat Reading',
+    title: "Fox Reading in a Book Cafe Coloring Page",
     category: "reading-coloring",
-    description: "A beautiful window seat reading coloring page — cozy reading corner and book nook coloring pages. Free printable WebP download for kids and adults who love reading nook scenes.",
-    longDescription: "Welcome to this charming Window Seat Reading coloring page! This detailed illustration is part of our Reading Nook collection, featuring cozy reading corner and book nook coloring pages. The design has clear, bold outlines that work wonderfully with crayons, colored pencils, markers, or gel pens. Each element is carefully drawn to create a satisfying coloring experience — from the smallest details to the largest shapes. Download the free WebP, print as many copies as you want, and bring this beautiful scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for children and adults alike.",
+    description: "A fox reads an open book at a cafe table with cups, stacked books, and bookshelves behind it.",
+    longDescription: "A fox reads an open book at a cafe table with cups, stacked books, and bookshelves behind it. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/40_Cute_fox_book_caf__coloring_pa.webp",
-    tags: ["window", "seat", "reading"],
-    keywords: ["window seat reading coloring page","free printable reading nook coloring","reading nook coloring pages","window seat reading WebP download","reading nook coloring page free","printable window seat reading for kids"],
-    altText: 'Window Seat Reading — free printable reading nook coloring page with reading nook theme',
+    tags: ["fox","book","cafe","reading"],
+    keywords: ["fox reading in a book cafe coloring page","free printable coloring page","WebP download"],
+    altText: "A fox reads an open book at a cafe table with cups, stacked books, and bookshelves behind it.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-28",
   },
@@ -7341,15 +7341,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "herb-garden-kitchen",
     slug: "herb-garden-kitchen",
-    title: 'Herb Garden Kitchen',
+    title: "Animal Village with Shops and Cottages Coloring Page",
     category: "garden-coloring",
-    description: "A beautiful herb garden kitchen coloring page — garden animals and flower garden coloring pages. Free printable WebP download for kids and adults who love butterfly scenes.",
-    longDescription: "Welcome to this charming Herb Garden Kitchen coloring page! This detailed illustration is part of our Garden Animals collection, featuring garden animals and flower garden coloring pages. The design has clear, bold outlines that work wonderfully with crayons, colored pencils, markers, or gel pens. Each element is carefully drawn to create a satisfying coloring experience — from the smallest details to the largest shapes. Download the free WebP, print as many copies as you want, and bring this beautiful scene to life with your favorite colors! Perfect for cozy coloring time at home, in the classroom, or as a relaxing creative activity for children and adults alike.",
+    description: "A winding cobblestone path leads between decorated village shops and cottages, with small animals near the entrances.",
+    longDescription: "A winding cobblestone path leads between decorated village shops and cottages, with small animals near the entrances. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/1_Cute_animal_village_coloring_p.webp",
-    tags: ["herb", "garden", "kitchen"],
-    keywords: ["herb garden kitchen coloring page","free printable butterfly coloring","garden animals coloring pages","herb garden kitchen WebP download","butterfly coloring page free","printable herb garden kitchen for kids"],
-    altText: 'Herb Garden Kitchen — free printable garden animals coloring page with butterfly theme',
+    tags: ["animals","village","shops","cottages"],
+    keywords: ["animal village with shops and cottages coloring page","free printable coloring page","WebP download"],
+    altText: "A winding cobblestone path leads between decorated village shops and cottages, with small animals near the entrances.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-14",
   },
@@ -7448,15 +7448,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "sewing-room-fabri",
     slug: "sewing-room-fabri",
-    title: "Sewing Room Fabri Coloring Page",
+    title: "Sewing Room with Fabric and a Sewing Machine Coloring Page",
     category: "cottagecore-coloring",
-    description: "Download this free printable sewing room fabri coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download.",
-    longDescription: "Dive into the adorable world of sewing room fabri with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "A sewing machine sits on a work table beside folded fabric, thread spools, shelves, and sewing tools.",
+    longDescription: "A sewing machine sits on a work table beside folded fabric, thread spools, shelves, and sewing tools. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/12_cottagecore_sewing_room__fabri.webp",
     tags: ["Sewing","Room","Fabri","Printable","Free","Coloring Page","WebP"],
-    keywords: ["sewing room fabri coloring page","free printable sewing room fabri coloring","sewing room fabri WebP download","cute coloring pages","free coloring pages"],
-    altText: "Free printable coloring page: sewing room fabri coloring page. Cute and cozy design for kids and adults to download and print.",
+    keywords: ["sewing room with fabric and a sewing machine coloring page","free printable coloring page","WebP download"],
+    altText: "A sewing machine sits on a work table beside folded fabric, thread spools, shelves, and sewing tools.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-01",
   },
@@ -7478,15 +7478,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "picnic-with-woodla",
     slug: "picnic-with-woodla",
-    title: "Picnic With Woodla Coloring Page",
+    title: "Woodland Picnic Beside a Cottage Coloring Page",
     category: "cottagecore-coloring",
-    description: "Download this free printable picnic with woodla coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download.",
-    longDescription: "Dive into the adorable world of picnic with woodla with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "Woodland animals share a picnic beside a cottage beneath trees, with cups and food on a low table.",
+    longDescription: "Woodland animals share a picnic beside a cottage beneath trees, with cups and food on a low table. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/13_cottagecore_picnic_with_woodla.webp",
     tags: ["Picnic","Woodla","Printable","Free","Coloring Page","WebP"],
-    keywords: ["picnic with woodla coloring page","free printable picnic with woodla coloring","picnic with woodla WebP download","cute coloring pages","free coloring pages"],
-    altText: "Free printable coloring page: picnic with woodla coloring page. Cute and cozy design for kids and adults to download and print.",
+    keywords: ["woodland picnic beside a cottage coloring page","free printable coloring page","WebP download"],
+    altText: "Woodland animals share a picnic beside a cottage beneath trees, with cups and food on a low table.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-01",
   },
@@ -7508,15 +7508,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "reading-nook-under",
     slug: "reading-nook-under",
-    title: "Reading Nook Under Coloring Page",
+    title: "Reading Nook in a Hanging Chair Coloring Page",
     category: "cottagecore-coloring",
-    description: "Download this free printable reading nook under coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download.",
-    longDescription: "Dive into the adorable world of reading nook under with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "A person reads a book in a hanging wicker chair beneath a tree, with a cushion and a cup nearby.",
+    longDescription: "A person reads a book in a hanging wicker chair beneath a tree, with a cushion and a cup nearby. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/14_cottagecore_reading_nook_under.webp",
     tags: ["Reading","Nook","Under","Printable","Free","Coloring Page","WebP"],
-    keywords: ["reading nook under coloring page","free printable reading nook under coloring","reading nook under WebP download","cute coloring pages","free coloring pages"],
-    altText: "Free printable coloring page: reading nook under coloring page. Cute and cozy design for kids and adults to download and print.",
+    keywords: ["reading nook in a hanging chair coloring page","free printable coloring page","WebP download"],
+    altText: "A person reads a book in a hanging wicker chair beneath a tree, with a cushion and a cup nearby.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-01",
   },
@@ -7568,15 +7568,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "flower-market-vin",
     slug: "flower-market-vin",
-    title: "Flower Market Vin Coloring Page",
+    title: "Flower Market with Baskets of Blooms Coloring Page",
     category: "cottagecore-coloring",
-    description: "Download this free printable flower market vin coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download.",
-    longDescription: "Dive into the adorable world of flower market vin with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "Baskets and pots of flowers fill a market display, with a large leafy plant behind them.",
+    longDescription: "Baskets and pots of flowers fill a market display, with a large leafy plant behind them. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/16_cottagecore_flower_market__vin.webp",
     tags: ["Flower","Market","Vin","Printable","Free","Coloring Page","WebP"],
-    keywords: ["flower market vin coloring page","free printable flower market vin coloring","flower market vin WebP download","cute coloring pages","free coloring pages"],
-    altText: "Free printable coloring page: flower market vin coloring page. Cute and cozy design for kids and adults to download and print.",
+    keywords: ["flower market with baskets of blooms coloring page","free printable coloring page","WebP download"],
+    altText: "Baskets and pots of flowers fill a market display, with a large leafy plant behind them.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-01",
   },
@@ -7643,15 +7643,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "tea-party-in-garde",
     slug: "tea-party-in-garde",
-    title: "Tea Party In Garde Coloring Page",
+    title: "Woodland Animals Having Tea in a Garden Coloring Page",
     category: "cottagecore-coloring",
-    description: "Download this free printable tea party in garde coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download. This coloring page works beautifully for classroom art centers, homeschool unit studies, and family coloring time. The clear, bold outlines are designed to be accessible for young children while offering enough detail to engage older kids and adults. Use with crayons, colored pencils, markers, or gel pens, and select paper that suits the chosen medium. A printable option for quiet, screen-free coloring time.",
-    longDescription: "Dive into the adorable world of tea party in garde with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "Woodland animals sit around a garden table with a teapot and cups, surrounded by flowers.",
+    longDescription: "Woodland animals sit around a garden table with a teapot and cups, surrounded by flowers. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/18_cottagecore_tea_party_in_garde.webp",
     tags: ["Tea","Party","Garde","Printable","Free","Coloring Page","WebP"],
-    keywords: ["tea party in garde coloring page","free printable tea party in garde coloring","tea party in garde WebP download","cute coloring pages","free coloring pages"],
-    altText: "Free printable coloring page: tea party in garde coloring page. Cute and cozy design for kids and adults to download and print.",
+    keywords: ["woodland animals having tea in a garden coloring page","free printable coloring page","WebP download"],
+    altText: "Woodland animals sit around a garden table with a teapot and cups, surrounded by flowers.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-01",
   },
@@ -7823,15 +7823,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "hedgehog-collecting-mushr",
     slug: "hedgehog-collecting-mushr",
-    title: "Hedgehog Collecting Mushr Coloring Page",
+    title: "Hedgehog Holding a Mushroom Coloring Page",
     category: "cute-animals",
-    description: "Download this free printable hedgehog collecting mushr coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download.",
-    longDescription: "Dive into the adorable world of hedgehog collecting mushr with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "A hedgehog holds a large spotted mushroom with additional mushrooms and leaves around its feet.",
+    longDescription: "A hedgehog holds a large spotted mushroom with additional mushrooms and leaves around its feet. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/23_cute_hedgehog_collecting_mushr.webp",
     tags: ["Hedgehog","Collecting","Mushr","Printable","Free","Coloring Page","WebP"],
-    keywords: ["hedgehog collecting mushr coloring page","free printable hedgehog collecting mushr coloring","hedgehog collecting mushr WebP download","cute coloring pages","free coloring pages"],
-    altText: "Free printable coloring page: hedgehog collecting mushr coloring page. Cute and cozy design for kids and adults to download and print.",
+    keywords: ["hedgehog holding a mushroom coloring page","free printable coloring page","WebP download"],
+    altText: "A hedgehog holds a large spotted mushroom with additional mushrooms and leaves around its feet.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-01",
   },
@@ -7883,15 +7883,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "fox-gardening-flowers-an",
     slug: "fox-gardening-flowers-an",
-    title: "Fox Gardening Flowers An Coloring Page",
+    title: "Fox Gardening with Flowers and a Watering Can Coloring Page",
     category: "garden-coloring",
-    description: "Download this free printable fox gardening flowers an coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download.",
-    longDescription: "Dive into the adorable world of fox gardening flowers an with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "A fox stands beside a watering can and blooming flowers in a small garden.",
+    longDescription: "A fox stands beside a watering can and blooming flowers in a small garden. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/25_cute_fox_gardening__flowers_an.webp",
     tags: ["Fox","Gardening","Flowers","Printable","Free","Coloring Page","WebP"],
-    keywords: ["fox gardening flowers an coloring page","free printable fox gardening flowers an coloring","fox gardening flowers an WebP download","cute coloring pages","free coloring pages"],
-    altText: "Free printable coloring page: fox gardening flowers an coloring page. Cute and cozy design for kids and adults to download and print.",
+    keywords: ["fox gardening with flowers and a watering can coloring page","free printable coloring page","WebP download"],
+    altText: "A fox stands beside a watering can and blooming flowers in a small garden.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-01",
   },
@@ -7973,15 +7973,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "bear-baking-cookies-prin",
     slug: "bear-baking-cookies-prin",
-    title: "Bear Baking Cookies Prin Coloring Page",
+    title: "Bear Baking Cookies Coloring Page",
     category: "bakery-coloring",
-    description: "Download this free printable bear baking cookies prin coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download.",
-    longDescription: "Dive into the adorable world of bear baking cookies prin with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "A bear in a chef's hat holds a cookie behind a tray of cookies, with a cup beside the tray.",
+    longDescription: "A bear in a chef's hat holds a cookie behind a tray of cookies, with a cup beside the tray. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/28_cute_bear_baking_cookies__prin.webp",
     tags: ["Bear","Baking","Cookies","Prin","Printable","Free","Coloring Page","WebP"],
-    keywords: ["bear baking cookies prin coloring page","free printable bear baking cookies prin coloring","bear baking cookies prin WebP download","cute coloring pages","free coloring pages"],
-    altText: "Free printable coloring page: bear baking cookies prin coloring page. Cute and cozy design for kids and adults to download and print.",
+    keywords: ["bear baking cookies coloring page","free printable coloring page","WebP download"],
+    altText: "A bear in a chef's hat holds a cookie behind a tray of cookies, with a cup beside the tray.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-01",
   },
@@ -8093,15 +8093,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "evening-study-desk-candl",
     slug: "evening-study-desk-candl",
-    title: "Evening Study Desk Candl Coloring Page",
+    title: "Study Desk with a Laptop and Books Coloring Page",
     category: "cozy-coloring",
-    description: "Download this free printable evening study desk candl coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download.",
-    longDescription: "Dive into the adorable world of evening study desk candl with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "An open laptop sits on a desk with stacked books, a cup, pencil holders, and a vase of flowers.",
+    longDescription: "An open laptop sits on a desk with stacked books, a cup, pencil holders, and a vase of flowers. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/31_cozy_evening_study_desk__candl.webp",
     tags: ["Evening","Study","Desk","Candl","Printable","Free","Coloring Page","WebP"],
-    keywords: ["evening study desk candl coloring page","free printable evening study desk candl coloring","evening study desk candl WebP download","cute coloring pages","free coloring pages"],
-    altText: "Free printable coloring page: evening study desk candl coloring page. Cute and cozy design for kids and adults to download and print.",
+    keywords: ["study desk with a laptop and books coloring page","free printable coloring page","WebP download"],
+    altText: "An open laptop sits on a desk with stacked books, a cup, pencil holders, and a vase of flowers.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-01",
   },
@@ -8123,15 +8123,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "garden-reading-corner-fl",
     slug: "garden-reading-corner-fl",
-    title: "Garden Reading Corner Fl Coloring Page",
+    title: "Reading Corner with Books and Flowers Coloring Page",
     category: "cozy-coloring",
-    description: "Download this free printable garden reading corner fl coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download.",
-    longDescription: "Dive into the adorable world of garden reading corner fl with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "An armchair stands beside a bookshelf, a vase of flowers, stacks of books, and a cup in a cozy room.",
+    longDescription: "An armchair stands beside a bookshelf, a vase of flowers, stacks of books, and a cup in a cozy room. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/32_cozy_garden_reading_corner__fl.webp",
     tags: ["Garden","Reading","Corner","Printable","Free","Coloring Page","WebP"],
-    keywords: ["garden reading corner fl coloring page","free printable garden reading corner fl coloring","garden reading corner fl WebP download","cute coloring pages","free coloring pages"],
-    altText: "Free printable coloring page: garden reading corner fl coloring page. Cute and cozy design for kids and adults to download and print.",
+    keywords: ["reading corner with books and flowers coloring page","free printable coloring page","WebP download"],
+    altText: "An armchair stands beside a bookshelf, a vase of flowers, stacks of books, and a cup in a cozy room.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-01",
   },
@@ -8153,15 +8153,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "bakery-kitchen-cakes-co",
     slug: "bakery-kitchen-cakes-co",
-    title: "Bakery Kitchen Cakes Co Coloring Page",
+    title: "Bakery Kitchen with Cakes and Cookies Coloring Page",
     category: "cozy-coloring",
-    description: "Download this free printable bakery kitchen cakes co coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download.",
-    longDescription: "Dive into the adorable world of bakery kitchen cakes co with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "Cakes, pastries, and cookies fill a bakery kitchen with shelves, a stove, and an oven.",
+    longDescription: "Cakes, pastries, and cookies fill a bakery kitchen with shelves, a stove, and an oven. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/33_cozy_bakery_kitchen__cakes__co.webp",
     tags: ["Bakery","Kitchen","Cakes","Printable","Free","Coloring Page","WebP"],
-    keywords: ["bakery kitchen cakes co coloring page","free printable bakery kitchen cakes co coloring","bakery kitchen cakes co WebP download","cute coloring pages","free coloring pages"],
-    altText: "Free printable coloring page: bakery kitchen cakes co coloring page. Cute and cozy design for kids and adults to download and print.",
+    keywords: ["bakery kitchen with cakes and cookies coloring page","free printable coloring page","WebP download"],
+    altText: "Cakes, pastries, and cookies fill a bakery kitchen with shelves, a stove, and an oven.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-01",
   },
@@ -8273,15 +8273,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "coffee-shop-corner-coffe",
     slug: "coffee-shop-corner-coffe",
-    title: "Coffee Shop Corner Coffe Coloring Page",
+    title: "Coffee Shop Table with Cups and Books Coloring Page",
     category: "cozy-coloring",
-    description: "Download this free printable coffee shop corner coffe coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download.",
-    longDescription: "Dive into the adorable world of coffee shop corner coffe with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "A cafe table holds cups, pastries, stacked books, and a small potted plant.",
+    longDescription: "A cafe table holds cups, pastries, stacked books, and a small potted plant. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/37_cozy_coffee_shop_corner__coffe.webp",
     tags: ["Coffee","Shop","Corner","Coffe","Printable","Free","Coloring Page","WebP"],
-    keywords: ["coffee shop corner coffe coloring page","free printable coffee shop corner coffe coloring","coffee shop corner coffe WebP download","cute coloring pages","free coloring pages"],
-    altText: "Free printable coloring page: coffee shop corner coffe coloring page. Cute and cozy design for kids and adults to download and print.",
+    keywords: ["coffee shop table with cups and books coloring page","free printable coloring page","WebP download"],
+    altText: "A cafe table holds cups, pastries, stacked books, and a small potted plant.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-01",
   },
@@ -8318,15 +8318,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "bunny-watching-rain-from-windo",
     slug: "bunny-watching-rain-from-windo",
-    title: "Bunny Watching Rain From Windo Coloring Page",
+    title: "Bunny Watching Rain through a Window Coloring Page",
     category: "cute-animals",
-    description: "Download this free printable bunny watching rain from windo coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download.",
-    longDescription: "Dive into the adorable world of bunny watching rain from windo with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "A bunny looks through a large window with raindrops on the glass and its ears seen from behind.",
+    longDescription: "A bunny looks through a large window with raindrops on the glass and its ears seen from behind. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/39_Bunny_Watching_Rain_From_Windo.webp",
     tags: ["Bunny", "Watching", "Rain", "From", "Windo", "Printable", "Free", "Coloring Page"],
-    keywords: ["bunny watching rain from windo coloring page","free printable bunny watching rain from windo coloring","bunny watching rain from windo WebP download","cute coloring pages","free coloring pages"],
-    altText: "Free printable coloring page: bunny watching rain from windo coloring page. Cute and cozy design for kids and adults to download and print.",
+    keywords: ["bunny watching rain through a window coloring page","free printable coloring page","WebP download"],
+    altText: "A bunny looks through a large window with raindrops on the glass and its ears seen from behind.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-01",
   },
@@ -8453,15 +8453,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "duck-farmers-market-vege",
     slug: "duck-farmers-market-vege",
-    title: "Duck Farmers Market Vege Coloring Page",
+    title: "Ducks at a Vegetable Market Coloring Page",
     category: "tiny-animal-worlds",
-    description: "Download this free printable duck farmers market vege coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download.",
-    longDescription: "Dive into the adorable world of duck farmers market vege with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "Ducks browse market stalls filled with vegetables, fruit, and baskets of produce.",
+    longDescription: "Ducks browse market stalls filled with vegetables, fruit, and baskets of produce. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/42_tiny_duck_farmers_market__vege.webp",
     tags: ["Duck","Farmers","Market","Vege","Printable","Free","Coloring Page","WebP"],
-    keywords: ["duck farmers market vege coloring page","free printable duck farmers market vege coloring","duck farmers market vege WebP download","cute coloring pages","free coloring pages"],
-    altText: "Free printable coloring page: duck farmers market vege coloring page. Cute and cozy design for kids and adults to download and print.",
+    keywords: ["ducks at a vegetable market coloring page","free printable coloring page","WebP download"],
+    altText: "Ducks browse market stalls filled with vegetables, fruit, and baskets of produce.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-01",
   },
@@ -8543,15 +8543,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "mouse-flower-market-mini",
     slug: "mouse-flower-market-mini",
-    title: "Mouse Flower Market Mini Coloring Page",
+    title: "Tiny Flower Market Stall Coloring Page",
     category: "tiny-animal-worlds",
-    description: "Download this free printable mouse flower market mini coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download.",
-    longDescription: "Dive into the adorable world of mouse flower market mini with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "Buckets and pots of flowers fill a small market stall beneath an awning labeled Tiny Flowers.",
+    longDescription: "Buckets and pots of flowers fill a small market stall beneath an awning labeled Tiny Flowers. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/45_tiny_mouse_flower_market__mini.webp",
     tags: ["Mouse","Flower","Market","Mini","Printable","Free","Coloring Page","WebP"],
-    keywords: ["mouse flower market mini coloring page","free printable mouse flower market mini coloring","mouse flower market mini WebP download","cute coloring pages","free coloring pages"],
-    altText: "Free printable coloring page: mouse flower market mini coloring page. Cute and cozy design for kids and adults to download and print.",
+    keywords: ["tiny flower market stall coloring page","free printable coloring page","WebP download"],
+    altText: "Buckets and pots of flowers fill a small market stall beneath an awning labeled Tiny Flowers.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-01",
   },
@@ -8633,15 +8633,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "hedgehog-tea-house-villag",
     slug: "hedgehog-tea-house-villag",
-    title: "Hedgehog Tea House Villag Coloring Page",
+    title: "Hedgehog beside a Village Tea Cottage Coloring Page",
     category: "tiny-animal-worlds",
-    description: "Download this free printable hedgehog tea house villag coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download.",
-    longDescription: "Dive into the adorable world of hedgehog tea house villag with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "A hedgehog sits outside a small cottage with a teapot, cups, and flowers beside the entrance.",
+    longDescription: "A hedgehog sits outside a small cottage with a teapot, cups, and flowers beside the entrance. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/48_tiny_hedgehog_tea_house_villag.webp",
     tags: ["Hedgehog","Tea","House","Villag","Printable","Free","Coloring Page","WebP"],
-    keywords: ["hedgehog tea house villag coloring page","free printable hedgehog tea house villag coloring","hedgehog tea house villag WebP download","cute coloring pages","free coloring pages"],
-    altText: "Free printable coloring page: hedgehog tea house villag coloring page. Cute and cozy design for kids and adults to download and print.",
+    keywords: ["hedgehog beside a village tea cottage coloring page","free printable coloring page","WebP download"],
+    altText: "A hedgehog sits outside a small cottage with a teapot, cups, and flowers beside the entrance.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-01",
   },
@@ -8663,15 +8663,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "frog-bakery-town-cute-fr",
     slug: "frog-bakery-town-cute-fr",
-    title: "Frog Bakery Town Cute Fr Coloring Page",
+    title: "Frogs at a Bakery Counter Coloring Page",
     category: "tiny-animal-worlds",
-    description: "Download this free printable frog bakery town cute fr coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download.",
-    longDescription: "Dive into the adorable world of frog bakery town cute fr with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "Frogs stand together at a bakery counter with pastries and shelves of bread behind them.",
+    longDescription: "Frogs stand together at a bakery counter with pastries and shelves of bread behind them. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/49_tiny_frog_bakery_town__cute_fr.webp",
     tags: ["Frog","Bakery","Town","Cute","Printable","Free","Coloring Page","WebP"],
-    keywords: ["frog bakery town cute fr coloring page","free printable frog bakery town cute fr coloring","frog bakery town cute fr WebP download","cute coloring pages","free coloring pages"],
-    altText: "Free printable coloring page: frog bakery town cute fr coloring page. Cute and cozy design for kids and adults to download and print.",
+    keywords: ["frogs at a bakery counter coloring page","free printable coloring page","WebP download"],
+    altText: "Frogs stand together at a bakery counter with pastries and shelves of bread behind them.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-01",
   },
@@ -8753,15 +8753,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "floating-island-villag",
     slug: "floating-island-villag",
-    title: "Floating Island Villag Coloring Page",
+    title: "Village on a Floating Island Coloring Page",
     category: "fantasy-coloring",
-    description: "Download this free printable floating island villag coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download.",
-    longDescription: "Dive into the adorable world of floating island villag with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "A cluster of village houses and towers sits on a floating island with a rocky underside.",
+    longDescription: "A cluster of village houses and towers sits on a floating island with a rocky underside. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/5_fantasy_floating_island_villag.webp",
     tags: ["Floating","Island","Villag","Printable","Free","Coloring Page","WebP"],
-    keywords: ["floating island villag coloring page","free printable floating island villag coloring","floating island villag WebP download","cute coloring pages","free coloring pages"],
-    altText: "Free printable coloring page: floating island villag coloring page. Cute and cozy design for kids and adults to download and print.",
+    keywords: ["village on a floating island coloring page","free printable coloring page","WebP download"],
+    altText: "A cluster of village houses and towers sits on a floating island with a rocky underside.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-01",
   },
@@ -8949,15 +8949,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "tiny-rabbit-garden-cottage-ve",
     slug: "tiny-rabbit-garden-cottage-ve",
-    title: "Tiny Rabbit Garden Cottage Ve Coloring Page",
+    title: "Rabbit beside a Garden Cottage Coloring Page",
     category: "garden-coloring",
-    description: "Adorable tiny rabbit garden cottage ve coloring page — free WebP download for cozy coloring.",
-    longDescription: "Dive into creativity with this tiny rabbit garden cottage ve coloring page. This high-quality printable WebP is perfect for coloring enthusiasts of all ages. Download, print, and start coloring today!",
+    description: "A rabbit stands beside a small cottage bordered by tall leaves, flowers, and a hanging lantern.",
+    longDescription: "A rabbit stands beside a small cottage bordered by tall leaves, flowers, and a hanging lantern. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/14_Tiny_rabbit_garden_cottage__ve.webp",
     tags: ["Tiny", "Rabbit", "Garden", "Cottage"],
-    keywords: ["tiny","rabbit","garden","cottage","ve","coloring","page","coloring pages","free printable","WebP download"],
-    altText: "Free printable coloring page: tiny rabbit garden cottage ve coloring page. Cute design for kids and adults.",
+    keywords: ["rabbit beside a garden cottage coloring page","free printable coloring page","WebP download"],
+    altText: "A rabbit stands beside a small cottage bordered by tall leaves, flowers, and a hanging lantern.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-15",
   },
@@ -9024,15 +9024,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "cute-rabbit-flower-shop-interi",
     slug: "cute-rabbit-flower-shop-interi",
-    title: "Cute Rabbit Flower Shop Interi Coloring Page",
+    title: "Rabbit in a Flower Shop Interior Coloring Page",
     category: "garden-coloring",
-    description: "Adorable cute rabbit flower shop interi coloring page — free WebP download for cozy coloring.",
-    longDescription: "Dive into creativity with this cute rabbit flower shop interi coloring page. This high-quality printable WebP is perfect for coloring enthusiasts of all ages. Download, print, and start coloring today!",
+    description: "A rabbit stands inside a flower shop among bouquets, hanging planters, and a flower-covered counter.",
+    longDescription: "A rabbit stands inside a flower shop among bouquets, hanging planters, and a flower-covered counter. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/19_Cute_rabbit_flower_shop_interi.webp",
     tags: ["Cute", "Rabbit", "Flower", "Shop", "Interi"],
-    keywords: ["cute","rabbit","flower","shop","interi","coloring","page","coloring pages","free printable","WebP download"],
-    altText: "Free printable coloring page: cute rabbit flower shop interi coloring page. Cute design for kids and adults.",
+    keywords: ["rabbit in a flower shop interior coloring page","free printable coloring page","WebP download"],
+    altText: "A rabbit stands inside a flower shop among bouquets, hanging planters, and a flower-covered counter.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-15",
   },
@@ -9054,30 +9054,30 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "tiny-mouse-cottage-kitchen-co",
     slug: "tiny-mouse-cottage-kitchen-co",
-    title: "Tiny Mouse Cottage Kitchen Co Coloring Page",
+    title: "Mouse Baking in a Cottage Kitchen Coloring Page",
     category: "bakery-coloring",
-    description: "Cute tiny mouse cottage kitchen co coloring page. Print and color this free design today!",
-    longDescription: "Dive into creativity with this tiny mouse cottage kitchen co coloring page. This high-quality printable WebP is perfect for coloring enthusiasts of all ages. Download, print, and start coloring today!",
+    description: "A mouse stands in a small cottage kitchen with baked goods, kitchen shelves, and a patterned door frame.",
+    longDescription: "A mouse stands in a small cottage kitchen with baked goods, kitchen shelves, and a patterned door frame. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/20_Tiny_mouse_cottage_kitchen__co.webp",
     tags: ["Tiny", "Mouse", "Cottage", "Kitchen"],
-    keywords: ["tiny","mouse","cottage","kitchen","co","coloring","page","coloring pages","free printable","WebP download"],
-    altText: "Free printable coloring page: tiny mouse cottage kitchen co coloring page. Cute design for kids and adults.",
+    keywords: ["mouse baking in a cottage kitchen coloring page","free printable coloring page","WebP download"],
+    altText: "A mouse stands in a small cottage kitchen with baked goods, kitchen shelves, and a patterned door frame.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-15",
   },
   {
     id: "cute-cat-rainy-bookstore-umbr",
     slug: "cute-cat-rainy-bookstore-umbr",
-    title: "Cute Cat Rainy Bookstore Umbr Coloring Page",
+    title: "Cat with an Umbrella in a Rainy Bookstore Coloring Page",
     category: "bookstore-coloring",
-    description: "Cute cat rainy bookstore umbr coloring page. Print and color this free design today!",
-    longDescription: "Dive into creativity with this cute cat rainy bookstore umbr coloring page. This high-quality printable WebP is perfect for coloring enthusiasts of all ages. Download, print, and start coloring today!",
+    description: "A cat holds an umbrella inside a book-filled room, with rain visible through the windows.",
+    longDescription: "A cat holds an umbrella inside a book-filled room, with rain visible through the windows. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/21_Cute_cat_rainy_bookstore__umbr.webp",
     tags: ["Cute", "Cat", "Rainy", "Bookstore", "Umbr"],
-    keywords: ["cute","cat","rainy","bookstore","umbr","coloring","page","coloring pages","free printable","WebP download"],
-    altText: "Free printable coloring page: cute cat rainy bookstore umbr coloring page. Cute design for kids and adults.",
+    keywords: ["cat with an umbrella in a rainy bookstore coloring page","free printable coloring page","WebP download"],
+    altText: "A cat holds an umbrella inside a book-filled room, with rain visible through the windows.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-15",
   },
@@ -9114,30 +9114,30 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "tiny-fox-bakery-delivery-bicyc",
     slug: "tiny-fox-bakery-delivery-bicyc",
-    title: "Tiny Fox Bakery Delivery Bicyc Coloring Page",
+    title: "Fox Delivering Bread by Bicycle Coloring Page",
     category: "bakery-coloring",
-    description: "Adorable tiny fox bakery delivery bicyc coloring page — free WebP download for cozy coloring.",
-    longDescription: "Dive into creativity with this tiny fox bakery delivery bicyc coloring page. This high-quality printable WebP is perfect for coloring enthusiasts of all ages. Download, print, and start coloring today!",
+    description: "A fox rides a bicycle fitted with baskets of bread outside a woodland bakery.",
+    longDescription: "A fox rides a bicycle fitted with baskets of bread outside a woodland bakery. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/24_Tiny_fox_bakery_delivery_bicyc.webp",
     tags: ["Tiny", "Fox", "Bakery", "Delivery", "Bicyc"],
-    keywords: ["tiny","fox","bakery","delivery","bicyc","coloring","page","coloring pages","free printable","WebP download"],
-    altText: "Free printable coloring page: tiny fox bakery delivery bicyc coloring page. Cute design for kids and adults.",
+    keywords: ["fox delivering bread by bicycle coloring page","free printable coloring page","WebP download"],
+    altText: "A fox rides a bicycle fitted with baskets of bread outside a woodland bakery.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-15",
   },
   {
     id: "cute-hedgehog-tea-house-teacu",
     slug: "cute-hedgehog-tea-house-teacu",
-    title: "Cute Hedgehog Tea House Teacu Coloring Page",
+    title: "Hedgehogs Having Tea beside a Cottage Coloring Page",
     category: "tea-party-coloring",
-    description: "Adorable cute hedgehog tea house teacu coloring page — free WebP download for cozy coloring.",
-    longDescription: "Dive into creativity with this cute hedgehog tea house teacu coloring page. This high-quality printable WebP is perfect for coloring enthusiasts of all ages. Download, print, and start coloring today!",
+    description: "Hedgehogs sit with a teapot and cups outside a small cottage surrounded by leaves and flowers.",
+    longDescription: "Hedgehogs sit with a teapot and cups outside a small cottage surrounded by leaves and flowers. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/25_Cute_hedgehog_tea_house__teacu.webp",
     tags: ["Cute", "Hedgehog", "Tea", "House", "Teacu"],
-    keywords: ["cute","hedgehog","tea","house","teacu","coloring","page","coloring pages","free printable","WebP download"],
-    altText: "Free printable coloring page: cute hedgehog tea house teacu coloring page. Cute design for kids and adults.",
+    keywords: ["hedgehogs having tea beside a cottage coloring page","free printable coloring page","WebP download"],
+    altText: "Hedgehogs sit with a teapot and cups outside a small cottage surrounded by leaves and flowers.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-15",
   },
@@ -9279,15 +9279,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "tiny-bunny-winter-cabin-firep",
     slug: "tiny-bunny-winter-cabin-firep",
-    title: "Tiny Bunny Winter Cabin Firep Coloring Page",
+    title: "Bunny beside a Winter Cabin Fireplace Coloring Page",
     category: "cottagecore-coloring",
-    description: "Download this free printable tiny bunny winter cabin firep coloring page. Perfect for kids and adults!",
-    longDescription: "Dive into creativity with this tiny bunny winter cabin firep coloring page. This high-quality printable WebP is perfect for coloring enthusiasts of all ages. Download, print, and start coloring today!",
+    description: "A bunny sits above a fireplace inside a winter cabin, with books, candles, and snowy trees around the scene.",
+    longDescription: "A bunny sits above a fireplace inside a winter cabin, with books, candles, and snowy trees around the scene. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/34_Tiny_bunny_winter_cabin__firep.webp",
     tags: ["Tiny", "Bunny", "Winter", "Cabin", "Firep"],
-    keywords: ["tiny","bunny","winter","cabin","firep","coloring","page","coloring pages","free printable","WebP download"],
-    altText: "Free printable coloring page: tiny bunny winter cabin firep coloring page. Cute design for kids and adults.",
+    keywords: ["bunny beside a winter cabin fireplace coloring page","free printable coloring page","WebP download"],
+    altText: "A bunny sits above a fireplace inside a winter cabin, with books, candles, and snowy trees around the scene.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-15",
   },
@@ -9339,30 +9339,30 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "cute-fox-autumn-cottage-pumpk",
     slug: "cute-fox-autumn-cottage-pumpk",
-    title: "Cute Fox Autumn Cottage Pumpk Coloring Page",
+    title: "Fox beside an Autumn Cottage and Pumpkins Coloring Page",
     category: "cottagecore-coloring",
-    description: "Cute fox autumn cottage pumpk coloring page. Print and color this free design today!",
-    longDescription: "Dive into creativity with this cute fox autumn cottage pumpk coloring page. This high-quality printable WebP is perfect for coloring enthusiasts of all ages. Download, print, and start coloring today!",
+    description: "A fox sits beside a cottage roof and pumpkins, framed by branches and autumn leaves.",
+    longDescription: "A fox sits beside a cottage roof and pumpkins, framed by branches and autumn leaves. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/38_Cute_fox_autumn_cottage__pumpk.webp",
     tags: ["Cute", "Fox", "Autumn", "Cottage", "Pumpk"],
-    keywords: ["cute","fox","autumn","cottage","pumpk","coloring","page","coloring pages","free printable","WebP download"],
-    altText: "Free printable coloring page: cute fox autumn cottage pumpk coloring page. Cute design for kids and adults.",
+    keywords: ["fox beside an autumn cottage and pumpkins coloring page","free printable coloring page","WebP download"],
+    altText: "A fox sits beside a cottage roof and pumpkins, framed by branches and autumn leaves.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-15",
   },
   {
     id: "tiny-mouse-lantern-festival-vi",
     slug: "tiny-mouse-lantern-festival-vi",
-    title: "Tiny Mouse Lantern Festival Vi Coloring Page",
+    title: "Animal Village Lantern Festival Coloring Page",
     category: "seasonal-coloring",
-    description: "Adorable tiny mouse lantern festival vi coloring page — free WebP download for cozy coloring.",
-    longDescription: "Dive into creativity with this tiny mouse lantern festival vi coloring page. This high-quality printable WebP is perfect for coloring enthusiasts of all ages. Download, print, and start coloring today!",
+    description: "An animal holds a round lantern on a village street beneath hanging lanterns and garlands.",
+    longDescription: "An animal holds a round lantern on a village street beneath hanging lanterns and garlands. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/39_Tiny_mouse_lantern_festival_vi.webp",
     tags: ["Tiny", "Mouse", "Lantern", "Festival"],
-    keywords: ["tiny","mouse","lantern","festival","vi","coloring","page","coloring pages","free printable","WebP download"],
-    altText: "Free printable coloring page: tiny mouse lantern festival vi coloring page. Cute design for kids and adults.",
+    keywords: ["animal village lantern festival coloring page","free printable coloring page","WebP download"],
+    altText: "An animal holds a round lantern on a village street beneath hanging lanterns and garlands.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-15",
   },
@@ -9399,15 +9399,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "cute-duck-bakery-kitchen-brea",
     slug: "cute-duck-bakery-kitchen-brea",
-    title: "Cute Duck Bakery Kitchen Brea Coloring Page",
+    title: "Duck in a Bakery Kitchen with Bread Coloring Page",
     category: "bakery-coloring",
-    description: "Adorable cute duck bakery kitchen brea coloring page — free WebP download for cozy coloring.",
-    longDescription: "Dive into creativity with this cute duck bakery kitchen brea coloring page. This high-quality printable WebP is perfect for coloring enthusiasts of all ages. Download, print, and start coloring today!",
+    description: "A duck stands in a bakery kitchen with a brick oven, shelves of bread, and small loaves on the counter.",
+    longDescription: "A duck stands in a bakery kitchen with a brick oven, shelves of bread, and small loaves on the counter. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/41_Cute_duck_bakery_kitchen__brea.webp",
     tags: ["Cute", "Duck", "Bakery", "Kitchen", "Brea"],
-    keywords: ["cute","duck","bakery","kitchen","brea","coloring","page","coloring pages","free printable","WebP download"],
-    altText: "Free printable coloring page: cute duck bakery kitchen brea coloring page. Cute design for kids and adults.",
+    keywords: ["duck in a bakery kitchen with bread coloring page","free printable coloring page","WebP download"],
+    altText: "A duck stands in a bakery kitchen with a brick oven, shelves of bread, and small loaves on the counter.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-15",
   },
@@ -9549,45 +9549,45 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "cute-bunny-reading-books-insid",
     slug: "cute-bunny-reading-books-insid",
-    title: "Cute Bunny Reading Books Insid Coloring Page",
+    title: "Bunny Reading in a Room Full of Books Coloring Page",
     category: "bookstore-coloring",
-    description: "Adorable cute bunny reading books insid coloring page — free WebP download for cozy coloring.",
-    longDescription: "Dive into creativity with this cute bunny reading books insid coloring page. This high-quality printable WebP is perfect for coloring enthusiasts of all ages. Download, print, and start coloring today!",
+    description: "A bunny holds an open book in a room lined with bookshelves and stacked books.",
+    longDescription: "A bunny holds an open book in a room lined with bookshelves and stacked books. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/50_Cute_bunny_reading_books_insid.webp",
     tags: ["Cute", "Bunny", "Reading", "Books", "Insid"],
-    keywords: ["cute","bunny","reading","books","insid","coloring","page","coloring pages","free printable","WebP download"],
-    altText: "Free printable coloring page: cute bunny reading books insid coloring page. Cute design for kids and adults.",
+    keywords: ["bunny reading in a room full of books coloring page","free printable coloring page","WebP download"],
+    altText: "A bunny holds an open book in a room lined with bookshelves and stacked books.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-15",
   },
   {
     id: "cute-fox-bookshop-village-squa",
     slug: "cute-fox-bookshop-village-squa",
-    title: "Cute Fox Bookshop Village Squa Coloring Page",
+    title: "Fox outside a Village Bookshop Coloring Page",
     category: "bookstore-coloring",
-    description: "Adorable cute fox bookshop village squa coloring page — free WebP download for cozy coloring.",
-    longDescription: "Dive into creativity with this cute fox bookshop village squa coloring page. This high-quality printable WebP is perfect for coloring enthusiasts of all ages. Download, print, and start coloring today!",
+    description: "A fox stands outside a small bookshop with shelves visible through the windows and flowers near the door.",
+    longDescription: "A fox stands outside a small bookshop with shelves visible through the windows and flowers near the door. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/5_Cute_fox_bookshop_village_squa.webp",
     tags: ["Cute", "Fox", "Bookshop", "Village", "Squa"],
-    keywords: ["cute","fox","bookshop","village","squa","coloring","page","coloring pages","free printable","WebP download"],
-    altText: "Free printable coloring page: cute fox bookshop village squa coloring page. Cute design for kids and adults.",
+    keywords: ["fox outside a village bookshop coloring page","free printable coloring page","WebP download"],
+    altText: "A fox stands outside a small bookshop with shelves visible through the windows and flowers near the door.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-15",
   },
   {
     id: "tiny-squirrel-apple-orchard-co",
     slug: "tiny-squirrel-apple-orchard-co",
-    title: "Tiny Squirrel Apple Orchard Co Coloring Page",
+    title: "Squirrel beside an Apple Tree and Cottage Coloring Page",
     category: "garden-coloring",
-    description: "Adorable tiny squirrel apple orchard co coloring page — free WebP download for cozy coloring.",
-    longDescription: "Dive into creativity with this tiny squirrel apple orchard co coloring page. This high-quality printable WebP is perfect for coloring enthusiasts of all ages. Download, print, and start coloring today!",
+    description: "A squirrel stands beside an apple tree and cottage, with baskets of apples along the path.",
+    longDescription: "A squirrel stands beside an apple tree and cottage, with baskets of apples along the path. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/6_Tiny_squirrel_apple_orchard_co.webp",
     tags: ["Tiny", "Squirrel", "Apple", "Orchard"],
-    keywords: ["tiny","squirrel","apple","orchard","co","coloring","page","coloring pages","free printable","WebP download"],
-    altText: "Free printable coloring page: tiny squirrel apple orchard co coloring page. Cute design for kids and adults.",
+    keywords: ["squirrel beside an apple tree and cottage coloring page","free printable coloring page","WebP download"],
+    altText: "A squirrel stands beside an apple tree and cottage, with baskets of apples along the path.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-15",
   },
@@ -9624,15 +9624,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "cute-rabbit-post-office-lette",
     slug: "cute-rabbit-post-office-lette",
-    title: "Cute Rabbit Post Office Lette Coloring Page",
+    title: "Rabbit Holding a Letter outside a Post Office Coloring Page",
     category: "tiny-animal-worlds",
-    description: "Download this free printable cute rabbit post office lette coloring page. Perfect for kids and adults!",
-    longDescription: "Dive into creativity with this cute rabbit post office lette coloring page. This high-quality printable WebP is perfect for coloring enthusiasts of all ages. Download, print, and start coloring today!",
+    description: "A rabbit holds a letter beside an outdoor post box in front of a post office.",
+    longDescription: "A rabbit holds a letter beside an outdoor post box in front of a post office. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/9_Cute_rabbit_post_office__lette.webp",
     tags: ["Cute", "Rabbit", "Post", "Office", "Lette"],
-    keywords: ["cute","rabbit","post","office","lette","coloring","page","coloring pages","free printable","WebP download"],
-    altText: "Free printable coloring page: cute rabbit post office lette coloring page. Cute design for kids and adults.",
+    keywords: ["rabbit holding a letter outside a post office coloring page","free printable coloring page","WebP download"],
+    altText: "A rabbit holds a letter beside an outdoor post box in front of a post office.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-15",
   },
@@ -9941,13 +9941,13 @@ export const coloringPages: ColoringPage[] = [
     slug: "all-bunny-friends-celebrating",
     title: "All Bunny Friends Celebrating Coloring Page",
     category: "village-life",
-    description: "Download this free printable all bunny friends celebrating coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download.",
-    longDescription: "Dive into the adorable world of all bunny friends celebrating with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "Bunnies gather together in a group carrying flowers and gifts, with one large bunny at the center.",
+    longDescription: "Bunnies gather together in a group carrying flowers and gifts, with one large bunny at the center. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/1_all_bunny_friends_celebrating_.webp",
     tags: ["Bunny","Friends","Celebrating","Printable","Free","Coloring Page","WebP"],
-    keywords: ["all bunny friends celebrating coloring page","free printable all bunny friends celebrating","all bunny friends celebrating WebP download","cute coloring pages free"],
-    altText: "Free printable coloring page: all bunny friends celebrating coloring page. Cute and cozy design for kids and adults to download and print.",
+    keywords: ["all bunny friends celebrating coloring page","free printable coloring page","WebP download"],
+    altText: "Bunnies gather together in a group carrying flowers and gifts, with one large bunny at the center.",
     updatedAt: "2026-10-21",
     createdAt: "2026-05-31",
   },
@@ -10074,15 +10074,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "frog-cottage-kitchen-baking-co",
     slug: "frog-cottage-kitchen-baking-co",
-    title: "Frog Cottage Kitchen Baking Co Coloring Page",
+    title: "Frog Baking Cookies in a Cottage Kitchen Coloring Page",
     category: "food-bakery",
-    description: "Download this free printable frog cottage kitchen baking co coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download.",
-    longDescription: "Dive into the adorable world of frog cottage kitchen baking co with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "A frog stands behind a tray of cookies in a cottage kitchen with shelves and cooking tools.",
+    longDescription: "A frog stands behind a tray of cookies in a cottage kitchen with shelves and cooking tools. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/23_frog_cottage_kitchen_baking_co.webp",
     tags: ["Frog","Cottage","Kitchen","Baking","Printable","Free","Coloring Page","WebP"],
-    keywords: ["frog cottage kitchen baking co coloring page","free printable frog cottage kitchen baking co","frog cottage kitchen baking co WebP download","cute coloring pages free"],
-    altText: "Free printable coloring page: frog cottage kitchen baking co coloring page. Cute and cozy design for kids and adults to download and print.",
+    keywords: ["frog baking cookies in a cottage kitchen coloring page","free printable coloring page","WebP download"],
+    altText: "A frog stands behind a tray of cookies in a cottage kitchen with shelves and cooking tools.",
     updatedAt: "2026-10-21",
     createdAt: "2026-05-31",
   },
@@ -10209,60 +10209,60 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "bunny-reading-book-by-fireplac",
     slug: "bunny-reading-book-by-fireplac",
-    title: "Bunny Reading Book By Fireplac Coloring Page",
+    title: "Bunny Reading beside a Fireplace Coloring Page",
     category: "bookstore-coloring",
-    description: "Download this free printable bunny reading book by fireplac coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download.",
-    longDescription: "Dive into the adorable world of bunny reading book by fireplac with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "A bunny reads in an armchair beside a fireplace with a mantel and potted plant.",
+    longDescription: "A bunny reads in an armchair beside a fireplace with a mantel and potted plant. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/28_bunny_reading_book_by_fireplac.webp",
     tags: ["Bunny","Reading","Book","Fireplac","Printable","Free","Coloring Page","WebP"],
-    keywords: ["bunny reading book by fireplac coloring page","free printable bunny reading book by fireplac","bunny reading book by fireplac WebP download","cute coloring pages free"],
-    altText: "Free printable coloring page: bunny reading book by fireplac coloring page. Cute and cozy design for kids and adults to download and print.",
+    keywords: ["bunny reading beside a fireplace coloring page","free printable coloring page","WebP download"],
+    altText: "A bunny reads in an armchair beside a fireplace with a mantel and potted plant.",
     updatedAt: "2026-10-21",
     createdAt: "2026-05-31",
   },
   {
     id: "frog-tea-room-with-teapot-and",
     slug: "frog-tea-room-with-teapot-and",
-    title: "Frog Tea Room With Teapot And Coloring Page",
+    title: "Frog Having Tea with a Teapot and Cakes Coloring Page",
     category: "tea-party-scenes",
-    description: "Download this free printable frog tea room with teapot and coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download.",
-    longDescription: "Dive into the adorable world of frog tea room with teapot and with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "A frog sits beside a teapot, cup, and plates of cakes and pastries.",
+    longDescription: "A frog sits beside a teapot, cup, and plates of cakes and pastries. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/28_frog_tea_room_with_teapot_and_.webp",
     tags: ["Frog","Tea","Room","Teapot","Printable","Free","Coloring Page","WebP"],
-    keywords: ["frog tea room with teapot and coloring page","free printable frog tea room with teapot and","frog tea room with teapot and WebP download","cute coloring pages free"],
-    altText: "Free printable coloring page: frog tea room with teapot and coloring page. Cute and cozy design for kids and adults to download and print.",
+    keywords: ["frog having tea with a teapot and cakes coloring page","free printable coloring page","WebP download"],
+    altText: "A frog sits beside a teapot, cup, and plates of cakes and pastries.",
     updatedAt: "2026-10-21",
     createdAt: "2026-05-31",
   },
   {
     id: "bunny-tea-party-in-flower-gard",
     slug: "bunny-tea-party-in-flower-gard",
-    title: "Bunny Tea Party In Flower Gard Coloring Page",
+    title: "Bunny Tea Party in a Flower Garden Coloring Page",
     category: "tea-party-scenes",
-    description: "Download this free printable bunny tea party in flower gard coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download.",
-    longDescription: "Dive into the adorable world of bunny tea party in flower gard with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "Bunnies share tea at a table covered with flowers, a teapot, and cups in a garden.",
+    longDescription: "Bunnies share tea at a table covered with flowers, a teapot, and cups in a garden. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/29_bunny_tea_party_in_flower_gard.webp",
     tags: ["Bunny","Tea","Party","Flower","Gard","Printable","Free","Coloring Page"],
-    keywords: ["bunny tea party in flower gard coloring page","free printable bunny tea party in flower gard","bunny tea party in flower gard WebP download","cute coloring pages free"],
-    altText: "Free printable coloring page: bunny tea party in flower gard coloring page. Cute and cozy design for kids and adults to download and print.",
+    keywords: ["bunny tea party in a flower garden coloring page","free printable coloring page","WebP download"],
+    altText: "Bunnies share tea at a table covered with flowers, a teapot, and cups in a garden.",
     updatedAt: "2026-10-21",
     createdAt: "2026-05-31",
   },
   {
     id: "frog-bakery-with-cupcakes-and",
     slug: "frog-bakery-with-cupcakes-and",
-    title: "Frog Bakery With Cupcakes And Coloring Page",
+    title: "Frog Bakery with Cupcakes and Pastries Coloring Page",
     category: "food-bakery",
-    description: "Download this free printable frog bakery with cupcakes and coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download.",
-    longDescription: "Dive into the adorable world of frog bakery with cupcakes and with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "A frog sits behind a bakery display of cupcakes, pastries, and a loaf labeled Bakery.",
+    longDescription: "A frog sits behind a bakery display of cupcakes, pastries, and a loaf labeled Bakery. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/29_frog_bakery_with_cupcakes_and_.webp",
     tags: ["Frog","Bakery","Cupcakes","Printable","Free","Coloring Page","WebP"],
-    keywords: ["frog bakery with cupcakes and coloring page","free printable frog bakery with cupcakes and","frog bakery with cupcakes and WebP download","cute coloring pages free"],
-    altText: "Free printable coloring page: frog bakery with cupcakes and coloring page. Cute and cozy design for kids and adults to download and print.",
+    keywords: ["frog bakery with cupcakes and pastries coloring page","free printable coloring page","WebP download"],
+    altText: "A frog sits behind a bakery display of cupcakes, pastries, and a loaf labeled Bakery.",
     updatedAt: "2026-10-21",
     createdAt: "2026-05-31",
   },
@@ -10524,28 +10524,28 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "frog-camping-with-coffee-kettl",
     slug: "frog-camping-with-coffee-kettl",
-    title: "Frog Camping With Coffee Kettl Coloring Page",
+    title: "Frog Camping with a Kettle and Tent Coloring Page",
     category: "coffee-shop-scenes",
-    description: "Download this free printable frog camping with coffee kettl coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download.",
-    longDescription: "Dive into the adorable world of frog camping with coffee kettl with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "A frog holds a steaming cup beside a tent and a kettle in a small campsite.",
+    longDescription: "A frog holds a steaming cup beside a tent and a kettle in a small campsite. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/9_frog_camping_with_coffee_kettl.webp",
     tags: ["Frog","Camping","Coffee","Kettl","Printable","Free","Coloring Page","WebP"],
-    keywords: ["frog camping with coffee kettl coloring page","free printable frog camping with coffee kettl","frog camping with coffee kettl WebP download","cute coloring pages free"],
-    altText: "Free printable coloring page: frog camping with coffee kettl coloring page. Cute and cozy design for kids and adults to download and print.",
+    keywords: ["frog camping with a kettle and tent coloring page","free printable coloring page","WebP download"],
+    altText: "A frog holds a steaming cup beside a tent and a kettle in a small campsite.",
     updatedAt: "2026-10-21",
     createdAt: "2026-05-31",
   },
   {
     id: "autumn-bakery-shop",
     slug: "autumn-bakery-shop",
-    title: "Autumn-bakery-shop Coloring Page",
+    title: "Autumn Bakery Shop Coloring Page",
     category: "food-bakery",
     description: "This entry currently has a placeholder preview. A printable illustration is not available.",
     longDescription: "The existing preview is a title card rather than a coloring illustration. Downloads are unavailable while this resource awaits review. Browse the related pages for available printable artwork.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/autumn-bakery-shop.svg",
-    tags: ["Autumn-bakery-shop","Printable","Free","Coloring Page","SVG"],
+    tags: ["Autumn Bakery Shop","Printable","Free","Coloring Page","SVG"],
     keywords: ["autumn-bakery-shop coloring page","artwork unavailable"],
     altText: "Autumn-bakery-shop Coloring Page — placeholder title card; printable artwork unavailable",
     updatedAt: "2026-10-21",
@@ -10554,13 +10554,13 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "bear-cabin-winter",
     slug: "bear-cabin-winter",
-    title: "Bear-cabin-winter Coloring Page",
+    title: "Bear Cabin Winter Coloring Page",
     category: "cute-animals",
     description: "This entry currently has a placeholder preview. A printable illustration is not available.",
     longDescription: "The existing preview is a title card rather than a coloring illustration. Downloads are unavailable while this resource awaits review. Browse the related pages for available printable artwork.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/bear-cabin-winter.svg",
-    tags: ["Bear-cabin-winter","Printable","Free","Coloring Page","SVG"],
+    tags: ["Bear Cabin Winter","Printable","Free","Coloring Page","SVG"],
     keywords: ["bear-cabin-winter coloring page","artwork unavailable"],
     altText: "Bear-cabin-winter Coloring Page — placeholder title card; printable artwork unavailable",
     updatedAt: "2026-10-21",
@@ -10569,13 +10569,13 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "bunny-cottage-garden",
     slug: "bunny-cottage-garden",
-    title: "Bunny-cottage-garden Coloring Page",
+    title: "Bunny Cottage Garden Coloring Page",
     category: "garden-coloring",
     description: "This entry currently has a placeholder preview. A printable illustration is not available.",
     longDescription: "The existing preview is a title card rather than a coloring illustration. Downloads are unavailable while this resource awaits review. Browse the related pages for available printable artwork.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/bunny-cottage-garden.svg",
-    tags: ["Bunny-cottage-garden","Printable","Free","Coloring Page","SVG"],
+    tags: ["Bunny Cottage Garden","Printable","Free","Coloring Page","SVG"],
     keywords: ["bunny-cottage-garden coloring page","artwork unavailable"],
     altText: "Bunny-cottage-garden Coloring Page — placeholder title card; printable artwork unavailable",
     updatedAt: "2026-10-21",
@@ -10584,13 +10584,13 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "christmas-coloring-cottage",
     slug: "christmas-coloring-cottage",
-    title: "Christmas-coloring-cottage Coloring Page",
+    title: "Christmas Coloring Cottage Coloring Page",
     category: "christmas-coloring",
     description: "This entry currently has a placeholder preview. A printable illustration is not available.",
     longDescription: "The existing preview is a title card rather than a coloring illustration. Downloads are unavailable while this resource awaits review. Browse the related pages for available printable artwork.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/christmas-coloring-cottage.svg",
-    tags: ["Christmas-coloring-cottage","Printable","Free","Coloring Page","SVG"],
+    tags: ["Christmas Coloring Cottage","Printable","Free","Coloring Page","SVG"],
     keywords: ["christmas-coloring-cottage coloring page","artwork unavailable"],
     altText: "Christmas-coloring-cottage Coloring Page — placeholder title card; printable artwork unavailable",
     updatedAt: "2026-10-21",
@@ -10599,13 +10599,13 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "cozy-cat-cafe",
     slug: "cozy-cat-cafe",
-    title: "Cozy-cat-cafe Coloring Page",
+    title: "Cozy Cat Cafe Coloring Page",
     category: "coffee-shop-scenes",
     description: "This entry currently has a placeholder preview. A printable illustration is not available.",
     longDescription: "The existing preview is a title card rather than a coloring illustration. Downloads are unavailable while this resource awaits review. Browse the related pages for available printable artwork.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/cozy-cat-cafe.svg",
-    tags: ["Cozy-cat-cafe","Printable","Free","Coloring Page","SVG"],
+    tags: ["Cozy Cat Cafe","Printable","Free","Coloring Page","SVG"],
     keywords: ["cozy-cat-cafe coloring page","artwork unavailable"],
     altText: "Cozy-cat-cafe Coloring Page — placeholder title card; printable artwork unavailable",
     updatedAt: "2026-10-21",
@@ -10614,13 +10614,13 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "cozy-mushroom-village",
     slug: "cozy-mushroom-village",
-    title: "Cozy-mushroom-village Coloring Page",
+    title: "Cozy Mushroom Village Coloring Page",
     category: "cute-animals",
     description: "This entry currently has a placeholder preview. A printable illustration is not available.",
     longDescription: "The existing preview is a title card rather than a coloring illustration. Downloads are unavailable while this resource awaits review. Browse the related pages for available printable artwork.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/cozy-mushroom-village.svg",
-    tags: ["Cozy-mushroom-village","Printable","Free","Coloring Page","SVG"],
+    tags: ["Cozy Mushroom Village","Printable","Free","Coloring Page","SVG"],
     keywords: ["cozy-mushroom-village coloring page","artwork unavailable"],
     altText: "Cozy-mushroom-village Coloring Page — placeholder title card; printable artwork unavailable",
     updatedAt: "2026-10-21",
@@ -10629,13 +10629,13 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "cozy-reading-room",
     slug: "cozy-reading-room",
-    title: "Cozy-reading-room Coloring Page",
+    title: "Cozy Reading Room Coloring Page",
     category: "bookstore-coloring",
     description: "This entry currently has a placeholder preview. A printable illustration is not available.",
     longDescription: "The existing preview is a title card rather than a coloring illustration. Downloads are unavailable while this resource awaits review. Browse the related pages for available printable artwork.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/cozy-reading-room.svg",
-    tags: ["Cozy-reading-room","Printable","Free","Coloring Page","SVG"],
+    tags: ["Cozy Reading Room","Printable","Free","Coloring Page","SVG"],
     keywords: ["cozy-reading-room coloring page","artwork unavailable"],
     altText: "Cozy-reading-room Coloring Page — placeholder title card; printable artwork unavailable",
     updatedAt: "2026-10-21",
@@ -10644,13 +10644,13 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "cute-dragon-tea-party",
     slug: "cute-dragon-tea-party",
-    title: "Cute-dragon-tea-party Coloring Page",
+    title: "Cute Dragon Tea Party Coloring Page",
     category: "fantasy-coloring",
     description: "This entry currently has a placeholder preview. A printable illustration is not available.",
     longDescription: "The existing preview is a title card rather than a coloring illustration. Downloads are unavailable while this resource awaits review. Browse the related pages for available printable artwork.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/cute-dragon-tea-party.svg",
-    tags: ["Cute-dragon-tea-party","Printable","Free","Coloring Page","SVG"],
+    tags: ["Cute Dragon Tea Party","Printable","Free","Coloring Page","SVG"],
     keywords: ["cute-dragon-tea-party coloring page","artwork unavailable"],
     altText: "Cute-dragon-tea-party Coloring Page — placeholder title card; printable artwork unavailable",
     updatedAt: "2026-10-21",
@@ -10659,13 +10659,13 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "cute-frog-bakery",
     slug: "cute-frog-bakery",
-    title: "Cute-frog-bakery Coloring Page",
+    title: "Cute Frog Bakery Coloring Page",
     category: "food-bakery",
     description: "This entry currently has a placeholder preview. A printable illustration is not available.",
     longDescription: "The existing preview is a title card rather than a coloring illustration. Downloads are unavailable while this resource awaits review. Browse the related pages for available printable artwork.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/cute-frog-bakery.svg",
-    tags: ["Cute-frog-bakery","Printable","Free","Coloring Page","SVG"],
+    tags: ["Cute Frog Bakery","Printable","Free","Coloring Page","SVG"],
     keywords: ["cute-frog-bakery coloring page","artwork unavailable"],
     altText: "Cute-frog-bakery Coloring Page — placeholder title card; printable artwork unavailable",
     updatedAt: "2026-10-21",
@@ -10674,13 +10674,13 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "cute-hamster-home",
     slug: "cute-hamster-home",
-    title: "Cute-hamster-home Coloring Page",
+    title: "Cute Hamster Home Coloring Page",
     category: "cute-animals",
     description: "This entry currently has a placeholder preview. A printable illustration is not available.",
     longDescription: "The existing preview is a title card rather than a coloring illustration. Downloads are unavailable while this resource awaits review. Browse the related pages for available printable artwork.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/cute-hamster-home.svg",
-    tags: ["Cute-hamster-home","Printable","Free","Coloring Page","SVG"],
+    tags: ["Cute Hamster Home","Printable","Free","Coloring Page","SVG"],
     keywords: ["cute-hamster-home coloring page","artwork unavailable"],
     altText: "Cute-hamster-home Coloring Page — placeholder title card; printable artwork unavailable",
     updatedAt: "2026-10-21",
@@ -10689,13 +10689,13 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "dinosaur-parade",
     slug: "dinosaur-parade",
-    title: "Dinosaur-parade Coloring Page",
+    title: "Dinosaur Parade Coloring Page",
     category: "fantasy-coloring",
     description: "This entry currently has a placeholder preview. A printable illustration is not available.",
     longDescription: "The existing preview is a title card rather than a coloring illustration. Downloads are unavailable while this resource awaits review. Browse the related pages for available printable artwork.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/dinosaur-parade.svg",
-    tags: ["Dinosaur-parade","Printable","Free","Coloring Page","SVG"],
+    tags: ["Dinosaur Parade","Printable","Free","Coloring Page","SVG"],
     keywords: ["dinosaur-parade coloring page","artwork unavailable"],
     altText: "Dinosaur-parade Coloring Page — placeholder title card; printable artwork unavailable",
     updatedAt: "2026-10-21",
@@ -10704,13 +10704,13 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "fairy-garden",
     slug: "fairy-garden",
-    title: "Fairy-garden Coloring Page",
+    title: "Fairy Garden Coloring Page",
     category: "fantasy-coloring",
     description: "This entry currently has a placeholder preview. A printable illustration is not available.",
     longDescription: "The existing preview is a title card rather than a coloring illustration. Downloads are unavailable while this resource awaits review. Browse the related pages for available printable artwork.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/fairy-garden.svg",
-    tags: ["Fairy-garden","Printable","Free","Coloring Page","SVG"],
+    tags: ["Fairy Garden","Printable","Free","Coloring Page","SVG"],
     keywords: ["fairy-garden coloring page","artwork unavailable"],
     altText: "Fairy-garden Coloring Page — placeholder title card; printable artwork unavailable",
     updatedAt: "2026-10-21",
@@ -10719,13 +10719,13 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "fantasy-castle-garden",
     slug: "fantasy-castle-garden",
-    title: "Fantasy-castle-garden Coloring Page",
+    title: "Fantasy Castle Garden Coloring Page",
     category: "fantasy-coloring",
     description: "This entry currently has a placeholder preview. A printable illustration is not available.",
     longDescription: "The existing preview is a title card rather than a coloring illustration. Downloads are unavailable while this resource awaits review. Browse the related pages for available printable artwork.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/fantasy-castle-garden.svg",
-    tags: ["Fantasy-castle-garden","Printable","Free","Coloring Page","SVG"],
+    tags: ["Fantasy Castle Garden","Printable","Free","Coloring Page","SVG"],
     keywords: ["fantasy-castle-garden coloring page","artwork unavailable"],
     altText: "Fantasy-castle-garden Coloring Page — placeholder title card; printable artwork unavailable",
     updatedAt: "2026-10-21",
@@ -10734,13 +10734,13 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "forest-animals-gathering",
     slug: "forest-animals-gathering",
-    title: "Forest-animals-gathering Coloring Page",
+    title: "Forest Animals Gathering Coloring Page",
     category: "cute-animals",
     description: "This entry currently has a placeholder preview. A printable illustration is not available.",
     longDescription: "The existing preview is a title card rather than a coloring illustration. Downloads are unavailable while this resource awaits review. Browse the related pages for available printable artwork.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/forest-animals-gathering.svg",
-    tags: ["Forest-animals-gathering","Printable","Free","Coloring Page","SVG"],
+    tags: ["Forest Animals Gathering","Printable","Free","Coloring Page","SVG"],
     keywords: ["forest-animals-gathering coloring page","artwork unavailable"],
     altText: "Forest-animals-gathering Coloring Page — placeholder title card; printable artwork unavailable",
     updatedAt: "2026-10-21",
@@ -10749,13 +10749,13 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "fox-mushroom-house",
     slug: "fox-mushroom-house",
-    title: "Fox-mushroom-house Coloring Page",
+    title: "Fox Mushroom House Coloring Page",
     category: "cute-animals",
     description: "This entry currently has a placeholder preview. A printable illustration is not available.",
     longDescription: "The existing preview is a title card rather than a coloring illustration. Downloads are unavailable while this resource awaits review. Browse the related pages for available printable artwork.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/fox-mushroom-house.svg",
-    tags: ["Fox-mushroom-house","Printable","Free","Coloring Page","SVG"],
+    tags: ["Fox Mushroom House","Printable","Free","Coloring Page","SVG"],
     keywords: ["fox-mushroom-house coloring page","artwork unavailable"],
     altText: "Fox-mushroom-house Coloring Page — placeholder title card; printable artwork unavailable",
     updatedAt: "2026-10-21",
@@ -10764,13 +10764,13 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "kawaii-animal-friends",
     slug: "kawaii-animal-friends",
-    title: "Kawaii-animal-friends Coloring Page",
+    title: "Kawaii Animal Friends Coloring Page",
     category: "cute-animals",
     description: "This entry currently has a placeholder preview. A printable illustration is not available.",
     longDescription: "The existing preview is a title card rather than a coloring illustration. Downloads are unavailable while this resource awaits review. Browse the related pages for available printable artwork.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/kawaii-animal-friends.svg",
-    tags: ["Kawaii-animal-friends","Printable","Free","Coloring Page","SVG"],
+    tags: ["Kawaii Animal Friends","Printable","Free","Coloring Page","SVG"],
     keywords: ["kawaii-animal-friends coloring page","artwork unavailable"],
     altText: "Kawaii-animal-friends Coloring Page — placeholder title card; printable artwork unavailable",
     updatedAt: "2026-10-21",
@@ -10779,13 +10779,13 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "kawaii-ice-cream-parlor",
     slug: "kawaii-ice-cream-parlor",
-    title: "Kawaii-ice-cream-parlor Coloring Page",
+    title: "Kawaii Ice Cream Parlor Coloring Page",
     category: "cute-animals",
     description: "This entry currently has a placeholder preview. A printable illustration is not available.",
     longDescription: "The existing preview is a title card rather than a coloring illustration. Downloads are unavailable while this resource awaits review. Browse the related pages for available printable artwork.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/kawaii-ice-cream-parlor.svg",
-    tags: ["Kawaii-ice-cream-parlor","Printable","Free","Coloring Page","SVG"],
+    tags: ["Kawaii Ice Cream Parlor","Printable","Free","Coloring Page","SVG"],
     keywords: ["kawaii-ice-cream-parlor coloring page","artwork unavailable"],
     altText: "Kawaii-ice-cream-parlor Coloring Page — placeholder title card; printable artwork unavailable",
     updatedAt: "2026-10-21",
@@ -10794,13 +10794,13 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "kawaii-sleepover",
     slug: "kawaii-sleepover",
-    title: "Kawaii-sleepover Coloring Page",
+    title: "Kawaii Sleepover Coloring Page",
     category: "cute-animals",
     description: "This entry currently has a placeholder preview. A printable illustration is not available.",
     longDescription: "The existing preview is a title card rather than a coloring illustration. Downloads are unavailable while this resource awaits review. Browse the related pages for available printable artwork.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/kawaii-sleepover.svg",
-    tags: ["Kawaii-sleepover","Printable","Free","Coloring Page","SVG"],
+    tags: ["Kawaii Sleepover","Printable","Free","Coloring Page","SVG"],
     keywords: ["kawaii-sleepover coloring page","artwork unavailable"],
     altText: "Kawaii-sleepover Coloring Page — placeholder title card; printable artwork unavailable",
     updatedAt: "2026-10-21",
@@ -10809,13 +10809,13 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "kawaii-sweets-shop",
     slug: "kawaii-sweets-shop",
-    title: "Kawaii-sweets-shop Coloring Page",
+    title: "Kawaii Sweets Shop Coloring Page",
     category: "cute-animals",
     description: "This entry currently has a placeholder preview. A printable illustration is not available.",
     longDescription: "The existing preview is a title card rather than a coloring illustration. Downloads are unavailable while this resource awaits review. Browse the related pages for available printable artwork.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/kawaii-sweets-shop.svg",
-    tags: ["Kawaii-sweets-shop","Printable","Free","Coloring Page","SVG"],
+    tags: ["Kawaii Sweets Shop","Printable","Free","Coloring Page","SVG"],
     keywords: ["kawaii-sweets-shop coloring page","artwork unavailable"],
     altText: "Kawaii-sweets-shop Coloring Page — placeholder title card; printable artwork unavailable",
     updatedAt: "2026-10-21",
@@ -10824,13 +10824,13 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "magic-library",
     slug: "magic-library",
-    title: "Magic-library Coloring Page",
+    title: "Magic Library Coloring Page",
     category: "bookstore-coloring",
     description: "This entry currently has a placeholder preview. A printable illustration is not available.",
     longDescription: "The existing preview is a title card rather than a coloring illustration. Downloads are unavailable while this resource awaits review. Browse the related pages for available printable artwork.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/magic-library.svg",
-    tags: ["Magic-library","Printable","Free","Coloring Page","SVG"],
+    tags: ["Magic Library","Printable","Free","Coloring Page","SVG"],
     keywords: ["magic-library coloring page","artwork unavailable"],
     altText: "Magic-library Coloring Page — placeholder title card; printable artwork unavailable",
     updatedAt: "2026-10-21",
@@ -10839,13 +10839,13 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "penguin-winter-wonderland",
     slug: "penguin-winter-wonderland",
-    title: "Penguin-winter-wonderland Coloring Page",
+    title: "Penguin Winter Wonderland Coloring Page",
     category: "christmas-coloring",
     description: "This entry currently has a placeholder preview. A printable illustration is not available.",
     longDescription: "The existing preview is a title card rather than a coloring illustration. Downloads are unavailable while this resource awaits review. Browse the related pages for available printable artwork.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/penguin-winter-wonderland.svg",
-    tags: ["Penguin-winter-wonderland","Printable","Free","Coloring Page","SVG"],
+    tags: ["Penguin Winter Wonderland","Printable","Free","Coloring Page","SVG"],
     keywords: ["penguin-winter-wonderland coloring page","artwork unavailable"],
     altText: "Penguin-winter-wonderland Coloring Page — placeholder title card; printable artwork unavailable",
     updatedAt: "2026-10-21",
@@ -10854,13 +10854,13 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "puppy-tea-party-garden",
     slug: "puppy-tea-party-garden",
-    title: "Puppy-tea-party-garden Coloring Page",
+    title: "Puppy Tea Party Garden Coloring Page",
     category: "garden-coloring",
     description: "This entry currently has a placeholder preview. A printable illustration is not available.",
     longDescription: "The existing preview is a title card rather than a coloring illustration. Downloads are unavailable while this resource awaits review. Browse the related pages for available printable artwork.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/puppy-tea-party-garden.svg",
-    tags: ["Puppy-tea-party-garden","Printable","Free","Coloring Page","SVG"],
+    tags: ["Puppy Tea Party Garden","Printable","Free","Coloring Page","SVG"],
     keywords: ["puppy-tea-party-garden coloring page","artwork unavailable"],
     altText: "Puppy-tea-party-garden Coloring Page — placeholder title card; printable artwork unavailable",
     updatedAt: "2026-10-21",
@@ -10869,13 +10869,13 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "rabbit-tea-party",
     slug: "rabbit-tea-party",
-    title: "Rabbit-tea-party Coloring Page",
+    title: "Rabbit Tea Party Coloring Page",
     category: "cute-animals",
     description: "This entry currently has a placeholder preview. A printable illustration is not available.",
     longDescription: "The existing preview is a title card rather than a coloring illustration. Downloads are unavailable while this resource awaits review. Browse the related pages for available printable artwork.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/rabbit-tea-party.svg",
-    tags: ["Rabbit-tea-party","Printable","Free","Coloring Page","SVG"],
+    tags: ["Rabbit Tea Party","Printable","Free","Coloring Page","SVG"],
     keywords: ["rabbit-tea-party coloring page","artwork unavailable"],
     altText: "Rabbit-tea-party Coloring Page — placeholder title card; printable artwork unavailable",
     updatedAt: "2026-10-21",
@@ -10884,13 +10884,13 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "rainbow-unicorn-simple",
     slug: "rainbow-unicorn-simple",
-    title: "Rainbow-unicorn-simple Coloring Page",
+    title: "Rainbow Unicorn Simple Coloring Page",
     category: "fantasy-coloring",
     description: "This entry currently has a placeholder preview. A printable illustration is not available.",
     longDescription: "The existing preview is a title card rather than a coloring illustration. Downloads are unavailable while this resource awaits review. Browse the related pages for available printable artwork.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/rainbow-unicorn-simple.svg",
-    tags: ["Rainbow-unicorn-simple","Printable","Free","Coloring Page","SVG"],
+    tags: ["Rainbow Unicorn Simple","Printable","Free","Coloring Page","SVG"],
     keywords: ["rainbow-unicorn-simple coloring page","artwork unavailable"],
     altText: "Rainbow-unicorn-simple Coloring Page — placeholder title card; printable artwork unavailable",
     updatedAt: "2026-10-21",
@@ -10899,13 +10899,13 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "simple-farm-animals",
     slug: "simple-farm-animals",
-    title: "Simple-farm-animals Coloring Page",
+    title: "Simple Farm Animals Coloring Page",
     category: "cute-animals",
     description: "This entry currently has a placeholder preview. A printable illustration is not available.",
     longDescription: "The existing preview is a title card rather than a coloring illustration. Downloads are unavailable while this resource awaits review. Browse the related pages for available printable artwork.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/simple-farm-animals.svg",
-    tags: ["Simple-farm-animals","Printable","Free","Coloring Page","SVG"],
+    tags: ["Simple Farm Animals","Printable","Free","Coloring Page","SVG"],
     keywords: ["simple-farm-animals coloring page","artwork unavailable"],
     altText: "Simple-farm-animals Coloring Page — placeholder title card; printable artwork unavailable",
     updatedAt: "2026-10-21",
@@ -10914,13 +10914,13 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "sleeping-kitten-basket",
     slug: "sleeping-kitten-basket",
-    title: "Sleeping-kitten-basket Coloring Page",
+    title: "Sleeping Kitten Basket Coloring Page",
     category: "reading-coloring",
     description: "This entry currently has a placeholder preview. A printable illustration is not available.",
     longDescription: "The existing preview is a title card rather than a coloring illustration. Downloads are unavailable while this resource awaits review. Browse the related pages for available printable artwork.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/sleeping-kitten-basket.svg",
-    tags: ["Sleeping-kitten-basket","Printable","Free","Coloring Page","SVG"],
+    tags: ["Sleeping Kitten Basket","Printable","Free","Coloring Page","SVG"],
     keywords: ["sleeping-kitten-basket coloring page","artwork unavailable"],
     altText: "Sleeping-kitten-basket Coloring Page — placeholder title card; printable artwork unavailable",
     updatedAt: "2026-10-21",
@@ -10929,13 +10929,13 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "tiny-animal-village",
     slug: "tiny-animal-village",
-    title: "Tiny-animal-village Coloring Page",
+    title: "Tiny Animal Village Coloring Page",
     category: "cute-animals",
     description: "This entry currently has a placeholder preview. A printable illustration is not available.",
     longDescription: "The existing preview is a title card rather than a coloring illustration. Downloads are unavailable while this resource awaits review. Browse the related pages for available printable artwork.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/tiny-animal-village.svg",
-    tags: ["Tiny-animal-village","Printable","Free","Coloring Page","SVG"],
+    tags: ["Tiny Animal Village","Printable","Free","Coloring Page","SVG"],
     keywords: ["tiny-animal-village coloring page","artwork unavailable"],
     altText: "Tiny-animal-village Coloring Page — placeholder title card; printable artwork unavailable",
     updatedAt: "2026-10-21",
@@ -10944,13 +10944,13 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "underwater-friends",
     slug: "underwater-friends",
-    title: "Underwater-friends Coloring Page",
+    title: "Underwater Friends Coloring Page",
     category: "cute-animals",
     description: "This entry currently has a placeholder preview. A printable illustration is not available.",
     longDescription: "The existing preview is a title card rather than a coloring illustration. Downloads are unavailable while this resource awaits review. Browse the related pages for available printable artwork.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/underwater-friends.svg",
-    tags: ["Underwater-friends","Printable","Free","Coloring Page","SVG"],
+    tags: ["Underwater Friends","Printable","Free","Coloring Page","SVG"],
     keywords: ["underwater-friends coloring page","artwork unavailable"],
     altText: "Underwater-friends Coloring Page — placeholder title card; printable artwork unavailable",
     updatedAt: "2026-10-21",
@@ -11019,15 +11019,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "tiny-squirrel-running-a-woodla-2",
     slug: "tiny-squirrel-running-a-woodla-2",
-    title: "Tiny Squirrel Running a Woodla Coloring Page 2",
+    title: "Squirrel Riding a Flower Tram Coloring Page",
     category: "tiny-animal-worlds",
-    description: "Download this free printable tiny-squirrel-running-a-woodla coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download.",
-    longDescription: "Dive into the adorable world of tiny-squirrel-running-a-woodla with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "A squirrel rides in a small tram decorated with flowers along the roof.",
+    longDescription: "A squirrel rides in a small tram decorated with flowers along the roof. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/13_Tiny_Squirrel_Running_a_Woodla.webp",
-    tags: ["Tiny Squirrel Running a Woodla","Printable","Free","Coloring Page","WebP"],
-    keywords: ["tiny-squirrel-running-a-woodla coloring page","free printable tiny-squirrel-running-a-woodla","tiny-squirrel-running-a-woodla WebP download","cute coloring pages free"],
-    altText: "Free printable coloring page: tiny-squirrel-running-a-woodla coloring page. Cute and cozy design for kids and adults to download and print.",
+    tags: ["Squirrel Riding a Flower Tram","Printable","Free","Coloring Page","WebP"],
+    keywords: ["squirrel riding a flower tram coloring page","free printable coloring page","WebP download"],
+    altText: "A squirrel rides in a small tram decorated with flowers along the roof.",
     updatedAt: "2026-10-21",
     createdAt: "2026-05-31",
   },
@@ -11126,13 +11126,13 @@ export const coloringPages: ColoringPage[] = [
     slug: "tiny-otter-hosting-a-riverside-2",
     title: "Tiny Otter Hosting a Riverside Coloring Page",
     category: "tiny-animal-worlds",
-    description: "Download this free printable tiny-otter-hosting-a-riverside coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download.",
-    longDescription: "Dive into the adorable world of tiny-otter-hosting-a-riverside with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "An otter sits at a round table beside the river, with a teapot, cups, and a plate of food.",
+    longDescription: "An otter sits at a round table beside the river, with a teapot, cups, and a plate of food. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/1_Tiny_Otter_Hosting_a_Riverside.webp",
     tags: ["Tiny Otter Hosting a Riverside","Printable","Free","Coloring Page","WebP"],
-    keywords: ["tiny-otter-hosting-a-riverside coloring page","free printable tiny-otter-hosting-a-riverside","tiny-otter-hosting-a-riverside WebP download","cute coloring pages free"],
-    altText: "Free printable coloring page: tiny-otter-hosting-a-riverside coloring page. Cute and cozy design for kids and adults to download and print.",
+    keywords: ["tiny otter hosting a riverside coloring page","free printable coloring page","WebP download"],
+    altText: "An otter sits at a round table beside the river, with a teapot, cups, and a plate of food.",
     updatedAt: "2026-10-21",
     createdAt: "2026-05-31",
   },
@@ -12084,15 +12084,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "tiny-cat-operating-a-flower-tr-2",
     slug: "tiny-cat-operating-a-flower-tr-2",
-    title: "Tiny Cat Operating a Flower Tr Coloring Page 2",
+    title: "Cat Riding a Flower Tram Coloring Page",
     category: "tiny-animal-worlds",
-    description: "Download this free printable tiny-cat-operating-a-flower-tr coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download.",
-    longDescription: "Dive into the adorable world of tiny-cat-operating-a-flower-tr with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "A cat rides a small tram with flower boxes along its roof.",
+    longDescription: "A cat rides a small tram with flower boxes along its roof. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/32_Tiny_Cat_Operating_a_Flower_Tr.webp",
-    tags: ["Tiny Cat Operating a Flower Tr","Printable","Free","Coloring Page","WebP"],
-    keywords: ["tiny-cat-operating-a-flower-tr coloring page","free printable tiny-cat-operating-a-flower-tr","tiny-cat-operating-a-flower-tr WebP download","cute coloring pages free"],
-    altText: "Free printable coloring page: tiny-cat-operating-a-flower-tr coloring page. Cute and cozy design for kids and adults to download and print.",
+    tags: ["Cat Riding a Flower Tram","Printable","Free","Coloring Page","WebP"],
+    keywords: ["cat riding a flower tram coloring page","free printable coloring page","WebP download"],
+    altText: "A cat rides a small tram with flower boxes along its roof.",
     updatedAt: "2026-10-21",
     createdAt: "2026-05-31",
   },
@@ -13044,15 +13044,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "tiny-squirrel-flying-an-acorn-2",
     slug: "tiny-squirrel-flying-an-acorn-2",
-    title: "Tiny Squirrel Flying an Acorn Coloring Page",
+    title: "Squirrel Riding in an Acorn Balloon Coloring Page",
     category: "tiny-animal-worlds",
-    description: "Download this free printable tiny-squirrel-flying-an-acorn coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download. This coloring page works beautifully for classroom art centers, homeschool unit studies, and family coloring time. The clear, bold outlines are designed to be accessible for young children while offering enough detail to engage older kids and adults. Use with crayons, colored pencils, markers, or gel pens, and select paper that suits the chosen medium. A printable option for quiet, screen-free coloring time.",
-    longDescription: "Dive into the adorable world of tiny-squirrel-flying-an-acorn with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "A squirrel rides in the basket of a tall acorn-shaped hot-air balloon.",
+    longDescription: "A squirrel rides in the basket of a tall acorn-shaped hot-air balloon. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/45_Tiny_Squirrel_Flying_an_Acorn_.webp",
-    tags: ["Tiny Squirrel Flying an Acorn","Printable","Free","Coloring Page","WebP"],
-    keywords: ["tiny-squirrel-flying-an-acorn coloring page","free printable tiny-squirrel-flying-an-acorn","tiny-squirrel-flying-an-acorn WebP download","cute coloring pages free"],
-    altText: "Free printable coloring page: tiny-squirrel-flying-an-acorn coloring page. Cute and cozy design for kids and adults to download and print.",
+    tags: ["Squirrel Riding in an Acorn Balloon","Printable","Free","Coloring Page","WebP"],
+    keywords: ["squirrel riding in an acorn balloon coloring page","free printable coloring page","WebP download"],
+    altText: "A squirrel rides in the basket of a tall acorn-shaped hot-air balloon.",
     updatedAt: "2026-10-21",
     createdAt: "2026-05-31",
   },
@@ -14156,13 +14156,13 @@ export const coloringPages: ColoringPage[] = [
     slug: "tiny-otter-hosting-a-riverside-2-2",
     title: "Tiny Otter Hosting a Riverside Coloring Page 2",
     category: "tiny-animal-worlds",
-    description: "Download this free printable tiny-otter-hosting-a-riverside coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download.",
-    longDescription: "Dive into the adorable world of tiny-otter-hosting-a-riverside with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "Otters sit together at an outdoor table with cups, plates, and food beside the water.",
+    longDescription: "Otters sit together at an outdoor table with cups, plates, and food beside the water. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/45_Tiny_Otter_Hosting_a_Riverside.webp",
     tags: ["Tiny Otter Hosting a Riverside","Printable","Free","Coloring Page","WebP"],
-    keywords: ["tiny-otter-hosting-a-riverside coloring page","free printable tiny-otter-hosting-a-riverside","tiny-otter-hosting-a-riverside WebP download","cute coloring pages free"],
-    altText: "Free printable coloring page: tiny-otter-hosting-a-riverside coloring page. Cute and cozy design for kids and adults to download and print.",
+    keywords: ["tiny otter hosting a riverside coloring page 2 coloring page","free printable coloring page","WebP download"],
+    altText: "Otters sit together at an outdoor table with cups, plates, and food beside the water.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-01",
   },
@@ -14304,15 +14304,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "tiny-squirrel-flying-an-acorn-2-2",
     slug: "tiny-squirrel-flying-an-acorn-2-2",
-    title: "Tiny Squirrel Flying an Acorn Coloring Page 2",
+    title: "Squirrel Flying a Small Airship Coloring Page",
     category: "tiny-animal-worlds",
-    description: "Download this free printable tiny-squirrel-flying-an-acorn coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download.",
-    longDescription: "Dive into the adorable world of tiny-squirrel-flying-an-acorn with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "A squirrel sits in a small airship with a propeller and an acorn-shaped basket underneath.",
+    longDescription: "A squirrel sits in a small airship with a propeller and an acorn-shaped basket underneath. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/6_Tiny_Squirrel_Flying_an_Acorn_.webp",
-    tags: ["Tiny Squirrel Flying an Acorn","Printable","Free","Coloring Page","WebP"],
-    keywords: ["tiny-squirrel-flying-an-acorn coloring page","free printable tiny-squirrel-flying-an-acorn","tiny-squirrel-flying-an-acorn WebP download","cute coloring pages free"],
-    altText: "Free printable coloring page: tiny-squirrel-flying-an-acorn coloring page. Cute and cozy design for kids and adults to download and print.",
+    tags: ["Squirrel Flying a Small Airship","Printable","Free","Coloring Page","WebP"],
+    keywords: ["squirrel flying a small airship coloring page","free printable coloring page","WebP download"],
+    altText: "A squirrel sits in a small airship with a propeller and an acorn-shaped basket underneath.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-01",
   },
@@ -14394,15 +14394,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "tiny-cat-operating-a-flower-tr-3",
     slug: "tiny-cat-operating-a-flower-tr-3",
-    title: "Tiny Cat Operating a Flower Tr Coloring Page 3",
+    title: "Cat Riding a Pumpkin Trolley Coloring Page",
     category: "tiny-animal-worlds",
-    description: "Download this free printable tiny-cat-operating-a-flower-tr coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download.",
-    longDescription: "Dive into the adorable world of tiny-cat-operating-a-flower-tr with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "A cat rides inside a trolley with a large pumpkin-shaped body and framed windows.",
+    longDescription: "A cat rides inside a trolley with a large pumpkin-shaped body and framed windows. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/9_Tiny_Cat_Operating_a_Flower_Tr.webp",
-    tags: ["Tiny Cat Operating a Flower Tr","Printable","Free","Coloring Page","WebP"],
-    keywords: ["tiny-cat-operating-a-flower-tr coloring page","free printable tiny-cat-operating-a-flower-tr","tiny-cat-operating-a-flower-tr WebP download","cute coloring pages free"],
-    altText: "Free printable coloring page: tiny-cat-operating-a-flower-tr coloring page. Cute and cozy design for kids and adults to download and print.",
+    tags: ["Cat Riding a Pumpkin Trolley","Printable","Free","Coloring Page","WebP"],
+    keywords: ["cat riding a pumpkin trolley coloring page","free printable coloring page","WebP download"],
+    altText: "A cat rides inside a trolley with a large pumpkin-shaped body and framed windows.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-01",
   },
@@ -14634,15 +14634,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "tiny-squirrel-flying-an-acorn-3",
     slug: "tiny-squirrel-flying-an-acorn-3",
-    title: "Tiny Squirrel Flying an Acorn Coloring Page 3",
+    title: "Squirrel in an Acorn Balloon above a Village Coloring Page",
     category: "tiny-animal-worlds",
-    description: "Download this free printable tiny-squirrel-flying-an-acorn coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download.",
-    longDescription: "Dive into the adorable world of tiny-squirrel-flying-an-acorn with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "A squirrel rides in the basket of an acorn-shaped balloon above small village houses.",
+    longDescription: "A squirrel rides in the basket of an acorn-shaped balloon above small village houses. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/4_Tiny_Squirrel_Flying_an_Acorn_.webp",
-    tags: ["Tiny Squirrel Flying an Acorn","Printable","Free","Coloring Page","WebP"],
-    keywords: ["tiny-squirrel-flying-an-acorn coloring page","free printable tiny-squirrel-flying-an-acorn","tiny-squirrel-flying-an-acorn WebP download","cute coloring pages free"],
-    altText: "Free printable coloring page: tiny-squirrel-flying-an-acorn coloring page. Cute and cozy design for kids and adults to download and print.",
+    tags: ["Squirrel in an Acorn Balloon above a Village","Printable","Free","Coloring Page","WebP"],
+    keywords: ["squirrel in an acorn balloon above a village coloring page","free printable coloring page","WebP download"],
+    altText: "A squirrel rides in the basket of an acorn-shaped balloon above small village houses.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-01",
   },
@@ -15789,15 +15789,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "tiny-squirrel-running-a-woodla-3",
     slug: "tiny-squirrel-running-a-woodla-3",
-    title: "Tiny Squirrel Running a Woodla Coloring Page 3",
+    title: "Squirrel Selling Produce at a Market Stall Coloring Page",
     category: "tiny-animal-worlds",
-    description: "Download this free printable tiny-squirrel-running-a-woodla coloring page! Perfect for kids and adults who love cute, cozy coloring scenes. High-quality WebP download.",
-    longDescription: "Dive into the adorable world of tiny-squirrel-running-a-woodla with this free printable coloring page! This high-quality WebP design is perfect for coloring enthusiasts of all ages. Whether you're a kid who loves cute animals and magical scenes, or an adult looking for a relaxing and cozy coloring session, this page has something special for everyone. Simply download, print, and start coloring! Grab your favorite pencils or markers and bring this charming scene to life.",
+    description: "A squirrel in a cap stands behind a market stall displaying vegetables, berries, and other produce.",
+    longDescription: "A squirrel in a cap stands behind a market stall displaying vegetables, berries, and other produce. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Medium",
     imageUrl: "/images/coloring/7_Tiny_Squirrel_Running_a_Woodla.webp",
-    tags: ["Tiny Squirrel Running a Woodla","Printable","Free","Coloring Page","WebP"],
-    keywords: ["tiny-squirrel-running-a-woodla coloring page","free printable tiny-squirrel-running-a-woodla","tiny-squirrel-running-a-woodla WebP download","cute coloring pages free"],
-    altText: "Free printable coloring page: tiny-squirrel-running-a-woodla coloring page. Cute and cozy design for kids and adults to download and print.",
+    tags: ["Squirrel Selling Produce at a Market Stall","Printable","Free","Coloring Page","WebP"],
+    keywords: ["squirrel selling produce at a market stall coloring page","free printable coloring page","WebP download"],
+    altText: "A squirrel in a cap stands behind a market stall displaying vegetables, berries, and other produce.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-01",
   },
@@ -24932,15 +24932,15 @@ export const coloringPages: ColoringPage[] = [
     slug: "otter-family-riverside-picnic",
     title: "Otter Family Riverside Picnic Coloring Page",
     category: "cute-animals",
-    description: "Adorable otters enjoying a family picnic by the river. Color the picnic basket, scenic riverside, and cute otter family.",
-    longDescription: "Adorable otters enjoying a family picnic by the river. Color the picnic basket, scenic riverside, and cute otter family. Perfect for kids and adults who love cute animals and cozy coloring pages. Download this free printable WebP and start coloring today!",
+    description: "An otter family shares a picnic beside the river, with cups and a basket on the ground.",
+    longDescription: "An otter family shares a picnic beside the river, with cups and a basket on the ground. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/10_otter_family_riverside_picnic.webp",
-    altText: "Otter Family Riverside Picnic coloring page - free printable WebP featuring adorable otters",
+    altText: "An otter family shares a picnic beside the river, with cups and a basket on the ground.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-05T09:19:10+08:00",
     tags: ["coloring page", "printable", "free", "otter", "cute animals", "kids", "adults"],
-    keywords: ["coloring page","printable coloring","free coloring","otter coloring","cute otter","animal coloring","WebP download"],
+    keywords: ["otter family riverside picnic coloring page","free printable coloring page","WebP download"],
   },
   {
     id: "otter-gardening-beside-cottage",
@@ -25022,15 +25022,15 @@ export const coloringPages: ColoringPage[] = [
     slug: "otter-fishing-dock-scene",
     title: "Otter Fishing Dock Scene Coloring Page",
     category: "cute-animals",
-    description: "Peaceful otters fishing from a wooden dock. Color the calm water, fishing poles, and patient otter fishermen.",
-    longDescription: "Peaceful otters fishing from a wooden dock. Color the calm water, fishing poles, and patient otter fishermen. Perfect for kids and adults who love cute animals and cozy coloring pages. Download this free printable WebP and start coloring today!",
+    description: "An otter fishes from a wooden dock, with a fishing line reaching toward the water.",
+    longDescription: "An otter fishes from a wooden dock, with a fishing line reaching toward the water. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/16_otter_fishing_dock_scene.webp",
-    altText: "Otter Fishing Dock Scene coloring page - free printable WebP featuring adorable otters",
+    altText: "An otter fishes from a wooden dock, with a fishing line reaching toward the water.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-05T09:19:10+08:00",
     tags: ["coloring page", "printable", "free", "otter", "cute animals", "kids", "adults"],
-    keywords: ["coloring page","printable coloring","free coloring","otter coloring","cute otter","animal coloring","WebP download"],
+    keywords: ["otter fishing dock scene coloring page","free printable coloring page","WebP download"],
   },
   {
     id: "otter-decorating-riverside-cot",
@@ -25097,30 +25097,30 @@ export const coloringPages: ColoringPage[] = [
     slug: "otter-reading-under-tree",
     title: "Otter Reading Under Tree Coloring Page",
     category: "bookstore-coloring",
-    description: "A peaceful otter reading under a shady tree by the river. Color the dappled sunlight, open book, and tranquil scene.",
-    longDescription: "A peaceful otter reading under a shady tree by the river. Color the dappled sunlight, open book, and tranquil scene. Perfect for kids and adults who love cute animals and cozy coloring pages. Download this free printable WebP and start coloring today!",
+    description: "An otter reads beneath a large leafy tree, with rocks and grass around the trunk.",
+    longDescription: "An otter reads beneath a large leafy tree, with rocks and grass around the trunk. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/20_otter_reading_under_tree.webp",
-    altText: "Otter Reading Under Tree coloring page - free printable WebP featuring adorable otters",
+    altText: "An otter reads beneath a large leafy tree, with rocks and grass around the trunk.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-05T09:19:10+08:00",
     tags: ["coloring page", "printable", "free", "otter", "cute animals", "kids", "adults"],
-    keywords: ["coloring page","printable coloring","free coloring","otter coloring","cute otter","animal coloring","WebP download"],
+    keywords: ["otter reading under tree coloring page","free printable coloring page","WebP download"],
   },
   {
     id: "otter-riverside-tea-table",
     slug: "otter-riverside-tea-table",
     title: "Otter Riverside Tea Table Coloring Page",
     category: "tea-party-coloring",
-    description: "Otters enjoying afternoon tea at a riverside table. Color the teapot, delicate cups, and beautiful river backdrop.",
-    longDescription: "Otters enjoying afternoon tea at a riverside table. Color the teapot, delicate cups, and beautiful river backdrop. Perfect for kids and adults who love cute animals and cozy coloring pages. Download this free printable WebP and start coloring today!",
+    description: "An otter holds a cup beside a riverside table with a teapot and additional cups.",
+    longDescription: "An otter holds a cup beside a riverside table with a teapot and additional cups. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/21_otter_riverside_tea_table.webp",
-    altText: "Otter Riverside Tea Table coloring page - free printable WebP featuring adorable otters",
+    altText: "An otter holds a cup beside a riverside table with a teapot and additional cups.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-05T09:19:10+08:00",
     tags: ["coloring page", "printable", "free", "otter", "cute animals", "kids", "adults"],
-    keywords: ["coloring page","printable coloring","free coloring","otter coloring","cute otter","animal coloring","WebP download"],
+    keywords: ["otter riverside tea table coloring page","free printable coloring page","WebP download"],
   },
   {
     id: "otter-relaxing-in-hammock",
@@ -25140,32 +25140,32 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "otter-picnic-beside-river",
     slug: "otter-picnic-beside-river",
-    title: "Otter Picnic Beside River Coloring Page",
+    title: "Otter Having a Riverside Picnic Coloring Page",
     category: "cute-animals",
-    description: "Adorable otters enjoying a family picnic by the river. Color the picnic basket, scenic riverside, and cute otter family.",
-    longDescription: "Adorable otters enjoying a family picnic by the river. Color the picnic basket, scenic riverside, and cute otter family. Perfect for kids and adults who love cute animals and cozy coloring pages. Download this free printable WebP and start coloring today!",
+    description: "One otter sits on a picnic blanket by the river beside a basket, a plate, and a bottle.",
+    longDescription: "One otter sits on a picnic blanket by the river beside a basket, a plate, and a bottle. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/23_otter_picnic_beside_river.webp",
-    altText: "Otter Picnic Beside River coloring page - free printable WebP featuring adorable otters",
+    altText: "One otter sits on a picnic blanket by the river beside a basket, a plate, and a bottle.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-05T09:19:10+08:00",
     tags: ["coloring page", "printable", "free", "otter", "cute animals", "kids", "adults"],
-    keywords: ["coloring page","printable coloring","free coloring","otter coloring","cute otter","animal coloring","WebP download"],
+    keywords: ["otter having a riverside picnic coloring page","free printable coloring page","WebP download"],
   },
   {
     id: "otter-flower-garden-scene",
     slug: "otter-flower-garden-scene",
-    title: "Otter Flower Garden Scene Coloring Page",
+    title: "Otter among Garden Flowers Coloring Page",
     category: "garden-coloring",
-    description: "Otters tending a beautiful garden beside their cozy cottage. Color the blooming flowers, vegetable patch, and happy gardener otters.",
-    longDescription: "Otters tending a beautiful garden beside their cozy cottage. Color the blooming flowers, vegetable patch, and happy gardener otters. Perfect for kids and adults who love cute animals and cozy coloring pages. Download this free printable WebP and start coloring today!",
+    description: "An otter stands among tall garden flowers and broad leaves, holding a small flower.",
+    longDescription: "An otter stands among tall garden flowers and broad leaves, holding a small flower. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/24_otter_flower_garden_scene.webp",
-    altText: "Otter Flower Garden Scene coloring page - free printable WebP featuring adorable otters",
+    altText: "An otter stands among tall garden flowers and broad leaves, holding a small flower.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-05T09:19:10+08:00",
     tags: ["coloring page", "printable", "free", "otter", "cute animals", "kids", "adults"],
-    keywords: ["coloring page","printable coloring","free coloring","otter coloring","cute otter","animal coloring","WebP download"],
+    keywords: ["otter among garden flowers coloring page","free printable coloring page","WebP download"],
   },
   {
     id: "otter-carrying-fish-basket",
@@ -25217,30 +25217,30 @@ export const coloringPages: ColoringPage[] = [
     slug: "otter-fishing-by-riverbank",
     title: "Otter Fishing By Riverbank Coloring Page",
     category: "cute-animals",
-    description: "Peaceful otters fishing from a wooden dock. Color the calm water, fishing poles, and patient otter fishermen.",
-    longDescription: "Peaceful otters fishing from a wooden dock. Color the calm water, fishing poles, and patient otter fishermen. Perfect for kids and adults who love cute animals and cozy coloring pages. Download this free printable WebP and start coloring today!",
+    description: "An otter holds a fishing rod beside reeds at the edge of the river.",
+    longDescription: "An otter holds a fishing rod beside reeds at the edge of the river. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/28_otter_fishing_by_riverbank.webp",
-    altText: "Otter Fishing By Riverbank coloring page - free printable WebP featuring adorable otters",
+    altText: "An otter holds a fishing rod beside reeds at the edge of the river.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-05T09:19:10+08:00",
     tags: ["coloring page", "printable", "free", "otter", "cute animals", "kids", "adults"],
-    keywords: ["coloring page","printable coloring","free coloring","otter coloring","cute otter","animal coloring","WebP download"],
+    keywords: ["otter fishing by riverbank coloring page","free printable coloring page","WebP download"],
   },
   {
     id: "otter-drinking-tea-on-dock",
     slug: "otter-drinking-tea-on-dock",
-    title: "Otter Drinking Tea on Dock Coloring Page",
+    title: "Otter Drinking Tea beside Reeds Coloring Page",
     category: "tea-party-coloring",
-    description: "Otters enjoying afternoon tea at a riverside table. Color the teapot, delicate cups, and beautiful river backdrop.",
-    longDescription: "Otters enjoying afternoon tea at a riverside table. Color the teapot, delicate cups, and beautiful river backdrop. Perfect for kids and adults who love cute animals and cozy coloring pages. Download this free printable WebP and start coloring today!",
+    description: "An otter holds a cup while sitting among reeds and broad leaves beside the water. There is no dock in this drawing.",
+    longDescription: "An otter holds a cup while sitting among reeds and broad leaves beside the water. There is no dock in this drawing. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/29_otter_drinking_tea_on_dock.webp",
-    altText: "Otter Drinking Tea on Dock coloring page - free printable WebP featuring adorable otters",
+    altText: "An otter holds a cup while sitting among reeds and broad leaves beside the water. There is no dock in this drawing.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-05T09:19:10+08:00",
     tags: ["coloring page", "printable", "free", "otter", "cute animals", "kids", "adults"],
-    keywords: ["coloring page","printable coloring","free coloring","otter coloring","cute otter","animal coloring","WebP download"],
+    keywords: ["otter drinking tea beside reeds coloring page","free printable coloring page","WebP download"],
   },
   {
     id: "panoramic-otter-riverside-vill",
@@ -25262,15 +25262,15 @@ export const coloringPages: ColoringPage[] = [
     slug: "otter-reading-beside-river",
     title: "Otter Reading Beside River Coloring Page",
     category: "bookstore-coloring",
-    description: "A peaceful otter reading under a shady tree by the river. Color the dappled sunlight, open book, and tranquil scene.",
-    longDescription: "A peaceful otter reading under a shady tree by the river. Color the dappled sunlight, open book, and tranquil scene. Perfect for kids and adults who love cute animals and cozy coloring pages. Download this free printable WebP and start coloring today!",
+    description: "An otter sits on a rock beside the river reading a book among reeds.",
+    longDescription: "An otter sits on a rock beside the river reading a book among reeds. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/30_otter_reading_beside_river.webp",
-    altText: "Otter Reading Beside River coloring page - free printable WebP featuring adorable otters",
+    altText: "An otter sits on a rock beside the river reading a book among reeds.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-05T09:19:10+08:00",
     tags: ["coloring page", "printable", "free", "otter", "cute animals", "kids", "adults"],
-    keywords: ["coloring page","printable coloring","free coloring","otter coloring","cute otter","animal coloring","WebP download"],
+    keywords: ["otter reading beside river coloring page","free printable coloring page","WebP download"],
   },
   {
     id: "otter-sunset-dock-scene",
@@ -25382,13 +25382,13 @@ export const coloringPages: ColoringPage[] = [
     slug: "raccoon-fresh-bread-booth",
     title: "Raccoon Fresh Bread Booth Coloring Page",
     category: "bakery-coloring",
-    description: "Adorable raccoon coloring page featuring a charming market scene. Perfect for kids and adults who love cute woodland animals and cozy market adventures.",
-    longDescription: "Adorable raccoon coloring page featuring a charming market scene. Color the market stalls, fresh produce, and busy raccoon shoppers. Perfect for kids and adults who love cute animals and cozy coloring pages. Download this free printable WebP and start coloring today!",
+    description: "A raccoon stands behind a Fresh Bread booth with rows of loaves and baked goods.",
+    longDescription: "A raccoon stands behind a Fresh Bread booth with rows of loaves and baked goods. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/10_raccoon_fresh_bread_booth.webp",
     tags: ["coloring page", "printable", "free", "raccoon", "cute animals", "kids", "adults", "market"],
-    keywords: ["coloring page","printable coloring","free coloring","raccoon coloring","cute raccoon","animal coloring","WebP download","market coloring"],
-    altText: "Raccoon Fresh Bread Booth coloring page - free printable WebP featuring adorable raccoons at a market",
+    keywords: ["raccoon fresh bread booth coloring page","free printable coloring page","WebP download"],
+    altText: "A raccoon stands behind a Fresh Bread booth with rows of loaves and baked goods.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-05T17:12:55+08:00",
   },
@@ -25397,13 +25397,13 @@ export const coloringPages: ColoringPage[] = [
     slug: "raccoon-pumpkin-market",
     title: "Raccoon Pumpkin Market Coloring Page",
     category: "cozy-coloring",
-    description: "Adorable raccoon coloring page featuring a charming market scene. Perfect for kids and adults who love cute woodland animals and cozy market adventures.",
-    longDescription: "Adorable raccoon coloring page featuring a charming market scene. Color the market stalls, fresh produce, and busy raccoon shoppers. Perfect for kids and adults who love cute animals and cozy coloring pages. Download this free printable WebP and start coloring today!",
+    description: "A raccoon sits among pumpkins, holding a small pumpkin at a round table.",
+    longDescription: "A raccoon sits among pumpkins, holding a small pumpkin at a round table. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/11_raccoon_pumpkin_market.webp",
     tags: ["coloring page", "printable", "free", "raccoon", "cute animals", "kids", "adults", "market"],
-    keywords: ["coloring page","printable coloring","free coloring","raccoon coloring","cute raccoon","animal coloring","WebP download","market coloring"],
-    altText: "Raccoon Pumpkin Market coloring page - free printable WebP featuring adorable raccoons at a market",
+    keywords: ["raccoon pumpkin market coloring page","free printable coloring page","WebP download"],
+    altText: "A raccoon sits among pumpkins, holding a small pumpkin at a round table.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-05T17:12:55+08:00",
   },
@@ -25832,13 +25832,13 @@ export const coloringPages: ColoringPage[] = [
     slug: "squirrel-selling-handmade-craf",
     title: "Squirrel Selling Handmade Crafts Coloring Page",
     category: "cute-animals",
-    description: "Adorable squirrel coloring page featuring a charming woodland scene. Perfect for kids and adults who love cute animals and cozy forest adventures.",
-    longDescription: "Adorable squirrel coloring page featuring a charming woodland scene. Color the acorns, treehouses, and busy squirrel friends. Perfect for kids and adults who love cute animals and cozy coloring pages. Download this free printable WebP and start coloring today!",
+    description: "A squirrel stands behind a Handmade Crafts counter displaying small jars, boxes, and decorative objects.",
+    longDescription: "A squirrel stands behind a Handmade Crafts counter displaying small jars, boxes, and decorative objects. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/10_squirrel_selling_handmade_craf.webp",
     tags: ["coloring page", "printable", "free", "squirrel", "cute animals", "kids", "adults", "woodland"],
-    keywords: ["coloring page","printable coloring","free coloring","squirrel coloring","cute squirrel","animal coloring","WebP download","woodland coloring"],
-    altText: "Squirrel Selling Handmade Crafts coloring page - free printable WebP featuring adorable squirrels in a woodland scene",
+    keywords: ["squirrel selling handmade crafts coloring page","free printable coloring page","WebP download"],
+    altText: "A squirrel stands behind a Handmade Crafts counter displaying small jars, boxes, and decorative objects.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-06T16:12:42+08:00",
   },
@@ -25847,13 +25847,13 @@ export const coloringPages: ColoringPage[] = [
     slug: "squirrel-flower-market",
     title: "Squirrel Flower Market Coloring Page",
     category: "garden-coloring",
-    description: "Adorable squirrel coloring page featuring a charming woodland scene. Perfect for kids and adults who love cute animals and cozy forest adventures.",
-    longDescription: "Adorable squirrel coloring page featuring a charming woodland scene. Color the acorns, treehouses, and busy squirrel friends. Perfect for kids and adults who love cute animals and cozy coloring pages. Download this free printable WebP and start coloring today!",
+    description: "A squirrel holds flowers beside large buckets of blooms at a flower market.",
+    longDescription: "A squirrel holds flowers beside large buckets of blooms at a flower market. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/11_squirrel_flower_market.webp",
     tags: ["coloring page", "printable", "free", "squirrel", "cute animals", "kids", "adults", "woodland"],
-    keywords: ["coloring page","printable coloring","free coloring","squirrel coloring","cute squirrel","animal coloring","WebP download","woodland coloring"],
-    altText: "Squirrel Flower Market coloring page - free printable WebP featuring adorable squirrels in a woodland scene",
+    keywords: ["squirrel flower market coloring page","free printable coloring page","WebP download"],
+    altText: "A squirrel holds flowers beside large buckets of blooms at a flower market.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-06T16:12:42+08:00",
   },
@@ -29775,15 +29775,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "owl-sharing-books-with-friends-1",
     slug: "owl-sharing-books-with-friends-1",
-    title: "Owl Sharing Books With Friends Coloring Page",
+    title: "Owl Reading Beside Stacked Books Coloring Page",
     category: "bookstore-coloring",
-    description: "Adorable coloring page featuring owl sharing books with friends 1. Perfect for kids and adults who love cute owls and cozy scenes.",
-    longDescription: "Adorable coloring page featuring owl sharing books with friends 1. Perfect for kids and adults who love cute owls and cozy scenes. Color the charming scene with cozy details. Perfect for kids and adults who love cozy coloring pages. Download this free printable WebP and start coloring today!",
+    description: "An owl holds an open book beside a stack of books. No other animals appear in this illustration.",
+    longDescription: "An owl holds an open book beside a stack of books. No other animals appear in this illustration. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/22_Owl_sharing_books_with_friends.webp",
     tags: ["coloring page","printable","free","owl","cute animals","kids","adults"],
-    keywords: ["coloring page","printable coloring","free coloring","owl coloring","cute owl","WebP download"],
-    altText: "Owl Sharing Books With Friends Coloring Page - free printable WebP featuring adorable owl",
+    keywords: ["owl reading beside stacked books coloring page","free printable coloring page","WebP download"],
+    altText: "An owl holds an open book beside a stack of books. No other animals appear in this illustration.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-12T08:00:00+08:00",
   },
@@ -30270,15 +30270,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "rabbit-enjoying-tea-beside-a",
     slug: "rabbit-enjoying-tea-beside-a",
-    title: "Rabbit Enjoying Tea Beside A Coloring Page",
+    title: "Rabbit Having Tea Beside a Cottage Coloring Page",
     category: "tea-party-scenes",
-    description: "Adorable coloring page featuring rabbit enjoying tea beside a. Perfect for kids and adults who love cute rabbits and cozy scenes.",
-    longDescription: "Adorable coloring page featuring rabbit enjoying tea beside a. Perfect for kids and adults who love cute rabbits and cozy scenes. Color the charming scene with cozy details. Perfect for kids and adults who love cozy coloring pages. Download this free printable WebP and start coloring today!",
+    description: "A rabbit sits in a chair beside a small table with a teapot and cup, outside a cottage.",
+    longDescription: "A rabbit sits in a chair beside a small table with a teapot and cup, outside a cottage. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/25_Rabbit_enjoying_tea_beside_a_c.webp",
     tags: ["coloring page","printable","free","rabbit","cute animals","kids","adults"],
-    keywords: ["coloring page","printable coloring","free coloring","rabbit coloring","cute rabbit","WebP download"],
-    altText: "Rabbit Enjoying Tea Beside A Coloring Page - free printable WebP featuring adorable rabbit",
+    keywords: ["rabbit having tea beside a cottage coloring page","free printable coloring page","WebP download"],
+    altText: "A rabbit sits in a chair beside a small table with a teapot and cup, outside a cottage.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-12T08:00:00+08:00",
   },
@@ -30405,15 +30405,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "rabbit-enjoying-tea-beside-a-1",
     slug: "rabbit-enjoying-tea-beside-a-1",
-    title: "Rabbit Enjoying Tea Beside A Coloring Page",
+    title: "Rabbit Having Tea Beside a Greenhouse Coloring Page",
     category: "tea-party-scenes",
-    description: "Adorable coloring page featuring rabbit enjoying tea beside a 1. Perfect for kids and adults who love cute rabbits and cozy scenes.",
-    longDescription: "Adorable coloring page featuring rabbit enjoying tea beside a 1. Perfect for kids and adults who love cute rabbits and cozy scenes. Color the charming scene with cozy details. Perfect for kids and adults who love cozy coloring pages. Download this free printable WebP and start coloring today!",
+    description: "A rabbit holds a cup beside a glass greenhouse surrounded by flowers and leafy plants.",
+    longDescription: "A rabbit holds a cup beside a glass greenhouse surrounded by flowers and leafy plants. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/5_Rabbit_enjoying_tea_beside_a_g.webp",
     tags: ["coloring page","printable","free","rabbit","cute animals","kids","adults"],
-    keywords: ["coloring page","printable coloring","free coloring","rabbit coloring","cute rabbit","WebP download"],
-    altText: "Rabbit Enjoying Tea Beside A Coloring Page - free printable WebP featuring adorable rabbit",
+    keywords: ["rabbit having tea beside a greenhouse coloring page","free printable coloring page","WebP download"],
+    altText: "A rabbit holds a cup beside a glass greenhouse surrounded by flowers and leafy plants.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-12T08:00:00+08:00",
   },
@@ -30960,15 +30960,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "11-animal-mail-carrier-delivering",
     slug: "11-animal-mail-carrier-delivering",
-    title: "Animal Mail Carrier Delivering Coloring Page",
+    title: "Animal Mail Carrier in a Rainy Village Coloring Page",
     category: "tiny-animal-worlds",
-    description: "Adorable coloring page featuring animal mail carrier delivering. Perfect for kids and adults who love cute tiny animal worlds and cozy village scenes.",
-    longDescription: "Adorable coloring page featuring animal mail carrier delivering. Perfect for kids and adults who love cute tiny animal worlds and cozy village scenes. Color the charming scene with cozy details. Perfect for kids and adults who love cozy coloring pages. Download this free printable WebP and start coloring today!",
+    description: "A long-eared mail carrier walks through a village carrying a letter and an umbrella in the rain.",
+    longDescription: "A long-eared mail carrier walks through a village carrying a letter and an umbrella in the rain. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/11_Animal_mail_carrier_delivering.webp",
     tags: ["coloring page","printable","free","tiny animals","cute animals","village","kids","adults"],
-    keywords: ["coloring page","printable coloring","free coloring","tiny animal","village coloring","WebP download"],
-    altText: "Animal Mail Carrier Delivering Coloring Page - free printable WebP featuring adorable tiny animal village scene",
+    keywords: ["animal mail carrier in a rainy village coloring page","free printable coloring page","WebP download"],
+    altText: "A long-eared mail carrier walks through a village carrying a letter and an umbrella in the rain.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-14T08:00:00+08:00",
   },
@@ -31080,15 +31080,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "15-animal-mail-carrier-delivering",
     slug: "15-animal-mail-carrier-delivering",
-    title: "Animal Mail Carrier Delivering Coloring Page",
+    title: "Animal Mail Carrier at a Village Celebration Coloring Page",
     category: "tiny-animal-worlds",
-    description: "Adorable coloring page featuring animal mail carrier delivering. Perfect for kids and adults who love cute tiny animal worlds and cozy village scenes.",
-    longDescription: "Adorable coloring page featuring animal mail carrier delivering. Perfect for kids and adults who love cute tiny animal worlds and cozy village scenes. Color the charming scene with cozy details. Perfect for kids and adults who love cozy coloring pages. Download this free printable WebP and start coloring today!",
+    description: "An animal mail carrier carries letters beside a decorated village Christmas tree and a circular fountain.",
+    longDescription: "An animal mail carrier carries letters beside a decorated village Christmas tree and a circular fountain. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/15_Animal_mail_carrier_delivering.webp",
     tags: ["coloring page","printable","free","tiny animals","cute animals","village","kids","adults"],
-    keywords: ["coloring page","printable coloring","free coloring","tiny animal","village coloring","WebP download"],
-    altText: "Animal Mail Carrier Delivering Coloring Page - free printable WebP featuring adorable tiny animal village scene",
+    keywords: ["animal mail carrier at a village celebration coloring page","free printable coloring page","WebP download"],
+    altText: "An animal mail carrier carries letters beside a decorated village Christmas tree and a circular fountain.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-14T08:00:00+08:00",
   },
@@ -31980,15 +31980,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "15-adorable-squirrel-decorating-a",
     slug: "15-adorable-squirrel-decorating-a",
-    title: "Adorable Squirrel Decorating A Coloring Page",
+    title: "Squirrel at a Toy Display Coloring Page",
     category: "tiny-animal-worlds",
-    description: "Adorable coloring page featuring adorable squirrel decorating a. Perfect for kids and adults who love cute tiny animal worlds and cozy village scenes.",
-    longDescription: "Adorable coloring page featuring adorable squirrel decorating a. Perfect for kids and adults who love cute tiny animal worlds and cozy village scenes. Color the charming scene with cozy details. Perfect for kids and adults who love cozy coloring pages. Download this free printable WebP and start coloring today!",
+    description: "A squirrel stands at a decorated display filled with toy trains, teddy bears, and small houses.",
+    longDescription: "A squirrel stands at a decorated display filled with toy trains, teddy bears, and small houses. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/15_Adorable_squirrel_decorating_a.webp",
     tags: ["coloring page","printable","free","tiny animals","cute animals","village","kids","adults"],
-    keywords: ["coloring page","printable coloring","free coloring","tiny animal","village coloring","WebP download"],
-    altText: "Adorable Squirrel Decorating A Coloring Page - free printable WebP featuring adorable tiny animal village scene",
+    keywords: ["squirrel at a toy display coloring page","free printable coloring page","WebP download"],
+    altText: "A squirrel stands at a decorated display filled with toy trains, teddy bears, and small houses.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-15T08:00:00+08:00",
   },
@@ -32490,15 +32490,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "3-adorable-squirrel-decorating-a",
     slug: "3-adorable-squirrel-decorating-a",
-    title: "Adorable Squirrel Decorating A Coloring Page",
+    title: "Squirrel Arranging a Dollhouse Coloring Page",
     category: "tiny-animal-worlds",
-    description: "Adorable coloring page featuring adorable squirrel decorating a. Perfect for kids and adults who love cute tiny animal worlds and cozy village scenes.",
-    longDescription: "Adorable coloring page featuring adorable squirrel decorating a. Perfect for kids and adults who love cute tiny animal worlds and cozy village scenes. Color the charming scene with cozy details. Perfect for kids and adults who love cozy coloring pages. Download this free printable WebP and start coloring today!",
+    description: "A squirrel reaches toward a two-story dollhouse with small furniture and a pitched roof.",
+    longDescription: "A squirrel reaches toward a two-story dollhouse with small furniture and a pitched roof. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/3_Adorable_squirrel_decorating_a.webp",
     tags: ["coloring page","printable","free","tiny animals","cute animals","village","kids","adults"],
-    keywords: ["coloring page","printable coloring","free coloring","tiny animal","village coloring","WebP download"],
-    altText: "Adorable Squirrel Decorating A Coloring Page - free printable WebP featuring adorable tiny animal village scene",
+    keywords: ["squirrel arranging a dollhouse coloring page","free printable coloring page","WebP download"],
+    altText: "A squirrel reaches toward a two-story dollhouse with small furniture and a pitched roof.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-15T08:00:00+08:00",
   },
@@ -34410,15 +34410,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "11-cute-bunny-arranging-candy-jar",
     slug: "11-cute-bunny-arranging-candy-jar",
-    title: "Cute Bunny Arranging Candy Jar Coloring Page",
+    title: "Bunny at a Candy Jar Stand Coloring Page",
     category: "tiny-animal-worlds",
-    description: "Adorable coloring page featuring cute bunny arranging candy jar. Perfect for kids and adults who love cute tiny animal worlds and cozy village scenes.",
-    longDescription: "Adorable coloring page featuring cute bunny arranging candy jar. Color the charming scene with cozy details. Download this free printable WebP and start coloring today!",
+    description: "A bunny stands beside a small outdoor counter topped with jars of candy.",
+    longDescription: "A bunny stands beside a small outdoor counter topped with jars of candy. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/11_Cute_bunny_arranging_candy_jar.webp",
     tags: ["coloring page","printable","free","tiny animals","cute animals","village","kids","adults"],
-    keywords: ["coloring page","printable coloring","free coloring","tiny animal","village coloring","WebP download"],
-    altText: "Cute Bunny Arranging Candy Jar Coloring Page - free printable WebP featuring adorable tiny animal village scene",
+    keywords: ["bunny at a candy jar stand coloring page","free printable coloring page","WebP download"],
+    altText: "A bunny stands beside a small outdoor counter topped with jars of candy.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-18T08:00:00+08:00",
   },
@@ -34875,15 +34875,15 @@ export const coloringPages: ColoringPage[] = [
   {
     id: "29-cute-bunny-arranging-candy-jar",
     slug: "29-cute-bunny-arranging-candy-jar",
-    title: "Cute Bunny Arranging Candy Jar Coloring Page",
+    title: "Bunny Arranging Candy Jars in a Shop Coloring Page",
     category: "tiny-animal-worlds",
-    description: "Adorable coloring page featuring cute bunny arranging candy jar. Perfect for kids and adults who love cute tiny animal worlds and cozy village scenes.",
-    longDescription: "Adorable coloring page featuring cute bunny arranging candy jar. Color the charming scene with cozy details. Download this free printable WebP and start coloring today!",
+    description: "A bunny reaches toward a shelf of candy jars inside a shop with wooden shelves and a counter.",
+    longDescription: "A bunny reaches toward a shelf of candy jars inside a shop with wooden shelves and a counter. The download is a WebP image. Use Fit to Page on US Letter or A4 paper, and check the preview before printing.",
     difficulty: "Easy",
     imageUrl: "/images/coloring/29_Cute_bunny_arranging_candy_jar.webp",
     tags: ["coloring page","printable","free","tiny animals","cute animals","village","kids","adults"],
-    keywords: ["coloring page","printable coloring","free coloring","tiny animal","village coloring","WebP download"],
-    altText: "Cute Bunny Arranging Candy Jar Coloring Page - free printable WebP featuring adorable tiny animal village scene",
+    keywords: ["bunny arranging candy jars in a shop coloring page","free printable coloring page","WebP download"],
+    altText: "A bunny reaches toward a shelf of candy jars inside a shop with wooden shelves and a counter.",
     updatedAt: "2026-10-21",
     createdAt: "2026-06-18T08:00:00+08:00",
   },

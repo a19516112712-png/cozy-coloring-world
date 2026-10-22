@@ -1,0 +1,96 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "http": 200,
+      "url": "/coloring/cat-tea-room-with-pastries",
+      "title": "Bunny Enjoying Tea and Pastries Coloring Page | WebP Download | Tiny Animal Worlds",
+      "h1": "Bunny Enjoying Tea and Pastries Coloring Page — Free Printable Coloring Page",
+      "robots": "index, follow",
+      "ads": true,
+      "downloadButtons": [
+        "Download WebP"
+      ],
+      "bearFooter": false
+    },
+    {
+      "http": 200,
+      "url": "/coloring/pie-cooling-on-windowsill",
+      "title": "Bear Camping Beside a Forest Tent Coloring Page | WebP Download | Tiny Animal Worlds",
+      "h1": "Bear Camping Beside a Forest Tent Coloring Page — Free Printable Coloring Page",
+      "robots": "index, follow",
+      "ads": true,
+      "downloadButtons": [
+        "Download WebP"
+      ],
+      "bearFooter": false
+    },
+    {
+      "http": 200,
+      "url": "/coloring/afternoon-tea-tray",
+      "title": "Bear Camping Beside a Forest Tent Coloring Page | WebP Download | Tiny Animal Worlds",
+      "h1": "Bear Camping Beside a Forest Tent Coloring Page — Free Printable Coloring Page",
+      "robots": "index, follow",
+      "ads": true,
+      "downloadButtons": [
+        "Download WebP"
+      ],
+      "bearFooter": false
+    },
+    {
+      "http": 200,
+      "url": "/coloring/autumn-bakery-shop",
+      "title": "Autumn Bakery Shop Coloring Page | Artwork Unavailable | Tiny Animal Worlds",
+      "h1": "Autumn Bakery Shop Coloring Page — Artwork Unavailable",
+      "robots": "index, follow",
+      "ads": false,
+      "downloadButtons": [],
+      "bearFooter": false
+    },
+    {
+      "http": 200,
+      "url": "/blog/tiny-mouse-coloring-pages",
+      "title": "Tiny Mouse Coloring Pages: Free Printable Mouse Village and Cottage Scenes | Tiny Animal Worlds",
+      "h1": "Tiny Mouse Coloring Pages: Free Printable Mouse Village and Cottage Scenes",
+      "robots": "index, follow",
+      "ads": true,
+      "downloadButtons": [],
+      "bearFooter": false
+    },
+    {
+      "http": 200,
+      "url": "/word-search/owl-forest-life-word-search",
+      "title": "Owl Forest Life Easy Word Search — 12 Words | Free Printable | Tiny Animal Worlds",
+      "h1": "Owl Forest Life Easy Word Search — 12 Words",
+      "robots": "noindex, follow",
+      "ads": false,
+      "downloadButtons": [],
+      "bearFooter": false
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/placeholder-blog.svg?qa=final",
+      "status": "PASS",
+      "width": 800,
+      "height": 450
+    },
+    {
+      "src": "/favicon.ico?qa=final",
+      "status": "PASS",
+      "width": 16,
+      "height": 16
+    }
+  ],
+  "externalNetwork": "Third-party ad/analytics requests blocked; external account configuration NOT RUN",
+  "initialAttempts": [
+    {
+      "status": "FAIL",
+      "reason": "测试代码曾误写 pie-cooling-windowsill，真实保留的 slug 是 pie-cooling-on-windowsill；已按实际 slug 复测，未新增重定向。"
+    },
+    {
+      "status": "FAIL",
+      "reason": "原 favicon URL 的早期 Image.decode/Fetch 曾失败；同文件 HTTP 200，带新查询参数的直接 Image.decode 和 Blob decode 均 PASS。未修改图标文件，早期失败原因未最终定位。"
+    }
+  ]
+}

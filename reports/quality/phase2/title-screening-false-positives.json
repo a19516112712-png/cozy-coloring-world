@@ -1,0 +1,66 @@
+{
+  "note": "词典筛查不是验收错误。5个A类已按证据修复的标题仍被词典标记，另有1个新出现的常见复数词误报；不为清空筛查器而改成不准确的标题。",
+  "freshScreenedCandidates": 360,
+  "records": [
+    {
+      "url": "/coloring/cute-bunny-strawberry-farm-col",
+      "title": "Bunny Family Picking Strawberries Coloring Page",
+      "imageUrl": "/images/coloring/21_Cute_bunny_strawberry_farm_col.webp",
+      "reasons": [
+        "末尾词不在本机英语词典中；可能残缺，也可能是专有词或词形，需审核"
+      ],
+      "classification": "C",
+      "decision": "保留有原图证据的 Cookies/Pastries/Strawberries 等普通词形，以及占位标题中的 Sleepover；这不是截断词证据。"
+    },
+    {
+      "url": "/coloring/cat-tea-room-with-pastries",
+      "title": "Bunny Enjoying Tea and Pastries Coloring Page",
+      "imageUrl": "/images/coloring/26_cat_tea_room_with_pastries.webp",
+      "reasons": [
+        "末尾词不在本机英语词典中；可能残缺，也可能是专有词或词形，需审核"
+      ],
+      "classification": "A",
+      "decision": "保留有原图证据的 Cookies/Pastries/Strawberries 等普通词形，以及占位标题中的 Sleepover；这不是截断词证据。"
+    },
+    {
+      "url": "/coloring/bear-baking-cookies-prin",
+      "title": "Bear Baking Cookies Coloring Page",
+      "imageUrl": "/images/coloring/28_cute_bear_baking_cookies__prin.webp",
+      "reasons": [
+        "末尾词不在本机英语词典中；可能残缺，也可能是专有词或词形，需审核"
+      ],
+      "classification": "A",
+      "decision": "保留有原图证据的 Cookies/Pastries/Strawberries 等普通词形，以及占位标题中的 Sleepover；这不是截断词证据。"
+    },
+    {
+      "url": "/coloring/bakery-kitchen-cakes-co",
+      "title": "Bakery Kitchen with Cakes and Cookies Coloring Page",
+      "imageUrl": "/images/coloring/33_cozy_bakery_kitchen__cakes__co.webp",
+      "reasons": [
+        "末尾词不在本机英语词典中；可能残缺，也可能是专有词或词形，需审核"
+      ],
+      "classification": "A",
+      "decision": "保留有原图证据的 Cookies/Pastries/Strawberries 等普通词形，以及占位标题中的 Sleepover；这不是截断词证据。"
+    },
+    {
+      "url": "/coloring/frog-bakery-with-cupcakes-and",
+      "title": "Frog Bakery with Cupcakes and Pastries Coloring Page",
+      "imageUrl": "/images/coloring/29_frog_bakery_with_cupcakes_and_.webp",
+      "reasons": [
+        "末尾词不在本机英语词典中；可能残缺，也可能是专有词或词形，需审核"
+      ],
+      "classification": "A",
+      "decision": "保留有原图证据的 Cookies/Pastries/Strawberries 等普通词形，以及占位标题中的 Sleepover；这不是截断词证据。"
+    },
+    {
+      "url": "/coloring/kawaii-sleepover",
+      "title": "Kawaii Sleepover Coloring Page",
+      "imageUrl": "/images/coloring/kawaii-sleepover.svg",
+      "reasons": [
+        "末尾词不在本机英语词典中；可能残缺，也可能是专有词或词形，需审核"
+      ],
+      "classification": "A",
+      "decision": "保留有原图证据的 Cookies/Pastries/Strawberries 等普通词形，以及占位标题中的 Sleepover；这不是截断词证据。"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+### Result
+{"images":[{"src":"/images/placeholder-blog.svg","status":"PASS","width":800,"height":450},{"src":"/favicon.ico","status":"FAIL","error":"EncodingError: The source image cannot be decoded.","complete":true,"width":0,"height":0}]}
+### Ran Playwright code
+```js
+await (async (page) => { const images=await page.evaluate(async()=>{const results=[];for(const src of ["/images/placeholder-blog.svg","/favicon.ico"]){const i=new Image();i.src=src;try{await i.decode();results.push({src,status:"PASS",width:i.naturalWidth,height:i.naturalHeight})}catch(e){results.push({src,status:"FAIL",error:String(e),complete:i.complete,width:i.naturalWidth,height:i.naturalHeight})}}return results});return {images}; })(page);
+```

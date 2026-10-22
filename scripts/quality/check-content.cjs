@@ -1,5 +1,7 @@
 const { load, root }=require('./load-project.cjs');
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
+const reportDir=process.env.QUALITY_REPORT_DIR?path.resolve(root,process.env.QUALITY_REPORT_DIR):path.join(root,'reports/quality');
+fs.mkdirSync(reportDir,{recursive:true});
 const { execFileSync }=require('node:child_process');
 const ts=require('typescript');
 const baselineCommit='25eceadb';
@@ -62,5 +64,5 @@ const lists=new Map();for(const ws of puzzles){const key=normalizeWordSearchWord
 const duplicates=[...lists.values()].filter(v=>v.length>1);
 const inheritedNoindex=puzzles.filter(p=>!wsCatalog.isIndexableWordSearch(p.slug)).map(p=>({url:'/word-search/'+p.slug,reason:'整改前已存在的词表/意图筛选；本次冻结原集合，未扩大 noindex',wordListKey:wsCatalog.getWordSearchWordListKey(p),title:p.title,theme:p.theme}));
 const summary={coloring:coloring.length,wordSearch:puzzles.length,blogs:load('data/blogPosts.ts').blogPosts.length,realPuzzlesPassed:puzzleResults.filter(r=>r.status==='PASS').length,wordPlacements:puzzleResults.reduce((s,r)=>s+(r.words||0),0),deterministicRuns:puzzles.length*2,inheritedWordSearchNoindex:inheritedNoindex.length,coloringIndexEligible:catalog.indexableColoringPages.length,wordSearchIndexEligible:wsCatalog.indexableWordSearches.length,duplicateWordListGroups:duplicates.length,semanticReviewCandidates:review.length,titleReviewCandidates:titleReview.length,changedColoringRecords:changes.filter(c=>c.type==='coloring').length,changedWordSearchRecords:changes.filter(c=>c.type==='wordSearch').length,changedColoringTitles:changes.filter(c=>c.type==='coloring'&&c.beforeTitle!==c.afterTitle).length,knownIssues:knownIssues.length,errors:errors.length};
-for(const [name,value] of Object.entries({'content-validation':{summary,errors,knownIssues,puzzleResults,algorithmChecks,duplicates},'data-changes':changes,'word-search-review':review,'title-review':titleReview,'inherited-noindex-review':inheritedNoindex}))fs.writeFileSync(path.join(root,'reports/quality/'+name+'.json'),JSON.stringify(value,null,2)+'\n');
+for(const [name,value] of Object.entries({'content-validation':{summary,errors,knownIssues,puzzleResults,algorithmChecks,duplicates},'data-changes':changes,'word-search-review':review,'title-review':titleReview,'inherited-noindex-review':inheritedNoindex}))fs.writeFileSync(path.join(reportDir,name+'.json'),JSON.stringify(value,null,2)+'\n');
 console.log(JSON.stringify(summary,null,2));if(errors.length){console.error(errors.slice(0,25));process.exitCode=1}

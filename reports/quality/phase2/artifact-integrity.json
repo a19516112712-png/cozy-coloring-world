@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "jsonReportsParsed": 36,
+  "localDocumentLinksChecked": 29,
+  "pdfSourceHashUnchanged": "82bdee58b3598d0637ccb4ef7f89fbab08d0986fa45e3c01b5d044a4fc9da6cc",
+  "pdfCandidateHash": "3974e6d9c0f71e955825479633c2a8a885901220009f5d206643aafe2958d87e",
+  "originalUserTsconfigCacheRestored": true,
+  "cacheSha256": "930f7ac8b2397e8f9bc3009abdc0c2fbb034d4a29c307c71ee184a3ccc27fb6c",
+  "noRemoteOperations": "No push, merge, deploy, domain or Cloudflare setting change, or remote PDF replacement"
+}

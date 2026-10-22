@@ -1,0 +1,101 @@
+[
+  {
+    "url": "/blog/adorable-rabbit-coloring-pages",
+    "file": "app/blog/adorable-rabbit-coloring-pages/page.tsx",
+    "changes": [
+      "移除错套的 bear 文案及硬编码 180+/15 分类数量；替换为准确的共享浏览/打印说明",
+      "RelatedArticles currentSlug 改为本页 slug"
+    ],
+    "catalogAdded": false,
+    "sitemapAdded": false,
+    "editorialSceneReview": "仍需逐幅核对正文所称的场景，不自动提升为目录内容"
+  },
+  {
+    "url": "/blog/autumn-fall-coloring-pages",
+    "file": "app/blog/autumn-fall-coloring-pages/page.tsx",
+    "changes": [
+      "移除错套的 bear 文案及硬编码 180+/15 分类数量；替换为准确的共享浏览/打印说明",
+      "RelatedArticles currentSlug 改为本页 slug"
+    ],
+    "catalogAdded": false,
+    "sitemapAdded": false,
+    "editorialSceneReview": "仍需逐幅核对正文所称的场景，不自动提升为目录内容"
+  },
+  {
+    "url": "/blog/cozy-interior-coloring-pages",
+    "file": "app/blog/cozy-interior-coloring-pages/page.tsx",
+    "changes": [
+      "移除错套的 bear 文案及硬编码 180+/15 分类数量；替换为准确的共享浏览/打印说明",
+      "RelatedArticles currentSlug 改为本页 slug"
+    ],
+    "catalogAdded": false,
+    "sitemapAdded": false,
+    "editorialSceneReview": "仍需逐幅核对正文所称的场景，不自动提升为目录内容"
+  },
+  {
+    "url": "/blog/cozy-shop-coloring-pages",
+    "file": "app/blog/cozy-shop-coloring-pages/page.tsx",
+    "changes": [
+      "移除错套的 bear 文案及硬编码 180+/15 分类数量；替换为准确的共享浏览/打印说明",
+      "RelatedArticles currentSlug 改为本页 slug"
+    ],
+    "catalogAdded": false,
+    "sitemapAdded": false,
+    "editorialSceneReview": "仍需逐幅核对正文所称的场景，不自动提升为目录内容"
+  },
+  {
+    "url": "/blog/cute-squirrel-hedgehog-coloring-pages",
+    "file": "app/blog/cute-squirrel-hedgehog-coloring-pages/page.tsx",
+    "changes": [
+      "移除错套的 bear 文案及硬编码 180+/15 分类数量；替换为准确的共享浏览/打印说明",
+      "RelatedArticles currentSlug 改为本页 slug"
+    ],
+    "catalogAdded": false,
+    "sitemapAdded": false,
+    "editorialSceneReview": "仍需逐幅核对正文所称的场景，不自动提升为目录内容"
+  },
+  {
+    "url": "/blog/duck-otter-coloring-pages",
+    "file": "app/blog/duck-otter-coloring-pages/page.tsx",
+    "changes": [
+      "移除错套的 bear 文案及硬编码 180+/15 分类数量；替换为准确的共享浏览/打印说明",
+      "RelatedArticles currentSlug 改为本页 slug"
+    ],
+    "catalogAdded": false,
+    "sitemapAdded": false,
+    "editorialSceneReview": "仍需逐幅核对正文所称的场景，不自动提升为目录内容"
+  },
+  {
+    "url": "/blog/spring-flower-garden-coloring-pages",
+    "file": "app/blog/spring-flower-garden-coloring-pages/page.tsx",
+    "changes": [
+      "移除错套的 bear 文案及硬编码 180+/15 分类数量；替换为准确的共享浏览/打印说明",
+      "RelatedArticles currentSlug 改为本页 slug"
+    ],
+    "catalogAdded": false,
+    "sitemapAdded": false,
+    "editorialSceneReview": "仍需逐幅核对正文所称的场景，不自动提升为目录内容"
+  },
+  {
+    "url": "/blog/tiny-mouse-coloring-pages",
+    "file": "app/blog/tiny-mouse-coloring-pages/page.tsx",
+    "changes": [
+      "移除错套的 bear 文案及硬编码 180+/15 分类数量；替换为准确的共享浏览/打印说明",
+      "RelatedArticles currentSlug 改为本页 slug"
+    ],
+    "catalogAdded": false,
+    "sitemapAdded": false,
+    "editorialSceneReview": "仍需逐幅核对正文所称的场景，不自动提升为目录内容"
+  },
+  {
+    "url": "/blog/woodland-animal-coloring-pages",
+    "file": "app/blog/woodland-animal-coloring-pages/page.tsx",
+    "changes": [
+      "移除错套的 bear 文案及硬编码 180+/15 分类数量；替换为准确的共享浏览/打印说明",
+      "RelatedArticles currentSlug 改为本页 slug"
+    ],
+    "catalogAdded": false,
+    "sitemapAdded": false,
+    "editorialSceneReview": "仍需逐幅核对正文所称的场景，不自动提升为目录内容"
+  }
+]

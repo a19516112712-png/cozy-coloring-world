@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "sourceReview": "worktree-review.json",
+  "untrackedInventoryCount": 189,
+  "trackedModified": [
+    "PROJECT_STATUS.md",
+    "app/blog/adorable-rabbit-coloring-pages/page.tsx",
+    "app/blog/autumn-fall-coloring-pages/page.tsx",
+    "app/blog/cozy-interior-coloring-pages/page.tsx",
+    "app/blog/cozy-shop-coloring-pages/page.tsx",
+    "app/blog/cute-squirrel-hedgehog-coloring-pages/page.tsx",
+    "app/blog/duck-otter-coloring-pages/page.tsx",
+    "app/blog/spring-flower-garden-coloring-pages/page.tsx",
+    "app/blog/tiny-mouse-coloring-pages/page.tsx",
+    "app/blog/woodland-animal-coloring-pages/page.tsx",
+    "data/coloring-pages.ts",
+    "data/wordSearches.ts",
+    "scripts/quality/check-assets.cjs",
+    "scripts/quality/check-content.cjs",
+    "scripts/quality/check-export.py",
+    "tsconfig.tsbuildinfo"
+  ],
+  "excludedFromCommit": [
+    "tsconfig.tsbuildinfo（用户原有修改）",
+    ".playwright-cli/（含原有日志）",
+    ".wrangler/（含原有状态）",
+    "output/pdf/（本地候选和渲染，非部署资源）",
+    "output/playwright/visual/（原有视觉材料）"
+  ],
+  "newReportFiles": 64
+}

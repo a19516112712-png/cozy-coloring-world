@@ -1,0 +1,17 @@
+/Users/yuanfeng/Documents/建网站/cozy-coloring-world/scripts/quality/phase2/build-pdf-candidate.py:24: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  (blank if min(im.getdata())>250 else nonblank).append(n+1);bitmap.close();page.close()
+Optimized real images: 20
+Optimized real images: 40
+Optimized real images: 60
+Optimized real images: 80
+Optimized real images: 100
+/Users/yuanfeng/Documents/建网站/cozy-coloring-world/scripts/quality/phase2/build-pdf-candidate.py:48: DeprecationWarning: remove_identicals is deprecated and will be removed in pypdf 7.0.0. Use remove_duplicates instead.
+  w.compress_identical_objects(remove_identicals=True,remove_orphans=True)
+/Users/yuanfeng/Documents/建网站/cozy-coloring-world/scripts/quality/phase2/build-pdf-candidate.py:48: DeprecationWarning: remove_orphans is deprecated and will be removed in pypdf 7.0.0. Use remove_unreferenced instead.
+  w.compress_identical_objects(remove_identicals=True,remove_orphans=True)
+Compared source/candidate rendered pages: 20
+Compared source/candidate rendered pages: 40
+Compared source/candidate rendered pages: 60
+Compared source/candidate rendered pages: 80
+Compared source/candidate rendered pages: 100
+{'status': 'PASS', 'candidatePages': 100, 'candidateBytes': 86243660, 'reductionPercent': 15.88, 'candidateSha256': '3974e6d9c0f71e955825479633c2a8a885901220009f5d206643aafe2958d87e', 'errors': []}

@@ -1,0 +1,1684 @@
+{
+  "status": "PASS",
+  "branch": "fix/adsense-content-quality",
+  "checkedTrackedDiffFiles": 16,
+  "coreFiles": [
+    {
+      "file": "data/coloring-pages.ts",
+      "exists": true,
+      "sha256": "9bf3478986445bfe51d761eaf4ba3ed7046793f3e5b4dfa50b60c858fdd7768c"
+    },
+    {
+      "file": "data/wordSearches.ts",
+      "exists": true,
+      "sha256": "1edc6a7fc13a51a022cae93589c29e58089dd4d4e6b21b8aa26a45dfcd03b48e"
+    },
+    {
+      "file": "scripts/quality/check-assets.cjs",
+      "exists": true,
+      "sha256": "144bd8b5c81493176272e743d997b9dae19854d7a4bfe700126905cb9efada95"
+    },
+    {
+      "file": "scripts/quality/check-content.cjs",
+      "exists": true,
+      "sha256": "d053cffaea52fe1874a85c02d7ca7761741068d21297fe1026a539c2454b07f9"
+    },
+    {
+      "file": "scripts/quality/check-export.py",
+      "exists": true,
+      "sha256": "f3381fd80db70e7ac4bbb14859ff5e3e2364faa9fc8428565ecb155117ee806b"
+    }
+  ],
+  "blogFiles": [
+    "app/blog/adorable-rabbit-coloring-pages/page.tsx",
+    "app/blog/autumn-fall-coloring-pages/page.tsx",
+    "app/blog/cozy-interior-coloring-pages/page.tsx",
+    "app/blog/cozy-shop-coloring-pages/page.tsx",
+    "app/blog/cute-squirrel-hedgehog-coloring-pages/page.tsx",
+    "app/blog/duck-otter-coloring-pages/page.tsx",
+    "app/blog/spring-flower-garden-coloring-pages/page.tsx",
+    "app/blog/tiny-mouse-coloring-pages/page.tsx",
+    "app/blog/woodland-animal-coloring-pages/page.tsx"
+  ],
+  "originalReportsUnchanged": 16,
+  "details": [
+    {
+      "file": "data/coloring-pages.ts",
+      "status": "PASS",
+      "beforeRecords": 2026,
+      "afterRecords": 2026,
+      "changedRecords": 165,
+      "fieldCounts": {
+        "title": 121,
+        "description": 137,
+        "longDescription": 137,
+        "altText": 137,
+        "tags": 54,
+        "keywords": 137
+      },
+      "records": [
+        {
+          "slug": "cute-frog-fishing-village-colo",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-cat-flower-greenhouse-col",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-hamster-sewing-cottage-co",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-mouse-lantern-festival-co",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-duck-bakery-cottage-color",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-bear-apple-orchard-colori",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-penguin-ice-cream-shop-co",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-duck-bakery-wagon-colorin",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-bear-honey-shop",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-animal-fantasy-village-co",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-animal-village",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-cat-bookshop",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-hamster-candy-cart-colori",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-bunny-strawberry-farm-col",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-cat-knitting-room-colorin",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-frog-flower-market-colori",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-fox-bookstore",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-duck-flower-greenhouse-co",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-frog-flower-bakery-colori",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-duck-flower-shop",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-fox-forest-bookstore-colo",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-bunny-strawberry-caf-col",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-mouse-bakery",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-cat-greenhouse",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-bear-honey-farm",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-cat-caf",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-fox-book-caf",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-squirrel-cookie-shop-colo",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-frog-mushroom-village-col",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-bunny-picnic-party-colori",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-mouse-mushroom-bakery-col",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-squirrel-jam-shop-colorin",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-fox-pancake-caf",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-bunny-picnic-meadow-color",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-hedgehog-autumn-bakery-co",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-bear-camping-scene-colori",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cat-coffee-shop-with-outdoor-s",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cat-gardening-in-backyard",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cat-bedroom-with-blankets-and",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "all-village-cats-celebrating-t",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cat-flower-shop-village-street",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cat-knitting-by-fireplace",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cat-greenhouse-full-of-plants",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cat-tea-room-with-pastries",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "tags",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cat-bookstore-with-cozy-readin",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cat-bakery-making-bread-and-cu",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "panoramic-cat-village-scene",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cat-bookstore-cafe-combination",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cat-sweet-shop",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "mouse-family-treehouse",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "tags",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "rabbit-burrow-town",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "tags",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "hedgehog-hollow-home",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "tags",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "frog-pond-community",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "tags",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "countryside-farmhouse",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "tags",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "rainy-window-with-books",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "tags",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "espresso-bar-scene",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "tags",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "croissant-baking-day",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "tags",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "pie-cooling-on-windowsill",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "tags",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cookie-jar-collection",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "tags",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "bookshelf-organization",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "tags",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "vintage-tea-set-display",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "tags",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "afternoon-tea-tray",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "tags",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "tea-cup-collection",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "tags",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "fairy-door-discovery",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "tags",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "dragon-perch-view",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "tags",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "window-seat-reading",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "tags",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "herb-garden-kitchen",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "tags",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "sewing-room-fabri",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "picnic-with-woodla",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "reading-nook-under",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "flower-market-vin",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "tea-party-in-garde",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "hedgehog-collecting-mushr",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "fox-gardening-flowers-an",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "bear-baking-cookies-prin",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "evening-study-desk-candl",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "garden-reading-corner-fl",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "bakery-kitchen-cakes-co",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "coffee-shop-corner-coffe",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "bunny-watching-rain-from-windo",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "duck-farmers-market-vege",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "mouse-flower-market-mini",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "hedgehog-tea-house-villag",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "frog-bakery-town-cute-fr",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "floating-island-villag",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "tiny-rabbit-garden-cottage-ve",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-rabbit-flower-shop-interi",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "tiny-mouse-cottage-kitchen-co",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-cat-rainy-bookstore-umbr",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "tiny-fox-bakery-delivery-bicyc",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-hedgehog-tea-house-teacu",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "tiny-bunny-winter-cabin-firep",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-fox-autumn-cottage-pumpk",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "tiny-mouse-lantern-festival-vi",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-duck-bakery-kitchen-brea",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-bunny-reading-books-insid",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-fox-bookshop-village-squa",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "tiny-squirrel-apple-orchard-co",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "cute-rabbit-post-office-lette",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "all-bunny-friends-celebrating",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "frog-cottage-kitchen-baking-co",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "bunny-reading-book-by-fireplac",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "frog-tea-room-with-teapot-and",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "bunny-tea-party-in-flower-gard",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "frog-bakery-with-cupcakes-and",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "frog-camping-with-coffee-kettl",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "autumn-bakery-shop",
+          "fields": [
+            "title",
+            "tags"
+          ]
+        },
+        {
+          "slug": "bear-cabin-winter",
+          "fields": [
+            "title",
+            "tags"
+          ]
+        },
+        {
+          "slug": "bunny-cottage-garden",
+          "fields": [
+            "title",
+            "tags"
+          ]
+        },
+        {
+          "slug": "christmas-coloring-cottage",
+          "fields": [
+            "title",
+            "tags"
+          ]
+        },
+        {
+          "slug": "cozy-cat-cafe",
+          "fields": [
+            "title",
+            "tags"
+          ]
+        },
+        {
+          "slug": "cozy-mushroom-village",
+          "fields": [
+            "title",
+            "tags"
+          ]
+        },
+        {
+          "slug": "cozy-reading-room",
+          "fields": [
+            "title",
+            "tags"
+          ]
+        },
+        {
+          "slug": "cute-dragon-tea-party",
+          "fields": [
+            "title",
+            "tags"
+          ]
+        },
+        {
+          "slug": "cute-frog-bakery",
+          "fields": [
+            "title",
+            "tags"
+          ]
+        },
+        {
+          "slug": "cute-hamster-home",
+          "fields": [
+            "title",
+            "tags"
+          ]
+        },
+        {
+          "slug": "dinosaur-parade",
+          "fields": [
+            "title",
+            "tags"
+          ]
+        },
+        {
+          "slug": "fairy-garden",
+          "fields": [
+            "title",
+            "tags"
+          ]
+        },
+        {
+          "slug": "fantasy-castle-garden",
+          "fields": [
+            "title",
+            "tags"
+          ]
+        },
+        {
+          "slug": "forest-animals-gathering",
+          "fields": [
+            "title",
+            "tags"
+          ]
+        },
+        {
+          "slug": "fox-mushroom-house",
+          "fields": [
+            "title",
+            "tags"
+          ]
+        },
+        {
+          "slug": "kawaii-animal-friends",
+          "fields": [
+            "title",
+            "tags"
+          ]
+        },
+        {
+          "slug": "kawaii-ice-cream-parlor",
+          "fields": [
+            "title",
+            "tags"
+          ]
+        },
+        {
+          "slug": "kawaii-sleepover",
+          "fields": [
+            "title",
+            "tags"
+          ]
+        },
+        {
+          "slug": "kawaii-sweets-shop",
+          "fields": [
+            "title",
+            "tags"
+          ]
+        },
+        {
+          "slug": "magic-library",
+          "fields": [
+            "title",
+            "tags"
+          ]
+        },
+        {
+          "slug": "penguin-winter-wonderland",
+          "fields": [
+            "title",
+            "tags"
+          ]
+        },
+        {
+          "slug": "puppy-tea-party-garden",
+          "fields": [
+            "title",
+            "tags"
+          ]
+        },
+        {
+          "slug": "rabbit-tea-party",
+          "fields": [
+            "title",
+            "tags"
+          ]
+        },
+        {
+          "slug": "rainbow-unicorn-simple",
+          "fields": [
+            "title",
+            "tags"
+          ]
+        },
+        {
+          "slug": "simple-farm-animals",
+          "fields": [
+            "title",
+            "tags"
+          ]
+        },
+        {
+          "slug": "sleeping-kitten-basket",
+          "fields": [
+            "title",
+            "tags"
+          ]
+        },
+        {
+          "slug": "tiny-animal-village",
+          "fields": [
+            "title",
+            "tags"
+          ]
+        },
+        {
+          "slug": "underwater-friends",
+          "fields": [
+            "title",
+            "tags"
+          ]
+        },
+        {
+          "slug": "tiny-squirrel-running-a-woodla-2",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "tags",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "tiny-otter-hosting-a-riverside-2",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "tiny-cat-operating-a-flower-tr-2",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "tags",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "tiny-squirrel-flying-an-acorn-2",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "tags",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "tiny-otter-hosting-a-riverside-2-2",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "tiny-squirrel-flying-an-acorn-2-2",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "tags",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "tiny-cat-operating-a-flower-tr-3",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "tags",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "tiny-squirrel-flying-an-acorn-3",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "tags",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "tiny-squirrel-running-a-woodla-3",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "tags",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "otter-family-riverside-picnic",
+          "fields": [
+            "description",
+            "longDescription",
+            "altText",
+            "keywords"
+          ]
+        },
+        {
+          "slug": "otter-fishing-dock-scene",
+          "fields": [
+            "description",
+            "longDescription",
+            "altText",
+            "keywords"
+          ]
+        },
+        {
+          "slug": "otter-reading-under-tree",
+          "fields": [
+            "description",
+            "longDescription",
+            "altText",
+            "keywords"
+          ]
+        },
+        {
+          "slug": "otter-riverside-tea-table",
+          "fields": [
+            "description",
+            "longDescription",
+            "altText",
+            "keywords"
+          ]
+        },
+        {
+          "slug": "otter-picnic-beside-river",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "altText",
+            "keywords"
+          ]
+        },
+        {
+          "slug": "otter-flower-garden-scene",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "altText",
+            "keywords"
+          ]
+        },
+        {
+          "slug": "otter-fishing-by-riverbank",
+          "fields": [
+            "description",
+            "longDescription",
+            "altText",
+            "keywords"
+          ]
+        },
+        {
+          "slug": "otter-drinking-tea-on-dock",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "altText",
+            "keywords"
+          ]
+        },
+        {
+          "slug": "otter-reading-beside-river",
+          "fields": [
+            "description",
+            "longDescription",
+            "altText",
+            "keywords"
+          ]
+        },
+        {
+          "slug": "raccoon-fresh-bread-booth",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "raccoon-pumpkin-market",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "squirrel-selling-handmade-craf",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "squirrel-flower-market",
+          "fields": [
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "owl-sharing-books-with-friends-1",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "rabbit-enjoying-tea-beside-a",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "rabbit-enjoying-tea-beside-a-1",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "11-animal-mail-carrier-delivering",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "15-animal-mail-carrier-delivering",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "15-adorable-squirrel-decorating-a",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "3-adorable-squirrel-decorating-a",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "11-cute-bunny-arranging-candy-jar",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        },
+        {
+          "slug": "29-cute-bunny-arranging-candy-jar",
+          "fields": [
+            "title",
+            "description",
+            "longDescription",
+            "keywords",
+            "altText"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "data/wordSearches.ts",
+      "status": "PASS",
+      "beforeRecords": 2099,
+      "afterRecords": 2099,
+      "changedRecords": 10,
+      "fieldCounts": {
+        "description": 10
+      },
+      "records": [
+        {
+          "slug": "fox-adventure-quest-word-search",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "slug": "bunny-garden-friends-word-search",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "slug": "bear-cozy-village-word-search",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "slug": "duck-spring-animals-word-search",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "slug": "cat-cozy-village-word-search",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "slug": "dog-forest-life-word-search",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "slug": "hedgehog-garden-friends-word-search",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "slug": "squirrel-forest-life-word-search",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "slug": "deer-forest-life-word-search",
+          "fields": [
+            "description"
+          ]
+        },
+        {
+          "slug": "owl-forest-life-word-search",
+          "fields": [
+            "description"
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

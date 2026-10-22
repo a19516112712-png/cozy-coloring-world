@@ -1,0 +1,236 @@
+[
+  {
+    "url": "/word-search/fox-adventure-quest-word-search",
+    "before": "Engaging fox adventure quest word search printable with 15 words at hard difficulty, labeled for ages 8-12. Find the listed forest-adventure words hidden in the puzzle grid. Free instant download.",
+    "after": "This fox word search contains 10 words at hard difficulty and is labeled for ages 8-12. The displayed vocabulary includes 'discover', 'journey', 'valley', 'compass'. Find each listed word in the grid and use the answer key to check its position.",
+    "evidence": {
+      "wordCount": 10,
+      "difficulty": "Hard",
+      "ageRange": "8-12",
+      "wordList": [
+        "discover",
+        "journey",
+        "valley",
+        "compass",
+        "cave",
+        "canyon",
+        "island",
+        "treasure",
+        "trail",
+        "map"
+      ]
+    },
+    "wordListChanged": false
+  },
+  {
+    "url": "/word-search/bunny-garden-friends-word-search",
+    "before": "Delightful bunny garden friends word search with 12 garden-themed words at medium difficulty for ages 6-10. The listed words include 'carrot,' 'lettuce,' and 'garden.' This themed printable can be used at home, in classrooms, or for homeschool activities.",
+    "after": "This bunny word search contains 10 words at easy difficulty and is labeled for ages 4-7. The displayed vocabulary includes 'binky', 'burrow', 'meadow', 'tail'. Find each listed word in the grid and use the answer key to check its position.",
+    "evidence": {
+      "wordCount": 10,
+      "difficulty": "Easy",
+      "ageRange": "4-7",
+      "wordList": [
+        "binky",
+        "burrow",
+        "meadow",
+        "tail",
+        "twitch",
+        "thump",
+        "garden",
+        "cotton",
+        "clover",
+        "nibble"
+      ]
+    },
+    "wordListChanged": false
+  },
+  {
+    "url": "/word-search/bear-cozy-village-word-search",
+    "before": "Charming bear cozy village word search with 10 community-themed words at easy difficulty, labeled for ages 4-7. Find the listed home and neighborhood words hidden in the puzzle grid.",
+    "after": "This bear word search contains 12 words at medium difficulty and is labeled for ages 6-10. The displayed vocabulary includes 'den', 'omnivore', 'hibernate', 'salmon'. Find each listed word in the grid and use the answer key to check its position.",
+    "evidence": {
+      "wordCount": 12,
+      "difficulty": "Medium",
+      "ageRange": "6-10",
+      "wordList": [
+        "den",
+        "omnivore",
+        "hibernate",
+        "salmon",
+        "polar",
+        "tundra",
+        "massive",
+        "mountain",
+        "furry",
+        "forest",
+        "fishing",
+        "claw"
+      ]
+    },
+    "wordListChanged": false
+  },
+  {
+    "url": "/word-search/duck-spring-animals-word-search",
+    "before": "Cheerful duck spring animals word search with 8 pond-life words at easy difficulty, labeled for ages 4-7. The displayed list includes 'pond,' 'quack,' 'waddle,' and 'feathers.'",
+    "after": "This duck word search contains 10 words at easy difficulty and is labeled for ages 5-8. The displayed vocabulary includes 'drake', 'dabble', 'bill', 'quack'. Find each listed word in the grid and use the answer key to check its position.",
+    "evidence": {
+      "wordCount": 10,
+      "difficulty": "Easy",
+      "ageRange": "5-8",
+      "wordList": [
+        "drake",
+        "dabble",
+        "bill",
+        "quack",
+        "mallard",
+        "marsh",
+        "migration",
+        "plumage",
+        "pond",
+        "paddle"
+      ]
+    },
+    "wordListChanged": false
+  },
+  {
+    "url": "/word-search/cat-cozy-village-word-search",
+    "before": "Sweet cat cozy village word search with 10 home-themed words at easy difficulty for ages 4-7. The displayed list includes 'purr,' 'nap,' 'window,' and 'basket.' Find each listed word hidden in the puzzle grid.",
+    "after": "This cat word search contains 12 words at medium difficulty and is labeled for ages 6-10. The displayed vocabulary includes 'rooftop', 'garden', 'meow', 'mouse'. Find each listed word in the grid and use the answer key to check its position.",
+    "evidence": {
+      "wordCount": 12,
+      "difficulty": "Medium",
+      "ageRange": "6-10",
+      "wordList": [
+        "rooftop",
+        "garden",
+        "meow",
+        "mouse",
+        "purr",
+        "prowl",
+        "stripe",
+        "sunbeam",
+        "claw",
+        "calico",
+        "couch",
+        "catnip"
+      ]
+    },
+    "wordListChanged": false
+  },
+  {
+    "url": "/word-search/dog-forest-life-word-search",
+    "before": "Lively dog forest life word search with 12 outdoor-themed words at medium difficulty, labeled for ages 6-10. The displayed list includes 'fetch,' 'trail,' 'chase,' and 'explore.'",
+    "after": "This dog word search contains 8 words at easy difficulty and is labeled for ages 5-8. The displayed vocabulary includes 'doghouse', 'pant', 'poodle', 'park'. Find each listed word in the grid and use the answer key to check its position.",
+    "evidence": {
+      "wordCount": 8,
+      "difficulty": "Easy",
+      "ageRange": "5-8",
+      "wordList": [
+        "doghouse",
+        "pant",
+        "poodle",
+        "park",
+        "fetch",
+        "retriever",
+        "howl",
+        "tail"
+      ]
+    },
+    "wordListChanged": false
+  },
+  {
+    "url": "/word-search/hedgehog-garden-friends-word-search",
+    "before": "Adorable hedgehog garden friends word search with 10 nature words at easy difficulty for ages 4-7. The displayed list includes 'hedge,' 'berries,' 'leaves,' and 'snail.' Find each listed word hidden in the puzzle grid.",
+    "after": "This hedgehog word search contains 8 words at easy difficulty and is labeled for ages 4-7. The displayed vocabulary includes 'prickle', 'forage', 'quill', 'leafpile'. Find each listed word in the grid and use the answer key to check its position.",
+    "evidence": {
+      "wordCount": 8,
+      "difficulty": "Easy",
+      "ageRange": "4-7",
+      "wordList": [
+        "prickle",
+        "forage",
+        "quill",
+        "leafpile",
+        "log",
+        "garden",
+        "ball",
+        "burrow"
+      ]
+    },
+    "wordListChanged": false
+  },
+  {
+    "url": "/word-search/squirrel-forest-life-word-search",
+    "before": "Busy squirrel forest life word search with 12 woodland-themed words at medium difficulty for ages 6-10. The displayed list includes 'acorn,' 'gather,' 'climb,' and 'nest.' This themed printable can be used at home, in classrooms, or for homeschool activities.",
+    "after": "This squirrel word search contains 12 words at easy difficulty and is labeled for ages 5-8. The displayed vocabulary includes 'nutty', 'nest', 'climb', 'chatter'. Find each listed word in the grid and use the answer key to check its position.",
+    "evidence": {
+      "wordCount": 12,
+      "difficulty": "Easy",
+      "ageRange": "5-8",
+      "wordList": [
+        "nutty",
+        "nest",
+        "climb",
+        "chatter",
+        "cache",
+        "bushytail",
+        "branch",
+        "acorn",
+        "tree",
+        "scurry",
+        "hollow",
+        "glider"
+      ]
+    },
+    "wordListChanged": false
+  },
+  {
+    "url": "/word-search/deer-forest-life-word-search",
+    "before": "Graceful deer forest life word search with 12 woodland words at medium difficulty, labeled for ages 6-10. Find the listed forest and animal words hidden in the puzzle grid.",
+    "after": "This deer word search contains 10 words at easy difficulty and is labeled for ages 5-8. The displayed vocabulary includes 'doe', 'stag', 'fawn', 'forest'. Find each listed word in the grid and use the answer key to check its position.",
+    "evidence": {
+      "wordCount": 10,
+      "difficulty": "Easy",
+      "ageRange": "5-8",
+      "wordList": [
+        "doe",
+        "stag",
+        "fawn",
+        "forest",
+        "meadow",
+        "trail",
+        "thicket",
+        "graceful",
+        "graze",
+        "antler"
+      ]
+    },
+    "wordListChanged": false
+  },
+  {
+    "url": "/word-search/owl-forest-life-word-search",
+    "before": "Wise owl forest life word search with 10 nocturnal-animal words at easy difficulty, labeled for ages 4-7. The displayed list includes 'hoot,' 'feathers,' 'hunt,' and 'branch.'",
+    "after": "This owl word search contains 12 words at easy difficulty and is labeled for ages 5-8. The displayed vocabulary includes 'perch', 'silent', 'barn', 'hoot'. Find each listed word in the grid and use the answer key to check its position.",
+    "evidence": {
+      "wordCount": 12,
+      "difficulty": "Easy",
+      "ageRange": "5-8",
+      "wordList": [
+        "perch",
+        "silent",
+        "barn",
+        "hoot",
+        "hollow",
+        "nocturnal",
+        "talon",
+        "wise",
+        "wing",
+        "feather",
+        "flight",
+        "raptor"
+      ]
+    },
+    "wordListChanged": false
+  }
+]

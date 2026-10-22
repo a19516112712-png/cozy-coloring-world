@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "scope": "标签/collections/分类的全部受影响分页生成器，以本轮开始快照与当前真实模块分别计算；未重新构建旧站。",
+  "beforeRoutes": 542,
+  "afterRoutes": 543,
+  "added": [
+    "/category/food-bakery/page/5"
+  ],
+  "removed": [],
+  "missingFromCurrentExport": [],
+  "countChanges": [
+    {
+      "before": {
+        "kind": "category",
+        "slug": "cute-animals",
+        "records": 1562,
+        "pages": 32
+      },
+      "after": {
+        "kind": "category",
+        "slug": "cute-animals",
+        "records": 1576,
+        "pages": 32
+      }
+    },
+    {
+      "before": {
+        "kind": "category",
+        "slug": "cottagecore-coloring",
+        "records": 242,
+        "pages": 5
+      },
+      "after": {
+        "kind": "category",
+        "slug": "cottagecore-coloring",
+        "records": 246,
+        "pages": 5
+      }
+    },
+    {
+      "before": {
+        "kind": "category",
+        "slug": "food-bakery",
+        "records": 197,
+        "pages": 4
+      },
+      "after": {
+        "kind": "category",
+        "slug": "food-bakery",
+        "records": 201,
+        "pages": 5
+      }
+    },
+    {
+      "before": {
+        "kind": "category",
+        "slug": "coffee-shop-scenes",
+        "records": 43,
+        "pages": 1
+      },
+      "after": {
+        "kind": "category",
+        "slug": "coffee-shop-scenes",
+        "records": 46,
+        "pages": 1
+      }
+    },
+    {
+      "before": {
+        "kind": "category",
+        "slug": "village-life",
+        "records": 378,
+        "pages": 8
+      },
+      "after": {
+        "kind": "category",
+        "slug": "village-life",
+        "records": 382,
+        "pages": 8
+      }
+    }
+  ]
+}

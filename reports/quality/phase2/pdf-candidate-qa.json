@@ -1,0 +1,4752 @@
+{
+  "status": "PASS",
+  "source": "/Users/yuanfeng/Documents/建网站/cozy-coloring-world-local-downloads/tiny-animal-worlds-100-free-coloring-pages.pdf",
+  "candidate": "/Users/yuanfeng/Documents/建网站/cozy-coloring-world/output/pdf/taw-phase2-candidate/tiny-animal-worlds-100-illustrations-candidate-q90.pdf",
+  "sourceSha256": "82bdee58b3598d0637ccb4ef7f89fbab08d0986fa45e3c01b5d044a4fc9da6cc",
+  "candidateSha256": "3974e6d9c0f71e955825479633c2a8a885901220009f5d206643aafe2958d87e",
+  "sourceBytes": 102530616,
+  "candidateBytes": 86243660,
+  "reductionPercent": 15.88,
+  "sourcePages": 200,
+  "candidatePages": 100,
+  "removedBlankPages": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28,
+    30,
+    32,
+    34,
+    36,
+    38,
+    40,
+    42,
+    44,
+    46,
+    48,
+    50,
+    52,
+    54,
+    56,
+    58,
+    60,
+    62,
+    64,
+    66,
+    68,
+    70,
+    72,
+    74,
+    76,
+    78,
+    80,
+    82,
+    84,
+    86,
+    88,
+    90,
+    92,
+    94,
+    96,
+    98,
+    100,
+    102,
+    104,
+    106,
+    108,
+    110,
+    112,
+    114,
+    116,
+    118,
+    120,
+    122,
+    124,
+    126,
+    128,
+    130,
+    132,
+    134,
+    136,
+    138,
+    140,
+    142,
+    144,
+    146,
+    148,
+    150,
+    152,
+    154,
+    156,
+    158,
+    160,
+    162,
+    164,
+    166,
+    168,
+    170,
+    172,
+    174,
+    176,
+    178,
+    180,
+    182,
+    184,
+    186,
+    188,
+    190,
+    192,
+    194,
+    196,
+    198,
+    200
+  ],
+  "retainedSourcePages": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11,
+    13,
+    15,
+    17,
+    19,
+    21,
+    23,
+    25,
+    27,
+    29,
+    31,
+    33,
+    35,
+    37,
+    39,
+    41,
+    43,
+    45,
+    47,
+    49,
+    51,
+    53,
+    55,
+    57,
+    59,
+    61,
+    63,
+    65,
+    67,
+    69,
+    71,
+    73,
+    75,
+    77,
+    79,
+    81,
+    83,
+    85,
+    87,
+    89,
+    91,
+    93,
+    95,
+    97,
+    99,
+    101,
+    103,
+    105,
+    107,
+    109,
+    111,
+    113,
+    115,
+    117,
+    119,
+    121,
+    123,
+    125,
+    127,
+    129,
+    131,
+    133,
+    135,
+    137,
+    139,
+    141,
+    143,
+    145,
+    147,
+    149,
+    151,
+    153,
+    155,
+    157,
+    159,
+    161,
+    163,
+    165,
+    167,
+    169,
+    171,
+    173,
+    175,
+    177,
+    179,
+    181,
+    183,
+    185,
+    187,
+    189,
+    191,
+    193,
+    195,
+    197,
+    199
+  ],
+  "imageCount": 100,
+  "imageOptimization": "JPEG quality=90, RGB, 4:4:4, optimize=True; no resampling; original image placement and page content streams retained",
+  "imageResults": [
+    {
+      "resource": "/I0",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 48.91784842081306,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1508618,
+      "candidateDataBytes": 1120690
+    },
+    {
+      "resource": "/I1",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 49.36992672945766,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1347633,
+      "candidateDataBytes": 1005757
+    },
+    {
+      "resource": "/I2",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 48.6732241631273,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1500229,
+      "candidateDataBytes": 1119400
+    },
+    {
+      "resource": "/I3",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 49.44786755048995,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1341851,
+      "candidateDataBytes": 996322
+    },
+    {
+      "resource": "/I4",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 51.2994480443161,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 978443,
+      "candidateDataBytes": 726910
+    },
+    {
+      "resource": "/I5",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.716725156147355,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1126293,
+      "candidateDataBytes": 837677
+    },
+    {
+      "resource": "/I6",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 49.40342023910328,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1338755,
+      "candidateDataBytes": 1000476
+    },
+    {
+      "resource": "/I7",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 51.4504958573793,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 945727,
+      "candidateDataBytes": 717132
+    },
+    {
+      "resource": "/I8",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 51.60305753497387,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 913990,
+      "candidateDataBytes": 692514
+    },
+    {
+      "resource": "/I9",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 48.94394049329453,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1430144,
+      "candidateDataBytes": 1067485
+    },
+    {
+      "resource": "/I10",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 48.7878867816103,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1466813,
+      "candidateDataBytes": 1087920
+    },
+    {
+      "resource": "/I11",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 52.68964215656338,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 694144,
+      "candidateDataBytes": 529895
+    },
+    {
+      "resource": "/I12",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.511476340575676,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1151967,
+      "candidateDataBytes": 855392
+    },
+    {
+      "resource": "/I13",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 51.95474493078308,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 860774,
+      "candidateDataBytes": 649306
+    },
+    {
+      "resource": "/I14",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 54.280237915082445,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 591167,
+      "candidateDataBytes": 453198
+    },
+    {
+      "resource": "/I15",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 49.329346684899505,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1315991,
+      "candidateDataBytes": 974776
+    },
+    {
+      "resource": "/I16",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 49.8321194318367,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1244009,
+      "candidateDataBytes": 923709
+    },
+    {
+      "resource": "/I17",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.94463114594955,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1114378,
+      "candidateDataBytes": 823093
+    },
+    {
+      "resource": "/I18",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 52.7723111066212,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 770484,
+      "candidateDataBytes": 585220
+    },
+    {
+      "resource": "/I19",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 49.47910081114043,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1299831,
+      "candidateDataBytes": 967133
+    },
+    {
+      "resource": "/I20",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 49.0437935844383,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1467936,
+      "candidateDataBytes": 1092369
+    },
+    {
+      "resource": "/I21",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 49.5123585753871,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1364043,
+      "candidateDataBytes": 1010702
+    },
+    {
+      "resource": "/I22",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 49.888186399707195,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1282487,
+      "candidateDataBytes": 956676
+    },
+    {
+      "resource": "/I23",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 51.93868870399801,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 880149,
+      "candidateDataBytes": 668823
+    },
+    {
+      "resource": "/I24",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.32564431064644,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1182781,
+      "candidateDataBytes": 882527
+    },
+    {
+      "resource": "/I25",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.05782430400287,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1209965,
+      "candidateDataBytes": 900528
+    },
+    {
+      "resource": "/I26",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.599169519418,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1084491,
+      "candidateDataBytes": 806813
+    },
+    {
+      "resource": "/I27",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 51.645814383320925,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 870193,
+      "candidateDataBytes": 659098
+    },
+    {
+      "resource": "/I28",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.43339990943466,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1213155,
+      "candidateDataBytes": 901363
+    },
+    {
+      "resource": "/I29",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 51.60206262496554,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 997193,
+      "candidateDataBytes": 737284
+    },
+    {
+      "resource": "/I30",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.49019349234267,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1160559,
+      "candidateDataBytes": 858802
+    },
+    {
+      "resource": "/I31",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.66810877048557,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1112265,
+      "candidateDataBytes": 829039
+    },
+    {
+      "resource": "/I32",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 52.264769532764106,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 795686,
+      "candidateDataBytes": 607786
+    },
+    {
+      "resource": "/I33",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 51.18856895100238,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 930220,
+      "candidateDataBytes": 704871
+    },
+    {
+      "resource": "/I34",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 51.78707734036675,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 870658,
+      "candidateDataBytes": 660986
+    },
+    {
+      "resource": "/I35",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.23663654501366,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1199156,
+      "candidateDataBytes": 891490
+    },
+    {
+      "resource": "/I36",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.45592191247725,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1122242,
+      "candidateDataBytes": 841391
+    },
+    {
+      "resource": "/I37",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 48.57851176047464,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1536585,
+      "candidateDataBytes": 1141062
+    },
+    {
+      "resource": "/I38",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.44127014703669,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1141972,
+      "candidateDataBytes": 849932
+    },
+    {
+      "resource": "/I39",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.50255584543831,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1168300,
+      "candidateDataBytes": 869654
+    },
+    {
+      "resource": "/I40",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 49.42184979651497,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1391908,
+      "candidateDataBytes": 1032677
+    },
+    {
+      "resource": "/I41",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.622566031450695,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1102028,
+      "candidateDataBytes": 822816
+    },
+    {
+      "resource": "/I42",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 51.147449225818484,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 971589,
+      "candidateDataBytes": 728612
+    },
+    {
+      "resource": "/I43",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 51.59281620863548,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 893122,
+      "candidateDataBytes": 677575
+    },
+    {
+      "resource": "/I44",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 48.409859261409174,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1599524,
+      "candidateDataBytes": 1185073
+    },
+    {
+      "resource": "/I45",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 51.33385252084511,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 985162,
+      "candidateDataBytes": 745421
+    },
+    {
+      "resource": "/I46",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 49.6280443256063,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1239511,
+      "candidateDataBytes": 930200
+    },
+    {
+      "resource": "/I47",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.50447672897061,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1134367,
+      "candidateDataBytes": 849848
+    },
+    {
+      "resource": "/I48",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 49.81648797568495,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1209694,
+      "candidateDataBytes": 899522
+    },
+    {
+      "resource": "/I49",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 49.957474327440735,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1229107,
+      "candidateDataBytes": 917293
+    },
+    {
+      "resource": "/I50",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.27691533620313,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1199565,
+      "candidateDataBytes": 894511
+    },
+    {
+      "resource": "/I51",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 49.71076230504566,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1293309,
+      "candidateDataBytes": 963198
+    },
+    {
+      "resource": "/I52",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 49.18500676266334,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1531220,
+      "candidateDataBytes": 1143709
+    },
+    {
+      "resource": "/I53",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.159629363733615,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1179267,
+      "candidateDataBytes": 878405
+    },
+    {
+      "resource": "/I54",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.094881128368655,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1140645,
+      "candidateDataBytes": 858689
+    },
+    {
+      "resource": "/I55",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.04015945331987,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1254852,
+      "candidateDataBytes": 935896
+    },
+    {
+      "resource": "/I56",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 49.71670311430351,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1344202,
+      "candidateDataBytes": 1001982
+    },
+    {
+      "resource": "/I57",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.04210656621608,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1259884,
+      "candidateDataBytes": 936356
+    },
+    {
+      "resource": "/I58",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.405951866886475,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1146776,
+      "candidateDataBytes": 860661
+    },
+    {
+      "resource": "/I59",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 49.8136378167877,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1255421,
+      "candidateDataBytes": 938202
+    },
+    {
+      "resource": "/I60",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 49.87663200898314,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1266139,
+      "candidateDataBytes": 940446
+    },
+    {
+      "resource": "/I61",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 53.41867970959602,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 726270,
+      "candidateDataBytes": 537141
+    },
+    {
+      "resource": "/I62",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 51.798225585867286,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 874930,
+      "candidateDataBytes": 660721
+    },
+    {
+      "resource": "/I63",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.290796914566236,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1183139,
+      "candidateDataBytes": 881080
+    },
+    {
+      "resource": "/I64",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 49.4904482738763,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1385965,
+      "candidateDataBytes": 1023896
+    },
+    {
+      "resource": "/I65",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 51.632681995308694,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 928662,
+      "candidateDataBytes": 702945
+    },
+    {
+      "resource": "/I66",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 51.83412223085209,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 871911,
+      "candidateDataBytes": 656921
+    },
+    {
+      "resource": "/I67",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 49.54873207565061,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1334172,
+      "candidateDataBytes": 983955
+    },
+    {
+      "resource": "/I68",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 51.007924336476584,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1095981,
+      "candidateDataBytes": 815440
+    },
+    {
+      "resource": "/I69",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 49.913145744733484,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1247407,
+      "candidateDataBytes": 920811
+    },
+    {
+      "resource": "/I70",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.855468766798936,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1135580,
+      "candidateDataBytes": 847793
+    },
+    {
+      "resource": "/I71",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.79876007370221,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1063829,
+      "candidateDataBytes": 796725
+    },
+    {
+      "resource": "/I72",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.04419168823989,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1184372,
+      "candidateDataBytes": 880833
+    },
+    {
+      "resource": "/I73",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 51.456381766742865,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 949312,
+      "candidateDataBytes": 709806
+    },
+    {
+      "resource": "/I74",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 52.18429876321646,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 853355,
+      "candidateDataBytes": 643544
+    },
+    {
+      "resource": "/I75",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 51.57220760899583,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1007279,
+      "candidateDataBytes": 749882
+    },
+    {
+      "resource": "/I76",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 54.10491302661127,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 606687,
+      "candidateDataBytes": 462793
+    },
+    {
+      "resource": "/I77",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 51.583032561414825,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 987554,
+      "candidateDataBytes": 734113
+    },
+    {
+      "resource": "/I78",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.59852293517519,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1110524,
+      "candidateDataBytes": 824243
+    },
+    {
+      "resource": "/I79",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 51.17778129784895,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1004703,
+      "candidateDataBytes": 750624
+    },
+    {
+      "resource": "/I80",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 49.2847422751001,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1363046,
+      "candidateDataBytes": 1014211
+    },
+    {
+      "resource": "/I81",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 49.530197119136254,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1357375,
+      "candidateDataBytes": 1009581
+    },
+    {
+      "resource": "/I82",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 49.49587809892407,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1351934,
+      "candidateDataBytes": 1005253
+    },
+    {
+      "resource": "/I83",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 48.94902856902962,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1496956,
+      "candidateDataBytes": 1112475
+    },
+    {
+      "resource": "/I84",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.23875496365193,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1144895,
+      "candidateDataBytes": 857099
+    },
+    {
+      "resource": "/I85",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 51.944425046182616,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 889717,
+      "candidateDataBytes": 676384
+    },
+    {
+      "resource": "/I86",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 49.155021817390036,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1493974,
+      "candidateDataBytes": 1112248
+    },
+    {
+      "resource": "/I87",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 49.5195882736198,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1318706,
+      "candidateDataBytes": 982336
+    },
+    {
+      "resource": "/I88",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 52.828446394432625,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 703709,
+      "candidateDataBytes": 539380
+    },
+    {
+      "resource": "/I89",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.53550890842709,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1098122,
+      "candidateDataBytes": 819641
+    },
+    {
+      "resource": "/I90",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 49.06439326787086,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1459389,
+      "candidateDataBytes": 1086570
+    },
+    {
+      "resource": "/I91",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 49.64544117051715,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1338452,
+      "candidateDataBytes": 999806
+    },
+    {
+      "resource": "/I92",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.16640904404541,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1202143,
+      "candidateDataBytes": 895816
+    },
+    {
+      "resource": "/I93",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.028601663714376,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1212518,
+      "candidateDataBytes": 908093
+    },
+    {
+      "resource": "/I94",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.072810061721775,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1236360,
+      "candidateDataBytes": 921189
+    },
+    {
+      "resource": "/I95",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.225414572502274,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1198809,
+      "candidateDataBytes": 893977
+    },
+    {
+      "resource": "/I96",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 49.756275670233165,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1285485,
+      "candidateDataBytes": 957560
+    },
+    {
+      "resource": "/I97",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.03312858512152,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1235992,
+      "candidateDataBytes": 921808
+    },
+    {
+      "resource": "/I98",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 49.4997197036202,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1367290,
+      "candidateDataBytes": 1015368
+    },
+    {
+      "resource": "/I99",
+      "dimensions": [
+        2550,
+        3300
+      ],
+      "candidateDimensions": [
+        2550,
+        3300
+      ],
+      "psnrDb": 50.0187974305636,
+      "sourceMode": "RGB",
+      "candidateMode": "RGB",
+      "sourceDataBytes": 1203013,
+      "candidateDataBytes": 896509
+    }
+  ],
+  "pageResults": [
+    {
+      "candidatePage": 1,
+      "sourcePage": 1,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 53.425444546598435,
+      "inkPixels": 382155,
+      "inkBoundingBox": [
+        100,
+        132,
+        1175,
+        1519
+      ]
+    },
+    {
+      "candidatePage": 2,
+      "sourcePage": 3,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 53.93049747162031,
+      "inkPixels": 324242,
+      "inkBoundingBox": [
+        100,
+        232,
+        1175,
+        1419
+      ]
+    },
+    {
+      "candidatePage": 3,
+      "sourcePage": 5,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 53.485442889094216,
+      "inkPixels": 348566,
+      "inkBoundingBox": [
+        100,
+        230,
+        1175,
+        1421
+      ]
+    },
+    {
+      "candidatePage": 4,
+      "sourcePage": 7,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 53.953452832306155,
+      "inkPixels": 350784,
+      "inkBoundingBox": [
+        100,
+        164,
+        1175,
+        1487
+      ]
+    },
+    {
+      "candidatePage": 5,
+      "sourcePage": 9,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 55.11125693936351,
+      "inkPixels": 230641,
+      "inkBoundingBox": [
+        100,
+        166,
+        1175,
+        1485
+      ]
+    },
+    {
+      "candidatePage": 6,
+      "sourcePage": 11,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.79266458977379,
+      "inkPixels": 355444,
+      "inkBoundingBox": [
+        100,
+        207,
+        1175,
+        1444
+      ]
+    },
+    {
+      "candidatePage": 7,
+      "sourcePage": 13,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.02764305358274,
+      "inkPixels": 337201,
+      "inkBoundingBox": [
+        100,
+        285,
+        1175,
+        1366
+      ]
+    },
+    {
+      "candidatePage": 8,
+      "sourcePage": 15,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 56.18023340698609,
+      "inkPixels": 263469,
+      "inkBoundingBox": [
+        100,
+        211,
+        1175,
+        1441
+      ]
+    },
+    {
+      "candidatePage": 9,
+      "sourcePage": 17,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 56.32711253493732,
+      "inkPixels": 241855,
+      "inkBoundingBox": [
+        100,
+        235,
+        1175,
+        1418
+      ]
+    },
+    {
+      "candidatePage": 10,
+      "sourcePage": 19,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 53.58627651361056,
+      "inkPixels": 338145,
+      "inkBoundingBox": [
+        101,
+        173,
+        1175,
+        1476
+      ]
+    },
+    {
+      "candidatePage": 11,
+      "sourcePage": 21,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 53.421775450687846,
+      "inkPixels": 351573,
+      "inkBoundingBox": [
+        100,
+        104,
+        1175,
+        1547
+      ]
+    },
+    {
+      "candidatePage": 12,
+      "sourcePage": 23,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 57.5804330976035,
+      "inkPixels": 170272,
+      "inkBoundingBox": [
+        100,
+        221,
+        1175,
+        1431
+      ]
+    },
+    {
+      "candidatePage": 13,
+      "sourcePage": 25,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.393754990103275,
+      "inkPixels": 280825,
+      "inkBoundingBox": [
+        100,
+        123,
+        1175,
+        1528
+      ]
+    },
+    {
+      "candidatePage": 14,
+      "sourcePage": 27,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 56.62688638914884,
+      "inkPixels": 232711,
+      "inkBoundingBox": [
+        100,
+        139,
+        1175,
+        1512
+      ]
+    },
+    {
+      "candidatePage": 15,
+      "sourcePage": 29,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 58.70174925949107,
+      "inkPixels": 163687,
+      "inkBoundingBox": [
+        101,
+        286,
+        1175,
+        1365
+      ]
+    },
+    {
+      "candidatePage": 16,
+      "sourcePage": 31,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 53.84818849172174,
+      "inkPixels": 297411,
+      "inkBoundingBox": [
+        100,
+        104,
+        1175,
+        1547
+      ]
+    },
+    {
+      "candidatePage": 17,
+      "sourcePage": 33,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.16517336617957,
+      "inkPixels": 298171,
+      "inkBoundingBox": [
+        100,
+        147,
+        1175,
+        1504
+      ]
+    },
+    {
+      "candidatePage": 18,
+      "sourcePage": 35,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.537843213724706,
+      "inkPixels": 306828,
+      "inkBoundingBox": [
+        103,
+        100,
+        1173,
+        1551
+      ]
+    },
+    {
+      "candidatePage": 19,
+      "sourcePage": 37,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 57.373987326178295,
+      "inkPixels": 232103,
+      "inkBoundingBox": [
+        100,
+        165,
+        1175,
+        1487
+      ]
+    },
+    {
+      "candidatePage": 20,
+      "sourcePage": 39,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.015375398251564,
+      "inkPixels": 313880,
+      "inkBoundingBox": [
+        100,
+        166,
+        1175,
+        1486
+      ]
+    },
+    {
+      "candidatePage": 21,
+      "sourcePage": 41,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 53.39453042795928,
+      "inkPixels": 368094,
+      "inkBoundingBox": [
+        100,
+        120,
+        1175,
+        1531
+      ]
+    },
+    {
+      "candidatePage": 22,
+      "sourcePage": 43,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 53.79100309778395,
+      "inkPixels": 335038,
+      "inkBoundingBox": [
+        100,
+        105,
+        1175,
+        1546
+      ]
+    },
+    {
+      "candidatePage": 23,
+      "sourcePage": 45,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.07890487705422,
+      "inkPixels": 364725,
+      "inkBoundingBox": [
+        100,
+        143,
+        1175,
+        1508
+      ]
+    },
+    {
+      "candidatePage": 24,
+      "sourcePage": 47,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 56.51814275614264,
+      "inkPixels": 268150,
+      "inkBoundingBox": [
+        100,
+        195,
+        1175,
+        1456
+      ]
+    },
+    {
+      "candidatePage": 25,
+      "sourcePage": 49,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.38085943102236,
+      "inkPixels": 298396,
+      "inkBoundingBox": [
+        100,
+        168,
+        1175,
+        1484
+      ]
+    },
+    {
+      "candidatePage": 26,
+      "sourcePage": 51,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.33872613589004,
+      "inkPixels": 304513,
+      "inkBoundingBox": [
+        100,
+        207,
+        1175,
+        1445
+      ]
+    },
+    {
+      "candidatePage": 27,
+      "sourcePage": 53,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.68077237519361,
+      "inkPixels": 256055,
+      "inkBoundingBox": [
+        100,
+        153,
+        1175,
+        1498
+      ]
+    },
+    {
+      "candidatePage": 28,
+      "sourcePage": 55,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 56.56961009064349,
+      "inkPixels": 232785,
+      "inkBoundingBox": [
+        100,
+        198,
+        1175,
+        1453
+      ]
+    },
+    {
+      "candidatePage": 29,
+      "sourcePage": 57,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.31260843713173,
+      "inkPixels": 372957,
+      "inkBoundingBox": [
+        100,
+        106,
+        1175,
+        1545
+      ]
+    },
+    {
+      "candidatePage": 30,
+      "sourcePage": 59,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 55.33345978014331,
+      "inkPixels": 310895,
+      "inkBoundingBox": [
+        100,
+        234,
+        1175,
+        1418
+      ]
+    },
+    {
+      "candidatePage": 31,
+      "sourcePage": 61,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.51664273385107,
+      "inkPixels": 281395,
+      "inkBoundingBox": [
+        100,
+        198,
+        1175,
+        1454
+      ]
+    },
+    {
+      "candidatePage": 32,
+      "sourcePage": 63,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.772473968792625,
+      "inkPixels": 311104,
+      "inkBoundingBox": [
+        100,
+        195,
+        1175,
+        1456
+      ]
+    },
+    {
+      "candidatePage": 33,
+      "sourcePage": 65,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 56.9534150142657,
+      "inkPixels": 225236,
+      "inkBoundingBox": [
+        100,
+        154,
+        1175,
+        1497
+      ]
+    },
+    {
+      "candidatePage": 34,
+      "sourcePage": 67,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 56.25952143399861,
+      "inkPixels": 273454,
+      "inkBoundingBox": [
+        100,
+        189,
+        1175,
+        1462
+      ]
+    },
+    {
+      "candidatePage": 35,
+      "sourcePage": 69,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 56.53840852771263,
+      "inkPixels": 245018,
+      "inkBoundingBox": [
+        100,
+        146,
+        1175,
+        1505
+      ]
+    },
+    {
+      "candidatePage": 36,
+      "sourcePage": 71,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.260969650299515,
+      "inkPixels": 306422,
+      "inkBoundingBox": [
+        100,
+        123,
+        1175,
+        1528
+      ]
+    },
+    {
+      "candidatePage": 37,
+      "sourcePage": 73,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.70058071534817,
+      "inkPixels": 286029,
+      "inkBoundingBox": [
+        100,
+        249,
+        1175,
+        1403
+      ]
+    },
+    {
+      "candidatePage": 38,
+      "sourcePage": 75,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 53.3372441756938,
+      "inkPixels": 369250,
+      "inkBoundingBox": [
+        100,
+        153,
+        1175,
+        1499
+      ]
+    },
+    {
+      "candidatePage": 39,
+      "sourcePage": 77,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.50634971416989,
+      "inkPixels": 276675,
+      "inkBoundingBox": [
+        100,
+        177,
+        1175,
+        1475
+      ]
+    },
+    {
+      "candidatePage": 40,
+      "sourcePage": 79,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.30764959454305,
+      "inkPixels": 310419,
+      "inkBoundingBox": [
+        102,
+        100,
+        1173,
+        1551
+      ]
+    },
+    {
+      "candidatePage": 41,
+      "sourcePage": 81,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 53.717124782285254,
+      "inkPixels": 330544,
+      "inkBoundingBox": [
+        100,
+        149,
+        1175,
+        1502
+      ]
+    },
+    {
+      "candidatePage": 42,
+      "sourcePage": 83,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.70915177025426,
+      "inkPixels": 299367,
+      "inkBoundingBox": [
+        100,
+        171,
+        1175,
+        1480
+      ]
+    },
+    {
+      "candidatePage": 43,
+      "sourcePage": 85,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 55.2969975874802,
+      "inkPixels": 213887,
+      "inkBoundingBox": [
+        100,
+        316,
+        1175,
+        1336
+      ]
+    },
+    {
+      "candidatePage": 44,
+      "sourcePage": 87,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 56.46846966206099,
+      "inkPixels": 241241,
+      "inkBoundingBox": [
+        100,
+        157,
+        1175,
+        1494
+      ]
+    },
+    {
+      "candidatePage": 45,
+      "sourcePage": 89,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 53.13364710910176,
+      "inkPixels": 386182,
+      "inkBoundingBox": [
+        100,
+        127,
+        1175,
+        1525
+      ]
+    },
+    {
+      "candidatePage": 46,
+      "sourcePage": 91,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 55.97703167117608,
+      "inkPixels": 290255,
+      "inkBoundingBox": [
+        101,
+        274,
+        1175,
+        1377
+      ]
+    },
+    {
+      "candidatePage": 47,
+      "sourcePage": 93,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.284584413870896,
+      "inkPixels": 310085,
+      "inkBoundingBox": [
+        100,
+        259,
+        1175,
+        1392
+      ]
+    },
+    {
+      "candidatePage": 48,
+      "sourcePage": 95,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.67464561020921,
+      "inkPixels": 294842,
+      "inkBoundingBox": [
+        100,
+        231,
+        1175,
+        1420
+      ]
+    },
+    {
+      "candidatePage": 49,
+      "sourcePage": 97,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.189065282648095,
+      "inkPixels": 285194,
+      "inkBoundingBox": [
+        100,
+        129,
+        1175,
+        1522
+      ]
+    },
+    {
+      "candidatePage": 50,
+      "sourcePage": 99,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.31829623138821,
+      "inkPixels": 296867,
+      "inkBoundingBox": [
+        100,
+        213,
+        1175,
+        1438
+      ]
+    },
+    {
+      "candidatePage": 51,
+      "sourcePage": 101,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.50697364836701,
+      "inkPixels": 344624,
+      "inkBoundingBox": [
+        100,
+        222,
+        1175,
+        1429
+      ]
+    },
+    {
+      "candidatePage": 52,
+      "sourcePage": 103,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.06882068630138,
+      "inkPixels": 324761,
+      "inkBoundingBox": [
+        100,
+        189,
+        1175,
+        1462
+      ]
+    },
+    {
+      "candidatePage": 53,
+      "sourcePage": 105,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 53.34992246439871,
+      "inkPixels": 461962,
+      "inkBoundingBox": [
+        100,
+        102,
+        1175,
+        1549
+      ]
+    },
+    {
+      "candidatePage": 54,
+      "sourcePage": 107,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.34169984549635,
+      "inkPixels": 276145,
+      "inkBoundingBox": [
+        100,
+        173,
+        1175,
+        1478
+      ]
+    },
+    {
+      "candidatePage": 55,
+      "sourcePage": 109,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.59584289060374,
+      "inkPixels": 286074,
+      "inkBoundingBox": [
+        100,
+        266,
+        1175,
+        1385
+      ]
+    },
+    {
+      "candidatePage": 56,
+      "sourcePage": 111,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.23404930246701,
+      "inkPixels": 324311,
+      "inkBoundingBox": [
+        100,
+        208,
+        1175,
+        1443
+      ]
+    },
+    {
+      "candidatePage": 57,
+      "sourcePage": 113,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 53.815297613043825,
+      "inkPixels": 368259,
+      "inkBoundingBox": [
+        101,
+        100,
+        1175,
+        1551
+      ]
+    },
+    {
+      "candidatePage": 58,
+      "sourcePage": 115,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.084844591264584,
+      "inkPixels": 341871,
+      "inkBoundingBox": [
+        104,
+        100,
+        1171,
+        1551
+      ]
+    },
+    {
+      "candidatePage": 59,
+      "sourcePage": 117,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.67792663687463,
+      "inkPixels": 334513,
+      "inkBoundingBox": [
+        100,
+        243,
+        1175,
+        1408
+      ]
+    },
+    {
+      "candidatePage": 60,
+      "sourcePage": 119,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.20586282761704,
+      "inkPixels": 314010,
+      "inkBoundingBox": [
+        100,
+        223,
+        1175,
+        1428
+      ]
+    },
+    {
+      "candidatePage": 61,
+      "sourcePage": 121,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.10904337708433,
+      "inkPixels": 305718,
+      "inkBoundingBox": [
+        100,
+        167,
+        1175,
+        1484
+      ]
+    },
+    {
+      "candidatePage": 62,
+      "sourcePage": 123,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 57.76942988277205,
+      "inkPixels": 267178,
+      "inkBoundingBox": [
+        101,
+        211,
+        1175,
+        1440
+      ]
+    },
+    {
+      "candidatePage": 63,
+      "sourcePage": 125,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 55.89325557978833,
+      "inkPixels": 204206,
+      "inkBoundingBox": [
+        100,
+        353,
+        1175,
+        1297
+      ]
+    },
+    {
+      "candidatePage": 64,
+      "sourcePage": 127,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.49153901457376,
+      "inkPixels": 329488,
+      "inkBoundingBox": [
+        181,
+        100,
+        1094,
+        1551
+      ]
+    },
+    {
+      "candidatePage": 65,
+      "sourcePage": 129,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 53.82663935819921,
+      "inkPixels": 360532,
+      "inkBoundingBox": [
+        100,
+        139,
+        1175,
+        1512
+      ]
+    },
+    {
+      "candidatePage": 66,
+      "sourcePage": 131,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 56.31227888677198,
+      "inkPixels": 301758,
+      "inkBoundingBox": [
+        100,
+        256,
+        1175,
+        1395
+      ]
+    },
+    {
+      "candidatePage": 67,
+      "sourcePage": 133,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 56.642133218216216,
+      "inkPixels": 240075,
+      "inkBoundingBox": [
+        100,
+        167,
+        1175,
+        1484
+      ]
+    },
+    {
+      "candidatePage": 68,
+      "sourcePage": 135,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 53.864887510736466,
+      "inkPixels": 329968,
+      "inkBoundingBox": [
+        100,
+        119,
+        1175,
+        1533
+      ]
+    },
+    {
+      "candidatePage": 69,
+      "sourcePage": 137,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.90302333161793,
+      "inkPixels": 313184,
+      "inkBoundingBox": [
+        100,
+        254,
+        1175,
+        1397
+      ]
+    },
+    {
+      "candidatePage": 70,
+      "sourcePage": 139,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.12237952573051,
+      "inkPixels": 318839,
+      "inkBoundingBox": [
+        102,
+        100,
+        1173,
+        1551
+      ]
+    },
+    {
+      "candidatePage": 71,
+      "sourcePage": 141,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.75801294963391,
+      "inkPixels": 319755,
+      "inkBoundingBox": [
+        100,
+        237,
+        1175,
+        1414
+      ]
+    },
+    {
+      "candidatePage": 72,
+      "sourcePage": 143,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.942036467275386,
+      "inkPixels": 277158,
+      "inkBoundingBox": [
+        101,
+        271,
+        1175,
+        1381
+      ]
+    },
+    {
+      "candidatePage": 73,
+      "sourcePage": 145,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.44681874223599,
+      "inkPixels": 275228,
+      "inkBoundingBox": [
+        100,
+        212,
+        1175,
+        1439
+      ]
+    },
+    {
+      "candidatePage": 74,
+      "sourcePage": 147,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 55.47553643399319,
+      "inkPixels": 240185,
+      "inkBoundingBox": [
+        100,
+        300,
+        1175,
+        1351
+      ]
+    },
+    {
+      "candidatePage": 75,
+      "sourcePage": 149,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 56.81001345552953,
+      "inkPixels": 280889,
+      "inkBoundingBox": [
+        100,
+        166,
+        1175,
+        1485
+      ]
+    },
+    {
+      "candidatePage": 76,
+      "sourcePage": 151,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 55.20863494787575,
+      "inkPixels": 285067,
+      "inkBoundingBox": [
+        100,
+        213,
+        1175,
+        1438
+      ]
+    },
+    {
+      "candidatePage": 77,
+      "sourcePage": 153,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 58.55408111507468,
+      "inkPixels": 177065,
+      "inkBoundingBox": [
+        100,
+        308,
+        1175,
+        1343
+      ]
+    },
+    {
+      "candidatePage": 78,
+      "sourcePage": 155,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 55.232128284398094,
+      "inkPixels": 249875,
+      "inkBoundingBox": [
+        100,
+        222,
+        1175,
+        1429
+      ]
+    },
+    {
+      "candidatePage": 79,
+      "sourcePage": 157,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.69945402545775,
+      "inkPixels": 290603,
+      "inkBoundingBox": [
+        100,
+        177,
+        1175,
+        1475
+      ]
+    },
+    {
+      "candidatePage": 80,
+      "sourcePage": 159,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 55.10988133827934,
+      "inkPixels": 235894,
+      "inkBoundingBox": [
+        100,
+        248,
+        1175,
+        1403
+      ]
+    },
+    {
+      "candidatePage": 81,
+      "sourcePage": 161,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 53.84986898265548,
+      "inkPixels": 329052,
+      "inkBoundingBox": [
+        100,
+        164,
+        1175,
+        1487
+      ]
+    },
+    {
+      "candidatePage": 82,
+      "sourcePage": 163,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 53.748234920426526,
+      "inkPixels": 336714,
+      "inkBoundingBox": [
+        100,
+        126,
+        1175,
+        1526
+      ]
+    },
+    {
+      "candidatePage": 83,
+      "sourcePage": 165,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 53.9161446775623,
+      "inkPixels": 360869,
+      "inkBoundingBox": [
+        100,
+        142,
+        1175,
+        1509
+      ]
+    },
+    {
+      "candidatePage": 84,
+      "sourcePage": 167,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 53.3695481149029,
+      "inkPixels": 380773,
+      "inkBoundingBox": [
+        100,
+        127,
+        1175,
+        1524
+      ]
+    },
+    {
+      "candidatePage": 85,
+      "sourcePage": 169,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.635534298465174,
+      "inkPixels": 302797,
+      "inkBoundingBox": [
+        101,
+        241,
+        1175,
+        1410
+      ]
+    },
+    {
+      "candidatePage": 86,
+      "sourcePage": 171,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 56.4843129795039,
+      "inkPixels": 271920,
+      "inkBoundingBox": [
+        100,
+        162,
+        1175,
+        1490
+      ]
+    },
+    {
+      "candidatePage": 87,
+      "sourcePage": 173,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 53.57563128125555,
+      "inkPixels": 418208,
+      "inkBoundingBox": [
+        100,
+        175,
+        1175,
+        1476
+      ]
+    },
+    {
+      "candidatePage": 88,
+      "sourcePage": 175,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 53.97976772244168,
+      "inkPixels": 323261,
+      "inkBoundingBox": [
+        101,
+        149,
+        1175,
+        1502
+      ]
+    },
+    {
+      "candidatePage": 89,
+      "sourcePage": 177,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 57.698978560495235,
+      "inkPixels": 193845,
+      "inkBoundingBox": [
+        100,
+        313,
+        1175,
+        1338
+      ]
+    },
+    {
+      "candidatePage": 90,
+      "sourcePage": 179,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.50643342458281,
+      "inkPixels": 251269,
+      "inkBoundingBox": [
+        100,
+        103,
+        1175,
+        1549
+      ]
+    },
+    {
+      "candidatePage": 91,
+      "sourcePage": 181,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 53.58027650856515,
+      "inkPixels": 415871,
+      "inkBoundingBox": [
+        100,
+        147,
+        1175,
+        1505
+      ]
+    },
+    {
+      "candidatePage": 92,
+      "sourcePage": 183,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 53.815485928421786,
+      "inkPixels": 353812,
+      "inkBoundingBox": [
+        100,
+        133,
+        1175,
+        1518
+      ]
+    },
+    {
+      "candidatePage": 93,
+      "sourcePage": 185,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.35718415584033,
+      "inkPixels": 304380,
+      "inkBoundingBox": [
+        101,
+        186,
+        1175,
+        1465
+      ]
+    },
+    {
+      "candidatePage": 94,
+      "sourcePage": 187,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.4408044434,
+      "inkPixels": 348814,
+      "inkBoundingBox": [
+        100,
+        219,
+        1175,
+        1432
+      ]
+    },
+    {
+      "candidatePage": 95,
+      "sourcePage": 189,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.19422378500582,
+      "inkPixels": 333949,
+      "inkBoundingBox": [
+        100,
+        108,
+        1175,
+        1544
+      ]
+    },
+    {
+      "candidatePage": 96,
+      "sourcePage": 191,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.360378048090496,
+      "inkPixels": 329359,
+      "inkBoundingBox": [
+        100,
+        177,
+        1175,
+        1474
+      ]
+    },
+    {
+      "candidatePage": 97,
+      "sourcePage": 193,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.03723306444285,
+      "inkPixels": 332393,
+      "inkBoundingBox": [
+        100,
+        132,
+        1175,
+        1519
+      ]
+    },
+    {
+      "candidatePage": 98,
+      "sourcePage": 195,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.25206683931741,
+      "inkPixels": 314664,
+      "inkBoundingBox": [
+        100,
+        193,
+        1175,
+        1458
+      ]
+    },
+    {
+      "candidatePage": 99,
+      "sourcePage": 197,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 53.757231484634325,
+      "inkPixels": 358952,
+      "inkBoundingBox": [
+        100,
+        118,
+        1175,
+        1534
+      ]
+    },
+    {
+      "candidatePage": 100,
+      "sourcePage": 199,
+      "sourceMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "candidateMediaBox": [
+        0,
+        0,
+        612,
+        792
+      ],
+      "renderDpi": 150,
+      "renderPixels": [
+        1275,
+        1651
+      ],
+      "renderPsnrDb": 54.3511945115079,
+      "inkPixels": 293101,
+      "inkBoundingBox": [
+        100,
+        186,
+        1175,
+        1466
+      ]
+    }
+  ],
+  "errors": [],
+  "printing": {
+    "digitalGeometry": "PASS",
+    "paper": "US Letter, 612 x 792 pt; original MediaBox preserved",
+    "sourceRasterDpi": 300,
+    "suggestedPrintSetting": "Fit to printable area; simplex. A4 requires fit-to-page.",
+    "physicalPrinterTest": "NOT RUN",
+    "approval": "Pending; candidate is not linked from the website, uploaded, or used to replace the remote PDF"
+  },
+  "visualReview": {
+    "status": "PASS",
+    "method": "实际查看150dpi整页与原版/候选版并排原像素局部裁图；未发现可见断线或裁切",
+    "candidatePagesViewed": [
+      1,
+      25,
+      50,
+      75,
+      100
+    ],
+    "pairedLineCropsViewed": [
+      1,
+      25,
+      50,
+      75,
+      100
+    ],
+    "minimumImagePsnrDb": 48.409859261409174,
+    "minimumPageRenderPsnrDb": 53.13364710910176,
+    "scope": "人工抽查5页；全部100页另行程序验证页面尺寸、非空墨迹和渲染差异。非实物打印测试。"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "placeholder": {
+    "pages": 29,
+    "unavailable": 29,
+    "indexAllowed": 29,
+    "inSitemap": 0,
+    "downloadEnabled": 0,
+    "adMarked": 0,
+    "withIncomingLinks": 29,
+    "recoverySourceIdentified": 1
+  },
+  "blog": {
+    "pages": 9,
+    "generated": 9,
+    "indexAllowed": 9,
+    "inSitemap": 0,
+    "inCatalog": 0,
+    "brokenInternalLinks": 0,
+    "copiedBearFootersRemaining": 0
+  },
+  "index": {
+    "status": "FAIL",
+    "exportedHtml": 5046,
+    "noindexBefore": 558,
+    "noindexAfter": 558,
+    "newNoindex": [],
+    "removedNoindex": [],
+    "allColoringUrlsRetained": true,
+    "allWordSearchUrlsRetained": true,
+    "detailCounts": {
+      "coloring": 2026,
+      "wordSearch": 2099
+    },
+    "notes": "与第一阶段真实 noindex 集合逐 URL 对比。全部2026涂色和2099谜题 URL 按本轮开始快照检查，身份另由 content 验证；从 sitemap 移除不等于 noindex。"
+  }
+}
