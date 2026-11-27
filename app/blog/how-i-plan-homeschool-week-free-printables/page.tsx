@@ -7,11 +7,14 @@ const title = "How to Plan a Homeschool Week With Free Printables";
 const description = "A flexible planning framework for selecting free printables by subject, difficulty, and learning goal without relying on a fictional family story.";
 const path = "/blog/how-i-plan-homeschool-week-free-printables";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   title, description, path,
   imageUrl: "/images/coloring/48_Cute_frog_mushroom_village_col.webp",
   imageWidth: 1200, imageHeight: 1500,
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   return (

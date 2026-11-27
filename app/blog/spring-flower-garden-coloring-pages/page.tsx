@@ -2,15 +2,17 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   title: "Spring and Flower Garden Coloring Pages: Free Printable Blooming Scenes",
   description: "Welcome spring with beautiful flower garden coloring pages! Greenhouses, flower markets, garden cottages, and blooming meadows. Free printable image downloads for all ages.",
   path: "/blog/spring-flower-garden-coloring-pages",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -41,7 +43,6 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Spring and Flower Garden Coloring Pages: Free Printable Blooming Scenes</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-20 - 8 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Spring bursts onto the page with our flower garden coloring collection! From rabbits tending sun-drenched greenhouses to cats arranging bouquets at flower markets, these pages celebrate the season of renewal. All available as free printable image downloads.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Joy of Spring Coloring Pages</h2>
@@ -51,12 +52,10 @@ export default function BlogPost() {
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Flower Market and Florist Shop Scenes</h2>
           <p className="text-cocoa/75 leading-relaxed mb-6">Our cat flower market page captures the bustle of a spring market — buckets of tulips and daisies arranged on wooden stalls. The fox florist shop page is a cozy interior with vases of roses and bundles of dried lavender.</p>
 
-          <AdBanner slot="blog-mid-1" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Spring Frog Flower Festival</h2>
           <p className="text-cocoa/75 leading-relaxed mb-6">The spring frog flower festival page is pure whimsy — a frog celebrating among blooming water lilies, tulips, and cherry blossoms. Garland, flower crowns, and dancing forest creatures make this page fun for children and the young at heart.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Color Ideas for Spring Flower Pages</h2>
-          <p className="text-cocoa/75 leading-relaxed mb-6">Use vibrant tulips in bold reds and yellows, cherry blossoms in soft pinks, lavender in gentle purples, daisies in crisp white. Greenhouses look beautiful with translucent light green. Dont be afraid to mix and match — spring gardens are colorful by nature!</p><AdBanner slot="blog-mid-2" className="my-8" />
-            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
+          <p className="text-cocoa/75 leading-relaxed mb-6">Use vibrant tulips in bold reds and yellows, cherry blossoms in soft pinks, lavender in gentle purples, daisies in crisp white. Greenhouses look beautiful with translucent light green. Dont be afraid to mix and match — spring gardens are colorful by nature!</p><h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
             <div className="space-y-3 not-prose mb-8">
               {[
                 { q: "Are these pages only for springtime?", a: "Not at all! While especially popular in spring, flower garden pages are enjoyed year-round. Coloring flowers in winter brings cheer to gray days." },

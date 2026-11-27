@@ -2321,8 +2321,12 @@ const missingCoverImages = new Set([
   "/images/coloring/34_hedgehog_reading_corner.webp",
 ]);
 
+import blogNoindex from "@/data/blog-noindex.json";
+
+const noindexBlogSlugSet = new Set<string>(blogNoindex.noindexSlugs);
+
 export const blogPosts = allBlogPosts
-  .filter((post) => fs.existsSync(path.join(process.cwd(), "app", "blog", post.slug, "page.tsx")))
+  .filter((post) => !noindexBlogSlugSet.has(post.slug) && fs.existsSync(path.join(process.cwd(), "app", "blog", post.slug, "page.tsx")))
   .map((post) => ({
     ...post,
     coverImage: missingCoverImages.has(post.coverImage) ? validCoverImage : post.coverImage,

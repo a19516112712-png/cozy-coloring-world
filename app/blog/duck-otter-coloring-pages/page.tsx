@@ -2,15 +2,17 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   title: "Cute Duck and Otter Coloring Pages: Free Printable Riverside and Countryside Scenes",
   description: "Adorable duck and otter coloring pages! Ducks in bookstores and countryside cottages, otters by riverside homes. Free printable image downloads for water-loving animal fans.",
   path: "/blog/duck-otter-coloring-pages",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -41,7 +43,6 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Cute Duck and Otter Coloring Pages: Free Printable Riverside and Countryside Scenes</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-23 - 8 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Ducks and otters bring a splash of water-side charm to our coloring collection! From a duck curled up in a cozy reading nook to an otter relaxing by a riverside cottage, these pages celebrate the gentle beauty of life near the water. Free printable image downloads.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Unique Charm of Duck and Otter Pages</h2>
@@ -51,12 +52,10 @@ export default function BlogPost() {
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Duck Countryside Cottage and Otter Riverside</h2>
           <p className="text-cocoa/75 leading-relaxed mb-6">The duck countryside cottage page captures rural charm — a duck's cottage surrounded by wildflowers with a winding path to a pond. The otter riverside cottage page is pure tranquility: a cozy riverbank home with a wooden deck and willow trees.</p>
 
-          <AdBanner slot="blog-mid-1" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Spring Frog Festival Bonus</h2>
           <p className="text-cocoa/75 leading-relaxed mb-6">We have included the spring frog flower festival page as a companion to this water-themed collection. Frogs, ducks, and otters share a love of ponds and streams, making this a harmonious collection for nature lovers.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Best Colors for Water-Side Scenes</h2>
-          <p className="text-cocoa/75 leading-relaxed mb-6">Use soft sky blue for clear water, deeper teal for river shadows, and olive green for reeds. Ducks look beautiful in cream and soft brown with orange bills. Otters shine in rich chocolate browns with lighter tan underbellies.</p><AdBanner slot="blog-mid-2" className="my-8" />
-            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
+          <p className="text-cocoa/75 leading-relaxed mb-6">Use soft sky blue for clear water, deeper teal for river shadows, and olive green for reeds. Ducks look beautiful in cream and soft brown with orange bills. Otters shine in rich chocolate browns with lighter tan underbellies.</p><h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
             <div className="space-y-3 not-prose mb-8">
               {[
                 { q: "Do you have more water animal pages?", a: "Yes! In addition to ducks and otters, we have frog coloring pages and fish-themed pages. Check our Cute Animals and Fantasy categories for more water-friendly friends." },

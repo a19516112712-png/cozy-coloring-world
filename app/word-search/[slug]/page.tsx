@@ -4,7 +4,7 @@ import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
 import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/schema";
 import { wordSearches } from "@/data/wordSearches";
-import { allColoringPages as coloringPages } from "@/lib/coloringCatalog";
+import { indexableColoringPages as coloringPages } from "@/lib/coloringCatalog";
 import AdBanner from "@/components/AdBanner";
 import WordSearchGrid from "@/components/WordSearchGrid";
 import PrintButton from "@/components/PrintButton";
@@ -65,7 +65,7 @@ const commonFAQs = [
   },
   {
     question: "How does this word search activity work?",
-    answer: "A word search is a screen-free activity in which the listed words are located and circled in a letter grid. Results vary by user and context, so this site does not promise a specific result.",
+    answer: "Simply print the grid or solve it directly on screen by locating and circling each vocabulary word in the letter grid. Use the built-in Show Solution toggle whenever you want to verify row and column coordinates.",
   },
 ];
 
@@ -382,9 +382,9 @@ export default async function WordSearchPage({ params }: Props) {
                   <span>🔍</span> All Word Searches
                 </h3>
                 <p className="text-xs text-cocoa/60 mb-4">
-                  Explore our full collection of 100+ free printable word search puzzles featuring your favorite animals!
+                  Explore our curated library of {indexableWordSearches.length} free printable animal word search puzzles!
                 </p>
-                <Link prefetch={false} href="/categories" className="inline-flex items-center justify-center w-full px-4 py-2.5 bg-rose text-white rounded-pill text-sm font-semibold hover:bg-rose/90 transition-all">
+                <Link prefetch={false} href="/word-search" className="inline-flex items-center justify-center w-full px-4 py-2.5 bg-rose text-white rounded-pill text-sm font-semibold hover:bg-rose/90 transition-all">
                   Browse All Puzzles →
                 </Link>
               </div>

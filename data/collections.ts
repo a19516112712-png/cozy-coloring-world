@@ -1,4 +1,4 @@
-import { allColoringPages as coloringPages } from "@/lib/coloringCatalog";
+import { indexableColoringPages as coloringPages } from "@/lib/coloringCatalog";
 
 export interface Collection {
   slug: string;

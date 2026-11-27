@@ -7,11 +7,14 @@ const title = "How to Evaluate Word Search Activities in the Classroom";
 const description = "A cautious framework for trying word searches as vocabulary practice and observing whether they fit a particular class, without unsupported experiment data.";
 const path = "/blog/what-happened-when-my-students-used-word-search-activities";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   title, description, path,
   imageUrl: "/images/coloring/36_Cute_hamster_bookstore_colorin.webp",
   imageWidth: 1200, imageHeight: 1500,
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   return (

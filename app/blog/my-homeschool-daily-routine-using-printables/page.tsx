@@ -7,11 +7,14 @@ const title = "Building a Flexible Homeschool Routine With Printables";
 const description = "A practical framework for placing printables within a homeschool day while leaving room for discussion, reading, projects, and breaks.";
 const path = "/blog/my-homeschool-daily-routine-using-printables";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   title, description, path,
   imageUrl: "/images/coloring/48_Cute_frog_mushroom_village_col.webp",
   imageWidth: 1200, imageHeight: 1500,
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   return (

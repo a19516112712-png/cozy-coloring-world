@@ -1,9 +1,12 @@
+import coloringQualityNoindex from "@/data/coloring-quality-noindex.json";
 import {
   coloringPages as sourceColoringPages,
   type ColoringPage,
 } from "@/data/coloring-pages";
+import { getColoringAsset } from "@/lib/coloringAssets";
 
-export const noindexColoringSlugs = new Set([
+export const noindexColoringSlugs = new Set<string>([
+  ...coloringQualityNoindex.noindexSlugs,
   "owl-relaxing-in-a-reading-chai-1",
   "owl-cute-owl-reading-a-book-in-a",
 ]);
@@ -44,11 +47,13 @@ export const allColoringPages: ColoringPage[] = sourceColoringPages.map((page) =
 });
 
 export const indexableColoringPages = allColoringPages.filter(
-  (page) => !noindexColoringSlugs.has(page.slug),
+  (page) => !noindexColoringSlugs.has(page.slug) && getColoringAsset(page.imageUrl)?.available === true,
 );
 
+const indexableColoringSlugSet = new Set(indexableColoringPages.map((page) => page.slug));
+
 export function isIndexableColoringPage(slug: string) {
-  return !noindexColoringSlugs.has(slug);
+  return indexableColoringSlugSet.has(slug);
 }
 
 export type { ColoringPage } from "@/data/coloring-pages";

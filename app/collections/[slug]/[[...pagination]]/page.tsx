@@ -4,7 +4,6 @@ import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
 import { generateBreadcrumbSchema } from "@/lib/schema";
 import { getPaginationPath, parsePaginationSegments } from "@/lib/pagination";
-import AdBanner from "@/components/AdBanner";
 import RelatedArticles from "@/components/RelatedArticles";
 import Pagination from "@/components/Pagination";
 import { collections, getCollectionPages } from "@/data/collections";
@@ -36,11 +35,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const totalPages = Math.ceil(count / PAGE_SIZE);
   const page = parsePaginationSegments(pagination);
   if (!page || page > totalPages) notFound();
-  return generatePageMetadata({
-    title: `${collection.title}${page > 1 ? ` — Page ${page} of ${totalPages}` : ""} | Free Printable image Downloads`,
+  const metadata = generatePageMetadata({
+    title: `${collection.title}${page > 1 ? ` — Page ${page} of ${totalPages}` : ""} | Free Printable Coloring Pages`,
     description: page === 1 ? collection.description : `${collection.description} Page ${page} of ${totalPages}.`,
     path: getPaginationPath(`/collections/${slug}`, page),
   });
+  return {
+    ...metadata,
+    robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+  };
 }
 
 export default async function CollectionPage({ params }: Props) {
@@ -95,7 +98,6 @@ export default async function CollectionPage({ params }: Props) {
             {collection.title}{currentPage > 1 ? ` — Page ${currentPage}` : ""}
           </h1>
           <p className="text-cocoa/50 mb-8">{matchingPages.length} coloring pages · page {currentPage} of {totalPages}</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">{collection.description}</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Pages in This Collection</h2>

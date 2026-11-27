@@ -7,11 +7,14 @@ const title = "Why Tiny Animal Worlds Offers Free Educational Printables";
 const description = "An editorial overview of the site's purpose, free-access model, resource types, and programmatic publishing workflow.";
 const path = "/blog/why-i-started-creating-free-educational-printables";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   title, description, path,
   imageUrl: "/images/coloring/28_Cute_bunny_cottage_coloring_pa.webp",
   imageWidth: 1200, imageHeight: 1500,
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   return (

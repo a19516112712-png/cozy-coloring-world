@@ -2,6 +2,7 @@
 /coloring-pages/:slug /coloring/:slug 308
 /categories/:slug /category/:slug 308
 /privacy /privacy-policy 308
+/terms-of-service /terms 301
 /coloring/28_Cute_bunny_cottage_coloring_pa /coloring/cute-bunny-cottage 301
 /coloring/33_Cute_unicorn_fairy_forest_colo /coloring/cute-unicorn-fairy-forest-colo 301
 /coloring/5_Cute_bunny_picnic_meadow_color /coloring/cute-bunny-picnic-meadow-color 301

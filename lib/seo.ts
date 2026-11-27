@@ -5,31 +5,24 @@ import { SITE_URL, SITE_NAME } from "@/lib/site";
 const siteUrl = SITE_URL;
 const siteName = SITE_NAME;
 const siteDescription =
-  "Download free cute printable coloring pages for kids and adults. Cozy, kawaii, and cottagecore designs. Browse the available image downloads and printable word search grids.";
+  "Download free cozy printable coloring pages and curated animal word search puzzles for families, teachers, and adult coloring enthusiasts.";
 
 export const defaultMetadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Tiny Animal Worlds | Free Printable Coloring Pages",
+    default: "Tiny Animal Worlds | Free Printable Coloring Pages & Puzzles",
     template: "%s | Tiny Animal Worlds",
   },
   description: siteDescription,
   keywords: [
     "free printable coloring pages",
-    "cute coloring pages",
     "cozy coloring pages",
-    "kawaii coloring pages",
-    "coloring pages image",
-    "printable coloring pages for kids",
-    "adult coloring pages",
-    "cottagecore coloring",
-    "free coloring pages download",
     "cute animal coloring pages",
-    "fantasy coloring pages",
-    "kids coloring pages",
-    "easy coloring pages",
-    "image coloring pages free",
-    "coloring pages to print",
+    "cottagecore coloring pages",
+    "adult coloring pages",
+    "printable word search puzzles",
+    "kawaii coloring pages",
+    "classroom printable activities",
   ],
   authors: [{ name: "Tiny Animal Worlds", url: siteUrl }],
   creator: "Tiny Animal Worlds",
@@ -50,25 +43,25 @@ export const defaultMetadata: Metadata = {
     locale: "en_US",
     url: siteUrl,
     siteName,
-    title: "Tiny Animal Worlds | Free Printable Coloring Pages",
+    title: "Tiny Animal Worlds | Free Printable Coloring Pages & Puzzles",
     description: siteDescription,
     images: [
       {
         url: "/og-image.webp",
         width: 1200,
         height: 630,
-        alt: "Tiny Animal Worlds - Free Printable Coloring Pages for Kids and Adults",
+        alt: "Tiny Animal Worlds - Free Printable Cozy Coloring Pages and Puzzles",
         type: "image/webp",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Tiny Animal Worlds | Free Printable Coloring Pages",
-    description: "Download free cute printable coloring pages for kids and adults.",
+    title: "Tiny Animal Worlds | Free Printable Coloring Pages & Puzzles",
+    description: "Download free cozy printable coloring pages and animal word search puzzles.",
     images: ["/og-image.webp"],
-    site: "@cozycoloringworld",
-    creator: "@cozycoloringworld",
+    site: "@tinyanimalworlds",
+    creator: "@tinyanimalworlds",
   },
   verification: {
     google: "",
@@ -101,12 +94,10 @@ export function generatePageMetadata({
     description,
     keywords: [
       "free printable coloring pages",
-      "cute coloring pages",
       "cozy coloring pages",
-      "kawaii coloring pages",
-      "coloring pages image",
-      "printable coloring pages for kids",
-      "free coloring pages download",
+      "cute animal coloring pages",
+      "cottagecore coloring pages",
+      "printable coloring pages",
     ],
     alternates: {
       canonical: fullUrl,
@@ -135,8 +126,8 @@ export function generatePageMetadata({
       title,
       description,
       images: imageUrl ? [imageUrl] : undefined,
-      site: "@cozycoloringworld",
-      creator: "@cozycoloringworld",
+      site: "@tinyanimalworlds",
+      creator: "@tinyanimalworlds",
     },
   };
 }

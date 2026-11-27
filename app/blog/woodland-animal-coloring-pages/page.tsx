@@ -2,15 +2,17 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   title: "Woodland Animal Coloring Pages: Free Printable Forest Friends from Foxes to Owls",
   description: "Discover the magic of woodland animal coloring pages! Foxes, owls, squirrels, hedgehogs in cozy forest scenes. Free printable image downloads for kids and adults.",
   path: "/blog/woodland-animal-coloring-pages",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -41,7 +43,6 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Woodland Animal Coloring Pages: Free Printable Forest Friends from Foxes to Owls</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-21 - 8 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Step into the enchanted forest with our woodland animal coloring pages! This collection brings together all your favorite forest friends — wise owls, curious foxes, busy squirrels, and hedgehogs in cozy settings. Free printable image downloads for endless coloring adventures.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Appeal of Woodland Animal Coloring</h2>
@@ -51,12 +52,10 @@ export default function BlogPost() {
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Treehouse Village and Forest Bookstore</h2>
           <p className="text-cocoa/75 leading-relaxed mb-6">Our tiny animal treehouse village page is an entire woodland community — multiple treehouses connected by rope bridges. The fox forest bookstore captures a fox browsing a bookstore built into a hollow tree.</p>
 
-          <AdBanner slot="blog-mid-1" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Mushroom Houses and Hedgehog Bookstores</h2>
           <p className="text-cocoa/75 leading-relaxed mb-6">The squirrel mushroom house page is classic woodland fantasy — a giant spotted mushroom converted into a cozy home. The hedgehog autumn bookstore page adds seasonal charm with falling leaves and pumpkins.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Techniques for Woodland Coloring</h2>
-          <p className="text-cocoa/75 leading-relaxed mb-6">Woodland scenes benefit from layered coloring. Use textured strokes for tree bark, layer different greens for foliage, and build animal fur with short directional strokes. Earth tones are your foundation: forest green, bark brown, moss green, sky blue.</p><AdBanner slot="blog-mid-2" className="my-8" />
-            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
+          <p className="text-cocoa/75 leading-relaxed mb-6">Woodland scenes benefit from layered coloring. Use textured strokes for tree bark, layer different greens for foliage, and build animal fur with short directional strokes. Earth tones are your foundation: forest green, bark brown, moss green, sky blue.</p><h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
             <div className="space-y-3 not-prose mb-8">
               {[
                 { q: "How many woodland animals in your collection?", a: "We feature 10+ woodland animal species including foxes, owls, squirrels, hedgehogs, rabbits, mice, deer, bears, and raccoons — each in multiple unique scenes." },

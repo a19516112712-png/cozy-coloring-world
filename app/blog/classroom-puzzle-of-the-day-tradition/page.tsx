@@ -7,14 +7,17 @@ const title = "How to Start a Classroom Puzzle-of-the-Day Routine";
 const description = "A practical framework for using optional word searches and coloring pages as a predictable classroom arrival activity, without claiming guaranteed behavior or attendance outcomes.";
 const path = "/blog/classroom-puzzle-of-the-day-tradition";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   title,
   description,
   path,
   imageUrl: "/images/coloring/36_Cute_hamster_bookstore_colorin.webp",
   imageWidth: 1200,
   imageHeight: 1500,
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   return (

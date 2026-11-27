@@ -29,8 +29,8 @@ export default function Hero() {
             </h1>
 
             <p className="mt-5 text-base sm:text-lg text-cocoa/65 leading-relaxed max-w-xl lg:max-w-none">
-              Download cute printable coloring pages for kids and adults.
-              Cozy, kawaii, and cottagecore designs to brighten your day! ✨
+              Download cozy, cottagecore, and cute animal printable coloring pages for families,
+              classrooms, and relaxing adult coloring sessions.
             </p>
 
             <div className="mt-7 flex flex-col sm:flex-row items-center lg:items-start gap-3">
@@ -47,11 +47,11 @@ export default function Hero() {
             </div>
 
             <div className="mt-8 flex flex-wrap items-center lg:items-start justify-center lg:justify-start gap-6 text-sm text-cocoa/50">
-              <span>✨ {contentStats.coloring.downloadable.toLocaleString("en-US")} Downloads</span>
+              <span>✨ {contentStats.coloring.indexEligible.toLocaleString("en-US")} Curated Illustrations</span>
               <span className="hidden sm:inline">·</span>
               <span>🖨️ Free to Print</span>
               <span className="hidden sm:inline">·</span>
-              <span>🎨 Choose Your Theme</span>
+              <span>🎨 No Sign-Up Required</span>
             </div>
           </div>
 
@@ -72,7 +72,7 @@ export default function Hero() {
                   <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
                   </svg>
-                  Free image Download
+                  Free Printable Download
                 </span>
               </div>
             </div>

@@ -7,11 +7,14 @@ import { blogPosts } from "@/data/blogPosts";
 import { collections } from "@/data/collections";
 import { faqPages } from "@/data/faqs";
 
-export const metadata: Metadata = generatePageMetadata({
-  title: "HTML Sitemap | All Coloring Pages, Categories & Resources | Tiny Animal Worlds",
-  description: "Browse our complete HTML sitemap — all coloring pages, categories, collections, FAQ pages, and blog posts. Find every page on Tiny Animal Worlds.",
-  path: "/html-sitemap",
-});
+export const metadata: Metadata = {
+  ...generatePageMetadata({
+    title: "HTML Sitemap | All Coloring Pages, Categories & Resources | Tiny Animal Worlds",
+    description: "Browse our complete HTML sitemap — coloring pages, categories, collections, FAQ guides, and blog posts on Tiny Animal Worlds.",
+    path: "/html-sitemap",
+  }),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function HtmlSitemapPage() {
   const sortedPages = [...coloringPages].sort((a, b) => a.title.localeCompare(b.title));
@@ -49,7 +52,6 @@ export default function HtmlSitemapPage() {
               { label: "📋 Editorial Policy", href: "/editorial-policy" },
               { label: "🗺️ HTML Sitemap", href: "/html-sitemap" },
               { label: "🍪 Cookie Policy", href: "/cookie-policy" },
-              { label: "📜 Terms of Service", href: "/terms-of-service" },
               { label: "💰 Affiliate Disclosure", href: "/affiliate-disclosure" },
               { label: "🎓 Educational Purpose", href: "/educational-purpose" },
               { label: "🔬 How We Create Content", href: "/how-we-create-content" },

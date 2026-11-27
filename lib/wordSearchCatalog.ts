@@ -1,4 +1,4 @@
-import indexingBaseline from "@/data/word-search-indexing-baseline.json";
+import wordSearchCurated from "@/data/word-search-curated.json";
 import { wordSearches, type WordSearch } from "@/data/wordSearches";
 
 const normalize = (value: string) => value
@@ -17,19 +17,19 @@ export const getWordSearchWordListKey = (wordSearch: WordSearch) =>
 export const getWordSearchIntentKey = (wordSearch: WordSearch) =>
   [wordSearch.animal, wordSearch.theme, wordSearch.difficulty].map(normalize).join("|");
 
-// Preserve the pre-task indexing policy. Content corrections must not silently
-// mark additional historical URLs noindex through changing heuristic rankings.
-// New content is not silently excluded: only the historical noindex list is frozen.
-const excludedSlugs = new Set<string>(indexingBaseline.noindexSlugs);
+// Curated unique-wordlist, theme-matched animal word search puzzles.
+// Duplicate, off-topic, and holiday-stuffed permutations remain accessible at their
+// historical URLs with noindex and zero ad tags to protect overall site quality.
+const curatedSlugs = new Set<string>(wordSearchCurated.indexableSlugs);
 
-export const indexableWordSearches = wordSearches.filter(wordSearch => !excludedSlugs.has(wordSearch.slug));
+export const indexableWordSearches = wordSearches.filter((wordSearch) => curatedSlugs.has(wordSearch.slug));
 
-export const isIndexableWordSearch = (slug: string) => !excludedSlugs.has(slug);
+export const isIndexableWordSearch = (slug: string) => curatedSlugs.has(slug);
 
 const titleCase = (value: string) => value
   .split(/[\s-]+/)
   .filter(Boolean)
-  .map(part => part.charAt(0).toUpperCase() + part.slice(1))
+  .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
   .join(" ");
 
 export const getWordSearchPageTitle = (wordSearch: WordSearch) =>

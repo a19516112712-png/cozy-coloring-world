@@ -1,12 +1,12 @@
 import { contentStats } from "@/lib/contentStats";
 import type { Metadata } from "next";
 import Link from "next/link";
-import LegalNav from '@/components/LegalNav';
+import LegalNav from "@/components/LegalNav";
 import { generatePageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = generatePageMetadata({
-  title: "About Tiny Animal Worlds | Free Printable Coloring Pages for Kids & Adults",
-  description: "Learn about Tiny Animal Worlds and its collection of free printable coloring pages and word search puzzles for creative, screen-free activities.",
+  title: "About Tiny Animal Worlds | Free Printable Coloring Pages & Puzzles",
+  description: "Learn about Tiny Animal Worlds, an independent printable studio sharing free cozy coloring pages, animal word searches, and creative guides for families, teachers, and adults.",
   path: "/about",
 });
 
@@ -15,12 +15,11 @@ const orgSchema = {
   "@type": "Organization",
   name: "Tiny Animal Worlds",
   url: "https://tinyanimalworlds.com",
-  description: "Free printable coloring pages and word search puzzles for kids and adults — cozy designs and themed activities.",
+  description: "Independent printable resource library sharing free cozy coloring pages, animal word searches, and creative activity guides for families, teachers, and adults.",
   email: "hello@tinyanimalworlds.com",
   foundingDate: "2025",
   sameAs: [
     "https://www.pinterest.com/tinyanimalworlds",
-    "https://tinyanimalworlds.com",
   ],
 };
 
@@ -44,47 +43,29 @@ export default function AboutPage() {
           </h1>
 
           <p className="text-lg text-cocoa/80 leading-relaxed mb-10">
-            Welcome to <strong>Tiny Animal Worlds</strong> — your destination for free printable
-            coloring pages and word search puzzles for kids, adults, families, teachers, and
-            homeschoolers. Our mission is simple yet powerful: to make creative, screen-free
-            activities accessible to everyone, everywhere, at no cost.
+            Welcome to <strong>Tiny Animal Worlds</strong> — an independent creative resource library
+            dedicated to free printable coloring pages, curated animal word searches, and screen-free
+            activity guides for parents, teachers, homeschoolers, and adult coloring enthusiasts.
           </p>
 
-          {/* About the project */}
           <section className="mb-10 bg-cream/30 rounded-xl p-6 border border-blush/10">
-            <h2 className="text-2xl font-bold text-cocoa mb-4">About the Project</h2>
+            <h2 className="text-2xl font-bold text-cocoa mb-4">Our Story &amp; Mission</h2>
             <p className="text-cocoa/70 leading-relaxed mb-4">
-              Tiny Animal Worlds is an independent printable-resource website focused on cozy coloring pages and themed word search puzzles. The library is organized with structured content data, reusable page templates, and programmatic puzzle generation.
+              Tiny Animal Worlds started in 2025 from a simple wish: to make charming, print-ready
+              activities available to anyone with a home or classroom printer—without paywalls,
+              mandatory accounts, or subscriptions.
             </p>
             <p className="text-cocoa/70 leading-relaxed mb-4">
-              The project began in 2025 with a practical goal: make printable activities available without requiring an account or subscription. Visitors can browse the library, open an individual resource, and print or download it directly.
+              We focus on warm, cozy aesthetics inspired by miniature woodland villages, storybook
+              bakeries, sunlit reading nooks, tea parties, and friendly animals. Alongside our
+              illustrations, we publish curated vocabulary word searches and practical guides on
+              printing, paper selection, and creative family routines.
             </p>
-            <p className="text-cocoa/70 leading-relaxed mb-4">
-              Resource pages include descriptive metadata, theme and difficulty information where applicable, and links to related material. Word search grids are generated from the displayed word lists and checked for successful placement before publication.
-            </p>
-            <p className="text-cocoa/70 leading-relaxed mb-4">
-              Families and educators should review a resource for their own setting, age group, and learning goals before use. Feedback about broken downloads, puzzle errors, or unclear content can be sent through the contact page.
-            </p>
-          </section>
-
-          <section className="mb-10">
-            <h2 className="text-2xl font-bold text-cocoa mb-4">Our Story</h2>
-            <p className="text-cocoa/70 leading-relaxed mb-4">
-              Tiny Animal Worlds was born from a simple observation: in an increasingly digital
-              world, people of all ages crave hands-on, creative activities that bring calm and
-              joy. Coloring is one of the most accessible forms of creative expression — it requires
-              no special skills, no expensive supplies, just a printed page and something to color with.
-            </p>
-            <p className="text-cocoa/70 leading-relaxed mb-4">
-              The site started in 2025 with a small collection of coloring pages centered on cozy aesthetics —
-              cottagecore scenes, tiny animal villages, kawaii characters, and warm, inviting illustrations.
-              The library later expanded to include printable word search puzzles and supporting guides.
-            </p>
-            <p className="text-cocoa/70 leading-relaxed mb-4">
-              Today, Tiny Animal Worlds has <strong>{contentStats.coloring.downloadable.toLocaleString("en-US")} downloadable coloring illustrations</strong> and
-              <strong>{contentStats.wordSearch.records.toLocaleString("en-US")} printable word search pages</strong>. Our
-              library spans dozens of themes — from cute animals and fantasy worlds to seasonal celebrations
-              and educational activities.
+            <p className="text-cocoa/70 leading-relaxed">
+              Today, our curated catalog offers{" "}
+              <strong>{contentStats.coloring.indexEligible.toLocaleString("en-US")} free coloring illustrations</strong>,{" "}
+              <strong>{contentStats.wordSearch.indexEligible.toLocaleString("en-US")} themed animal word searches</strong>, and{" "}
+              <strong>{contentStats.blog.records.toLocaleString("en-US")} activity &amp; coloring articles</strong>.
             </p>
           </section>
 
@@ -92,34 +73,25 @@ export default function AboutPage() {
             <h2 className="text-2xl font-bold text-cocoa mb-4">What We Believe</h2>
             <div className="space-y-4">
               <div className="bg-cream/50 rounded-xl p-5">
-                <h3 className="font-semibold text-cocoa mb-1">🎨 Creativity Should Be Free</h3>
+                <h3 className="font-semibold text-cocoa mb-1">🎨 Accessible Creativity</h3>
                 <p className="text-sm text-cocoa/70">
-                  We believe financial barriers should never stand between a person and their creative
-                  potential. Every coloring page and puzzle on our site is completely free to download
-                  and print — no sign-up, no subscription, no hidden costs.
+                  Every coloring page and word search puzzle in our library is free to download and
+                  print for personal, family, and classroom use—with no sign-up required.
                 </p>
               </div>
               <div className="bg-cream/50 rounded-xl p-5">
-                <h3 className="font-semibold text-cocoa mb-1">📚 Printable Activities</h3>
+                <h3 className="font-semibold text-cocoa mb-1">🖨️ Built for Real Home Printers</h3>
                 <p className="text-sm text-cocoa/70">
-                  Our word search puzzles present themed word lists in a printable grid, while coloring pages
-                  offer a range of subjects and detail levels. Visitors can choose resources that fit their own
-                  activity plans and needs.
+                  Our illustrations feature clean, bold outlines sized cleanly for standard US Letter
+                  and A4 paper so they print crisply on everyday inkjet and laser printers.
                 </p>
               </div>
               <div className="bg-cream/50 rounded-xl p-5">
-                <h3 className="font-semibold text-cocoa mb-1">🌍 Screen-Free Joy</h3>
+                <h3 className="font-semibold text-cocoa mb-1">🌿 Screen-Free Calm</h3>
                 <p className="text-sm text-cocoa/70">
-                  In a world dominated by screens, we champion the simple pleasure of putting pencil to
-                  paper. Coloring and puzzle-solving provide an optional activity that requires no device
-                  once the page is printed.
-                </p>
-              </div>
-              <div className="bg-cream/50 rounded-xl p-5">
-                <h3 className="font-semibold text-cocoa mb-1">💛 Community First</h3>
-                <p className="text-sm text-cocoa/70">
-                  Reports about broken downloads, puzzle errors, or unclear content can be submitted through
-                  our contact page and reviewed as part of ongoing site maintenance.
+                  Whether it is an adult unwinding after work with colored pencils or a teacher
+                  preparing a quiet Friday afternoon activity, paper-and-pencil creativity offers a
+                  welcoming break from screens.
                 </p>
               </div>
             </div>
@@ -130,95 +102,37 @@ export default function AboutPage() {
             <ul className="space-y-2 text-cocoa/70">
               <li className="flex items-start gap-2">
                 <span className="text-rose mt-0.5">👨‍👩‍👧‍👦</span>
-                <span><strong>Parents & Families</strong> — Quality time activities that everyone can enjoy together, from toddlers to grandparents.</span>
+                <span><strong>Parents &amp; Families</strong> — Rainy-day, travel, and weekend printables ready in seconds.</span>
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-rose mt-0.5">🍎</span>
-                <span><strong>Teachers & Educators</strong> — Classroom-ready printables for brain breaks, vocabulary lessons, and creative expression.</span>
+                <span><strong>Teachers &amp; Educators</strong> — Classroom-friendly coloring sheets and themed animal vocabulary puzzles.</span>
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-rose mt-0.5">🏠</span>
-                <span><strong>Homeschoolers</strong> — Ready-to-use resources that integrate art, vocabulary, and science into daily learning.</span>
+                <span><strong>Homeschoolers</strong> — Easy-to-print nature, seasonal, and animal vocabulary companions.</span>
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-rose mt-0.5">🧘</span>
-                <span><strong>Adults Seeking Relaxation</strong> — Intricate cottagecore and cozy designs perfect for mindfulness and stress relief.</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <span className="text-rose mt-0.5">🎒</span>
-                <span><strong>Kids of All Ages</strong> — Easy, medium, and challenging designs that grow with your child&apos;s abilities.</span>
+                <span><strong>Adult Coloring Hobbyists</strong> — Cozy cottagecore and miniature-world scenes designed for mindful relaxation.</span>
               </li>
             </ul>
-          </section>
-
-          <section className="mb-10">
-            <h2 className="text-2xl font-bold text-cocoa mb-4">Our Content</h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              {[
-                { icon: "🏡", title: "Cottagecore Coloring", desc: "Charming cottages, flower gardens, and countryside living scenes" },
-                { icon: "🐭", title: "Tiny Animal Worlds", desc: "Miniature villages with adorable animal communities" },
-                { icon: "🐱", title: "Cute Animals", desc: "Kawaii-style animal friends in heartwarming everyday scenes" },
-                { icon: "🍞", title: "Food & Bakery", desc: "Cozy bakeries, sweet shops, and delicious food-themed pages" },
-                { icon: "🔍", title: "Word Search Puzzles", desc: "1,900+ educational puzzles for vocabulary building" },
-                { icon: "📝", title: "Educational Blog", desc: "200+ articles with activity ideas and learning resources" },
-              ].map((item) => (
-                <div key={item.title} className="bg-cream/50 rounded-xl p-4">
-                  <div className="text-xl mb-1">{item.icon}</div>
-                  <h3 className="font-semibold text-cocoa text-sm">{item.title}</h3>
-                  <p className="text-xs text-cocoa/60 mt-1">{item.desc}</p>
-                </div>
-              ))}
-            </div>
           </section>
 
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-4">How We Support the Site</h2>
             <p className="text-cocoa/70 leading-relaxed mb-4">
-              Tiny Animal Worlds is free for everyone, but running a website with thousands of pages
-              requires resources. We keep the lights on through:
-            </p>
-            <ul className="space-y-2 text-cocoa/70">
-              <li className="flex items-start gap-2">
-                <span className="text-rose mt-0.5">📢</span>
-                <span><strong>Advertising</strong> — We display Google AdSense ads on some pages. We strive to keep ads unobtrusive and family-friendly.</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <span className="text-rose mt-0.5">🛒</span>
-                <span><strong>Affiliate Links</strong> — As an Amazon Associate, we earn from qualifying purchases at no extra cost to you. See our{" "}
-                  <Link prefetch={false} href="/affiliate-disclosure" className="text-rose hover:underline">Affiliate Disclosure</Link>.</span>
-              </li>
-            </ul>
-            <p className="text-cocoa/70 leading-relaxed mt-2">
-              These methods allow us to keep every coloring page and puzzle completely free — forever.
-              We never charge for downloads, require subscriptions, or sell user data.
+              Hosting thousands of high-resolution printable files is supported by unobtrusive display
+              advertising (Google AdSense) and clearly disclosed Amazon Associates affiliate links for
+              coloring supplies. We never sell user data or lock our printables behind paywalls.
             </p>
           </section>
 
           <section className="mb-10">
-            <h2 className="text-2xl font-bold text-cocoa mb-4">Our Commitment to Quality</h2>
+            <h2 className="text-2xl font-bold text-cocoa mb-4">Get in Touch</h2>
             <p className="text-cocoa/70 leading-relaxed mb-4">
-              We hold ourselves to high standards for every piece of content we publish:
-            </p>
-            <ul className="space-y-1 text-cocoa/70">
-              <li>✅ <strong>Original designs</strong> — Every coloring page features unique, original artwork</li>
-              <li>✅ <strong>Age-appropriate</strong> — All content is safe and suitable for all ages</li>
-              <li>✅ <strong>High resolution</strong> — Images are rendered for crisp, clear printing</li>
-              <li>✅ <strong>Accurate educational content</strong> — Word lists and blog posts are fact-checked</li>
-              <li>✅ <strong>Regular updates</strong> — New content added multiple times per week</li>
-            </ul>
-            <p className="text-cocoa/70 leading-relaxed mt-4">
-              Read our full{" "}
-              <Link prefetch={false} href="/editorial-policy" className="text-rose hover:underline">Editorial Policy</Link>{" "}
-              to learn more about how we create and curate content.
-            </p>
-          </section>
-
-          <section className="mb-10">
-            <h2 className="text-2xl font-bold text-cocoa mb-4">Join Our Community</h2>
-            <p className="text-cocoa/70 leading-relaxed mb-4">
-              We love hearing from our users! Whether you have a suggestion for a new theme,
-              found a bug, or just want to share your colored creations, we&apos;d love to hear
-              from you.
+              Have a theme suggestion, spotted a broken file, or want to share feedback? Reach out
+              directly to our editorial team anytime.
             </p>
             <div className="flex flex-wrap gap-4">
               <Link prefetch={false} href="/contact" className="inline-flex items-center px-6 py-3 bg-rose text-white rounded-full font-semibold hover:bg-rose/90 transition-colors">
@@ -231,20 +145,14 @@ export default function AboutPage() {
           </section>
 
           <section className="mb-10">
-            <h2 className="text-2xl font-bold text-cocoa mb-4">Policies &amp; Legal</h2>
-            <p className="text-cocoa/70 leading-relaxed mb-4">
-              We believe in transparency. Please review our policies to understand how we operate,
-              protect your privacy, and maintain the quality of our content.
-            </p>
+            <h2 className="text-2xl font-bold text-cocoa mb-4">Policies &amp; Transparency</h2>
             <ul className="space-y-2 text-cocoa/70">
-              <li><Link prefetch={false} href="/privacy-policy" className="text-rose hover:underline">Privacy Policy</Link> — How we handle your data</li>
-              <li><Link prefetch={false} href="/cookie-policy" className="text-rose hover:underline">Cookie Policy</Link> — How we use cookies</li>
-              <li><Link prefetch={false} href="/terms" className="text-rose hover:underline">Terms of Use</Link> — Rules for using our site</li>
-              <li><Link prefetch={false} href="/terms-of-service" className="text-rose hover:underline">Terms of Service</Link> — Complete terms and conditions</li>
-              <li><Link prefetch={false} href="/editorial-policy" className="text-rose hover:underline">Editorial Policy</Link> — How we create and curate content</li>
-              <li><Link prefetch={false} href="/affiliate-disclosure" className="text-rose hover:underline">Affiliate Disclosure</Link> — Our Amazon Associates relationship</li>
-              <li><Link prefetch={false} href="/educational-purpose" className="text-rose hover:underline">Educational Purpose</Link> — Why we create free resources</li>
-              <li><Link prefetch={false} href="/how-we-create-content" className="text-rose hover:underline">How We Create Content</Link> — Our quality process</li>
+              <li><Link prefetch={false} href="/privacy-policy" className="text-rose hover:underline">Privacy Policy</Link> — How we handle privacy and cookies</li>
+              <li><Link prefetch={false} href="/cookie-policy" className="text-rose hover:underline">Cookie Policy</Link> — Cookie categories and preferences</li>
+              <li><Link prefetch={false} href="/terms" className="text-rose hover:underline">Terms of Use</Link> — Personal and educational usage license</li>
+              <li><Link prefetch={false} href="/editorial-policy" className="text-rose hover:underline">Editorial Policy</Link> — Our quality and content standards</li>
+              <li><Link prefetch={false} href="/affiliate-disclosure" className="text-rose hover:underline">Affiliate Disclosure</Link> — Amazon Associates transparency</li>
+              <li><Link prefetch={false} href="/how-we-create-content" className="text-rose hover:underline">How We Create Content</Link> — Our illustration and puzzle workflow</li>
             </ul>
           </section>
 

@@ -2,15 +2,17 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   title: "Autumn and Fall Coloring Pages: Free Printable Cozy Seasonal Scenes with Pumpkins",
   description: "Celebrate the beauty of autumn with cozy fall coloring pages! Pumpkin patches, autumn cottages, bookstore windows, and colorful leaves. Free printable image downloads.",
   path: "/blog/autumn-fall-coloring-pages",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -41,7 +43,6 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Autumn and Fall Coloring Pages: Free Printable Cozy Seasonal Scenes with Pumpkins</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-19 - 8 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Autumn is the coziest season, and our fall coloring pages capture every warm, golden moment. From fox cottages decorated with pumpkins to hedgehogs browsing bookstores as leaves drift past the window, these pages celebrate everything we love about fall. Free printable image downloads.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Autumn Pages Are So Satisfying</h2>
@@ -51,12 +52,10 @@ export default function BlogPost() {
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Hedgehog Autumn Bookstore and Reading</h2>
           <p className="text-cocoa/75 leading-relaxed mb-6">Combining autumn with bookstores is a match made in cozy heaven. Our hedgehog autumn bookstore page shows a hedgehog browsing shelves while colorful leaves drift past a large shop window. The rainy window reading page adds warmth.</p>
 
-          <AdBanner slot="blog-mid-1" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Lantern Festival and Autumn Tea Parties</h2>
           <p className="text-cocoa/75 leading-relaxed mb-6">The mouse lantern festival page glows with autumn magic — tiny lanterns lighting a cobblestone street as villagers celebrate harvest season. The squirrel tea party shines with golden leaves and warm amber light.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Creating the Perfect Fall Palette</h2>
-          <p className="text-cocoa/75 leading-relaxed mb-6">Start with burnt orange, golden yellow, crimson, and chocolate brown. Layer with olive green for evergreens, dusty purple for twilight, and warm cream for cottage walls. Colored pencils that blend smoothly are ideal for fall gradients.</p><AdBanner slot="blog-mid-2" className="my-8" />
-            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
+          <p className="text-cocoa/75 leading-relaxed mb-6">Start with burnt orange, golden yellow, crimson, and chocolate brown. Layer with olive green for evergreens, dusty purple for twilight, and warm cream for cottage walls. Colored pencils that blend smoothly are ideal for fall gradients.</p><h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
             <div className="space-y-3 not-prose mb-8">
               {[
                 { q: "When is the best time for autumn pages?", a: "While especially popular September through November, autumn pages are wonderful year-round for anyone who loves cozy fall vibes. Perfect for Thanksgiving gatherings and classroom fall units." },

@@ -2,15 +2,17 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   title: "Adorable Rabbit Coloring Pages: Free Printable Bunny Garden and Flower Shop Scenes",
   description: "Fall in love with adorable rabbit coloring pages! Bunnies in gardens, flower shops, greenhouses, and strawberry farms. Free printable image downloads for springtime coloring fun.",
   path: "/blog/adorable-rabbit-coloring-pages",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -41,7 +43,6 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Adorable Rabbit Coloring Pages: Free Printable Bunny Garden and Flower Shop Scenes</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-18 - 8 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Rabbits are the unofficial mascots of springtime, and our adorable rabbit coloring pages celebrate these fluffy friends in the most enchanting settings. From a bunny tending a garden cottage to a rabbit arranging flowers in a charming shop, every page brings joy and relaxation.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Rabbit Pages Capture Hearts</h2>
@@ -51,12 +52,10 @@ export default function BlogPost() {
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Rabbit Flower Shop and Strawberry Farm</h2>
           <p className="text-cocoa/75 leading-relaxed mb-6">Our rabbit flower shop page shows a rabbit arranging beautiful bouquets in a sunlit shop. The rabbit strawberry farm page is equally charming — a bunny gathering ripe strawberries in a wicker basket under a bright blue sky.</p>
 
-          <AdBanner slot="blog-mid-1" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Rabbit Bedroom and Reading Nook</h2>
           <p className="text-cocoa/75 leading-relaxed mb-6">The rabbit cozy bedroom page features a bunny tucked into a soft bed surrounded by books, fairy lights, and a steaming mug. The bunny reading books page captures a rabbit curled up in a window seat with stacks of books nearby.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Coloring Techniques for Rabbit Pages</h2>
-          <p className="text-cocoa/75 leading-relaxed mb-6">Start with soft grays, warm browns, or pure white for rabbit fur. Garden scenes need vibrant greens for leaves and stems, bright oranges for carrots. Flower shops come alive with pinks, purples, and yellows. Indoor scenes look best with warm amber lighting.</p><AdBanner slot="blog-mid-2" className="my-8" />
-            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
+          <p className="text-cocoa/75 leading-relaxed mb-6">Start with soft grays, warm browns, or pure white for rabbit fur. Garden scenes need vibrant greens for leaves and stems, bright oranges for carrots. Flower shops come alive with pinks, purples, and yellows. Indoor scenes look best with warm amber lighting.</p><h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
             <div className="space-y-3 not-prose mb-8">
               {[
                 { q: "Can I print multiple copies?", a: "Yes! Print as many copies as you like for personal use. This is great for trying different color combinations or for siblings who each want their own." },

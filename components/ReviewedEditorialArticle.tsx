@@ -4,6 +4,9 @@ import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 import { generateBreadcrumbSchema } from "@/lib/schema";
+import blogNoindex from "@/data/blog-noindex.json";
+
+const noindexBlogSlugSet = new Set<string>(blogNoindex.noindexSlugs);
 
 type ReviewedEditorialArticleProps = {
   title: string;
@@ -24,6 +27,9 @@ export default function ReviewedEditorialArticle({
   readTime,
   children,
 }: ReviewedEditorialArticleProps) {
+  const slug = path.replace("/blog/", "");
+  const showAds = !noindexBlogSlugSet.has(slug);
+
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -31,11 +37,11 @@ export default function ReviewedEditorialArticle({
     description,
     url: `https://tinyanimalworlds.com${path}`,
     datePublished: date,
-    dateModified: "2026-09-27",
+    dateModified: "2026-11-27",
     author: {
       "@type": "Organization",
-      name: "Tiny Animal Worlds",
-      url: "https://tinyanimalworlds.com",
+      name: "Tiny Animal Worlds Editorial Team",
+      url: "https://tinyanimalworlds.com/about",
     },
     publisher: {
       "@type": "Organization",
@@ -66,17 +72,17 @@ export default function ReviewedEditorialArticle({
             <Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link>
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">{title}</h1>
-          <p className="text-sm text-cocoa/40 mb-8">Published {date} · Updated 2026-09-27 · {readTime}</p>
-          <AdBanner slot="blog-top" className="mb-8" />
+          <p className="text-sm text-cocoa/40 mb-8">By Tiny Animal Worlds Editorial Team · Published {date} · {readTime}</p>
+          {showAds && <AdBanner slot="blog-top" className="mb-8" />}
           <div className="prose prose-cocoa max-w-none">{children}</div>
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-6">You May Also Like</h2>
-            <RelatedArticles currentSlug={path.replace("/blog/", "")} type="article" count={3} title="More Articles to Explore" />
+            <RelatedArticles currentSlug={slug} type="article" count={3} title="More Articles to Explore" />
           </section>
           <Newsletter />
           <section className="mt-10 p-6 bg-cream rounded-xl border border-mocha/10">
-            <h2 className="text-xl font-bold text-cocoa mb-2">About This Article</h2>
-            <p className="text-sm text-cocoa/50">Published by Tiny Animal Worlds as general editorial guidance. It does not report a named person&apos;s classroom, family, or clinical results.</p>
+            <h2 className="text-xl font-bold text-cocoa mb-2">About Tiny Animal Worlds Editorial</h2>
+            <p className="text-sm text-cocoa/60">Written and curated by the Tiny Animal Worlds team to help families, teachers, and adult coloring enthusiasts get the most out of screen-free printable activities. Have a topic suggestion? <Link prefetch={false} href="/contact" className="text-rose hover:underline">Send us a note</Link>.</p>
           </section>
           <div className="mt-8 text-center">
             <Link prefetch={false} href="/blog" className="inline-flex items-center gap-2 px-6 py-3 bg-rose text-white rounded-full shadow-md hover:bg-rose/90 transition-colors font-semibold">← Back to All Blog Posts</Link>

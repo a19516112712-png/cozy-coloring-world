@@ -7,11 +7,14 @@ const title = "Maintaining a Large Library of Free Educational Printables";
 const description = "A transparent overview of the practical work involved in organizing, validating, and correcting a large printable-resource library.";
 const path = "/blog/what-i-learned-from-a-year-of-free-educational-content";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   title, description, path,
   imageUrl: "/images/coloring/48_Cute_frog_mushroom_village_col.webp",
   imageWidth: 1200, imageHeight: 1500,
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   return (

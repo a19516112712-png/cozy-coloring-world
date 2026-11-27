@@ -228,7 +228,7 @@ export default async function ColoringDetailPage({ params }: Props) {
                 {page.difficulty}
               </span>
               <span className="text-sm font-medium px-3 py-1 rounded-pill bg-mint/30 text-cocoa/70 border border-mint/20">
-                Review preview before use
+                US Letter &amp; A4 Ready
               </span>
               {category && (
                 <Link prefetch={false} href={`/category/${category.slug}`}
@@ -254,10 +254,14 @@ export default async function ColoringDetailPage({ params }: Props) {
             {/* Suggested Use */}
             <div className="mb-6 p-5 bg-lavender/20 rounded-xl border border-lavender/30">
               <h2 className="text-lg font-bold text-cocoa mb-2 flex items-center gap-2">
-                <span>📚</span> Suggested Use
+                <span>🎨</span> Coloring &amp; Supply Tips
               </h2>
               <p className="text-cocoa/70 text-sm leading-relaxed">
-                {available ? `This entry is labeled ${page.difficulty.toLowerCase()}. Review the preview for small spaces and choose tools that fit the design. The label is a guide, not a child-tested age recommendation.` : "This entry needs artwork review before it can be used as a coloring activity."}
+                {page.difficulty === "Easy"
+                  ? "This Easy-level illustration features open shapes and clear outlines, making it comfortable for crayons, washable markers, or quick relaxing sessions on standard 20–32 lb printer paper."
+                  : page.difficulty === "Hard"
+                  ? "This detailed Hard-level scene shines with sharp colored pencils, fine-liner gel pens, or alcohol markers on 80 lb+ cardstock for smooth blending and subtle shading."
+                  : "This Medium-detail illustration balances bold focal shapes with charming background elements—great for colored pencils, fine-tip markers, or crayons on standard matte paper or light cardstock."}
               </p>
             </div>
 

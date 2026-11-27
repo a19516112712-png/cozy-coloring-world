@@ -52,7 +52,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description: `Browse page ${page} of ${totalPages} in our ${count}-item ${category.name} ${isWordSearch ? "word search" : "coloring page"} collection.`,
     path: getPaginationPath(basePath, page),
   });
-  if (!noindexCategorySlugs.has(slug)) return metadata;
+  if (!noindexCategorySlugs.has(slug) && page === 1) return metadata;
   return {
     ...metadata,
     robots: {
@@ -82,7 +82,7 @@ export default async function CategoryPage({ params }: Props) {
   const basePath = `/category/${slug}`;
   const currentPath = getPaginationPath(basePath, currentPage);
   const resourceLabel = isWordSearch ? "word search puzzles" : "coloring pages";
-  const shouldShowAds = !noindexCategorySlugs.has(slug);
+  const shouldShowAds = !noindexCategorySlugs.has(slug) && currentPage === 1;
   const visibleResources = isWordSearch
     ? puzzles.map(item => ({ title: item.title, url: `/word-search/${item.slug}` }))
     : pages.map(item => ({ title: item.title, url: `/coloring/${item.slug}` }));

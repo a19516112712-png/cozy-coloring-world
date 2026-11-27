@@ -7,11 +7,14 @@ const title = "A Flexible Morning Routine With Printable Activities";
 const description = "A neutral framework for adding short printable activities to a family morning routine, with options for different ages and schedules.";
 const path = "/blog/how-i-use-printable-worksheets-with-my-kids-every-morning";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   title, description, path,
   imageUrl: "/images/coloring/5_Cute_bunny_picnic_meadow_color.webp",
   imageWidth: 1200, imageHeight: 1500,
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   return (

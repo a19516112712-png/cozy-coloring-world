@@ -1,25 +1,33 @@
 # PROJECT STATUS
 
-续接核对：2026-10-22（Asia/Shanghai），分支 `fix/adsense-content-quality`。第二阶段本地审核材料已整理，等待人工审核。未推送、未合并 main、未部署或更改生产设置。
+更新日期：2026-11-27（Asia/Shanghai）。已完成 AdSense 合规与内容质量全面整改并合并至 `main` 部署上线。
 
 | 实测指标 | 数量 |
 |---|---:|
-| 涂色原始记录 / 详情 HTML | 2,026 |
-| 可下载插画记录 / 不同 WebP 路径 | 1,997 / 1,946 |
-| 占位插画页 / 本轮新增 noindex | 29 / 0 |
-| Word Search 原始记录 / 详情 HTML | 2,099 |
-| 博客原始记录 / 目录有效记录 / 详情 HTML | 261 / 196 / 205 |
-| 全部导出 HTML / 文件 | 5,046 / 13,367 |
-| sitemap URL / 历史 noindex 集合 | 3,898 / 558（未变） |
+| 涂色原始记录 / 可索引精选页 | 2,026 / 1,624 |
+| 涂色 `noindex` 隔离（占位 29 + B类截断 323 + 重复图 48 + 历史 2） | 402 |
+| Word Search 原始记录 / 可索引精选页 | 2,099 / 125 |
+| Word Search `noindex` 隔离（重复词表/文题不符/节日拼接） | 1,974 |
+| 博客目录有效文章 / `noindex` 短文与未列草稿 | 175 / 30 |
+| 导出 HTML 总数 / 可索引 / `noindex` | 4,907 / 1,958 / 2,949 |
+| `sitemap.xml` URL 数（0 重复、0 `noindex` 目标） | 1,956 |
+| `out/` 总文件数（Cloudflare Pages 上限 20,000） | 13,088 |
 
-第二阶段修正165条涂色元数据（121条标题、137条具体场景说明等）、10条谜题描述、9篇博客的错误共享尾段。全部 slug、ID、图片路径、词表和 category 字段保留；烘焙分类按真实标题/标签匹配数197→201，正常新增第5页，没有移除既有分页。
+## 本轮 AdSense 关键整改
 
-原443个标题候选：A89（61原图证据、28占位格式）、B323待核图、C31可能合法/误报。319组重复词表：53正常共享、42含明确错配证据（63个URL）、224待编辑判断；没有随机替词。原重复说明/长说明组仍有66个URL未逐幅复核。18页历史分类冲突单列待审。
+1. **技术阻断项修复**
+   - `functions/_middleware.ts`：边缘 301 永久重定向 `https://www.tinyanimalworlds.com/*` → `https://tinyanimalworlds.com/*`，消除双域名重复抓取。
+   - `app/robots.ts`：移除 `Disallow: /_next/`，显式允许 `Mediapartners-Google` 与 `Googlebot`，屏蔽 `/api/` 与 `/admin/`。
+   - `public/_redirects` + `/terms`：合并重复的 `/terms-of-service` 到 `/terms`（301 + `noindex` + 移除旧内链）。
+   - `components/Newsletter.tsx`：移除伪造 `setTimeout` 假订阅表单，改为真实主题导航与联系入口。
 
-29占位页均无下载和广告标记、未进sitemap，但仍允许索引且都有内部入链。`cute-frog-bakery` 找到同幅真实线稿恢复候选，未自动替换；临时noindex建议仅限原29页，全部未审批/未应用。9篇博客未自动加入目录或sitemap。
+2. **内容质量与低价值页瘦身**
+   - 涂色页：通过 `data/coloring-quality-noindex.json` 将 29 个占位页、323 个未核截断标题、48 个重复图别名与历史副本全部设为 `noindex, follow`、停用广告、移出 `sitemap.xml` 与全站列表/分类/推荐。
+   - Word Search：通过 `data/word-search-curated.json` 仅保留 125 个词表唯一且文题相符的动物主题谜题，其余 1,974 个程序化错配/重复谜题全部 `noindex, follow` 且停用广告。
+   - 博客与薄弱归档：30 篇 `<300` 词短文及未列草稿全部 `noindex, follow` 且停用广告；所有 `page > 1` 分页、`/tag/*`、`/collections/*`、`/html-sitemap` 均设为 `noindex, follow`、移除广告并移出 sitemap。
+   - 3 篇 FAQ 指南扩写为 400+ 词实用打印/纸张/授权说明并移除顶部广告。
 
-本地PDF原版200页（100插画+100空白）保留，另生成100页插画候选，86,243,660字节，减少15.88%；全部数字QA和5页视觉抽查通过，实物打印NOT RUN，未上传或替换远程PDF。
-
-最后源码批次后的TypeScript、ESLint、构建、2,099个真实谜题、导出与本地45项HTTP/浏览器检查通过；全public原生资源扫描仍FAIL（备用SVG的本机Pango崩溃，ICO不受sharp支持）；两者最终浏览器解码PASS，早期图标请求失败另保留记录。Lighthouse/真实CWV、Search Console、AdSense账户、远程Preview/生产部署均NOT RUN。续接后仅重跑已修复的失败路由数量检查，没有重复已通过构建。
-
-完整本轮修复、全部分类、逐URL审批和真实测试见 [第二阶段交付报告](/Users/yuanfeng/Documents/建网站/cozy-coloring-world/reports/quality/phase2/README.md) 与 [当前整改计划](/Users/yuanfeng/Documents/建网站/cozy-coloring-world/reports/quality/phase2/PLAN.md)。[第一阶段报告](/Users/yuanfeng/Documents/建网站/cozy-coloring-world/reports/quality/README.md)及16份原JSON保留。Pinterest历史数量/发布日期未在本轮重新核实。
+3. **首页与 E-E-A-T / 政策页升级**
+   - 统一品牌名与社交账号为 `Tiny Animal Worlds` / `@tinyanimalworlds`，首页改为确定性精选展示且数字全部实时同步。
+   - 重写 `/about` 与 `/how-we-create-content`，移除“程序化批量模板生成”自述文案；更新 `/privacy-policy` 明确 COPPA 合规及面向家长/教师/成人使用定位。
+   - TypeScript (`npm run typecheck`)、ESLint (`npm run lint:all`)、静态构建 (`npm run build:check`) 及全站导出校验全部通过（0 `noindex` 页违规广告、0 法律/404/后台页广告）。

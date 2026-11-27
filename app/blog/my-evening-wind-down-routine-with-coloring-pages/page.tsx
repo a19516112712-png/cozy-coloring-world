@@ -7,11 +7,14 @@ const title = "How to Try Coloring as an Evening Wind-Down Activity";
 const description = "A simple, low-pressure way to include coloring in an evening routine without claiming guaranteed sleep or anxiety benefits.";
 const path = "/blog/my-evening-wind-down-routine-with-coloring-pages";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   title, description, path,
   imageUrl: "/images/coloring/28_Cute_bunny_cottage_coloring_pa.webp",
   imageWidth: 1200, imageHeight: 1500,
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   return (

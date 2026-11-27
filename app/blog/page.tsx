@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
 import { blogPosts } from "@/data/blogPosts";
+import { contentStats } from "@/lib/contentStats";
 import BlogCardImage from "@/components/BlogCardImage";
 import Breadcrumb from "@/components/Breadcrumb";
 export const metadata: Metadata = generatePageMetadata({
@@ -98,8 +99,8 @@ export default function BlogPage() {
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-3xl mx-auto">
               {[
-                { icon: "🎨", label: "Coloring Pages", desc: "Explore 1600+ free printable coloring pages", href: "/coloring-pages" },
-                { icon: "🔍", label: "Word Search", desc: "Browse 1100+ printable word search puzzles", href: "/word-search" },
+                { icon: "🎨", label: "Coloring Pages", desc: `Explore ${contentStats.coloring.indexEligible.toLocaleString("en-US")} free printable coloring pages`, href: "/coloring-pages" },
+                { icon: "🔍", label: "Word Search", desc: `Browse ${contentStats.wordSearch.indexEligible.toLocaleString("en-US")} curated word search puzzles`, href: "/word-search" },
                 { icon: "🏷️", label: "Categories", desc: "Browse all categories and themes", href: "/categories" },
               ].map((item) => (
                 <Link prefetch={false} key={item.href}

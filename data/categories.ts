@@ -1,5 +1,5 @@
 import { getCategoryPages } from "@/lib/categoryTaxonomy";
-import { wordSearches } from "@/data/wordSearches";
+import { indexableWordSearches as wordSearches } from "@/lib/wordSearchCatalog";
 
 export interface Category {
   id: string;

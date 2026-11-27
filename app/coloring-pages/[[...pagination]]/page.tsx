@@ -29,13 +29,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const page = parsePaginationSegments(pagination);
   if (!page || page > totalPages) notFound();
   const path = getPaginationPath("/coloring-pages", page);
-  return generatePageMetadata({
+  const metadata = generatePageMetadata({
     title: page === 1 ? "All Free Coloring Pages | Tiny Animal Worlds" : `All Free Coloring Pages — Page ${page} of ${totalPages}`,
     description: page === 1
-      ? "Browse and download all our free printable coloring pages for kids and adults."
+      ? "Browse and download free printable coloring pages for families, teachers, and adults."
       : `Browse free printable coloring pages on page ${page} of ${totalPages}.`,
     path,
   });
+  if (page === 1) return metadata;
+  return {
+    ...metadata,
+    robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+  };
 }
 
 export default async function AllPagesPage({ params }: Props) {
@@ -68,7 +73,7 @@ export default async function AllPagesPage({ params }: Props) {
       </div>
 
       <Pagination basePath="/coloring-pages" currentPage={currentPage} totalPages={totalPages} />
-      <AdBanner slot="5555555555" />
+      {currentPage === 1 && <AdBanner slot="5555555555" />}
     </div>
   );
 }

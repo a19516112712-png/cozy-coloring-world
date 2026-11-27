@@ -7,11 +7,14 @@ const title = "Balancing Digital and Printable Activities in the Classroom";
 const description = "Practical ways to use simple printable activities alongside digital tools while keeping classroom workload and student needs in view.";
 const path = "/blog/from-teacher-burnout-to-balance-printables";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   title, description, path,
   imageUrl: "/images/coloring/5_Cute_bunny_picnic_meadow_color.webp",
   imageWidth: 1200, imageHeight: 1500,
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   return (

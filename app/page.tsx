@@ -16,10 +16,11 @@ import Newsletter from "@/components/Newsletter";
 import Link from "next/link";
 import { categories } from "@/data/categories";
 import { indexableColoringPages as coloringPages } from "@/lib/coloringCatalog";
+import { getCategoryPages } from "@/lib/categoryTaxonomy";
 import { blogPosts } from "@/data/blogPosts";
 import { collections } from "@/data/collections";
 import { faqPages } from "@/data/faqs";
-import { wordSearches } from "@/data/wordSearches";
+import { indexableWordSearches as wordSearches } from "@/lib/wordSearchCatalog";
 
 export default function HomePage() {
   const latestPages = (() => {
@@ -31,12 +32,14 @@ export default function HomePage() {
     });
   })().slice(0, 12);
 
-  const popularPages = [...coloringPages]
-    .sort(() => Math.random() - 0.5)
-    .slice(0, 8);
-
-  const trendingPages = [...coloringPages]
-    .sort(() => Math.random() - 0.5)
+  // Deterministic curated selections (no random shuffling across builds)
+  const latestSlugSet = new Set(latestPages.map((p) => p.slug));
+  const remainingPages = coloringPages.filter((p) => !latestSlugSet.has(p.slug));
+  const popularPages = remainingPages.filter((_, idx) => idx % 7 === 0).slice(0, 8);
+  const popularSlugSet = new Set(popularPages.map((p) => p.slug));
+  const trendingPages = remainingPages
+    .filter((p) => !popularSlugSet.has(p.slug))
+    .filter((_, idx) => idx % 11 === 0)
     .slice(0, 8);
 
   const latestWordSearches = [...wordSearches]
@@ -50,6 +53,8 @@ export default function HomePage() {
   const topCollections = collections.slice(0, 8);
 
   const topFaqs = faqPages.slice(0, 6);
+  const getLiveCategoryCount = (slug: string) =>
+    slug === "word-search" ? wordSearches.length : getCategoryPages(slug).length;
 
   return (<>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
@@ -93,11 +98,11 @@ export default function HomePage() {
             <span>🔍</span> Latest Word Search Puzzles
           </h2>
           <p className="mt-1 text-sm text-cocoa/55">
-            Free printable word search puzzles — fun educational activities for kids
+            Curated printable animal word searches — fun vocabulary activities for classrooms &amp; families
           </p>
         </div>
         <Link prefetch={false} href="/word-search" className="text-sm font-medium text-rose hover:underline whitespace-nowrap">
-          Explore {contentStats.wordSearch.records} Puzzle Pages →
+          Explore {contentStats.wordSearch.indexEligible} Curated Puzzles →
         </Link>
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
@@ -138,9 +143,8 @@ export default function HomePage() {
           { emoji: "📝", label: "Blog", href: "/blog" },
           { emoji: "❓", label: "FAQ", href: faqPages.length > 0 ? `/faq/${faqPages[0].slug}` : "/faq" },
           { emoji: "🔍", label: "Word Search", href: "/word-search" },
-        { emoji: "📌", label: "Pinterest", href: "/collections" },
         ].map((item) => (
-          <Link prefetch={false} key={item.href}
+          <Link prefetch={false} key={item.label}
             href={item.href}
             className="bg-white rounded-xl border border-blush/20 p-3 sm:p-4 hover:shadow-md hover:-translate-y-0.5 transition-all text-center group"
           >
@@ -184,7 +188,7 @@ export default function HomePage() {
             >
               <span>{cat.emoji}</span>
               <span>{cat.name}</span>
-              <span className="text-cocoa/30">({cat.count})</span>
+              <span className="text-cocoa/30">({getLiveCategoryCount(cat.slug)})</span>
             </Link>
           ))}
         </div>
@@ -371,7 +375,7 @@ export default function HomePage() {
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-5 max-w-2xl mx-auto">
           {[
             { emoji: "🔍", title: "Browse & Choose", desc: "Pick a design from our themed coloring collections" },
-            { emoji: "📥", title: "Download Free image", desc: "One click — no sign-up, no subscription needed" },
+            { emoji: "📥", title: "Download Free Printables", desc: "One click — no sign-up, no subscription needed" },
             { emoji: "🖍️", title: "Print & Color", desc: "Print at home and enjoy relaxing coloring time" },
           ].map((item, i) => (
             <div key={i} className="text-center p-5 rounded-cozy border border-blush/20 bg-white shadow-card">
@@ -394,15 +398,15 @@ export default function HomePage() {
       <div className="max-w-3xl mx-auto">
         <div className="prose prose-cocoa max-w-none">
           <h2 className="text-2xl sm:text-3xl font-bold text-cocoa text-center mb-2">
-            Free Printable Coloring Pages for Kids and Adults
+            Free Printable Coloring Pages for Families, Teachers &amp; Adults
           </h2>
           <p className="text-center text-cocoa/45 text-sm mb-8">
-            Discover the joy of coloring — download, print, and relax with our free image collection
+            Discover the joy of coloring — download, print, and relax with our curated printable collection
           </p>
 
           <h3 className="text-xl font-semibold text-cocoa mt-8 mb-3">What Are Coloring Pages?</h3>
           <p className="text-cocoa/70 text-sm leading-relaxed mb-5">
-            Coloring pages are printable black-and-white illustrations for filling with colors. Our free printable coloring pages feature cozy, kawaii, and cottagecore designs — from cute animals and woodland villages to fantasy castles. Available illustrations can be downloaded without signing up; entries awaiting artwork are labeled. Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of {contentStats.coloring.downloadable.toLocaleString("en-US")} downloadable illustrations</Link>, explore <Link prefetch={false} href="/categories" className="text-rose hover:underline">all categories</Link>, or check out our <Link prefetch={false} href="/blog" className="text-rose hover:underline">coloring blog</Link> for tips and inspiration.
+            Coloring pages are printable black-and-white illustrations designed for creative relaxation and screen-free fun. Our free printable library features cozy, kawaii, and cottagecore designs — from cute woodland animals and miniature villages to peaceful tea rooms and flower gardens. Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">collection of {contentStats.coloring.indexEligible.toLocaleString("en-US")} curated coloring illustrations</Link>, explore <Link prefetch={false} href="/categories" className="text-rose hover:underline">all categories</Link>, or read our <Link prefetch={false} href="/blog" className="text-rose hover:underline">coloring blog</Link> for printing tips and creative ideas.
           </p>
 
           <h3 className="text-xl font-semibold text-cocoa mt-8 mb-3">Ways to Enjoy Coloring</h3>
@@ -438,7 +442,7 @@ export default function HomePage() {
             {[
               { q: "Are these coloring pages really free?", a: "Yes! All pages are 100% free — no sign-up, no subscription, no hidden costs." },
               { q: "Can I use these in my classroom?", a: "Absolutely! Teachers can print for classroom use. Kids pages have simple bold outlines." },
-              { q: "How often do you add new pages?", a: "Weekly! Subscribe to our newsletter or check back for fresh free coloring pages." },
+              { q: "How often do you add new pages?", a: "We add new seasonal themes, illustrations, and guides regularly. Follow us on Pinterest or check our Latest Coloring Pages section for fresh additions." },
               { q: "What materials work best?", a: "Crayons, colored pencils, markers, gel pens, watercolors. Use cardstock for wet media." },
               { q: "Can I share colored pages online?", a: "We love seeing your work! Tag us and link back to our site so others can download originals." },
             ].map((faq, i) => (
@@ -503,8 +507,7 @@ export default function HomePage() {
               <li><Link prefetch={false} href="/about" className="text-xs text-cocoa/60 hover:text-rose transition-colors">About</Link></li>
               <li><Link prefetch={false} href="/privacy-policy" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Privacy</Link></li>
               <li><Link prefetch={false} href="/cookie-policy" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Cookie Policy</Link></li>
-              <li><Link prefetch={false} href="/terms" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Terms</Link></li>
-              <li><Link prefetch={false} href="/terms-of-service" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Terms of Service</Link></li>
+              <li><Link prefetch={false} href="/terms" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Terms of Use</Link></li>
               <li><Link prefetch={false} href="/editorial-policy" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Editorial Policy</Link></li>
               <li><Link prefetch={false} href="/affiliate-disclosure" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Affiliate Disclosure</Link></li>
               <li><Link prefetch={false} href="/educational-purpose" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Educational Purpose</Link></li>

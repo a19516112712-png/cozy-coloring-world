@@ -7,11 +7,14 @@ const title = "Using Printables for Fine-Motor Practice in Kindergarten";
 const description = "General classroom considerations for using coloring and simple puzzles as optional fine-motor practice, without unsupported outcome statistics.";
 const path = "/blog/how-kindergarten-teacher-uses-printables-fine-motor-skills";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   title, description, path,
   imageUrl: "/images/coloring/36_Cute_hamster_bookstore_colorin.webp",
   imageWidth: 1200, imageHeight: 1500,
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   return (

@@ -20,7 +20,7 @@ export default function PrivacyPage() {
         </nav>
 
         <h1 className="text-3xl sm:text-4xl font-bold text-cocoa mb-4">Privacy Policy</h1>
-        <p className="text-sm text-cocoa/50 mb-10">Last Updated: June 19, 2026</p>
+        <p className="text-sm text-cocoa/50 mb-10">Last Updated: November 27, 2026</p>
 
         <div className="prose prose-cocoa max-w-none space-y-6">
           <section>
@@ -142,17 +142,18 @@ export default function PrivacyPage() {
           </section>
 
           <section>
-            <h2 className="text-xl font-semibold text-cocoa">7. Children&apos;s Privacy</h2>
+            <h2 className="text-xl font-semibold text-cocoa">7. Children&apos;s Privacy (COPPA Compliance)</h2>
             <p className="text-cocoa/70 leading-relaxed">
-              Our Site is intended for general audiences, including children, and we are committed
-              to protecting children&apos;s privacy. We do not knowingly collect personal information
-              from children under 13. All content on our Site is age-appropriate and family-friendly.
-              We do not enable social features, user accounts, or interactive communication features
-              that could compromise children&apos;s privacy.
+              Tiny Animal Worlds is a general-audience printable resource website designed for parents,
+              educators, homeschoolers, and adult coloring enthusiasts to download and print offline
+              activities. We comply with the Children&apos;s Online Privacy Protection Act (COPPA) and
+              do not knowingly collect, solicit, or store personal information from children under the
+              age of 13. The Site has no user accounts, comment boxes, social profiles, or interactive
+              data-collection forms directed at children.
             </p>
             <p className="text-cocoa/70 leading-relaxed mt-2">
-              If you believe we have inadvertently collected information from a child under 13,
-              please contact us immediately at{" "}
+              If you are a parent or guardian and believe a child under 13 has provided personal
+              information to us (for example, by email), please contact us immediately at{" "}
               <a href="mailto:hello@tinyanimalworlds.com" className="text-rose hover:underline">hello@tinyanimalworlds.com</a>{" "}
               and we will promptly delete such information.
             </p>

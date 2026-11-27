@@ -7,11 +7,14 @@ const title = "Choosing Between Printable and Screen-Based Learning Activities";
 const description = "A balanced guide to selecting paper or digital activities based on the learning goal, accessibility needs, and family or classroom context.";
 const path = "/blog/why-printable-learning-works-better-than-screens-for-kids";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   title, description, path,
   imageUrl: "/images/coloring/33_Cute_unicorn_fairy_forest_colo.webp",
   imageWidth: 1200, imageHeight: 1500,
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   return (

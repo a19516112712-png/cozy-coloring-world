@@ -50,15 +50,20 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { pagination } = await params;
   const page = parsePaginationSegments(pagination);
   if (!page || page > totalPages) notFound();
-  return generatePageMetadata({
+  const metadata = generatePageMetadata({
     title: page === 1
       ? "Animal Word Search Printables | Free Printable Word Searches"
       : `Animal Word Search Printables — Page ${page} of ${totalPages}`,
     description: page === 1
-      ? "Browse all printable animal word search puzzles for kids, classrooms, homeschool activities, and animal lovers."
-      : `Browse indexable printable animal word searches on page ${page} of ${totalPages}.`,
+      ? "Browse our curated library of free printable animal word search puzzles for families, classrooms, and homeschool activities."
+      : `Browse printable animal word searches on page ${page} of ${totalPages}.`,
     path: getPaginationPath("/word-search", page),
   });
+  if (page === 1) return metadata;
+  return {
+    ...metadata,
+    robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+  };
 }
 
 function PuzzleLinks({ puzzles }: { puzzles: typeof wordSearches }) {
@@ -106,7 +111,7 @@ export default async function WordSearchListPage({ params }: Props) {
             <h1 className="text-3xl sm:text-4xl font-bold text-cocoa mb-4">
               Free Printable Animal Word Searches{currentPage > 1 ? ` — Page ${currentPage}` : ""}
             </h1>
-            <p className="text-cocoa/60 text-lg leading-relaxed mb-6">Browse all {wordSearches.length} indexable printable animal word search puzzles.</p>
+            <p className="text-cocoa/60 text-lg leading-relaxed mb-6">Browse our curated collection of {wordSearches.length} free printable animal word search puzzles.</p>
             <div className="flex justify-center gap-6 sm:gap-10">
               <div className="text-center"><p className="text-2xl sm:text-3xl font-bold text-rose">{wordSearches.length}</p><p className="text-xs text-cocoa/50">Puzzles</p></div>
               <div className="text-center"><p className="text-2xl sm:text-3xl font-bold text-cocoa">{easyCount}</p><p className="text-xs text-cocoa/50">Easy</p></div>

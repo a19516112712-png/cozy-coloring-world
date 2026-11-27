@@ -4,86 +4,13 @@ import { SITE_URL } from "@/lib/site";
 import { categories } from "@/data/categories";
 import { indexableColoringPages as coloringPages } from "@/lib/coloringCatalog";
 import { blogPosts } from "@/data/blogPosts";
-import { collections } from "@/data/collections";
 import { faqPages } from "@/data/faqs";
 import { indexableWordSearches } from "@/lib/wordSearchCatalog";
-import { tagCategories } from "@/data/tagCategories";
+import blogNoindex from "@/data/blog-noindex.json";
 
 export const dynamic = "force-static";
 
-const staleBlogSlugs = new Set([
-  "harvest-festival-coloring",
-  "cottage-market-coloring",
-  "animal-tea-party-coloring",
-  "cozy-riverside-scenes",
-  "woodland-market-adventures",
-  "tiny-woodland-helpers",
-  "tiny-woodland-shops",
-  "woodland-explorers-coloring",
-  "woodland-craft-workshop",
-  "squirrel-woodland-life",
-  "duck-pond-village-coloring-pages",
-  "duck-garden-coloring-pages",
-  "cozy-duck-cottage-coloring-pages",
-  "duck-lakeside-adventures-coloring-pages",
-  "duck-bakery-tea-coloring-pages",
-  "animal-word-search-printable-activities-classroom",
-  "free-printable-kids-puzzles-homeschool-learning",
-  "butterfly-ladybug-spring-printable-worksheets-elementary",
-  "flower-garden-theme-vocabulary-building-kids-word-search",
-  "woodland-animal-activity-sheets-teachers-free-download",
-  "farm-animal-printable-games-preschool-kindergarten",
-  "ocean-sea-creature-word-puzzles-elementary-students",
-  "safari-jungle-animal-coloring-and-word-search-bundle",
-  "easy-beginner-word-search-puzzles-young-children",
-  "printable-educational-resources-parents-teachers-summer",
-  "free-printable-breakfast-themed-word-search-kids",
-  "candy-dessert-printable-puzzles-elementary-classroom",
-  "farmers-market-garden-printable-activities-homeschool",
-  "magical-creatures-printable-word-puzzles-kids-learning",
-  "party-celebration-themed-educational-printables-teachers",
-  "toy-store-playroom-vocabulary-building-word-games",
-  "ocean-adventure-printable-worksheets-marine-animal-learning",
-  "sports-games-outdoor-printable-activity-sheets-kids",
-  "cozy-shop-retail-printable-coloring-word-search-bundle",
-  "space-science-printable-educational-resources-young-explorers",
-  "morning-bedtime-routine-printable-word-search-kids",
-  "picnic-park-outdoor-printable-puzzles-elementary-students",
-  "sports-games-printable-activity- worksheets-physical-education",
-  "arts-crafts-printable-word-puzzles-creative-kids-learning",
-  "diy-home-activities-printable-word-games-homeschool-families",
-  "holiday-seasonal-printable-word-search-teachers-classroom",
-  "weather-nature-printable-learning-worksheets-young-scientists",
-  "board-game-puzzle-night-family-printable-activities",
-  "pretend-play-imagination-printable-coloring-word-search",
-  "health-wellness-printable-educational-resources-elementary",
-  "community-helper-printable-word-search-classroom-social-studies",
-  "transportation-travel-printable-puzzles-kids-vocabulary",
-  "pet-store-veterinary-printable-worksheets-animal-care-learning",
-  "farm-animals-homeschool-printable-activity-pack",
-  "insect-bug-life-cycle-printable-science-activities-kids",
-  "reptile-amphibian-printable-educational-resources-elementary",
-  "wildlife-habitat-printable-coloring-word-search-bundle",
-  "australian-animals-printable-word-games-marsupial-learning",
-  "garden-pond-ecosystem-printable-worksheets-nature-study",
-  "transportation-infrastructure-printable-puzzles-young-learners",
-  "ocean-marine-life-printable-word-search-classroom-science",
-  "deep-sea-explorer-printable-puzzles-kids-ocean-literacy",
-  "whale-dolphin-printable-worksheets-marine-mammal-study",
-  "seal-sea-lion-printable-activity-pack-homeschool-science",
-  "coastal-ecosystem-printable-educational-resources-elementary",
-  "arctic-antarctic-animal-printable-word-games-polar-science",
-  "cephalopod-octopus-squid-printable-learning-kids",
-  "coral-reef-printable-coloring-word-search-bundle-ocean",
-  "seabird-printable-educational-worksheets-coastal-bird-study",
-  "marine-reptile-printable-puzzles-sea-turtle-snake-iguana",
-]);
-
-const staleColoringSlugs = new Set([
-  "tiny-bear-hosting-a-winter-hot-副本",
-  "tiny-frog-living-inside-a-gian-副本",
-  "tiny-bunny-running-a-strawberr-副本",
-]);
+const noindexBlogSlugs = new Set<string>(blogNoindex.noindexSlugs);
 
 const noindexCategorySlugs = new Set([
   "christmas-coloring",
@@ -93,7 +20,7 @@ const noindexCategorySlugs = new Set([
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = SITE_URL;
 
-  // Static routes
+  // Core static and trust routes
   const staticRoutes: MetadataRoute.Sitemap = [
     { url: baseUrl, changeFrequency: "daily", priority: 1.0 },
     { url: `${baseUrl}/categories`, changeFrequency: "weekly", priority: 0.9 },
@@ -101,7 +28,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/collections`, changeFrequency: "weekly", priority: 0.8 },
     { url: `${baseUrl}/blog`, changeFrequency: "weekly", priority: 0.8 },
     { url: `${baseUrl}/word-search`, changeFrequency: "weekly", priority: 0.8 },
-    { url: `${baseUrl}/html-sitemap`, changeFrequency: "weekly", priority: 0.5 },
     { url: `${baseUrl}/about`, changeFrequency: "monthly", priority: 0.5 },
     { url: `${baseUrl}/editorial-policy`, changeFrequency: "monthly", priority: 0.5 },
     { url: `${baseUrl}/privacy-policy`, changeFrequency: "monthly", priority: 0.3 },
@@ -113,56 +39,43 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/affiliate-disclosure`, changeFrequency: "monthly", priority: 0.3 },
   ];
 
-  // Category routes
-  const categoryRoutes: MetadataRoute.Sitemap = categories.filter((cat) => !noindexCategorySlugs.has(cat.slug)).map((cat) => ({
-    url: `${baseUrl}/category/${cat.slug}`,
+  // Category hub routes (page 1 only)
+  const categoryRoutes: MetadataRoute.Sitemap = categories
+    .filter((cat) => !noindexCategorySlugs.has(cat.slug))
+    .map((cat) => ({
+      url: `${baseUrl}/category/${cat.slug}`,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    }));
 
-    changeFrequency: "weekly",
-    priority: 0.9,
-  }));
+  // Verified, unique-artwork coloring detail routes
+  const coloringRoutes: MetadataRoute.Sitemap = coloringPages
+    .filter((page) => getColoringAsset(page.imageUrl)?.available === true)
+    .map((page) => ({
+      url: `${baseUrl}/coloring/${page.slug}`,
+      lastModified: new Date(page.updatedAt ?? page.createdAt),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    }));
 
-  // Coloring page detail routes
-  const coloringRoutes: MetadataRoute.Sitemap = coloringPages.filter((page) => !staleColoringSlugs.has(page.slug) && getColoringAsset(page.imageUrl)?.available).map((page) => ({
-    url: `${baseUrl}/coloring/${page.slug}`,
-    lastModified: new Date(page.updatedAt ?? page.createdAt),
-    changeFrequency: "monthly",
-    priority: 0.7,
-  }));
+  // Substantive blog article routes
+  const blogRoutes: MetadataRoute.Sitemap = blogPosts
+    .filter((post) => !noindexBlogSlugs.has(post.slug))
+    .map((post) => ({
+      url: `${baseUrl}/blog/${post.slug}`,
+      lastModified: new Date(post.updatedAt ?? post.date),
+      changeFrequency: "weekly",
+      priority: 0.8,
+    }));
 
-  // Blog post routes
-  const blogRoutes: MetadataRoute.Sitemap = blogPosts.filter((post) => !staleBlogSlugs.has(post.slug)).map((post) => ({
-    url: `${baseUrl}/blog/${post.slug}`,
-    lastModified: new Date(post.updatedAt ?? post.date),
-    changeFrequency: "weekly",
-    priority: 0.8,
-  }));
-
-  // Collection routes
-  const collectionRoutes: MetadataRoute.Sitemap = collections.map((col) => ({
-    url: `${baseUrl}/collections/${col.slug}`,
-
-    changeFrequency: "weekly",
-    priority: 0.7,
-  }));
-
-  // FAQ routes
+  // Expanded printing & licensing FAQ guides
   const faqRoutes: MetadataRoute.Sitemap = faqPages.map((faq) => ({
     url: `${baseUrl}/faq/${faq.slug}`,
-
     changeFrequency: "monthly",
     priority: 0.6,
   }));
 
-  // Word Search routes
-
-  // Tag routes
-  const tagRoutes: MetadataRoute.Sitemap = tagCategories.map((t) => ({
-    url: `${baseUrl}/tag/${t.slug}`,
-
-    changeFrequency: "monthly",
-    priority: 0.5,
-  }));
-
+  // Curated, unique-wordlist, theme-matched word search routes
   const wordSearchRoutes: MetadataRoute.Sitemap = indexableWordSearches.map((ws) => ({
     url: `${baseUrl}/word-search/${ws.slug}`,
     lastModified: new Date(ws.updatedAt ?? ws.createdAt),
@@ -175,9 +88,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...categoryRoutes,
     ...coloringRoutes,
     ...blogRoutes,
-    ...collectionRoutes,
     ...faqRoutes,
     ...wordSearchRoutes,
-    ...tagRoutes,
   ];
 }

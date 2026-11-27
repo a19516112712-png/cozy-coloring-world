@@ -2,15 +2,17 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   title: "Tiny Mouse Coloring Pages: Free Printable Mouse Village and Cottage Scenes",
   description: "Explore charming tiny mouse coloring pages! Mouse post offices, cottage kitchens, forest train stations, and sewing rooms. Free printable image downloads for cozy coloring.",
   path: "/blog/tiny-mouse-coloring-pages",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -41,7 +43,6 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Tiny Mouse Coloring Pages: Free Printable Mouse Village and Cottage Scenes</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-17 - 8 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Welcome to the tiniest, coziest village you will ever color! Our tiny mouse coloring pages transport you to a miniature world where mice run the post office, bake in cottage kitchens, operate forest train stations, and sew in charming workrooms. Every scene is packed with delightful details.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Magic of Tiny Mouse Pages</h2>
@@ -51,12 +52,10 @@ export default function BlogPost() {
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Mouse Cottage Kitchen and Sewing Room</h2>
           <p className="text-cocoa/75 leading-relaxed mb-6">The mouse cottage kitchen page shows a mouse with a wood-burning stove, hanging herbs, and a simmering pot. The mouse sewing room page captures a mouse at a miniature sewing machine, surrounded by colorful fabric scraps and spools of thread.</p>
 
-          <AdBanner slot="blog-mid-1" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Mouse Lantern Festival and Toy Store</h2>
           <p className="text-cocoa/75 leading-relaxed mb-6">The mouse lantern festival page is pure magic — a nighttime scene with mice carrying glowing paper lanterns through a cobblestone village. The toy store page features a mouse shopkeeper surrounded by teddy bears, wooden blocks, and tiny dolls.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Best Materials for Mouse Pages</h2>
-          <p className="text-cocoa/75 leading-relaxed mb-6">Mouse pages shine when colored with fine-tip tools that capture the tiny details. Ultra-fine markers (0.1-0.3mm tips) are excellent for letters, sewing threads, and lantern strings. Colored pencils in soft grays, warm browns, and gentle pastels work beautifully.</p><AdBanner slot="blog-mid-2" className="my-8" />
-            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
+          <p className="text-cocoa/75 leading-relaxed mb-6">Mouse pages shine when colored with fine-tip tools that capture the tiny details. Ultra-fine markers (0.1-0.3mm tips) are excellent for letters, sewing threads, and lantern strings. Colored pencils in soft grays, warm browns, and gentle pastels work beautifully.</p><h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
             <div className="space-y-3 not-prose mb-8">
               {[
                 { q: "How many mouse pages do you have?", a: "We have a growing collection of tiny mouse coloring pages across village life, cottage interiors, festivals, and stores. New pages are added weekly!" },

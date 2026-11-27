@@ -2,15 +2,17 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   title: "Cozy Interior Coloring Pages: Reading Nooks, Bedrooms, and Quiet Spaces",
   description: "Relax with cozy interior coloring pages! Reading nooks, quiet bedrooms with books, bookstore corners, and sewing rooms. Free printable image downloads for peaceful coloring.",
   path: "/blog/cozy-interior-coloring-pages",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -41,7 +43,6 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Cozy Interior Coloring Pages: Reading Nooks, Bedrooms, and Quiet Spaces</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-24 - 8 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Sometimes the most beautiful coloring pages are the ones that capture the comfort of home. Our cozy interior coloring collection invites you into the warmest indoor spaces — a bunny reading by fairy lights, a rabbit in a cozy bedroom, a hedgehog beside a rainy window, and more.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Comfort of Interior Pages</h2>
@@ -51,12 +52,10 @@ export default function BlogPost() {
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Rainy Window Reading and Sewing Room</h2>
           <p className="text-cocoa/75 leading-relaxed mb-6">The hedgehog reading beside the rainy window page may be the coziest page in our collection. Rain streaks down the window while a hedgehog stays warm inside with a book. The mouse sewing room is filled with creative energy and colorful fabric.</p>
 
-          <AdBanner slot="blog-mid-1" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Bookstore Interior and Winter Cabin</h2>
           <p className="text-cocoa/75 leading-relaxed mb-6">The bear bookstore interior page combines the love of books with warm shop coziness — towering shelves, rolling ladders, and vintage lamps. The bunny winter cabin page features a crackling fire, snow outside frosted windows, and hot cocoa nearby.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Creating Atmosphere Through Color</h2>
-          <p className="text-cocoa/75 leading-relaxed mb-6">Use warm yellows and soft oranges for lamp light and candle glow. Deep navy for evening skies outside windows. Soft pastels — blush pink, mint green, lavender — for walls and bedding. Rich wood tones for furniture. Build layers for depth and shadow.</p><AdBanner slot="blog-mid-2" className="my-8" />
-            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
+          <p className="text-cocoa/75 leading-relaxed mb-6">Use warm yellows and soft oranges for lamp light and candle glow. Deep navy for evening skies outside windows. Soft pastels — blush pink, mint green, lavender — for walls and bedding. Rich wood tones for furniture. Build layers for depth and shadow.</p><h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
             <div className="space-y-3 not-prose mb-8">
               {[
                 { q: "Which interior page is most relaxing?", a: "The hedgehog reading beside the rainy window page is widely considered the most relaxing. The combination of indoor warmth and outdoor rain creates a deeply calming atmosphere." },

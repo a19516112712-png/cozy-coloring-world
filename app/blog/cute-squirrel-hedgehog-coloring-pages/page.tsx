@@ -2,15 +2,17 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   title: "Cute Squirrel and Hedgehog Coloring Pages: Free Printable Woodland Friends",
   description: "Adorable squirrel and hedgehog coloring pages! Tea parties, mushroom houses, knitting corners, and autumn bookstores. Free printable image downloads for kids and adults.",
   path: "/blog/cute-squirrel-hedgehog-coloring-pages",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -41,7 +43,6 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Cute Squirrel and Hedgehog Coloring Pages: Free Printable Woodland Friends</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-16 - 8 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Squirrels and hedgehogs are two of the most beloved woodland creatures, and in our cozy coloring world, they star in the most heartwarming scenes. From a squirrel hosting an elegant tea party to a hedgehog reading beside a rainy window, each page invites you into a miniature world of comfort and creativity.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Squirrel and Hedgehog Pages Are Special</h2>
@@ -51,12 +52,10 @@ export default function BlogPost() {
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Squirrel Mushroom House Scenes</h2>
           <p className="text-cocoa/75 leading-relaxed mb-6">The squirrel mushroom house coloring page is pure woodland fantasy. A tiny squirrel lives inside a giant spotted mushroom, complete with a round wooden door, tiny windows, and a chimney puffing smoke. Surrounding the house are wildflowers and ferns.</p>
 
-          <AdBanner slot="blog-mid-1" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Hedgehog Tea House and Bookstore Pages</h2>
           <p className="text-cocoa/75 leading-relaxed mb-6">Our hedgehog tea house page shows a hedgehog at a tiny table in a cozy tea room, teacup in paw. The hedgehog autumn bookstore page captures a hedgehog browsing shelves of colorful books while autumn leaves drift past the window.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Coloring Tips for Woodland Friends</h2>
-          <p className="text-cocoa/75 leading-relaxed mb-6">For squirrels, use warm browns and reddish-oranges for fur. Hedgehogs look beautiful in soft browns and tans. Tea party settings shine with pastel pinks and mint greens. Mushroom houses pop with red caps and cream spots.</p><AdBanner slot="blog-mid-2" className="my-8" />
-            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
+          <p className="text-cocoa/75 leading-relaxed mb-6">For squirrels, use warm browns and reddish-oranges for fur. Hedgehogs look beautiful in soft browns and tans. Tea party settings shine with pastel pinks and mint greens. Mushroom houses pop with red caps and cream spots.</p><h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
             <div className="space-y-3 not-prose mb-8">
               {[
                 { q: "Can I share finished pages online?", a: "Yes! We love seeing finished coloring pages. Tag us on social media or share on Pinterest. Please link back so others can find the free originals." },

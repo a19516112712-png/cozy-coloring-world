@@ -2,15 +2,17 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   title: "Cozy Shop Coloring Pages: Bakeries, Bookstores, Flower Shops, and Tea Houses",
   description: "Explore charming cozy shop coloring pages! Bakeries, bookstores, flower shops, tea houses, toy stores and more. Free printable image downloads for creative coloring fun.",
   path: "/blog/cozy-shop-coloring-pages",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -41,7 +43,6 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Cozy Shop Coloring Pages: Bakeries, Bookstores, Flower Shops, and Tea Houses</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-22 - 8 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">There is something magical about tiny shops run by adorable animals. Our cozy shop coloring pages let you color the most charming storefronts and interiors — a cat running a bakery, a bear browsing a bookstore, a rabbit arranging flowers, a hedgehog at a tea house, and more.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Shop-Themed Pages Are Popular</h2>
@@ -51,12 +52,10 @@ export default function BlogPost() {
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Bookstore and Tea House Interiors</h2>
           <p className="text-cocoa/75 leading-relaxed mb-6">The bear bookstore interior page is a sanctuary — towering shelves, cozy reading chairs, and vintage lamps. The hedgehog tea house page captures the elegance of afternoon tea with delicate teacups and tiered cake stands.</p>
 
-          <AdBanner slot="blog-mid-1" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Flower Shop and Toy Store Scenes</h2>
           <p className="text-cocoa/75 leading-relaxed mb-6">The rabbit flower shop interior page bursts with botanical beauty — buckets of fresh flowers, hanging plants, and ribbon. The mouse toy store page is pure nostalgia: wooden shelves filled with teddy bears, blocks, and dolls.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Coloring Tips for Shop Scenes</h2>
-          <p className="text-cocoa/75 leading-relaxed mb-6">Use warm yellows and soft oranges for interior lighting. Golden browns for bread, pastel pinks for frosting. Bookstores look beautiful with rich wood tones and jewel-toned book covers. Add white gel pen highlights to windows and glass displays for shine.</p><AdBanner slot="blog-mid-2" className="my-8" />
-            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
+          <p className="text-cocoa/75 leading-relaxed mb-6">Use warm yellows and soft oranges for interior lighting. Golden browns for bread, pastel pinks for frosting. Bookstores look beautiful with rich wood tones and jewel-toned book covers. Add white gel pen highlights to windows and glass displays for shine.</p><h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
             <div className="space-y-3 not-prose mb-8">
               {[
                 { q: "Which shop page is the most detailed?", a: "The bear bookstore interior and cat bakery display window are among our most detailed pages, perfect for adult colorists who love immersive scenes with small elements." },
