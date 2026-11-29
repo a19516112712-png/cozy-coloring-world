@@ -2,14 +2,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/1_Hidden_Woodland_Adventure_Vill.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Woodland Maze and Adventure Coloring Pages: Free Printable image Downloads", description: "Embark on a coloring adventure with woodland maze and exploration pages! Hidden forests, secret trails, mystery paths, and lost route discoveries. Free printable image downloads.", path: "/blog/woodland-maze-adventure-coloring-pages" });
+  imageHeight: 1500, title: "Woodland Maze and Adventure Coloring Pages: Free Printable image Downloads", description: "Embark on a coloring adventure with woodland maze and exploration pages! Hidden forests, secret trails, mystery paths, and lost route discoveries. Free printable image downloads.", path: "/blog/woodland-maze-adventure-coloring-pages" }),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = { "@context": "https://schema.org", "@type": "BlogPosting", headline: "Woodland Maze and Adventure Coloring Pages: Free Printable image Downloads", description: "Embark on a coloring adventure with woodland maze and exploration pages! Hidden forests, secret trails, mystery paths, and lost route discoveries. Free printable image downloads.", datePublished: "2026-06-01", dateModified: "2026-10-21", author: { "@type": "Organization", name: "Tiny Animal Worlds" }, publisher: { "@type": "Organization", name: "Tiny Animal Worlds" }, keywords: "woodland maze coloring pages, forest adventure coloring, hidden trail coloring, mystery path printable, secret garden coloring" };
 
@@ -22,7 +24,6 @@ export default function BlogPost() {
           <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Woodland Maze and Adventure Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 9 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none"><p className="text-lg text-cocoa/70 leading-relaxed mb-6">Embark on a coloring adventure with woodland maze and exploration pages! Hidden forests, secret trails, mystery paths, and lost route discoveries. Free printable image downloads....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
@@ -32,13 +33,11 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Hidden Woodland Discoveries</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">The hidden woodland series features enchanting locations including an adventure village tucked deep in the forest, a bell garden hidden among trees, a courtyard maze, a signal station, a ferry dock, and a lookout deck. These pages are rich with tree canopies, winding paths, and secret clearings.</p>
 
-            <AdBanner slot="blog-mid-1" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Secret Forest and Mystery Paths</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Follow the secret forest trails! Discover hiking routes, exploration camps, tunnel entrances, stone paths, and terrace gardens. The mystery woodland pages add an element of intrigue with compass trails, navigation routes, and path puzzles that make coloring feel like an expedition.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Lost Routes and Hidden Hideaways</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Every adventurer needs a hideaway! The lost and hidden series features woodland retreats, creekside hideouts, canyon trails, and secret garden courtyards. These pages are perfect for nature-loving colorists who dream of finding their own secret spot in the woods.</p>
 
-            <AdBanner slot="blog-mid-2" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Coloring Tips for Woodland Adventure Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Create atmosphere with layered greens for sunlit leaves, deep woods, and undergrowth. Use brown earth tones for trails and paths. Add pops of bright color for hidden discoveries such as a red mushroom, a bluebell, or a golden lantern. The contrast between the deep forest and bright discoveries makes these pages magical.</p>
 

@@ -2,18 +2,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/3_Tiny_Fox_Managing_a_Cozy_Villa.webp",
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Cute Fox Coloring Pages: Free Printable image Downloads",
   description: "Discover adorable cute fox coloring pages! Foxes running forest bakeries, chocolate shops, bookstores, candle shops, and woodland adventures. Free printable image downloads for kids and adults.",
   path: "/blog/cute-fox-coloring-pages",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -46,7 +48,6 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Cute Fox Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 8 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Discover adorable cute fox coloring pages! Foxes running forest bakeries, chocolate shops, bookstores, candle shops, and woodland adventures. Free printable image downloads for kids and adults....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -57,13 +58,11 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Fox Bakeries and Sweet Shops</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Our fox bakery collection is pure delight! A fox runs a forest bakery with fresh bread, another manages a cozy chocolate shop, and a fox bakes blueberry pies in a woodland kitchen. Color warm golden crusts, rich chocolate browns, and berry purples for mouthwatering results.</p>
 
-            <AdBanner slot="blog-mid-1" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Fox Bookstores, Lantern Shops, and Cozy Businesses</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Foxes are natural entrepreneurs! Visit a fox operating a forest bookstore, another running a lantern and candle shop, and a fox managing a cozy village train station. These shop scenes are packed with tiny details — book spines, lantern designs, shop signs — that reward careful coloring.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Fox Gardeners and Outdoor Foxes</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Enjoy the outdoors with foxes in nature! A fox gardens among colorful flowers, another explores a woodland in a forest adventure jeep, and a fox hosts an autumn harvest celebration. Use layered greens for foliage, bright floral colors, and warm autumn oranges for seasonal scenes.</p>
 
-            <AdBanner slot="blog-mid-2" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Coloring Tips for Fox Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Start with the fox's fur — a warm orange-red base, white accents for the chest and tail tip, and dark brown or black for ears and paws. For the bushy tail, use short directional strokes in 2-3 orange shades. Forest backgrounds look great in layered greens with dappled sunlight effects.</p>
 

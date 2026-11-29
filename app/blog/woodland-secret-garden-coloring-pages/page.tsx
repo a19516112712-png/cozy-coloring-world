@@ -2,14 +2,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/68_Secret_Garden_Labyrinth.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Woodland Hideaway and Secret Garden Coloring Pages: Free image Downloads", description: "Discover hidden woodland hideaways and secret garden coloring pages! Mysterious courtyards, hidden fountains, secret tunnels, and lost garden paths. Free printable image downloads.", path: "/blog/woodland-secret-garden-coloring-pages" });
+  imageHeight: 1500, title: "Woodland Hideaway and Secret Garden Coloring Pages: Free image Downloads", description: "Discover hidden woodland hideaways and secret garden coloring pages! Mysterious courtyards, hidden fountains, secret tunnels, and lost garden paths. Free printable image downloads.", path: "/blog/woodland-secret-garden-coloring-pages" }),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = { "@context": "https://schema.org", "@type": "BlogPosting", headline: "Woodland Hideaway and Secret Garden Coloring Pages: Free image Downloads", description: "Discover hidden woodland hideaways and secret garden coloring pages! Mysterious courtyards, hidden fountains, secret tunnels, and lost garden paths. Free printable image downloads.", datePublished: "2026-06-01", dateModified: "2026-10-21", author: { "@type": "Organization", name: "Tiny Animal Worlds" }, publisher: { "@type": "Organization", name: "Tiny Animal Worlds" }, keywords: "woodland hideaway coloring, secret garden coloring pages, hidden garden printable, mystery courtyard coloring, secret tunnel coloring" };
 
@@ -22,7 +24,6 @@ export default function BlogPost() {
           <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Woodland Hideaway and Secret Garden Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 9 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none"><p className="text-lg text-cocoa/70 leading-relaxed mb-6">Discover hidden woodland hideaways and secret garden coloring pages! Mysterious courtyards, hidden fountains, secret tunnels, and lost garden paths. Free printable image downloads....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
@@ -32,13 +33,11 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Secret Gardens and Hidden Courtyards</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Wander through the most beautiful hidden gardens! A secret garden labyrinth with winding hedges, a hidden woodland fountain surrounded by flowers, a mystery stone circle garden, and a secret forest courtyard with a central fountain. These pages are perfect for floral colors and garden greens.</p>
 
-            <AdBanner slot="blog-mid-1" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Waterfalls, Caves, and Hidden Entrances</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Discover nature's secret doorways! A secret waterfall cave entrance, a hidden forest gatehouse, a mystery forest archway leading to unknown places, and a hidden mushroom tunnel. These pages are rich with stone textures, falling water, and mysterious shadows.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Bridges, Paths, and Moonlit Walks</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Follow the paths less traveled! A hidden fairy bridge crossing a gentle stream, a secret moonlight garden path glowing in the evening, a hidden creekside hideout, and a secret woodland hideaway tucked among the trees. These pages capture the quiet magic of twilight and dawn.</p>
 
-            <AdBanner slot="blog-mid-2" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Coloring Tips for Secret Garden Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Create atmosphere with layered greens for garden walls and hedges. Use soft blues and purples for twilight and moonlight scenes. Add warm golden highlights for discovered fountains and hidden treasures. The contrast between deep shadows and bright discoveries makes these pages truly magical.</p>
 

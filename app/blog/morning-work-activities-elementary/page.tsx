@@ -2,14 +2,16 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
 import { generateBreadcrumbSchema } from "@/lib/schema";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/1_Owl_enjoying_a_quiet_evening_i.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Morning Work Activities for Elementary: Free Printable Word Search & Coloring", description: "Start the school day right with free morning work activities! 1000+ printable word searches and coloring pages perfect for K-5 morning routines. Download and print instantly!", path: "/blog/morning-work-activities-elementary" });
+  imageHeight: 1500, title: "Morning Work Activities for Elementary: Free Printable Word Search & Coloring", description: "Start the school day right with free morning work activities! 1000+ printable word searches and coloring pages perfect for K-5 morning routines. Download and print instantly!", path: "/blog/morning-work-activities-elementary" }),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   const title = "Morning Work Activities: Free Printable Word Search & Coloring"; const date = "2026-06-10";
@@ -22,7 +24,6 @@ export default function BlogPost() {
       <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
       <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">{title}</h1>
       <p className="text-sm text-cocoa/40 mb-8">Published {date} &middot; 7 min read</p>
-      <AdBanner slot="blog-top" className="mb-8" />
       <div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Printable word searches and coloring pages can be offered as optional morning-work activities. Teachers can select a theme and difficulty that fits their class routine and review each resource before use.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -32,7 +33,6 @@ export default function BlogPost() {
           <p className="text-cocoa/75 leading-relaxed mb-4">A soft-start routine can include a printable word search or coloring page placed at each desk. Teachers can provide instructions and adjust the activity to match their classroom procedures.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Differentiated Morning Work Made Easy</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Print Easy, Medium, or Hard word searches according to the displayed grid and word-list complexity, or rotate between word searches and coloring pages based on the day's plan.</p>
-          <AdBanner slot="blog-mid" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Building Morning Independence</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">A morning routine can include a reviewed word search or coloring page with clear instructions. Teachers should adjust the activity and expectations to their own classroom procedures.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Download Free Printables</h2>

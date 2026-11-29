@@ -2,18 +2,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/15_Tiny_Hedgehog_Reading_Beside_a.webp",
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Coloring for Quiet Creative Time: Free Printable image Downloads",
   description: "Find your calm with quiet creative time coloring pages! Cozy reading nooks, peaceful nature scenes, candlelit rooms, and relaxing animal moments. Free printable image downloads.",
   path: "/blog/mindfulness-stress-relief-coloring-pages",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -46,7 +48,6 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Coloring for Quiet Creative Time</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 9 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Find your calm with quiet creative time coloring pages! Cozy reading nooks, peaceful nature scenes, candlelit rooms, and relaxing animal moments. Free printable image downloads....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -57,13 +58,11 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Reading Nooks and Quiet Corners</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Few things are more calming than a cozy reading nook. Color a hedgehog reading beside a warm fireplace, a bear relaxing in a cafe reading corner, or a cat curled up with books in a rain-kissed window seat. These pages invite warm amber light, soft blanket textures, and peaceful solitude.</p>
 
-            <AdBanner slot="blog-mid-1" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Candlelit Rooms and Evening Calm</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Candlelight is the universal symbol of coziness. Our candlelit scenes feature hedgehogs selling handmade candles, cats relaxing in cottage bedrooms, and animals enjoying quiet evenings by lantern light. Use warm yellows for candle flames, soft shadows for room corners, and gentle reflection highlights.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Nature's Calm: Gardens, Forests, and Quiet Waters</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Outdoor scenes include a fox in a flower garden, a bear beside a mountain lake, and a squirrel inside an acorn. Nature greens and sky blues are optional palette ideas.</p>
 
-            <AdBanner slot="blog-mid-2" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Tips for Mindful Coloring</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Start by choosing a small palette and color at your preferred pace. There is no required result, and optional music or nature sounds can be part of the setup.</p>
 

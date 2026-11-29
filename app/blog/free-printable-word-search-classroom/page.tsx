@@ -2,14 +2,16 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
 import { generateBreadcrumbSchema } from "@/lib/schema";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/1_Owl_enjoying_a_quiet_evening_i.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Free Printable Word Searches for Classroom Activities", description: "Browse free printable animal word searches for optional use in morning work, centers, early-finisher activities, and substitute plans.", path: "/blog/free-printable-word-search-classroom" });
+  imageHeight: 1500, title: "Free Printable Word Searches for Classroom Activities", description: "Browse free printable animal word searches for optional use in morning work, centers, early-finisher activities, and substitute plans.", path: "/blog/free-printable-word-search-classroom" }),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   const title = "Free Printable Word Search for Classroom Use"; const date = "2026-06-10";
@@ -22,7 +24,6 @@ export default function BlogPost() {
       <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
       <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">{title}</h1>
       <p className="text-sm text-cocoa/40 mb-8">Published {date} &middot; 7 min read</p>
-      <AdBanner slot="blog-top" className="mb-8" />
       <div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">This collection of free printable animal word searches can be considered for morning work, literacy centers, early-finisher activities, or substitute plans. Educators should review each puzzle for their own group before use.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -32,7 +33,6 @@ export default function BlogPost() {
           <p className="text-cocoa/75 leading-relaxed mb-4">Each word search presents a themed word list and a letter grid. Different difficulty labels and word counts help educators choose a puzzle for a particular activity; the site does not claim that every puzzle suits every student.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Easy Differentiation with Three Levels</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Puzzles are labeled Easy, Medium, or Hard and display their word lists. Those labels can help with selection, while the educator remains responsible for deciding whether a particular puzzle is appropriate for a reading group.</p>
-          <AdBanner slot="blog-mid" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Perfect for Sub Plans and Emergency Activities</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Print a stack of word searches and you have instant emergency sub plans! They require zero prep — just print and go. Include them in your sub folder along with coloring pages for a complete quiet-time activity set. Substitute teachers can use ready-to-use resources that keep students engaged and learning.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Download Free Printables</h2>

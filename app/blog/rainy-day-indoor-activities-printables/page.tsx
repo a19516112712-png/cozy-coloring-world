@@ -2,14 +2,16 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
 import { generateBreadcrumbSchema } from "@/lib/schema";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/1_Owl_enjoying_a_quiet_evening_i.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Rainy Day Indoor Activities: Free Printable Word Search & Coloring Pages", description: "Save rainy days with free indoor activities! 2000+ printable word search puzzles and coloring pages to keep kids entertained and learning when stuck inside. Download now!", path: "/blog/rainy-day-indoor-activities-printables" });
+  imageHeight: 1500, title: "Rainy Day Indoor Activities: Free Printable Word Search & Coloring Pages", description: "Save rainy days with free indoor activities! 2000+ printable word search puzzles and coloring pages to keep kids entertained and learning when stuck inside. Download now!", path: "/blog/rainy-day-indoor-activities-printables" }),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   const title = "Rainy Day Indoor Activities: Printable Word Search & Coloring"; const date = "2026-06-10";
@@ -22,7 +24,6 @@ export default function BlogPost() {
       <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
       <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">{title}</h1>
       <p className="text-sm text-cocoa/40 mb-8">Published {date} &middot; 7 min read</p>
-      <AdBanner slot="blog-top" className="mb-8" />
       <div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Rainy days have a way of catching parents off guard. One minute the forecast looks fine, the next minute the kids are bouncing off the walls with nowhere to go. Our collection of 2000+ free printable word search puzzles and coloring pages is your rainy day emergency kit — instant, engaging, screen-free entertainment that saves the day every time.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -32,7 +33,6 @@ export default function BlogPost() {
           <p className="text-cocoa/75 leading-relaxed mb-4">Build your rainy day kit before the clouds roll in. Print a variety of word searches at different difficulty levels, add a stack of animal coloring pages, and store everything in a 'Rainy Day' folder. When the weather turns, you will be ready with zero scrambling. Add fresh puzzles weekly to keep the collection interesting and surprising.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Indoor Activities That Actually Engage</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Not all indoor activities are created equal. Word searches demand focus and persistence — kids get absorbed in the hunt for hidden words. Coloring pages invite creativity and calm — perfect for the restless energy that rainy days bring. Together, they provide hours of varied, engaging activity that keeps kids happily occupied.</p>
-          <AdBanner slot="blog-mid" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">From Boredom to Discovery</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">The best rainy day activities spark curiosity that extends beyond the activity itself. A word search about ocean animals might lead to questions about whales and dolphins. A coloring page of a fox in the forest might inspire an interest in woodland habitats. These printables are gateways to deeper learning — all starting from a simple printed page on a rainy afternoon.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Download Free Printables</h2>

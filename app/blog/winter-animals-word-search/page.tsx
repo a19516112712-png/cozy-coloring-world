@@ -22,13 +22,9 @@ export default function BlogPost() {
       <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
       <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">{title}</h1>
       <p className="text-sm text-cocoa/40 mb-8">Published {date} &middot; 7 min read</p>
-      <AdBanner slot="blog-top" className="mb-8" />
-      <div className="prose prose-cocoa max-w-none">
+<div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Bundle up for a winter animal adventure! Our winter animals word search puzzles feature the amazing creatures that thrive in cold climates. With vocabulary like snow, ice, mittens, scarf, igloo, penguin, seal, walrus, arctic, and tundra, kids explore the frozen world while practicing their word-finding skills.</p>
-          <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
-          </div>
-          <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Animals of the Arctic and Beyond</h2>
+<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Animals of the Arctic and Beyond</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">From penguins sliding on Antarctic ice to polar bears roaming the Arctic tundra, winter animals are truly fascinating. Our puzzles introduce children to arctic foxes, seals, walruses, moose, and snowy owls. Each animal gets its own puzzle with vocabulary specific to its icy habitat. Kids learn about animal adaptations while having puzzle-solving fun.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Winter Vocabulary Building</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Winter brings a rich vocabulary all its own. Children learn words for cold-weather clothing (mittens, scarf, coat), winter activities (sledding, skating, skiing), and winter nature (icicle, frost, snowflake, blizzard). The cozy winter theme makes these puzzles perfect for indoor learning during cold or rainy days.</p>

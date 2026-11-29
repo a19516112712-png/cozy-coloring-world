@@ -2,14 +2,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/21_Bold_Easy_Watermill.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Bold Easy Nature and Outdoor Scenes Coloring Pages: Free image Downloads", description: "Explore bold easy nature and outdoor coloring pages! Watermills, cabins, bridges, gazebos, greenhouses, lighthouses, barns, windmills, and treehouses. Free printable image downloads.", path: "/blog/bold-easy-nature-outdoor-coloring-pages" });
+  imageHeight: 1500, title: "Bold Easy Nature and Outdoor Scenes Coloring Pages: Free image Downloads", description: "Explore bold easy nature and outdoor coloring pages! Watermills, cabins, bridges, gazebos, greenhouses, lighthouses, barns, windmills, and treehouses. Free printable image downloads.", path: "/blog/bold-easy-nature-outdoor-coloring-pages" }),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = { "@context": "https://schema.org", "@type": "BlogPosting", headline: "Bold Easy Nature and Outdoor Scenes Coloring Pages: Free image Downloads", description: "Explore bold easy nature and outdoor coloring pages! Watermills, cabins, bridges, gazebos, greenhouses, lighthouses, barns, windmills, and treehouses. Free printable image downloads.", datePublished: "2026-06-01", dateModified: "2026-10-21", author: { "@type": "Organization", name: "Tiny Animal Worlds" }, publisher: { "@type": "Organization", name: "Tiny Animal Worlds" }, keywords: "bold easy nature coloring, outdoor scene coloring, simple landscape coloring, bold easy buildings, nature printable for kids" };
 
@@ -22,7 +24,6 @@ export default function BlogPost() {
           <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Bold Easy Nature and Outdoor Scenes Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 8 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none"><p className="text-lg text-cocoa/70 leading-relaxed mb-6">Explore bold easy nature and outdoor coloring pages! Watermills, cabins, bridges, gazebos, greenhouses, lighthouses, barns, windmills, and treehouses. Free printable image downloads....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
@@ -32,11 +33,9 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Water and Riverside Buildings</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Discover charming waterside structures! A watermill with its turning wheel, a wooden bridge arching over a stream, a lighthouse with its beacon shining, and a river bend winding through the countryside. These pages are perfect for blues, greens, and peaceful water reflections.</p>
 
-            <AdBanner slot="blog-mid-1" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Forest, Garden, and Countryside</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Explore the countryside with a cozy cabin, a garden gazebo, a greenhouse full of plants, a red barn, a Dutch windmill, a magical treehouse, and a thatched cottage. Each building has its own character and teaches children about different architectural styles in a simple, accessible way.</p>
 
-            <AdBanner slot="blog-mid-2" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Coloring Tips for Outdoor Scenes</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Start with the main building, then add the surrounding landscape. Use warm browns and reds for barns and cabins, soft grays for stone bridges, bright white for lighthouses, and cheery colors for gazebos and greenhouses. Add a blue sky and green grass to complete each outdoor scene.</p>
 

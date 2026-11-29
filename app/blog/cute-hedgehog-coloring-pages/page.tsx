@@ -2,18 +2,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/3_Tiny_Hedgehog_Running_a_Cozy_C.webp",
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Cute Hedgehog Coloring Pages: Free Printable Spiky Friend Scenes",
   description: "Discover adorable cute hedgehog coloring pages! Hedgehogs baking, gardening, reading, delivering mail, and living in mushroom houses. Free printable image downloads for kids and adults.",
   path: "/blog/cute-hedgehog-coloring-pages",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -46,7 +48,6 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Cute Hedgehog Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 8 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Discover adorable cute hedgehog coloring pages! Hedgehogs baking, gardening, reading, delivering mail, and living in mushroom houses. Free printable image downloads for kids and adults....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -57,13 +58,11 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Hedgehog Bakeries and Kitchen Scenes</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Nothing is cuter than a hedgehog baking an apple pie or running a cozy candle shop! These kitchen and bakery scenes let you color warm golden crusts, flickering candlelight, and the hedgehog's soft belly fur. Use warm honey tones and soft browns to create inviting, delicious-looking pages.</p>
 
-            <AdBanner slot="blog-mid-1" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Hedgehog Gardens and Outdoor Adventures</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Our outdoor hedgehog collection is full of seasonal charm. A hedgehog sells fresh flowers from a garden cart, another delivers flower bouquets on a tiny bicycle, and a hedgehog lives happily in a giant mushroom house. These pages invite bright floral colors, rich greens, and earthy mushroom tones.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Hedgehog Reading Nooks and Cozy Interiors</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Hedgehogs know how to get cozy! Color a hedgehog reading beside a warm fireplace, another relaxing in a pumpkin-decorated autumn living room, and a hedgehog operating a tiny pumpkin bakery. These interior scenes are perfect for warm amber lamp light, soft blanket textures, and rich autumn color palettes.</p>
 
-            <AdBanner slot="blog-mid-2" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Coloring Tips for Hedgehog Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">For realistic hedgehog spines, use short overlapping strokes in 2-3 shades of brown. Start with a light tan base, layer medium brown for depth, and add dark brown tips. For the face and belly, use soft cream or pale peach. Add a rosy blush to the cheeks for maximum cuteness!</p>
 

@@ -3,18 +3,20 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/11_cottagecore_herb_garden__rabbi.webp",
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Embrace the cottagecore aesthetic with our coloring pages! Flower gardens, herb cottages, countryside bakeries, and pastoral scenes",
   description: "Embrace the cottagecore aesthetic with our coloring pages! Flower gardens, herb cottages, countryside bakeries, and pastoral scenes. Free printable image downloads.",
   path: "/blog/cottagecore-coloring-pages-guide",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -52,8 +54,6 @@ export default function BlogPost() {
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
-          <AdBanner slot="blog-top" className="mb-8" />
-
           <p className="text-lg text-cocoa/80 leading-relaxed mb-10">
             Step into the gentle world of cottagecore with our enchanting cottagecore coloring pages! This beloved aesthetic celebrates the simple beauty of countryside living—charming cottages surrounded by wildflower gardens, herb-drying rooms with bundles hanging from rafters, and peaceful pastoral scenes that evoke nostalgia for a simpler time. Our cottagecore collection captures this romantic, nature-filled lifestyle in every page.
           </p>
@@ -77,8 +77,6 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mb-4">Displaying Your Cottagecore Art</h2>
             <p className="text-cocoa/80 leading-relaxed mb-6">Finished cottagecore coloring pages look beautiful displayed in vintage frames, hung with clothespins on twine, or incorporated into junk journals and scrapbooks. They add a handmade, personal touch to any space that celebrates the cottagecore aesthetic.</p>
           </section>
-
-          <AdBanner slot="blog-middle" className="my-10" />
 
           <section className="mb-12">
             <h2 className="text-2xl font-bold text-cocoa mb-6">Explore These Cottagecore Coloring Pages</h2>

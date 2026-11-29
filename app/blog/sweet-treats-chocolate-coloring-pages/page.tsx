@@ -2,18 +2,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/21_Tiny_Fox_Running_a_Forest_Choc.webp",
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Sweet Treats & Chocolate Factory Coloring Pages: Free Printable image Downloads",
   description: "Indulge in sweet treats and chocolate factory coloring pages! Fox chocolate shops, bear honey pancake cafes, squirrel acorn cookies, and candy-themed scenes. Free printable image downloads.",
   path: "/blog/sweet-treats-chocolate-coloring-pages",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -46,7 +48,6 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Sweet Treats & Chocolate Factory Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 8 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Indulge in sweet treats and chocolate factory coloring pages! Fox chocolate shops, bear honey pancake cafes, squirrel acorn cookies, and candy-themed scenes. Free printable image downloads....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -57,13 +58,11 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Chocolate Shops and Candy Factories</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Step into a tiny fox's forest chocolate shop, where handmade truffles and chocolate bars fill the display case. Visit a hamster's candy cart overflowing with colorful sweets, and explore a squirrel's acorn cookie bakery. These pages are packed with delightful details — chocolate drizzles, candy wrappers, and sprinkle-covered counters.</p>
 
-            <AdBanner slot="blog-mid-1" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Honey Cafes and Pancake Houses</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Sweetness comes in many forms! A bear manages a honey cafe with golden jars lining the shelves, while another bear runs a honey pancake house with syrup dripping over fluffy stacks. These warm, golden-toned scenes are perfect for honey-yellows, amber, and rich brown color palettes.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Ice Cream and Frozen Treat Stands</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Cool down with our frozen treat pages! A bunny runs a carrot ice cream stand with whimsical flavors, a frog operates a strawberry truck, and a cat runs a moonlight bakery. Use soft pastels for ice cream scoops and bright fruit colors for toppings and sauces.</p>
 
-            <AdBanner slot="blog-mid-2" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Coloring Tips for Sweet Treat Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">For realistic chocolate, layer dark brown with a touch of reddish-brown for warmth. Frosting looks best in soft pastels — pink, mint, lavender — with white gel pen highlights for glossy shine. Candy can be any color you imagine, so let your creativity run wild! Use metallic gel pens for foil wrappers.</p>
 

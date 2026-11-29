@@ -2,18 +2,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/blog-covers/bookstore-coloring-pages-blog.webp",
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Bookstore Coloring Pages: Free Printable Cozy Bookshop and Library Scenes",
   description: "Get lost in the pages of our bookstore coloring pages! Charming bookshops, magical libraries, and cozy reading corners, free image downloads for book lovers who love to color.",
   path: "/blog/bookstore-coloring-pages-blog",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -44,7 +46,6 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Bookstore Coloring Pages: Free Printable Cozy Bookshop and Library Scenes</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-24 - 8 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Get lost in the pages of our bookstore coloring pages! Charming bookshops, magical libraries, and cozy reading corners, free image downloads for book lovers who love to color.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -54,7 +55,6 @@ export default function BlogPost() {
             <p className="text-cocoa/75 leading-relaxed mb-4">For those who love the smell of old books and the quiet comfort of a cozy bookshop, our bookstore coloring pages are a dream come true. Each page captures the magic of literary spaces: floor-to-ceiling bookshelves, window seats with reading lamps, spiral staircases in grand libraries, and sleepy bookshop cats. Every design is a love letter to book culture.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why These Pages Are So Popular</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">Bookstore coloring pages resonate with bibliophiles because they allow us to design our dream reading spaces. Choose warm wood tones for shelves, jewel-toned book spines, and soft golden lamplight for reading areas. The repetitive patterns of books offer a soothing, quiet coloring experience. These pages celebrate the beauty of books as objects and gateways to imagination.</p>
-            <AdBanner slot="blog-mid-1" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">How to Get Beautiful Coloring Results</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">Use rich mahogany and oak for wooden shelves. Fill book spines with every color imaginable. Add warm light sources with yellow and gold around lamps and windows. Create depth with darker colors in background shelves and brighter colors for foreground books. A touch of metallic gel pen on book titles adds a magical gleam.</p>
             <p className="text-cocoa/75 leading-relaxed mb-4">
@@ -65,7 +65,6 @@ export default function BlogPost() {
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Remember that coloring is about the journey, not just the destination. Put on some calming music, make a cup of tea, and allow yourself to get lost in the creative process. There are no mistakes in coloring, only happy accidents that make your page uniquely yours.
             </p>
-            <AdBanner slot="blog-mid-2" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
             <div className="space-y-3 not-prose mb-8">
               {[

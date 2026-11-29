@@ -2,14 +2,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/41_Bold_Easy_Orange_Grove.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Bold Easy Food and Harvest Coloring Pages: Free Printable image Downloads", description: "Color delicious bold easy food and harvest pages! Orange groves, cherry bowls, watermelon slices, pumpkin patches, apple baskets, and more. Free printable image downloads for kids.", path: "/blog/bold-easy-food-harvest-coloring-pages" });
+  imageHeight: 1500, title: "Bold Easy Food and Harvest Coloring Pages: Free Printable image Downloads", description: "Color delicious bold easy food and harvest pages! Orange groves, cherry bowls, watermelon slices, pumpkin patches, apple baskets, and more. Free printable image downloads for kids.", path: "/blog/bold-easy-food-harvest-coloring-pages" }),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = { "@context": "https://schema.org", "@type": "BlogPosting", headline: "Bold Easy Food and Harvest Coloring Pages: Free Printable image Downloads", description: "Color delicious bold easy food and harvest pages! Orange groves, cherry bowls, watermelon slices, pumpkin patches, apple baskets, and more. Free printable image downloads for kids.", datePublished: "2026-06-01", dateModified: "2026-10-21", author: { "@type": "Organization", name: "Tiny Animal Worlds" }, publisher: { "@type": "Organization", name: "Tiny Animal Worlds" }, keywords: "bold easy food coloring, harvest coloring pages, fruit coloring for kids, simple food coloring, pumpkin patch coloring, bold easy vegetables" };
 
@@ -22,7 +24,6 @@ export default function BlogPost() {
           <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Bold Easy Food and Harvest Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 8 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none"><p className="text-lg text-cocoa/70 leading-relaxed mb-6">Color delicious bold easy food and harvest pages! Orange groves, cherry bowls, watermelon slices, pumpkin patches, apple baskets, and more. Free printable image downloads for kids....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
@@ -32,11 +33,9 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Fruit Baskets and Orchards</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Our fruit collection celebrates nature's candy! Color an orange grove heavy with fruit, a pear basket fresh from the orchard, a cherry bowl glistening red, a lemon basket bright and sunny, and a watermelon slice ready for a summer picnic. These pages are perfect for bright, cheerful color palettes.</p>
 
-            <AdBanner slot="blog-mid-1" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Vegetable Gardens and Harvest Baskets</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Get your greens (and oranges, and purples)! A carrot harvest fresh from the garden, a blueberry basket bursting with berries, a strawberry bowl sweet and red, and a pumpkin patch ready for autumn. These harvest pages celebrate the bounty of each season with simple, satisfying shapes.</p>
 
-            <AdBanner slot="blog-mid-2" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Coloring Tips for Food Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Use realistic food colors for an educational approach or let imagination run wild with rainbow carrots and purple pumpkins! Layer colors for fruit that looks good enough to eat. Add white highlights for shiny apple skins and dewy berry surfaces.</p>
 

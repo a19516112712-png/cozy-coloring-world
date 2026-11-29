@@ -2,14 +2,16 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
 import { generateBreadcrumbSchema } from "@/lib/schema";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/10_bear_cafe_reading_corner.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Habitats & Homes Word Search: Free Printable Animal Home Puzzles", description: "Learn where animals live with habitats and homes word searches! Forests, oceans, jungles, caves, burrows, and more — free printable image puzzles for curious kids and classrooms.", path: "/blog/habitats-homes-word-search" });
+  imageHeight: 1500, title: "Habitats & Homes Word Search: Free Printable Animal Home Puzzles", description: "Learn where animals live with habitats and homes word searches! Forests, oceans, jungles, caves, burrows, and more — free printable image puzzles for curious kids and classrooms.", path: "/blog/habitats-homes-word-search" }),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   const title = "Habitats & Homes Word Search: Animal Home Puzzles"; const date = "2026-06-10";
@@ -22,7 +24,6 @@ export default function BlogPost() {
       <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
       <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">{title}</h1>
       <p className="text-sm text-cocoa/40 mb-8">Published {date} &middot; 7 min read</p>
-      <AdBanner slot="blog-top" className="mb-8" />
       <div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Where do animals live? Our habitats and homes word search puzzles take kids on a journey through the diverse homes of the animal kingdom. From forest dens and ocean reefs to jungle canopies and arctic burrows, children learn about animal habitats while practicing their word-finding skills.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -32,7 +33,6 @@ export default function BlogPost() {
           <p className="text-cocoa/75 leading-relaxed mb-4">Every animal has a special place to call home. Our puzzles feature habitat words like forest, ocean, jungle, cave, burrow, nest, pond, meadow, den, hive, river, and hill. Foxes live in woodland dens, bears hibernate in cozy caves, bees buzz around hives, and birds build nests high in the trees. Each puzzle introduces a new animal and its unique home.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Science Meets Word Search</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">These puzzles display habitat words about arctic, ocean, and forest animals. Review the word list before using a puzzle as an optional activity alongside a science or nature unit.</p>
-          <AdBanner slot="blog-mid" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">From Forest to Ocean</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Our habitat collection spans every ecosystem imaginable. Forest animals like deer, owls, and foxes. Ocean creatures like whales, dolphins, and sharks. Jungle dwellers like tigers, monkeys, and elephants. Farm animals like horses, cows, and chickens. Each habitat group gets its own set of puzzles with vocabulary specific to that environment.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Download Free Word Searches</h2>

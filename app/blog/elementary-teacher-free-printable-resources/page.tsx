@@ -2,14 +2,16 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
 import { generateBreadcrumbSchema } from "@/lib/schema";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/10_bear_cafe_reading_corner.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Free Educational Printables for Elementary Teachers: 3000+ Word Search & Coloring", description: "Elementary teachers' ultimate resource guide. Access 3000+ free printable word search puzzles and coloring pages for every grade level and subject area.", path: "/blog/elementary-teacher-free-printable-resources" });
+  imageHeight: 1500, title: "Free Educational Printables for Elementary Teachers: 3000+ Word Search & Coloring", description: "Elementary teachers' ultimate resource guide. Access 3000+ free printable word search puzzles and coloring pages for every grade level and subject area.", path: "/blog/elementary-teacher-free-printable-resources" }),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   const title = "Free Educational Printables for Elementary Teac..."; const date = "2026-06-11";
@@ -22,7 +24,6 @@ export default function BlogPost() {
       <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
       <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">{title}</h1>
       <p className="text-sm text-cocoa/40 mb-8">Published {date} &middot; 7 min read &middot; <Link prefetch={false} href="/categories" className="text-rose hover:underline">Printable Activities</Link></p>
-      <AdBanner slot="blog-top" className="mb-8" />
       <div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Elementary teachers' ultimate resource guide. Access 3000+ free printable word search puzzles and coloring pages for every grade level and subject area. Our ever-growing collection now features 1200+ animal word search puzzles and 1600+ free printable coloring pages — all ready to download and print instantly.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -31,7 +32,6 @@ export default function BlogPost() {
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Printable Activities Matters for Kids</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Printable word searches and coloring pages provide hands-on, screen-free activity formats. Each resource shows its theme, difficulty, and available format so families and educators can choose an appropriate option.</p>
           <p className="text-cocoa/75 leading-relaxed mb-4">Whether you're a teacher looking for morning work activities, a homeschool parent building a curriculum, or a caregiver seeking screen-free entertainment, our printable resources are designed to be flexible, accessible, and educational. With three difficulty levels — Easy, Medium, and Hard — there's something for every age and skill level.</p>
-          <AdBanner slot="blog-mid" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Getting Started with Free Printables</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Getting started is simple: browse our collection, find the animal or theme your child loves, and download the printable image files. No sign-up required, no subscription needed — just free, high-quality printables ready when you are. Print at home or at school, as many copies as you need.</p>
           <p className="text-cocoa/75 leading-relaxed mb-4">We recommend starting with Easy puzzles for younger children (ages 4-7), Medium for elementary students (ages 6-10), and Hard for upper elementary (ages 8-12). Mix and match different animal themes to keep things fresh and exciting. From foxes and bunnies to dolphins and penguins, there's an animal for every interest.</p>

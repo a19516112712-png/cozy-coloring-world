@@ -2,14 +2,16 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
 import { generateBreadcrumbSchema } from "@/lib/schema";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/1_Owl_enjoying_a_quiet_evening_i.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Homeschool Printable Activities Bundle: Word Search & Coloring Pages", description: "Build the ultimate homeschool printable activities bundle! 2000+ free word search puzzles and coloring pages for daily learning. Perfect for homeschool families and co-ops!", path: "/blog/homeschool-printable-activities-bundle" });
+  imageHeight: 1500, title: "Homeschool Printable Activities Bundle: Word Search & Coloring Pages", description: "Build the ultimate homeschool printable activities bundle! 2000+ free word search puzzles and coloring pages for daily learning. Perfect for homeschool families and co-ops!", path: "/blog/homeschool-printable-activities-bundle" }),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   const title = "Homeschool Printable Activities: Word Search & Coloring Bundle"; const date = "2026-06-10";
@@ -22,7 +24,6 @@ export default function BlogPost() {
       <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
       <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">{title}</h1>
       <p className="text-sm text-cocoa/40 mb-8">Published {date} &middot; 7 min read</p>
-      <AdBanner slot="blog-top" className="mb-8" />
       <div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">This free homeschool resource collection combines printable word searches and coloring pages. Families can select items by theme, difficulty, word list, or illustration detail.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -32,7 +33,6 @@ export default function BlogPost() {
           <p className="text-cocoa/75 leading-relaxed mb-4">Word searches present themed word lists in a letter grid, while coloring pages provide an open-ended art activity. Either format can be selected for a homeschool plan after reviewing the individual resource.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Creating Your Daily Homeschool Routine</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Structure your homeschool day with our printables. Start with a themed word search during morning work time, use coloring pages as a calming transition activity between subjects, and include puzzles in your unit studies. The animal themes naturally connect to science, geography, and reading curriculum — making integration seamless and meaningful.</p>
-          <AdBanner slot="blog-mid" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Perfect for Homeschool Co-ops and Group Learning</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Homeschool co-ops love our resources! Print different difficulty levels for mixed-age groups, run word search races and coloring contests, and use the animal themes as conversation starters for group discussions. The collaborative possibilities are endless, and the free access means every family can participate without budget concerns.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Download Free Printables</h2>

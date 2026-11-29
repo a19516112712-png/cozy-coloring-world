@@ -2,14 +2,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/1_Bold_Easy_Cozy_Weekend.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Bold & Easy Coloring Pages: Free Printable image Downloads for Beginners", description: "Discover our bold and easy coloring pages! Simple, large designs perfect for beginners, young children, and anyone who loves stress-free coloring. Free printable image downloads.", path: "/blog/bold-easy-coloring-pages" });
+  imageHeight: 1500, title: "Bold & Easy Coloring Pages: Free Printable image Downloads for Beginners", description: "Discover our bold and easy coloring pages! Simple, large designs perfect for beginners, young children, and anyone who loves stress-free coloring. Free printable image downloads.", path: "/blog/bold-easy-coloring-pages" }),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = { "@context": "https://schema.org", "@type": "BlogPosting", headline: "Bold & Easy Coloring Pages: Free Printable image Downloads for Beginners", description: "Discover our bold and easy coloring pages! Simple, large designs perfect for beginners, young children, and anyone who loves stress-free coloring. Free printable image downloads.", datePublished: "2026-06-01", dateModified: "2026-10-21", author: { "@type": "Organization", name: "Tiny Animal Worlds" }, publisher: { "@type": "Organization", name: "Tiny Animal Worlds" }, keywords: "bold easy coloring pages, simple coloring pages for beginners, easy printable coloring, bold line coloring sheets, toddler coloring pages" };
 
@@ -22,7 +24,6 @@ export default function BlogPost() {
           <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Bold & Easy Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 8 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none"><p className="text-lg text-cocoa/70 leading-relaxed mb-6">Discover our bold and easy coloring pages! Simple, large designs perfect for beginners, young children, and anyone who loves stress-free coloring. Free printable image downloads....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
@@ -32,13 +33,11 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Cozy Weekend and Everyday Scenes</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Our bold easy collection features the coziest everyday scenes such as a relaxing weekend at home, a lakeside afternoon, a woodland morning walk, and a cozy camping night under the stars. These familiar scenes provide larger shapes and straightforward areas for open-ended coloring.</p>
 
-            <AdBanner slot="blog-mid-1" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Nature and Outdoor Bold Easy Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Explore the outdoors from your coloring table! Bold easy nature pages include forest adventures, nature walks, spring gardens, and autumn harvests. The simple shapes of trees, flowers, and animals make these pages especially satisfying for young nature lovers.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Cozy Cottages and Landmarks</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Color the coziest buildings such as a charming cottage, a cabin in the woods, a windmill, a lighthouse, a barn, a treehouse, and a greenhouse. These bold easy architecture pages let kids color their dream homes and explore different building types.</p>
 
-            <AdBanner slot="blog-mid-2" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Coloring Tips for Bold Easy Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Bold easy pages are perfect for experimenting with different coloring tools! Try chunky crayons for toddlers, washable markers for bright colors, or colored pencils for older kids. The thick outlines create clearly separated areas for color.</p>
 

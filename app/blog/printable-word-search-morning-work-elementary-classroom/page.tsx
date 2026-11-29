@@ -39,15 +39,9 @@ export default function BlogPost() {
       <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
       <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">{title}</h1>
       <p className="text-sm text-cocoa/40 mb-8">Published {date} · 8 min read</p>
-      <AdBanner slot="blog-top" className="mb-8" />
-      <div className="prose prose-cocoa max-w-none">
+<div className="prose prose-cocoa max-w-none">
         <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Explore practical ways to use printable word searches as optional morning work and select themed puzzles for a classroom routine.</p>
-        
-        <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-          <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Classroom Printables</Link> series · Free to download · No sign-up required · Unlimited copies for personal and classroom use · New resources added weekly.</p>
-        </div>
-
-        <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Printables Transform Learning</h2>
+<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Printables Transform Learning</h2>
         <p className="text-cocoa/75 leading-relaxed mb-4">Printable resources provide a paper-based alternative for word finding, coloring, and other activities. They can be used without an app, account, charging, or internet connection once printed.</p>
         <p className="text-cocoa/75 leading-relaxed mb-4">For educators and parents, printables mean zero prep time, zero subscription costs, and unlimited copies. Whether you need morning work for a classroom of 25 students or a quiet activity for one child at home, our collection at Tiny Animal Worlds delivers instant, high-quality educational content. Every resource features adorable animal characters that transform learning into an experience children genuinely look forward to.</p>
 

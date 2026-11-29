@@ -2,14 +2,16 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
 import { generateBreadcrumbSchema } from "@/lib/schema";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/10_deer_flower_cart.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Nature & Outdoors Word Search: Free Printable Animal Adventure Puzzles", description: "Explore the great outdoors with nature-themed word search puzzles! Featuring trees, rivers, flowers, mountains, and adorable animals — free printable image downloads for kids and classrooms.", path: "/blog/nature-outdoors-word-search" });
+  imageHeight: 1500, title: "Nature & Outdoors Word Search: Free Printable Animal Adventure Puzzles", description: "Explore the great outdoors with nature-themed word search puzzles! Featuring trees, rivers, flowers, mountains, and adorable animals — free printable image downloads for kids and classrooms.", path: "/blog/nature-outdoors-word-search" }),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   const title = "Nature & Outdoors Word Search: Animal Adventure Puzzles"; const date = "2026-06-10";
@@ -22,7 +24,6 @@ export default function BlogPost() {
       <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
       <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">{title}</h1>
       <p className="text-sm text-cocoa/40 mb-8">Published {date} &middot; 7 min read</p>
-      <AdBanner slot="blog-top" className="mb-8" />
       <div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Take a journey into the natural world with our nature and outdoors themed word search puzzles! From towering trees and flowing rivers to blooming flowers and majestic mountains, kids will explore vocabulary connected to the beautiful world around them — all while searching for hidden words alongside their favorite animals.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -32,7 +33,6 @@ export default function BlogPost() {
           <p className="text-cocoa/75 leading-relaxed mb-4">In today&rsquo;s screen-filled world, connecting children with nature is more important than ever. Our nature-themed word searches introduce vocabulary like tree, river, flower, sun, cloud, mountain, lake, grass, rain, leaf, sky, and path. Each puzzle features a different animal exploring its natural habitat — foxes in the forest, ducks on the pond, bears by the mountain, and bunnies in the meadow.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Seasonal Nature Vocabulary</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Nature changes with every season, and so do our word searches. Spring brings blooming flowers and baby animals. Summer features sunshine and outdoor adventures. Autumn adds colorful leaves and harvest themes. Winter introduces snow scenes and cozy animal dwellings. This seasonal diversity keeps the puzzles fresh and educational all year round.</p>
-          <AdBanner slot="blog-mid" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Educational Benefits of Nature Puzzles</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">These word searches present nature vocabulary in a printable word-finding format. The animal themes can be used as optional supplemental material for science, language arts, homeschool, or at-home activities.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Download Free Word Searches</h2>

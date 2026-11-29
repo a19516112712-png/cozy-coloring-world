@@ -10,18 +10,18 @@ export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/40_cozy_rainy_day_reading_nook__l.webp",
   imageWidth: 1200,
   imageHeight: 1500,
-  title: "Cozy Bedroom & Reading Nook Coloring Pages | Free Printable image Downloads",
-  description: "Relax with cozy bedroom and reading nook coloring pages! Warm blankets, soft pillows, bookshelves, fireplaces, and candles. Free printable image downloads for quiet creative time and creative comfort.",
+  title: "Cozy Bedroom & Reading Nook Coloring Pages | Free Printable Downloads",
+  description: "Relax with cozy bedroom and reading nook coloring pages! Warm blankets, soft pillows, bookshelves, fireplaces, and candles. Free printable coloring sheets for quiet creative time and creative comfort.",
   path: "/blog/cozy-bedroom-reading-nook-coloring-pages",
 });
 
 const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "Cozy Bedroom & Reading Nook Coloring Pages | Free Printable image Downloads",
-  description: "Relax with cozy bedroom and reading nook coloring pages! Warm blankets, soft pillows, bookshelves, fireplaces, and candles. Free printable image downloads for quiet creative time and creative comfort.",
+  headline: "Cozy Bedroom & Reading Nook Coloring Pages | Free Printable Downloads",
+  description: "Relax with cozy bedroom and reading nook coloring pages! Warm blankets, soft pillows, bookshelves, fireplaces, and candles. Free printable coloring sheets for quiet creative time and creative comfort.",
   datePublished: "2026-05-31",
-  dateModified: "2026-10-21",
+  dateModified: "2026-11-29",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "cozy bedroom coloring pages, reading nook coloring, relaxing coloring pages, cozy room coloring, free printable interior coloring, quiet creative time coloring pages",
@@ -47,14 +47,9 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Cozy Bedroom & Reading Nook Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-05-31 - 9 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
-          <div className="prose prose-cocoa max-w-none">
-            <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Welcome to the coziest coloring corner on the internet! Our bedroom and reading nook coloring pages are designed to wrap you in warmth and comfort. Picture soft blankets draped over armchairs, floor-to-ceiling bookshelves, flickering fireplaces, and window seats with rainy day views. Every page is a sanctuary of calm. Free printable image downloads!</p>
-          <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
-          </div>
-
-            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Comfort of Coloring Cozy Interiors</h2>
+<div className="prose prose-cocoa max-w-none">
+            <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Welcome to the coziest coloring corner on the internet! Our bedroom and reading nook coloring pages are designed to wrap you in warmth and comfort. Picture soft blankets draped over armchairs, floor-to-ceiling bookshelves, flickering fireplaces, and window seats with rainy day views. Every page is a sanctuary of calm. Free printable coloring sheets!</p>
+<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Comfort of Coloring Cozy Interiors</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">There is a special kind of magic in coloring indoor scenes. Unlike landscapes or abstract designs, cozy room coloring pages invite you into a personal, intimate space. You can almost feel the warmth of the fireplace and hear the rustle of turning pages. These pages are perfect for quiet coloring, quiet creative time, or simply escaping into a world of comfort for an hour or two.</p>
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Reading Nooks: A Book Lover's Paradise</h2>
@@ -67,10 +62,7 @@ export default function BlogPost() {
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Fireplaces and Candlelit Corners</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Nothing says cozy like a fireplace! Our fireplace scenes include a cat knitting by the fire, a reading spot beside a crackling hearth, and a cozy fox lantern festival. Use warm oranges and reds for flames, rich browns for mantels, and deep shadows for the surrounding room to create dramatic, warm contrast.</p>
-
-            <AdBanner slot="blog-mid-2" className="my-8" />
-
-            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Rainy Day Window Scenes</h2>
+<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Rainy Day Window Scenes</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Some of our most popular pages feature rainy day windows — the ultimate cozy coloring experience. A rainy window with stacks of books, a frog reading by a rainy cafe window, and a window seat with raindrops trailing down the glass. Use cool grays and blues for the rain, with warm glowing colors inside to create that perfect contrast between the storm outside and the comfort within.</p>
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Coloring Tips for Cozy Interiors</h2>

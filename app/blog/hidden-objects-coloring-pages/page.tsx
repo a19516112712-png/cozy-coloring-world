@@ -2,18 +2,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/22_animal_library_with_hidden_boo.webp",
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Hidden Objects & Search-and-Find Coloring Pages: Free Printable image Downloads",
   description: "Challenge your observation skills with hidden objects coloring pages! Search for hidden books, treasures, objects, and surprises in cozy animal scenes. Free printable image downloads for kids and adults.",
   path: "/blog/hidden-objects-coloring-pages",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -46,7 +48,6 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Hidden Objects & Search-and-Find Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 9 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Challenge your observation skills with hidden objects coloring pages! Search for hidden books, treasures, objects, and surprises in cozy animal scenes. Free printable image downloads for kids and adults...</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -57,13 +58,11 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Library and Bookstore Hidden Object Scenes</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Book lovers will adore our library-themed hidden objects pages. Explore an animal library where 8 books are hidden among towering shelves, and a fox bookstore where 8 cleverly concealed objects wait to be discovered. These pages combine the cozy charm of bookshops with engaging search-and-find play.</p>
 
-            <AdBanner slot="blog-mid-1" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Bakery and Sweet Shop Hidden Treasures</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Follow your nose to the frog bakery, where 10 hidden objects are tucked among cupcakes, bread loaves, and pastry displays. These sweet-themed search pages are packed with delicious details — can you spot every hidden cookie cutter, rolling pin, and sprinkle jar before you start coloring?</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Village Market and Garden Hidden Surprises</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Step into a bustling animal village market with 10 hidden objects scattered among flower stalls, vegetable stands, and shop windows. Or visit a bear's flower shop with 10 items concealed among bouquets and potted plants. These outdoor scenes combine nature's beauty with brain-teasing fun.</p>
 
-            <AdBanner slot="blog-mid-2" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Tips for Hidden Objects Coloring</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Start by finding all hidden items before you begin coloring — use a pencil to lightly circle each discovery. Then, as you color, the hidden objects will naturally blend into the scene. For extra challenge, time yourself or race with friends! Use bright colors for found items to make them pop against the background.</p>
 

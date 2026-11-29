@@ -2,18 +2,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/blog-covers/relaxing-coloring-pages.webp",
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Relaxing Coloring Pages: Free Printable Calm and Soothing Designs for Quiet Creative Time",
   description: "Unwind with our relaxing coloring pages! Calm scenes, gentle patterns, and soothing designs for quiet creative time. 180+ free image downloads for peaceful coloring.",
   path: "/blog/relaxing-coloring-pages",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -44,7 +46,6 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Relaxing Coloring Pages: Free Printable Calm and Soothing Designs for Quiet Creative Time</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-28 - 8 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Unwind with our relaxing coloring pages! Calm scenes, gentle patterns, and soothing designs for quiet creative time. 180+ free image downloads for peaceful coloring.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -54,7 +55,6 @@ export default function BlogPost() {
             <p className="text-cocoa/75 leading-relaxed mb-4">In our fast-paced digital world, finding moments of genuine calm can feel challenging. That is where relaxing coloring pages come in. Our collection features gentle scenes, flowing patterns, and cozy compositions for quiet, open-ended coloring. Every page is a free image download.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why These Pages Are So Popular</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">Coloring is a screen-free creative activity that requires only a page and suitable supplies. Choose a simple or detailed design, select a palette, and complete as much of the page as you wish.</p>
-            <AdBanner slot="blog-mid-1" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">How to Get Beautiful Coloring Results</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">Choose colors that promote the mood you seek. Soft blues and greens evoke calm and nature. Warm pinks and peaches feel gentle and nurturing. Lavender and soft gray create sophistication and peace. Avoid jarring color combinations for relaxation pages. Stick to analogous color schemes (colors next to each other on the wheel) for harmonious, soothing results.</p>
             <p className="text-cocoa/75 leading-relaxed mb-4">
@@ -65,7 +65,6 @@ export default function BlogPost() {
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Remember that coloring is about the journey, not just the destination. Put on some calming music, make a cup of tea, and allow yourself to get lost in the creative process. There are no mistakes in coloring, only happy accidents that make your page uniquely yours.
             </p>
-            <AdBanner slot="blog-mid-2" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
             <div className="space-y-3 not-prose mb-8">
               {[

@@ -3,18 +3,20 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/25_cute_fox_gardening__flowers_an.webp",
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Discover the best cute animal coloring pages! 50+ free printable image downloads featuring adorable cats, bunnies, bears, and more",
   description: "Discover the best cute animal coloring pages! 50+ free printable image downloads featuring adorable cats, bunnies, bears, and more. Perfect for kids and adults!",
   path: "/blog/best-cute-animal-coloring-pages",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -52,8 +54,6 @@ export default function BlogPost() {
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
-          <AdBanner slot="blog-top" className="mb-8" />
-
           <p className="text-lg text-cocoa/80 leading-relaxed mb-10">
             Looking for the best cute animal coloring pages? You've come to the right place! Tiny Animal Worlds offers over 280 free printable coloring pages, and our cute animal collection is one of the most popular categories. From adorable cats and bunnies to charming bears and playful hedgehogs, our cute animal coloring pages bring joy to colorists of all ages.
           </p>
@@ -77,8 +77,6 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mb-4">Benefits of Coloring Cute Animals</h2>
             <p className="text-cocoa/80 leading-relaxed mb-6">Cute-animal coloring pages provide an open-ended creative activity. Colorists can choose colors, add patterns or shading, and invent a story for the illustrated scene if they wish.</p>
           </section>
-
-          <AdBanner slot="blog-middle" className="my-10" />
 
           <section className="mb-12">
             <h2 className="text-2xl font-bold text-cocoa mb-6">Explore These Cute Animals Coloring Pages</h2>

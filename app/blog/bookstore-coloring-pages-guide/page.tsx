@@ -3,18 +3,20 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/44_tiny_cat_village_library__book.webp",
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Fall in love with our bookstore coloring pages! Charming bookshops, magical libraries, and cozy reading corners",
   description: "Fall in love with our bookstore coloring pages! Charming bookshops, magical libraries, and cozy reading corners. Free printable image downloads for book lovers.",
   path: "/blog/bookstore-coloring-pages-guide",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -52,8 +54,6 @@ export default function BlogPost() {
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
-          <AdBanner slot="blog-top" className="mb-8" />
-
           <p className="text-lg text-cocoa/80 leading-relaxed mb-10">
             For book lovers and coloring enthusiasts alike, our bookstore coloring pages offer the perfect blend of two beloved activities. Step into charming bookshops, explore magical libraries with towering shelves, and discover cozy reading nooks tucked away in quiet corners. Each page celebrates the joy of reading in the most delightful, colorable way.
           </p>
@@ -77,8 +77,6 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mb-4">Decorating Ideas with Bookstore Coloring Pages</h2>
             <p className="text-cocoa/80 leading-relaxed mb-6">Frame your finished bookstore coloring pages and hang them in your reading nook or home library. Create a gallery wall celebrating your love of books and art. These pages also make wonderful gifts for book-loving friends—color and frame a page featuring their favorite type of bookstore!</p>
           </section>
-
-          <AdBanner slot="blog-middle" className="my-10" />
 
           <section className="mb-12">
             <h2 className="text-2xl font-bold text-cocoa mb-6">Explore These Bookstore Coloring Pages</h2>

@@ -11,7 +11,7 @@ export const metadata: Metadata = generatePageMetadata({
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Tiny Village Community Coloring Pages: Market Day, Post Office & Train Station",
-  description: "Explore charming tiny village community coloring pages! Market day squares, cozy post offices, and woodland train stations filled with adorable animal citizens. Free printable image downloads.",
+  description: "Explore charming tiny village community coloring pages! Market day squares, cozy post offices, and woodland train stations filled with adorable animal citizens. Free printable coloring sheets.",
   path: "/blog/tiny-village-community-coloring-pages",
 });
 
@@ -19,9 +19,9 @@ const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   headline: "Tiny Village Community Coloring Pages: Market Day, Post Office & Train Station",
-  description: "Explore charming tiny village community coloring pages! Market day squares, cozy post offices, and woodland train stations filled with adorable animal citizens. Free printable image downloads.",
+  description: "Explore charming tiny village community coloring pages! Market day squares, cozy post offices, and woodland train stations filled with adorable animal citizens. Free printable coloring sheets.",
   datePublished: "2026-07-13",
-  dateModified: "2026-10-21",
+  dateModified: "2026-11-29",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "tiny village coloring pages, community coloring pages, market day coloring, post office coloring pages, train station coloring pages, village life coloring, free printable village coloring",
@@ -44,17 +44,11 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Tiny Village Community Coloring Pages: Market Day, Post Office & Train Station</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-13 — 9 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
-
-          <div className="prose prose-cocoa max-w-none">
+<div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">
-              There is something irresistible about a tiny village where everyone knows each other. The market square bustling with stalls, the post office where letters arrive with a friendly smile, the train station where adventures begin — these community spaces form the beating heart of any cozy town. Our tiny village community coloring pages bring these beloved neighborhood scenes to life, filled with adorable animal citizens going about their daily routines. Every page is a free image download, ready to transport you to a miniature world of warmth and togetherness.
+              There is something irresistible about a tiny village where everyone knows each other. The market square bustling with stalls, the post office where letters arrive with a friendly smile, the train station where adventures begin — these community spaces form the beating heart of any cozy town. Our tiny village community coloring pages bring these beloved neighborhood scenes to life, filled with adorable animal citizens going about their daily routines. Every page is a free printable download, ready to transport you to a miniature world of warmth and togetherness.
             </p>
-          <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
-          </div>
-
-            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Magic of Village Community Coloring Pages</h2>
+<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Magic of Village Community Coloring Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Village community scenes are especially engaging to color because they tell a story. A market day page is not just vegetables and baskets — it is a fox farmer selling fresh carrots to a rabbit family. A post office is not just mailboxes — it is a tiny mouse sorting love letters while a hedgehog waits patiently in line. These narrative details invite you into the scene, turning each coloring page into a miniature storybook illustration. Children love pointing out the tiny interactions between animal characters, while adults appreciate the nostalgic charm.
             </p>
@@ -85,10 +79,7 @@ export default function BlogPost() {
             <p className="text-cocoa/75 leading-relaxed mb-4">
               For market scenes, let produce displays be your color playground. Bright red apples, sunny yellow lemons, purple eggplants, orange pumpkins — farmers' market pages are a celebration of nature's brightest colors. Alternate stall canopy colors to create a festive, patchwork feel across the market square. This variety makes market day pages some of the most joyful coloring experiences in our collection.
             </p>
-
-            <AdBanner slot="blog-mid-2" className="my-8" />
-
-            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Social-Emotional Benefits of Village Coloring</h2>
+<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Social-Emotional Benefits of Village Coloring</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Coloring village community scenes offers unique social-emotional benefits, especially for children. These pages normalize positive community interactions — helping neighbors, running local businesses, gathering for celebrations. Children absorb these messages of cooperation and kindness while immersed in creative play. Parents can use village coloring pages as conversation starters about community helpers, local businesses, and the importance of being a good neighbor.
             </p>

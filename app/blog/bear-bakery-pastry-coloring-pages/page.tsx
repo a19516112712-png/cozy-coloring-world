@@ -2,18 +2,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/4_bear_baking_with_friends.webp",
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Bear Bakery & Pastry Shop Coloring Pages: Free image Downloads",
   description: "Step into the sweetest bear bakery coloring pages! Bears baking bread, decorating cakes, making donuts, and running charming pastry shops. Free printable image downloads for all ages.",
   path: "/blog/bear-bakery-pastry-coloring-pages",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -46,7 +48,6 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Bear Bakery & Pastry Shop Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 8 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Step into the sweetest bear bakery coloring pages! Bears baking bread, decorating cakes, making donuts, and running charming pastry shops. Free printable image downloads for all ages....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -57,13 +58,11 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Baking Scenes: Mixing, Kneading, and Decorating</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Watch the baking process come to life! A bear mixes cake batter in a cozy kitchen, another kneads dough for fresh bread, and a bear carefully decorates a three-tier wedding cake. These action-packed scenes let you color every baking tool, ingredient, and delicious creation in progress.</p>
 
-            <AdBanner slot="blog-mid-1" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Pastry Shops and Bakery Storefronts</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Visit the most charming pastry shops! A bear arranges a beautiful bakery display window, another sells pastries from a market stall, and a bear runs a cozy bakery storefront with a hand-painted sign. Color warm shop lighting, golden pastry displays, and inviting storefront details.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Tea Parties and Bakery Celebrations</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Bears know how to celebrate! A grand bakery celebration scene features bears and friends enjoying cakes and pastries, while a bear hosts a delightful tea party with freshly baked treats. These group scenes are rich with characters, food, and festive decorations.</p>
 
-            <AdBanner slot="blog-mid-2" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Coloring Tips for Bakery Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">The secret to realistic baked goods is layering warm tones. Start with a light golden base, add medium brown for baked edges, and use dark brown for crust details. For frosting, use soft pastels with white gel pen highlights for a glossy finish. Don't forget warm yellow for bakery lighting!</p>
 

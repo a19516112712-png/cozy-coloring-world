@@ -2,14 +2,16 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
 import { generateBreadcrumbSchema } from "@/lib/schema";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/1_Owl_enjoying_a_quiet_evening_i.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Vocabulary Building Word Search for Kids: Free Printable Learning Games", description: "Explore themed vocabulary the fun way with free printable word search puzzles for kids! 1000+ animal-themed puzzles that teach spelling, word recognition, and science vocabulary. Free downloads!", path: "/blog/vocabulary-building-word-search-kids" });
+  imageHeight: 1500, title: "Vocabulary Building Word Search for Kids: Free Printable Learning Games", description: "Explore themed vocabulary the fun way with free printable word search puzzles for kids! 1000+ animal-themed puzzles that teach spelling, word recognition, and science vocabulary. Free downloads!", path: "/blog/vocabulary-building-word-search-kids" }),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   const title = "Vocabulary Building Word Search: Free Learning Games for Kids"; const date = "2026-06-10";
@@ -22,7 +24,6 @@ export default function BlogPost() {
       <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
       <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">{title}</h1>
       <p className="text-sm text-cocoa/40 mb-8">Published {date} &middot; 7 min read</p>
-      <AdBanner slot="blog-top" className="mb-8" />
       <div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">What if building vocabulary felt less like studying and more like playing a game? That is exactly what our 1000+ free printable word search puzzles deliver. Each animal-themed puzzle is a stealth vocabulary lesson — children search for words like 'habitat,' 'migration,' and 'ecosystem' while fully believing they are just having fun.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -32,7 +33,6 @@ export default function BlogPost() {
           <p className="text-cocoa/75 leading-relaxed mb-4">A word search asks the user to compare a displayed word with letters in a grid and mark each match. This guide treats the puzzle as an optional word-finding activity and does not claim a fixed learning result.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">From Sight Words to Science Terms</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Our puzzles span the full vocabulary development spectrum. Easy puzzles for early readers focus on sight words and simple animal names. Medium puzzles introduce habitat and nature vocabulary. Hard puzzles challenge older kids with scientific terms and complex animal-related concepts. The progression is natural and self-paced.</p>
-          <AdBanner slot="blog-mid" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Building Word Confidence</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">There is a special moment when a child spots a word they have been searching for — the 'I found it!' moment. That burst of success builds reading confidence that carries over into other literacy activities. Children who struggle with traditional reading drills often thrive with word searches, discovering that they ARE good at words after all.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Download Free Printables</h2>

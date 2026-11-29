@@ -10,6 +10,9 @@ import WordSearchGrid from "@/components/WordSearchGrid";
 import PrintButton from "@/components/PrintButton";
 import { generateWordSearchGrid } from "@/lib/wordSearchUtils";
 import { getWordSearchPageTitle, indexableWordSearches, isIndexableWordSearch } from "@/lib/wordSearchCatalog";
+import wordGlossary from "@/data/word-search-glossary.json";
+
+const glossaryMap: Record<string, string> = wordGlossary;
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -187,13 +190,6 @@ export default async function WordSearchPage({ params }: Props) {
 
               </div>
 
-              {/* Ad Banner */}
-              {isIndexable && (
-                <div className="mb-8">
-                  <AdBanner slot="above-content" />
-                </div>
-              )}
-
               {/* Word Search Grid Visual */}
               <div className="bg-white rounded-cozy border border-blush/20 p-6 sm:p-8 shadow-card mb-8">
                 <h2 className="text-xl font-bold text-cocoa mb-4 flex items-center gap-2">
@@ -262,6 +258,31 @@ export default async function WordSearchPage({ params }: Props) {
                   </div>
                 </div>
               </div>
+
+              {/* Vocabulary Glossary — Educational Value */}
+              {puzzle.words.some((w) => glossaryMap[w.labels[0].toLowerCase().trim()]) && (
+                <section className="bg-white rounded-cozy border border-blush/20 p-6 shadow-card mb-8">
+                  <h2 className="text-xl font-bold text-cocoa mb-2 flex items-center gap-2">
+                    <span>📖</span> {animalName} Vocabulary &amp; Nature Glossary
+                  </h2>
+                  <p className="text-sm text-cocoa/60 mb-5">
+                    Use these concise definitions before or after solving the puzzle to build animal and nature vocabulary in classrooms, homeschool lessons, or family reading time.
+                  </p>
+                  <dl className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    {puzzle.words.map((word) => {
+                      const key = word.labels[0].toLowerCase().trim();
+                      const definition = glossaryMap[key];
+                      if (!definition) return null;
+                      return (
+                        <div key={word.word} className="p-3.5 rounded-xl bg-cream/40 border border-blush/15">
+                          <dt className="text-sm font-semibold text-cocoa capitalize mb-1">{word.labels[0]}</dt>
+                          <dd className="text-xs text-cocoa/70 leading-relaxed">{definition}</dd>
+                        </div>
+                      );
+                    })}
+                  </dl>
+                </section>
+              )}
 
               {/* Educational Benefits */}
               <div className="bg-white rounded-cozy border border-blush/20 p-6 shadow-card mb-8">

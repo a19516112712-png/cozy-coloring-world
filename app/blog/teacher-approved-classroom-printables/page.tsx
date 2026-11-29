@@ -2,14 +2,16 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
 import { generateBreadcrumbSchema } from "@/lib/schema";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/1_Owl_enjoying_a_quiet_evening_i.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Free Classroom Printables: Word Searches & Coloring Pages", description: "Browse free printable word search puzzles and coloring pages that can be used for morning work, centers, early finishers, and other classroom activities.", path: "/blog/teacher-approved-classroom-printables" });
+  imageHeight: 1500, title: "Free Classroom Printables: Word Searches & Coloring Pages", description: "Browse free printable word search puzzles and coloring pages that can be used for morning work, centers, early finishers, and other classroom activities.", path: "/blog/teacher-approved-classroom-printables" }),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   const title = "Free Classroom Printables: Word Searches & Coloring Pages"; const date = "2026-06-10";
@@ -22,7 +24,6 @@ export default function BlogPost() {
       <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
       <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">{title}</h1>
       <p className="text-sm text-cocoa/40 mb-8">Published {date} &middot; 7 min read</p>
-      <AdBanner slot="blog-top" className="mb-8" />
       <div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Tiny Animal Worlds offers free printable word search puzzles and coloring pages that can be selected for morning work, activity centers, early finishers, or substitute plans. Teachers should review each resource for their own class and lesson goals before use.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -32,7 +33,6 @@ export default function BlogPost() {
           <p className="text-cocoa/75 leading-relaxed mb-4">The resources are free to open and print, and most require only ordinary paper and coloring or writing tools. Themed word lists and different difficulty labels can help educators choose an activity for a particular group; no single resource is presented as suitable for every student.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">A Full Year of Ready-to-Use Resources</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">With 3000+ printables, you will never run out of fresh activities. Rotate through animal themes weekly, align puzzles with science and reading units, and save your favorites for emergency sub plans. The collection is deep enough to support an entire school year of morning work, center activities, and early finisher options.</p>
-          <AdBanner slot="blog-mid" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Free Means More Budget for What Matters</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Every dollar saved on printables is a dollar you can spend on the things that truly need funding — books for your classroom library, hands-on science materials, flexible seating, or even just a well-deserved treat for yourself. Our free resources give you the freedom to allocate your classroom budget where it matters most.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Download Free Printables</h2>

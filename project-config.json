@@ -15,13 +15,13 @@
     ]
   },
   "state": {
-    "pages": 1624,
-    "blogs": 175,
+    "pages": 80,
+    "blogs": 25,
     "pins": 130,
     "pinterestDays": 13,
     "build": "passing",
-    "lastUpdated": "2026-11-27T08:50:00.000Z",
-    "wordSearch": 125
+    "lastUpdated": "2026-11-29T04:02:00.000Z",
+    "wordSearch": 20
   },
   "paths": {
     "coloringPages": "data/coloring-pages.ts",
@@ -67,12 +67,12 @@
     "rawBlogRecords": 261,
     "catalogBlogRecords": 196,
     "generatedBlogPages": 205,
-    "generatedHtmlFiles": 4907,
-    "sitemapUrls": 1956,
+    "generatedHtmlFiles": 4673,
+    "sitemapUrls": 157,
     "titleReviewCandidates": 323,
-    "wordSearchReviewCandidates": 1974,
+    "wordSearchReviewCandidates": 2079,
     "productionDeployment": "deployed_to_main",
-    "adsenseApproval": "pending_google_review",
+    "adsenseApproval": "pending_google_recrawl_and_review",
     "pinStatistics": "historical_not_revalidated"
   }
 }

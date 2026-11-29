@@ -2,18 +2,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/16_animal_art_studio.webp",
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Animal Art Studio & Creative Workshop Coloring Pages: Free image Downloads",
   description: "Explore adorable animal art studios and creative workshops! Mice painting, bunnies sewing, cats knitting — cozy creative spaces filled with craft supplies. Free printable image downloads.",
   path: "/blog/animal-art-creative-coloring-pages",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -46,7 +48,6 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Animal Art Studio & Creative Workshop Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 8 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Explore adorable animal art studios and creative workshops! Mice painting, bunnies sewing, cats knitting — cozy creative spaces filled with craft supplies. Free printable image downloads....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -57,13 +58,11 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Painting Studios and Art Workshops</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Watch a tiny mouse painting at an easel in a sunlit art studio, surrounded by paint tubes, brushes, and colorful canvases. These pages let you color every paint splatter and brush stroke. Use bright primary colors for paint palettes and soft natural light for the studio atmosphere.</p>
 
-            <AdBanner slot="blog-mid-1" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Sewing Rooms and Knitting Corners</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Unwind in the coziest craft spaces! A bunny works in a charming sewing room with fabric bolts and thread spools, while a cat relaxes in a knitting room surrounded by colorful yarn. These textile-themed pages are perfect for soft fabric colors — dusty rose, sage green, lavender, and cream.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Candle Shops and Handmade Market Stalls</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Creative workshops come in many forms! A hedgehog sells handmade candles from a charming shop, and village market stalls display handcrafted goods. These pages combine the warmth of handmade items with the charm of tiny animal shopkeepers.</p>
 
-            <AdBanner slot="blog-mid-2" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Coloring Tips for Creative Workshop Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">For art supplies, use bright, saturated colors — the more variety, the more realistic the studio feels! Layer different shades of the same color for fabric bolts and yarn skeins. Add metallic accents for scissors, needles, and paint tube caps. Soft warm lighting colors help create a cozy studio atmosphere.</p>
 

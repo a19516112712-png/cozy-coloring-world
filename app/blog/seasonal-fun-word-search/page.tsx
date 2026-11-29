@@ -2,14 +2,16 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
 import { generateBreadcrumbSchema } from "@/lib/schema";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/10_Cozy_Autumn_Fox_Cottage.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Seasonal Fun Word Search: Free Printable All-Season Animal Puzzles", description: "Celebrate every season with fun animal word searches! Spring, summer, autumn, and winter puzzles featuring adorable animals — free printable image downloads for year-round learning.", path: "/blog/seasonal-fun-word-search" });
+  imageHeight: 1500, title: "Seasonal Fun Word Search: Free Printable All-Season Animal Puzzles", description: "Celebrate every season with fun animal word searches! Spring, summer, autumn, and winter puzzles featuring adorable animals — free printable image downloads for year-round learning.", path: "/blog/seasonal-fun-word-search" }),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   const title = "Seasonal Fun Word Search: All-Season Animal Puzzles"; const date = "2026-06-10";
@@ -22,7 +24,6 @@ export default function BlogPost() {
       <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
       <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">{title}</h1>
       <p className="text-sm text-cocoa/40 mb-8">Published {date} &middot; 7 min read</p>
-      <AdBanner slot="blog-top" className="mb-8" />
       <div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Every season brings new adventures, and our seasonal fun word search puzzles capture them all! From spring blooms and summer sunshine to autumn leaves and winter snow, these puzzles feature adorable animals enjoying each season. Words like spring, summer, autumn, winter, leaves, snow, bloom, harvest, sunshine, rainbow, breeze, and frost make every puzzle a seasonal celebration.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -32,7 +33,6 @@ export default function BlogPost() {
           <p className="text-cocoa/75 leading-relaxed mb-4">Why settle for one season when you can have all four? Our seasonal collection features puzzles for spring (blooming flowers, baby animals), summer (sunshine, outdoor adventures), autumn (colorful leaves, harvest time), and winter (snow, cozy indoor activities). Each season brings its own unique vocabulary and adorable animal characters.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Learning About the Calendar Year</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Seasonal word searches display terms associated with each part of the year: spring includes bloom and hatch, summer includes sunshine and rainbow, autumn includes harvest and leaves, and winter includes snow and frost.</p>
-          <AdBanner slot="blog-mid" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Year-Round Classroom Resource</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Teachers can use our seasonal puzzles because they provide relevant content all year long. Use spring puzzles during planting season, summer puzzles before break, autumn puzzles during harvest units, and winter puzzles for cozy indoor days. The seasonal variety keeps word search activities fresh and engaging month after month.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Download Free Word Searches</h2>

@@ -2,18 +2,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/blog-covers/cute-cat-coloring-pages.webp",
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Cute Cat Coloring Pages: Free Printable Cozy Kitty Scenes for Coloring Lovers",
   description: "Discover purr-fectly adorable cute cat coloring pages! From cozy cafes and bookshops to rainy window scenes and knitting rooms, free image downloads for cat lovers everywhere.",
   path: "/blog/cute-cat-coloring-pages",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -44,7 +46,6 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Cute Cat Coloring Pages: Free Printable Cozy Kitty Scenes for Coloring Lovers</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-21 - 8 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Discover purr-fectly adorable cute cat coloring pages! From cozy cafes and bookshops to rainy window scenes and knitting rooms, free image downloads for cat lovers everywhere.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -54,7 +55,6 @@ export default function BlogPost() {
             <p className="text-cocoa/75 leading-relaxed mb-4">Cats and coloring are a match made in coziness heaven. From cats curled up in bookshop windows to kitties baking cupcakes and felines tending greenhouse gardens, our cute cat coloring page collection celebrates cats in their most charming moments. Every page is a free image download, ready to print and color.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why These Pages Are So Popular</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">Cats make ideal coloring subjects because of their elegant silhouettes, expressive features, and the countless cozy settings they naturally inhabit. A cat sleeping by a rainy window, a cat exploring a flower-filled garden, a cat supervising a bakery kitchen. These scenes are instantly relatable and deeply satisfying to bring to life with color. Curved lines lend themselves beautifully to shading techniques.</p>
-            <AdBanner slot="blog-mid-1" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">How to Get Beautiful Coloring Results</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">For coloring cats, consider using realistic tabby patterns with layered stripes in multiple shades, or embrace whimsy with pastel fantasy cats in pink, lavender, and mint green. Create contrast with warm interior tones (cream, soft yellow, honey) against the cat cat's apos;s fur. Gel pens are wonderful for adding highlights to cat eyes and whiskers.</p>
             <p className="text-cocoa/75 leading-relaxed mb-4">
@@ -65,7 +65,6 @@ export default function BlogPost() {
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Remember that coloring is about the journey, not just the destination. Put on some calming music, make a cup of tea, and allow yourself to get lost in the creative process. There are no mistakes in coloring, only happy accidents that make your page uniquely yours.
             </p>
-            <AdBanner slot="blog-mid-2" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
             <div className="space-y-3 not-prose mb-8">
               {[

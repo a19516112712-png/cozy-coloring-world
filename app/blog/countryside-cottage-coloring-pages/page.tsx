@@ -11,7 +11,7 @@ export const metadata: Metadata = generatePageMetadata({
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Countryside Cottage Coloring Pages: Riverside Retreats & Meadow Homes",
-  description: "Escape to the countryside with our cottage coloring pages! Riverside retreats, meadow cottages, winter cabins, and cozy rural homes with adorable animal residents. Free printable image downloads.",
+  description: "Escape to the countryside with our cottage coloring pages! Riverside retreats, meadow cottages, winter cabins, and cozy rural homes with adorable animal residents. Free printable coloring sheets.",
   path: "/blog/countryside-cottage-coloring-pages",
 });
 
@@ -19,9 +19,9 @@ const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   headline: "Countryside Cottage Coloring Pages: Riverside Retreats & Meadow Homes",
-  description: "Escape to the countryside with our cottage coloring pages! Riverside retreats, meadow cottages, winter cabins, and cozy rural homes with adorable animal residents. Free printable image downloads.",
+  description: "Escape to the countryside with our cottage coloring pages! Riverside retreats, meadow cottages, winter cabins, and cozy rural homes with adorable animal residents. Free printable coloring sheets.",
   datePublished: "2026-07-16",
-  dateModified: "2026-10-21",
+  dateModified: "2026-11-29",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "countryside cottage coloring pages, riverside cottage coloring, meadow cottage coloring, winter cabin coloring, rural home coloring pages, free printable cottage coloring",
@@ -44,17 +44,11 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Countryside Cottage Coloring Pages: Riverside Retreats & Meadow Homes</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-16 — 9 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
-
-          <div className="prose prose-cocoa max-w-none">
+<div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">
-              Imagine a stone cottage nestled by a babbling brook, smoke curling from its chimney as ducks paddle in the stream below. Or a cozy winter cabin with frosted windows, a warm fire glowing inside, and snow blanketing the meadow outside. Our countryside cottage coloring pages capture these dreamy rural retreats, each one home to an adorable animal enjoying the simple pleasures of country life. Every page is a free image download — step into the countryside without leaving your coloring table.
+              Imagine a stone cottage nestled by a babbling brook, smoke curling from its chimney as ducks paddle in the stream below. Or a cozy winter cabin with frosted windows, a warm fire glowing inside, and snow blanketing the meadow outside. Our countryside cottage coloring pages capture these dreamy rural retreats, each one home to an adorable animal enjoying the simple pleasures of country life. Every page is a free printable download — step into the countryside without leaving your coloring table.
             </p>
-          <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
-          </div>
-
-            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Timeless Charm of Countryside Cottages</h2>
+<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Timeless Charm of Countryside Cottages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Countryside cottages hold a special place in our collective imagination. They represent escape, simplicity, and a slower pace of life. A cottage by a river, a cabin in a snowy meadow, a weathered farmhouse surrounded by wildflowers — these images speak to our deep desire for peace and connection with nature. Coloring countryside cottage scenes allows us to inhabit these peaceful spaces, if only for an afternoon.
             </p>
@@ -82,10 +76,7 @@ export default function BlogPost() {
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Water elements deserve special attention. For riverside cottages, color the water with horizontal strokes in blue and blue-green, leaving white streaks for light reflections. Mirror the cottage colors in the water below, slightly darker and softer-edged, to create realistic reflections. A white gel pen adds sparkling highlights to moving water. Snow scenes benefit from very light blue shading in shadow areas with pure white left for sunlit snow.
             </p>
-
-            <AdBanner slot="blog-mid-2" className="my-8" />
-
-            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Visual Details of Coloring Cottages</h2>
+<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Visual Details of Coloring Cottages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Countryside cottage pages feature garden paths, wooden doors, fireplaces, and other familiar architectural details. Colorists can choose a palette and work through the scene at their own pace during quiet creative time.
             </p>

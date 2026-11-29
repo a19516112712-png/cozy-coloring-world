@@ -39,15 +39,9 @@ export default function BlogPost() {
       <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
       <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">{title}</h1>
       <p className="text-sm text-cocoa/40 mb-8">Published {date} · 8 min read</p>
-      <AdBanner slot="blog-top" className="mb-8" />
-      <div className="prose prose-cocoa max-w-none">
+<div className="prose prose-cocoa max-w-none">
         <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Pack 20+ screen-free printable word searches and coloring pages for optional use on long car rides, with selection and packing suggestions.</p>
-
-        <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-          <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download · No sign-up · Unlimited copies · New resources added weekly.</p>
-        </div>
-
-        <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Printables Outperform Digital Alternatives</h2>
+<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Printables Outperform Digital Alternatives</h2>
         <p className="text-cocoa/75 leading-relaxed mb-4">Printable word searches and coloring pages offer a tactile, device-free option for classrooms, homes, and travel. They can be useful when families want an activity that does not require charging, connectivity, or account setup. Learning outcomes depend on the child, the activity, and how it is used, so this guide does not claim a fixed advantage over digital tools.</p>
         <p className="text-cocoa/75 leading-relaxed mb-4">For classrooms, printables require no app or subscription and can be selected by theme and difficulty. Families can also use them for quiet time, travel, waiting rooms, or rainy-day activities.</p>
 

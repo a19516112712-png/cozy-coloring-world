@@ -2,18 +2,20 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
 import { generateBreadcrumbSchema } from "@/lib/schema";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/blog-covers/cottagecore-coloring-pages.webp",
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Cottagecore Coloring Pages: Free Printable Cozy Cottage Scenes",
   description: "Escape to the countryside with our cottagecore coloring pages. Charming cottages, flower gardens, and pastoral scenes.",
   path: "/blog/cottagecore-coloring-pages",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   const title = "Cottagecore Coloring Pages: Free Printable Cozy Cottage Scenes";
@@ -71,8 +73,6 @@ const breadcrumbSchema = generateBreadcrumbSchema([
           {title}
         </h1>
         <p className="text-sm text-cocoa/40 mb-8">Published {date} · 8 min read</p>
-        <AdBanner slot="blog-top" className="mb-8" />
-
         <div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Escape to the countryside with our cottagecore coloring pages. Charming cottages, flower gardens, and pastoral scenes.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -110,8 +110,6 @@ const breadcrumbSchema = generateBreadcrumbSchema([
           <p className="text-cocoa/75 leading-relaxed mb-4">
             For group activities, print copies of the same design and have a coloring party. Compare everyone unique interpretations — it is fascinating to see how different color choices create completely different moods from identical outlines.
           </p>
-
-          <AdBanner slot="blog-mid" className="my-8" />
 
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore Our Full Collection</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">

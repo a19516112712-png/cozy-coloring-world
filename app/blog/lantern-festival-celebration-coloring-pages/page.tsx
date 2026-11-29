@@ -11,7 +11,7 @@ export const metadata: Metadata = generatePageMetadata({
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Lantern Festival & Celebration Coloring Pages: Magical Night Scenes",
-  description: "Celebrate with lantern festival and holiday coloring pages! Glowing paper lanterns, festival night markets, and seasonal celebrations with adorable animals. Free printable image downloads.",
+  description: "Celebrate with lantern festival and holiday coloring pages! Glowing paper lanterns, festival night markets, and seasonal celebrations with adorable animals. Free printable coloring sheets.",
   path: "/blog/lantern-festival-celebration-coloring-pages",
 });
 
@@ -19,9 +19,9 @@ const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   headline: "Lantern Festival & Celebration Coloring Pages: Magical Night Scenes",
-  description: "Celebrate with lantern festival and holiday coloring pages! Glowing paper lanterns, festival night markets, and seasonal celebrations with adorable animals. Free printable image downloads.",
+  description: "Celebrate with lantern festival and holiday coloring pages! Glowing paper lanterns, festival night markets, and seasonal celebrations with adorable animals. Free printable coloring sheets.",
   datePublished: "2026-07-20",
-  dateModified: "2026-10-21",
+  dateModified: "2026-11-29",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "lantern festival coloring pages, celebration coloring pages, night festival coloring, holiday coloring pages, paper lantern coloring, free printable festival coloring",
@@ -44,17 +44,11 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Lantern Festival & Celebration Coloring Pages: Magical Night Scenes</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-20 — 9 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
-
-          <div className="prose prose-cocoa max-w-none">
+<div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">
-              There is something truly magical about a festival at night. Hundreds of paper lanterns floating into the sky, their warm glow reflected in the water below. Streets lined with colorful decorations, music drifting through the air, and the joyful chatter of a community coming together to celebrate. Our lantern festival and celebration coloring pages capture these enchanting nighttime gatherings, featuring adorable animals enjoying seasonal festivities. Every page is a free image download.
+              There is something truly magical about a festival at night. Hundreds of paper lanterns floating into the sky, their warm glow reflected in the water below. Streets lined with colorful decorations, music drifting through the air, and the joyful chatter of a community coming together to celebrate. Our lantern festival and celebration coloring pages capture these enchanting nighttime gatherings, featuring adorable animals enjoying seasonal festivities. Every page is a free printable download.
             </p>
-          <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
-          </div>
-
-            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Enchantment of Night Festival Coloring Pages</h2>
+<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Enchantment of Night Festival Coloring Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Nighttime festival pages are uniquely beautiful to color because of the dramatic contrast between darkness and light. A dark evening sky becomes the perfect canvas for glowing lanterns, twinkling stars, and warmly lit festival stalls. The interplay of warm light against cool darkness creates a mood that is both exciting and peaceful — the excitement of celebration balanced with the calm of a starlit night.
             </p>
@@ -82,10 +76,7 @@ export default function BlogPost() {
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Festival decorations — banners, streamers, flower garlands — should be vibrantly colored in celebration hues of red, gold, pink, and bright blue. The contrast of these bright, warm decorations against the cool night sky creates exactly the festive atmosphere you want. Add tiny white gel pen dots for stars, lantern highlights, and distant festival lights. A metallic gold gel pen adds incredible shimmer to lantern details and festival decorations.
             </p>
-
-            <AdBanner slot="blog-mid-2" className="my-8" />
-
-            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Bringing Celebrations to Life Through Color</h2>
+<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Bringing Celebrations to Life Through Color</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Festival coloring pages are wonderful for marking real-world celebrations. Color a lantern festival page during the Mid-Autumn Festival. Work on a decorated village scene during the holiday season. Create a spring festival page to welcome the new season. These pages become meaningful traditions when you return to them year after year during the same season or holiday.
             </p>

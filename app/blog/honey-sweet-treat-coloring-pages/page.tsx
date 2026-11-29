@@ -11,7 +11,7 @@ export const metadata: Metadata = generatePageMetadata({
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Honey & Sweet Treat Shop Coloring Pages: Bear Honey Shops & Candy Stores",
-  description: "Satisfy your sweet tooth with honey shop and candy store coloring pages! Cute bears running honey shops, candy-filled shelves, and sweet treat displays. Free printable image downloads.",
+  description: "Satisfy your sweet tooth with honey shop and candy store coloring pages! Cute bears running honey shops, candy-filled shelves, and sweet treat displays. Free printable coloring sheets.",
   path: "/blog/honey-sweet-treat-coloring-pages",
 });
 
@@ -19,9 +19,9 @@ const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   headline: "Honey & Sweet Treat Shop Coloring Pages: Bear Honey Shops & Candy Stores",
-  description: "Satisfy your sweet tooth with honey shop and candy store coloring pages! Cute bears running honey shops, candy-filled shelves, and sweet treat displays. Free printable image downloads.",
+  description: "Satisfy your sweet tooth with honey shop and candy store coloring pages! Cute bears running honey shops, candy-filled shelves, and sweet treat displays. Free printable coloring sheets.",
   datePublished: "2026-07-18",
-  dateModified: "2026-10-21",
+  dateModified: "2026-11-29",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "honey shop coloring pages, candy store coloring pages, sweet treat coloring, bear honey shop, free printable honey coloring, cute food coloring pages",
@@ -44,17 +44,11 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Honey & Sweet Treat Shop Coloring Pages: Bear Honey Shops & Candy Stores</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-18 — 8 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
-
-          <div className="prose prose-cocoa max-w-none">
+<div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">
-              Is there anything sweeter than a tiny bear running a honey shop? Shelves lined with golden jars, honeycomb dripping with sweetness, and the warm amber glow of a shop dedicated to nature's most delightful treat. Our honey and sweet treat shop coloring pages capture the irresistible charm of these sugary storefronts, starring adorable animal shopkeepers. Every page is a free image download — indulge your sweet tooth without a single calorie.
+              Is there anything sweeter than a tiny bear running a honey shop? Shelves lined with golden jars, honeycomb dripping with sweetness, and the warm amber glow of a shop dedicated to nature's most delightful treat. Our honey and sweet treat shop coloring pages capture the irresistible charm of these sugary storefronts, starring adorable animal shopkeepers. Every page is a free printable download — indulge your sweet tooth without a single calorie.
             </p>
-          <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
-          </div>
-
-            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Sweet Appeal of Honey Shop Coloring Pages</h2>
+<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Sweet Appeal of Honey Shop Coloring Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Honey shops are a natural fit for cozy coloring. The warm golden hues of honey itself, the hexagonal patterns of honeycomb, the rustic charm of glass jars lined on wooden shelves — every element of a honey shop is visually delightful. Add an adorable bear shopkeeper and you have a coloring page that practically glows with warmth. The limited but rich color palette of honey shops (gold, amber, warm brown, cream) creates naturally harmonious results even for beginner colorists.
             </p>
@@ -79,10 +73,7 @@ export default function BlogPost() {
             <p className="text-cocoa/75 leading-relaxed mb-4">
               For candy and sweet shop pages, go bold with a rainbow palette. Lollipops are a chance to use every bright color you have — hot pink, electric blue, lime green, sunny yellow, vivid purple. Use white gel pen for glossy highlights on hard candies and chocolate coatings. Macarons look beautiful in pastel shades (mint, lavender, blush pink, buttercream yellow) with slightly darker filling colors between the cookie layers.
             </p>
-
-            <AdBanner slot="blog-mid-2" className="my-8" />
-
-            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Sweet Shops as Creative Play</h2>
+<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Sweet Shops as Creative Play</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Honey and sweet treat coloring pages spark wonderful imaginative play for children. A child coloring a honey shop might imagine running their own store, deciding what flavors to sell and how to arrange the displays. Candy shop pages invite children to design their dream candy store, picking colors for each sweet treat as if they were the shopkeeper. This blend of creative coloring and imaginative play keeps young artists engaged for extended sessions.
             </p>

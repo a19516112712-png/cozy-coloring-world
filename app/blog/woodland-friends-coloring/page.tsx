@@ -2,18 +2,20 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
 import { generateBreadcrumbSchema } from "@/lib/schema";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/100_Hidden_Woodland_Treehouse_Maze.webp",
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Woodland Friends Coloring Pages: Otters, Raccoons & More Free Printables",
   description: "Download free printable woodland animal coloring pages featuring otters, raccoons, deer, foxes, and more. 60+ new pages added — cute, cozy, and free!",
   path: "/blog/woodland-friends-coloring",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   const title = "Woodland Friends Coloring Pages: Otters, Raccoons & More";
@@ -49,7 +51,6 @@ export default function BlogPost() {
         </nav>
         <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">{title}</h1>
         <p className="text-sm text-cocoa/40 mb-8">Published {date} · 8 min read</p>
-        <AdBanner slot="blog-top" className="mb-8" />
         <div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Woodland animals have captured the hearts of coloring enthusiasts everywhere. With our latest additions — 30 otter pages and 30 raccoon pages — our woodland friends collection has grown to over 1,400 free printable coloring pages! Let us explore the cozy world of woodland animal coloring.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -65,7 +66,6 @@ export default function BlogPost() {
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Building Your Woodland Collection</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">With 1,400+ pages to choose from, you can build themed collections: all the otters, all the market animals, all the tea party scenes, or mix and match your favorite characters. Print multiple copies and experiment with different color schemes. Our pages are always free — no subscription needed!</p>
 
-          <AdBanner slot="blog-mid" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Related Coloring Pages to Download</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">
             Ready to start coloring? Download these free printable pages from our collection — no sign-up required! Browse more in our <Link prefetch={false} href="/category/cute-animals" className="text-rose hover:underline">category</Link> <Link prefetch={false} href="/category/tiny-animal-worlds" className="text-rose hover:underline">category</Link> <Link prefetch={false} href="/category/cottagecore-coloring" className="text-rose hover:underline">category</Link> <Link prefetch={false} href="/category/garden-coloring" className="text-rose hover:underline">category</Link> sections.

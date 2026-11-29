@@ -22,13 +22,9 @@ export default function BlogPost() {
       <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
       <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">{title}</h1>
       <p className="text-sm text-cocoa/40 mb-8">Published {date} &middot; 7 min read</p>
-      <AdBanner slot="blog-top" className="mb-8" />
-      <div className="prose prose-cocoa max-w-none">
+<div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Spring has sprung, and so have our spring animals word search puzzles! Featuring vocabulary like bloom, hatch, nest, bunny, lamb, chick, duckling, tulip, garden, and rain, these puzzles celebrate the season of new life and renewal. Adorable baby animals make every word search a joyful springtime experience.</p>
-          <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
-          </div>
-          <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Baby Animals Welcome Spring</h2>
+<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Baby Animals Welcome Spring</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Spring is the season of new beginnings, and nothing captures this better than baby animals! Our puzzles feature bunnies hopping through meadows, ducklings paddling in ponds, lambs frolicking in fields, and chicks peeping in nests. Each puzzle includes spring vocabulary that connects children to the natural rhythms of the season.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Spring Science and Nature Learning</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">These word searches naturally support spring science curriculum. Kids learn about animal life cycles (egg, hatch, chick, bird), plant growth (seed, sprout, bloom, flower), and spring weather (rain, rainbow, sunshine, breeze). The puzzles can be used alongside butterfly life cycle units, seed planting projects, and nature observation journals.</p>

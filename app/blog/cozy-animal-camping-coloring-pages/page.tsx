@@ -2,18 +2,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/8_Tiny_Bear_Camping_Beside_a_Mou.webp",
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Cozy Animal Camping & Outdoor Adventures Coloring Pages: Free image Downloads",
   description: "Pack your imaginary backpack for cozy animal camping coloring pages! Bears camping by mountain lakes, foxes on woodland adventures, and squirrels in hot air balloons. Free printable image downloads.",
   path: "/blog/cozy-animal-camping-coloring-pages",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -46,7 +48,6 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Cozy Animal Camping & Outdoor Adventures Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 9 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Pack your imaginary backpack for cozy animal camping coloring pages! Bears camping by mountain lakes, foxes on woodland adventures, and squirrels in hot air balloons. Free printable image downloads....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -57,13 +58,11 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Mountain Camping and Forest Adventures</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Join a tiny bear camping beside a mountain lake with a crackling campfire, or a fox driving a woodland adventure jeep through forest trails. These pages capture the thrill of exploration with cozy camping details — tents, campfires, marshmallows, and starry skies.</p>
 
-            <AdBanner slot="blog-mid-1" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Hot Air Balloons and Sky Adventures</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Take to the skies! A squirrel flies a hot air balloon over patchwork fields, a hamster pilots a tiny spaceship, and an otter soars in a cozy hot air balloon. These aerial scenes invite dreamy sky gradients — sunset pinks, daytime blues, and fluffy white clouds.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Water Adventures: Boats and Riverside Camping</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Set sail on gentle waters! An otter sails a cozy houseboat, a frog fishes from a lily pad, and a bear drives a camping RV to a perfect lakeside spot. Water scenes look beautiful with layered blues, turquoise, and soft rippling reflections.</p>
 
-            <AdBanner slot="blog-mid-2" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Travel and Exploration on Wheels</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Not all adventures are on foot! A bunny travels in a flower-decorated caravan, a bear drives a cozy RV through the countryside, and a squirrel rides an acorn scooter on woodland paths. These pages let you color whimsical vehicles AND beautiful outdoor scenery.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Coloring Tips for Outdoor Scenes</h2>

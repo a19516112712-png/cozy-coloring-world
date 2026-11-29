@@ -2,18 +2,20 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
 import { generateBreadcrumbSchema } from "@/lib/schema";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/5_Cute_bunny_picnic_meadow_color.webp",
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Science Printable Word Search: Ecosystem, Energy, and Earth Science Vocabulary for Kids",
   description: "Spark scientific curiosity with printable science word searches! Covering ecosystems, energy sources, carbon cycles, and ocean exploration — free STEM puzzles for budding scientists ages 6-12.",
   path: "/blog/science-printable-word-search-ecosystem-energy-kids",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   const title = "Science Printable Word Search: Ecosystem, Energy, and Earth Science Vocabulary for Kids";
@@ -39,7 +41,6 @@ export default function BlogPost() {
       <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
       <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">{title}</h1>
       <p className="text-sm text-cocoa/40 mb-8">Published {date} · 9 min read</p>
-      <AdBanner slot="blog-top" className="mb-8" />
       <div className="prose prose-cocoa max-w-none">
         <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Spark scientific curiosity with printable science word searches! Covering ecosystems, energy sources, carbon cycles, and ocean exploration — free STEM puzzles for budding scientists ages 6-12.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -57,7 +58,6 @@ export default function BlogPost() {
           <li><Link prefetch={false} href="/word-search/bunny-kelp-forest-word-search" className="text-rose hover:underline">Free Printable Polar Bear Kelp Forest Word Search</Link></li>
           <li><Link prefetch={false} href="/word-search/panda-nuclear-energy-word-search" className="text-rose hover:underline">Free Printable Arctic Fox Nuclear Energy Word Search</Link></li>
         </ul>
-        <AdBanner slot="blog-mid" className="my-8" />
         <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">How to Integrate Word Searches Into Daily Learning</h2>
         <p className="text-cocoa/75 leading-relaxed mb-4">For classroom use, word searches can be offered as optional morning work, an early-finisher activity, a literacy-center item, or a take-home activity after the teacher reviews the displayed terms.</p>
         <p className="text-cocoa/75 leading-relaxed mb-4">For homeschool use, choose a coloring page and word search around the same animal theme, then add a related reading or outdoor activity if it fits the plan.</p>

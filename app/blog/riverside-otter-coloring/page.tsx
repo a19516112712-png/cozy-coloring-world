@@ -2,18 +2,20 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
 import { generateBreadcrumbSchema } from "@/lib/schema";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/10_Beaver_Hosting_a_River_Enginee.webp",
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Riverside Otter Coloring Pages: 30 Cozy River Bank Scenes Free Printable",
   description: "Download 30 free printable riverside otter coloring pages! Fishing docks, tea tables, cottage porches, and sunset scenes — perfect cozy coloring for all ages.",
   path: "/blog/riverside-otter-coloring",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   const title = "Riverside Otter Coloring Pages: Cozy River Bank Scenes";
@@ -49,7 +51,6 @@ export default function BlogPost() {
         </nav>
         <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">{title}</h1>
         <p className="text-sm text-cocoa/40 mb-8">Published {date} · 6 min read</p>
-        <AdBanner slot="blog-top" className="mb-8" />
         <div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">There is nothing quite as peaceful as a riverside scene with adorable otters enjoying life by the water. Our new collection of 30 otter coloring pages captures every cozy riverside moment — from quiet fishing docks to lively tea parties on the riverbank.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -65,7 +66,6 @@ export default function BlogPost() {
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Best Materials for Water Scenes</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">For riverside coloring pages, watercolor pencils create beautiful flowing effects for the river. Colored pencils allow detailed shading on cottage textures and otter fur. Markers give bold, vibrant results for flower gardens and sunny skies. Try different materials on different pages!</p>
 
-          <AdBanner slot="blog-mid" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Related Coloring Pages to Download</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">
             Ready to start coloring? Download these free printable pages from our collection — no sign-up required! Browse more in our <Link prefetch={false} href="/category/tiny-animal-worlds" className="text-rose hover:underline">category</Link> <Link prefetch={false} href="/category/cute-animals" className="text-rose hover:underline">category</Link> <Link prefetch={false} href="/category/cottagecore-coloring" className="text-rose hover:underline">category</Link> <Link prefetch={false} href="/category/rainy-day-coloring" className="text-rose hover:underline">category</Link> sections.

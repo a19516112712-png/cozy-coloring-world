@@ -2,14 +2,16 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
 import { generateBreadcrumbSchema } from "@/lib/schema";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/100_Cozy_Attic_Reading_Nook.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Cozy Village Word Search: Free Printable Animal Community Puzzles", description: "Explore charming animal villages with cozy word searches! Cottages, bridges, markets, lanterns, bakeries, and more — free printable image puzzles for kids who love tiny communities.", path: "/blog/cozy-village-word-search" });
+  imageHeight: 1500, title: "Cozy Village Word Search: Free Printable Animal Community Puzzles", description: "Explore charming animal villages with cozy word searches! Cottages, bridges, markets, lanterns, bakeries, and more — free printable image puzzles for kids who love tiny communities.", path: "/blog/cozy-village-word-search" }),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   const title = "Cozy Village Word Search: Animal Community Puzzles"; const date = "2026-06-10";
@@ -22,7 +24,6 @@ export default function BlogPost() {
       <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
       <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">{title}</h1>
       <p className="text-sm text-cocoa/40 mb-8">Published {date} &middot; 7 min read</p>
-      <AdBanner slot="blog-top" className="mb-8" />
       <div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Welcome to the coziest village in the animal kingdom! Our cozy village word search puzzles feature charming words like cottage, bridge, market, lantern, bakery, church, school, shop, park, pond, fence, and bell. Each puzzle is a stroll through a tiny animal community filled with warmth and wonder.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -32,7 +33,6 @@ export default function BlogPost() {
           <p className="text-cocoa/75 leading-relaxed mb-4">Imagine a village where foxes run the bakery, bunnies teach at the schoolhouse, bears tend the market stalls, and ducks paddle across the village pond. Our cozy village puzzles bring this enchanting world to life with vocabulary that paints a picture of community, togetherness, and small-town charm.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Community Vocabulary for Kids</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">These puzzles introduce children to community vocabulary — words that describe the places and people that make up a neighborhood. Bakery, church, school, shop, market, bridge, park, and pond are all featured. Kids learn about community roles and places while practicing their word search skills.</p>
-          <AdBanner slot="blog-mid" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Cozy Themes for Quiet Time</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">The cozy village puzzles use words about cottages, bakeries, parks, and lanterns. They can be offered as optional morning work, indoor-recess material, or an at-home word-finding activity.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Download Free Word Searches</h2>

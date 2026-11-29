@@ -2,14 +2,16 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
 import { generateBreadcrumbSchema } from "@/lib/schema";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/1_Owl_enjoying_a_quiet_evening_i.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Animal Learning Printables for Kids: Free Word Search & Coloring Activities", description: "Make animal learning fun with free printable word searches and coloring pages! 2000+ activities featuring foxes, bears, owls, dolphins, and more. Perfect for curious young minds!", path: "/blog/animal-learning-printables-kids" });
+  imageHeight: 1500, title: "Animal Learning Printables for Kids: Free Word Search & Coloring Activities", description: "Make animal learning fun with free printable word searches and coloring pages! 2000+ activities featuring foxes, bears, owls, dolphins, and more. Perfect for curious young minds!", path: "/blog/animal-learning-printables-kids" }),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   const title = "Animal Learning Printables: Free Word Search & Coloring for Kids"; const date = "2026-06-10";
@@ -22,7 +24,6 @@ export default function BlogPost() {
       <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
       <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">{title}</h1>
       <p className="text-sm text-cocoa/40 mb-8">Published {date} &middot; 7 min read</p>
-      <AdBanner slot="blog-top" className="mb-8" />
       <div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Children are naturally fascinated by animals, and our animal learning printables harness that curiosity for educational fun! With over 2000 free printable word searches and coloring pages spanning 40+ animal species, kids can explore the animal kingdom while building essential reading, vocabulary, and creative skills.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -32,7 +33,6 @@ export default function BlogPost() {
           <p className="text-cocoa/75 leading-relaxed mb-4">When kids are interested in a topic, learning happens naturally. Our animal-themed word searches introduce vocabulary like habitats, diet, and animal behaviors through engaging puzzle play. Coloring pages let children explore animal appearances, patterns, and environments through artistic expression. Every activity reinforces learning while feeling like pure fun.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">40+ Animals to Explore</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">From forest favorites like foxes, deer, and owls to ocean wonders like whales, dolphins, and octopuses — our collection spans the entire animal kingdom. Farm animals, safari creatures, pets, birds, and even nocturnal animals each have dedicated puzzle sets. Children can follow their curiosity from animal to animal, building a broad knowledge base naturally.</p>
-          <AdBanner slot="blog-mid" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Building Science Vocabulary Through Play</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Word searches are stealth vocabulary builders. As children search for words like 'habitat,' 'predator,' 'migration,' and 'ecosystem,' they absorb scientific concepts without the pressure of formal instruction. These puzzles create the perfect foundation for deeper science learning — sparking questions that lead to research, discussion, and discovery.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Download Free Printables</h2>

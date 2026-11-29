@@ -2,14 +2,16 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
 import { generateBreadcrumbSchema } from "@/lib/schema";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/19_Turtle_Reading_Adventure_Maps_.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Adventure Quest Word Search: Free Printable Animal Explorer Puzzles", description: "Embark on an adventure quest with animal-themed word searches! Explore, discover, and find hidden treasure words with foxes, bears, and more. Free printable image downloads!", path: "/blog/adventure-quest-word-search" });
+  imageHeight: 1500, title: "Adventure Quest Word Search: Free Printable Animal Explorer Puzzles", description: "Embark on an adventure quest with animal-themed word searches! Explore, discover, and find hidden treasure words with foxes, bears, and more. Free printable image downloads!", path: "/blog/adventure-quest-word-search" }),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   const title = "Adventure Quest Word Search: Animal Explorer Puzzles"; const date = "2026-06-10";
@@ -22,7 +24,6 @@ export default function BlogPost() {
       <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
       <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">{title}</h1>
       <p className="text-sm text-cocoa/40 mb-8">Published {date} &middot; 7 min read</p>
-      <AdBanner slot="blog-top" className="mb-8" />
       <div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Get ready for an exciting adventure quest! Our adventure-themed word search puzzles take kids on a journey of discovery with brave animal explorers. From treasure maps and compasses to mysterious caves and hidden waterfalls, every puzzle is packed with thrilling vocabulary that sparks imagination and curiosity.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -32,7 +33,6 @@ export default function BlogPost() {
           <p className="text-cocoa/75 leading-relaxed mb-4">What child doesn&rsquo;t love a good adventure? Our adventure quest word searches feature exciting vocabulary like explore, discover, journey, treasure, map, compass, island, cave, waterfall, canyon, climb, valley, trail, quest, and brave. Foxes lead expeditions through the forest, bears climb mountains, and dolphins explore ocean depths — making each puzzle a mini-adventure.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Building Brave Vocabulary</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Adventure words inspire courage and curiosity. When kids search for words like &rsquo;brave&rsquo; and &rsquo;discover,&rsquo; they&rsquo;re not just practicing spelling — they&rsquo;re absorbing powerful concepts. These puzzles encourage a growth mindset, teaching children that learning itself is an adventure. Each completed word search is a small quest accomplished!</p>
-          <AdBanner slot="blog-mid" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Hardest Challenge Level</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Our adventure quest puzzles are primarily available at the hard difficulty level (ages 8-12) with 15 words featuring diagonal and backward placements. This makes them perfect for older kids who want a real challenge. The adventure theme keeps them motivated to push through and conquer the puzzle — just like real explorers!</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Download Free Word Searches</h2>

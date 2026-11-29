@@ -11,7 +11,7 @@ export const metadata: Metadata = generatePageMetadata({
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Harvest Farm Coloring Pages: Strawberry Fields, Apple Orchards & Pumpkin Patches",
-  description: "Celebrate the harvest season with our farm coloring pages! Strawberry fields, apple orchards, pumpkin patches, and adorable animal farmers. Free printable image downloads.",
+  description: "Celebrate the harvest season with our farm coloring pages! Strawberry fields, apple orchards, pumpkin patches, and adorable animal farmers. Free printable coloring sheets.",
   path: "/blog/harvest-farm-coloring-pages",
 });
 
@@ -19,9 +19,9 @@ const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   headline: "Harvest Farm Coloring Pages: Strawberry Fields, Apple Orchards & Pumpkin Patches",
-  description: "Celebrate the harvest season with our farm coloring pages! Strawberry fields, apple orchards, pumpkin patches, and adorable animal farmers. Free printable image downloads.",
+  description: "Celebrate the harvest season with our farm coloring pages! Strawberry fields, apple orchards, pumpkin patches, and adorable animal farmers. Free printable coloring sheets.",
   datePublished: "2026-07-15",
-  dateModified: "2026-10-21",
+  dateModified: "2026-11-29",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "harvest coloring pages, farm coloring pages, strawberry farm coloring, apple orchard coloring, pumpkin patch coloring, cute animal farmer coloring, free printable farm coloring pages",
@@ -44,17 +44,11 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Harvest Farm Coloring Pages: Strawberry Fields, Apple Orchards & Pumpkin Patches</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-15 — 9 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
-
-          <div className="prose prose-cocoa max-w-none">
+<div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">
-              Few things capture the cozy charm of countryside life quite like harvest season. Rows of ruby-red strawberries gleaming in the sun, apple trees heavy with ripe fruit, and pumpkin patches dotted with orange gourds waiting to be picked. Our harvest farm coloring pages bring these idyllic agricultural scenes to life, featuring adorable animal farmers tending their crops with love and care. Every page is a free image download — pick your favorite harvest and start coloring.
+              Few things capture the cozy charm of countryside life quite like harvest season. Rows of ruby-red strawberries gleaming in the sun, apple trees heavy with ripe fruit, and pumpkin patches dotted with orange gourds waiting to be picked. Our harvest farm coloring pages bring these idyllic agricultural scenes to life, featuring adorable animal farmers tending their crops with love and care. Every page is a free printable download — pick your favorite harvest and start coloring.
             </p>
-          <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
-          </div>
-
-            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Appeal of Farm and Harvest Coloring Pages</h2>
+<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Appeal of Farm and Harvest Coloring Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Harvest farm coloring pages combine two things people love: adorable animals and the satisfying imagery of abundance. There is something deeply comforting about rows of ripe strawberries, baskets overflowing with apples, and fields ready for harvest. These pages tap into our collective nostalgia for farm life and connection to the land. Coloring a harvest scene feels grounding — it connects us to the rhythms of nature and the simple pleasure of growing things.
             </p>
@@ -82,10 +76,7 @@ export default function BlogPost() {
             <p className="text-cocoa/75 leading-relaxed mb-4">
               For all harvest pages, use warm, golden light tones throughout. A soft golden wash over the entire scene (achieved by layering very light yellow over completed areas) creates that magical late-summer/early-autumn atmosphere that makes harvest season so beloved.
             </p>
-
-            <AdBanner slot="blog-mid-2" className="my-8" />
-
-            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Seasonal Coloring Throughout the Year</h2>
+<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Seasonal Coloring Throughout the Year</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
               The beauty of harvest farm coloring pages is their seasonal versatility. Strawberry pages are perfect for late spring and early summer. Apple orchard scenes shine in September and October. Pumpkin patches are autumn classics, ideal for Halloween and Thanksgiving season. This makes harvest coloring pages wonderful for seasonal decorating — rotate your displayed pages with the calendar for a home that feels connected to nature's rhythms.
             </p>

@@ -2,18 +2,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/blog-covers/coloring-pages-for-adults.webp",
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Coloring Pages for Adults: Free Printable Relaxing and Intricate Designs",
   description: "Discover the best coloring pages for adults! Intricate designs, detailed patterns, and relaxing scenes for quiet creative time. 180+ free image downloads for mindful coloring.",
   path: "/blog/coloring-pages-for-adults",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -44,7 +46,6 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Coloring Pages for Adults: Free Printable Relaxing and Intricate Designs</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-27 - 8 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Discover the best coloring pages for adults! Intricate designs, detailed patterns, and relaxing scenes for quiet creative time. 180+ free image downloads for mindful coloring.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -54,7 +55,6 @@ export default function BlogPost() {
             <p className="text-cocoa/75 leading-relaxed mb-4">Adult coloring has grown from a niche hobby into a widely available creative activity. Our collection for adults features intricate designs, detailed patterns, and quiet scenes selected for colorists who prefer more complex pages. Every page is a free image download.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why These Pages Are So Popular</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">Adult coloring pages often use smaller areas, repeating patterns, and more detailed scenes than simple children's pages. Colorists can choose a page based on the amount of detail they want and complete it in one or more sessions.</p>
-            <AdBanner slot="blog-mid-1" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">How to Get Beautiful Coloring Results</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">For adult coloring, invest in quality tools that enhance the experience. Prismacolor Premier colored pencils offer buttery-smooth application and rich layering. For markers, alcohol-based options like Ohuhu provide streak-free coverage. Fine-tip gel pens add precision highlights and metallic accents. A good pencil sharpener and a blending stump are worthwhile additions to your coloring toolkit.</p>
             <p className="text-cocoa/75 leading-relaxed mb-4">
@@ -65,7 +65,6 @@ export default function BlogPost() {
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Remember that coloring is about the journey, not just the destination. Put on some calming music, make a cup of tea, and allow yourself to get lost in the creative process. There are no mistakes in coloring, only happy accidents that make your page uniquely yours.
             </p>
-            <AdBanner slot="blog-mid-2" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
             <div className="space-y-3 not-prose mb-8">
               {[

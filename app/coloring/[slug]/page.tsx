@@ -17,6 +17,7 @@ import {
 import { generateFAQSchema, generateImageSchema, generateBreadcrumbSchema } from "@/lib/schema";
 import { categories } from "@/data/categories";
 import { getCategoryPages, getColoringCategorySlugs } from "@/lib/categoryTaxonomy";
+import { getColoringPaletteGuide } from "@/lib/coloringPalette";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -107,6 +108,7 @@ export default async function ColoringDetailPage({ params }: Props) {
 
   const categorySlug = getColoringCategorySlugs(page)[0];
   const category = categories.find((c) => c.slug === categorySlug);
+  const palette = getColoringPaletteGuide(page);
   const baseUrl = "https://tinyanimalworlds.com";
 
   // Detect animal from slug
@@ -274,8 +276,33 @@ export default async function ColoringDetailPage({ params }: Props) {
               />
             </div>
 
-            {/* Ad Banner near download */}
-            {isIndexable && available && <AdBanner slot="1111111111" className="mb-8" />}
+            {/* Scene-Specific Color Palette & Shading Guide */}
+            <section className="mb-8 p-6 bg-white rounded-cozy border border-blush/20 shadow-card">
+              <h2 className="text-xl font-bold text-cocoa mb-1 flex items-center gap-2">
+                <span>🎨</span> Suggested Color Palette: {palette.themeName}
+              </h2>
+              <p className="text-sm text-cocoa/60 mb-4">{palette.mood}</p>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
+                {palette.swatches.map((swatch) => (
+                  <div key={swatch.name} className="flex items-start gap-3 p-3 rounded-xl bg-cream/40 border border-blush/15">
+                    <span
+                      className="w-8 h-8 rounded-full flex-shrink-0 border border-cocoa/10 shadow-sm mt-0.5"
+                      style={{ backgroundColor: swatch.hex }}
+                      aria-hidden="true"
+                    />
+                    <div className="min-w-0">
+                      <p className="text-sm font-semibold text-cocoa">
+                        {swatch.name} <span className="text-xs font-normal text-cocoa/45">{swatch.hex}</span>
+                      </p>
+                      <p className="text-xs text-cocoa/65 leading-relaxed">{swatch.use}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+              <p className="text-sm text-cocoa/70 bg-cream/50 rounded-xl p-3.5 leading-relaxed">
+                <strong>Shading Tip:</strong> {palette.shadingTip}
+              </p>
+            </section>
 
             {/* Long Description — SEO Content */}
             <div className="prose prose-cocoa max-w-none mb-10">
@@ -356,9 +383,7 @@ export default async function ColoringDetailPage({ params }: Props) {
 
           {/* Sidebar */}
           <aside className="lg:col-span-2 space-y-6">
-            {/* Fixed Ad */}
             <div className="lg:sticky lg:top-24">
-              {isIndexable && available && <AdBanner slot="3333333333" className="mb-6" />}
 
               {/* Same Animal Pages */}
               {sameAnimalPages.length > 0 && (

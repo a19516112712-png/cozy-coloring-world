@@ -2,14 +2,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/31_Bold_Easy_Baby_Chick.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Bold Easy Baby Animals and Pets Coloring Pages: Free image Downloads", description: "Color the cutest bold easy baby animals! Baby chicks, robins, goldfish, turtles, snails, dragonflies, ladybugs, bumblebees, and butterflies. Free printable image downloads for kids.", path: "/blog/bold-easy-baby-animals-coloring-pages" });
+  imageHeight: 1500, title: "Bold Easy Baby Animals and Pets Coloring Pages: Free image Downloads", description: "Color the cutest bold easy baby animals! Baby chicks, robins, goldfish, turtles, snails, dragonflies, ladybugs, bumblebees, and butterflies. Free printable image downloads for kids.", path: "/blog/bold-easy-baby-animals-coloring-pages" }),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = { "@context": "https://schema.org", "@type": "BlogPosting", headline: "Bold Easy Baby Animals and Pets Coloring Pages: Free image Downloads", description: "Color the cutest bold easy baby animals! Baby chicks, robins, goldfish, turtles, snails, dragonflies, ladybugs, bumblebees, and butterflies. Free printable image downloads for kids.", datePublished: "2026-06-01", dateModified: "2026-10-21", author: { "@type": "Organization", name: "Tiny Animal Worlds" }, publisher: { "@type": "Organization", name: "Tiny Animal Worlds" }, keywords: "bold easy baby animals, simple pet coloring, easy baby animal coloring, toddler animal printable, cute little creatures coloring" };
 
@@ -22,7 +24,6 @@ export default function BlogPost() {
           <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Bold Easy Baby Animals and Pets Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 8 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none"><p className="text-lg text-cocoa/70 leading-relaxed mb-6">Color the cutest bold easy baby animals! Baby chicks, robins, goldfish, turtles, snails, dragonflies, ladybugs, bumblebees, and butterflies. Free printable image downloads for kids....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
@@ -32,13 +33,11 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Farm and Backyard Babies</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Meet the tiniest farm and backyard friends! A fluffy baby chick, a round little robin, a sweet songbird on a branch, and cute ducklings. These pages are perfect for soft yellows, warm browns, and gentle pastels that match their delicate features.</p>
 
-            <AdBanner slot="blog-mid-1" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Pond and Garden Creatures</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Explore the miniature world of ponds and gardens! A goldfish swimming gracefully, a turtle with its patterned shell, a snail with a spiral house, and a dragonfly with delicate wings. These small creatures teach children about the amazing diversity of life right in their own backyard.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Beautiful Bugs and Flying Friends</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Who says bugs aren't cute? A spotted ladybug, a fuzzy bumblebee, a delicate butterfly, and a dragonfly. These garden scenes feature several small creatures to identify and color. Use bright colors for maximum cuteness!</p>
 
-            <AdBanner slot="blog-mid-2" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Coloring Tips for Baby Animal Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Use soft, gentle colors for baby animals to emphasize their youth and tenderness. Pastel yellows, light pinks, baby blues, and soft greens create the sweetest results. Add rosy pink cheeks to make every baby animal even more adorable!</p>
 

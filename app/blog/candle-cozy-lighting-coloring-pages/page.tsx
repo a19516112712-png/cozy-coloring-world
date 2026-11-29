@@ -11,7 +11,7 @@ export const metadata: Metadata = generatePageMetadata({
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Candle & Cozy Lighting Coloring Pages: Warm Glow & Flickering Light Scenes",
-  description: "Illuminate your creativity with candle shop and cozy lighting coloring pages! Charming candle stores, twinkling fairy lights, and warm glowing interiors. Free printable image downloads.",
+  description: "Illuminate your creativity with candle shop and cozy lighting coloring pages! Charming candle stores, twinkling fairy lights, and warm glowing interiors. Free printable coloring sheets.",
   path: "/blog/candle-cozy-lighting-coloring-pages",
 });
 
@@ -19,9 +19,9 @@ const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   headline: "Candle & Cozy Lighting Coloring Pages: Warm Glow & Flickering Light Scenes",
-  description: "Illuminate your creativity with candle shop and cozy lighting coloring pages! Charming candle stores, twinkling fairy lights, and warm glowing interiors. Free printable image downloads.",
+  description: "Illuminate your creativity with candle shop and cozy lighting coloring pages! Charming candle stores, twinkling fairy lights, and warm glowing interiors. Free printable coloring sheets.",
   datePublished: "2026-07-17",
-  dateModified: "2026-10-21",
+  dateModified: "2026-11-29",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "candle shop coloring pages, cozy lighting coloring, candle coloring pages, warm glow coloring, fairy lights coloring, free printable candle coloring",
@@ -44,17 +44,11 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Candle & Cozy Lighting Coloring Pages: Warm Glow & Flickering Light Scenes</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-17 — 8 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
-
-          <div className="prose prose-cocoa max-w-none">
+<div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">
-              Light transforms a space. A single candle flickering on a windowsill, a string of fairy lights draped across a bookshop ceiling, a warm lantern glowing on a cottage porch — these small sources of illumination create an atmosphere of pure coziness. Our candle and cozy lighting coloring pages celebrate these luminous moments, featuring adorable animals in candle-lit shops, lamp-lit reading nooks, and spaces aglow with twinkling lights. Every page is a free image download.
+              Light transforms a space. A single candle flickering on a windowsill, a string of fairy lights draped across a bookshop ceiling, a warm lantern glowing on a cottage porch — these small sources of illumination create an atmosphere of pure coziness. Our candle and cozy lighting coloring pages celebrate these luminous moments, featuring adorable animals in candle-lit shops, lamp-lit reading nooks, and spaces aglow with twinkling lights. Every page is a free printable download.
             </p>
-          <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
-          </div>
-
-            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Magic of Coloring Light</h2>
+<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Magic of Coloring Light</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Lighting-themed coloring pages are uniquely rewarding because they teach you to think about light and shadow in your coloring. A candle is not just a yellow flame — it is a warm glow that radiates outward, casting golden light on nearby surfaces and creating soft shadows in distant corners. Coloring these scenes develops your artistic eye and elevates your coloring skills. You begin to notice how light behaves and learn to recreate that magic with pencils and markers.
             </p>
@@ -82,10 +76,7 @@ export default function BlogPost() {
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Recommended tools for light effects include Prismacolor pencils in warm tones (Canary Yellow, Goldenrod, Orange, Light Peach) for glows, and cool tones (Cloud Blue, Cool Grey 30%, Indigo Blue) for shadows. A white gel pen is essential for flame centers and fairy light highlights. A colorless blender pencil helps soften the transitions between light and shadow areas.
             </p>
-
-            <AdBanner slot="blog-mid-2" className="my-8" />
-
-            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Psychological Warmth of Light-Themed Pages</h2>
+<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Psychological Warmth of Light-Themed Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Candle and lighting scenes use glowing focal points, surrounding shadows, and warm interior details. Colorists can experiment with yellow, orange, and neutral tones or choose an original palette.
             </p>

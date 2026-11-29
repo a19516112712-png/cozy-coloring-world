@@ -2,18 +2,20 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
 import { generateBreadcrumbSchema } from "@/lib/schema";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/10_raccoon_fresh_bread_booth.webp",
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Raccoon Market Coloring Pages: 30 Free Printable Woodland Market Scenes",
   description: "Explore 30 free printable raccoon coloring pages featuring farmers markets, bakery booths, flower stalls, and harvest festivals. Perfect for kids and adults!",
   path: "/blog/raccoon-market-coloring",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   const title = "Raccoon Market Coloring Pages: Free Printable Woodland Market Scenes";
@@ -49,7 +51,6 @@ export default function BlogPost() {
         </nav>
         <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">{title}</h1>
         <p className="text-sm text-cocoa/40 mb-8">Published {date} · 7 min read</p>
-        <AdBanner slot="blog-top" className="mb-8" />
         <div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">There is something magical about a woodland market run by adorable raccoons! Our new collection of 30 raccoon coloring pages features bustling farmers markets, cozy bakery booths, charming flower stalls, and grand harvest festivals. Each page is a delightful scene waiting for your colors.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -65,7 +66,6 @@ export default function BlogPost() {
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Coloring Tips for Market Scenes</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Market scenes are perfect for experimenting with color! Use warm oranges, reds, and yellows for autumn harvests. Add greens for fresh produce stalls and soft browns for wooden market booths. These detailed pages reward patient coloring with stunning results.</p>
 
-          <AdBanner slot="blog-mid" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Related Coloring Pages to Download</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">
             Ready to start coloring? Download these free printable pages from our collection — no sign-up required! Browse more in our <Link prefetch={false} href="/category/cute-animals" className="text-rose hover:underline">category</Link> <Link prefetch={false} href="/category/tiny-animal-worlds" className="text-rose hover:underline">category</Link> <Link prefetch={false} href="/category/food-bakery" className="text-rose hover:underline">category</Link> <Link prefetch={false} href="/category/garden-coloring" className="text-rose hover:underline">category</Link> sections.

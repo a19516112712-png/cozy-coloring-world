@@ -11,7 +11,7 @@ export const metadata: Metadata = generatePageMetadata({
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Cottage Kitchen & Hearth Coloring Pages: Cozy Home Cooking Scenes",
-  description: "Warm your heart with cottage kitchen and hearth coloring pages! Adorable animals cooking in rustic kitchens, baking by the fireplace, and preparing homemade meals. Free printable image downloads.",
+  description: "Warm your heart with cottage kitchen and hearth coloring pages! Adorable animals cooking in rustic kitchens, baking by the fireplace, and preparing homemade meals. Free printable coloring sheets.",
   path: "/blog/cottage-kitchen-hearth-coloring-pages",
 });
 
@@ -19,9 +19,9 @@ const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   headline: "Cottage Kitchen & Hearth Coloring Pages: Cozy Home Cooking Scenes",
-  description: "Warm your heart with cottage kitchen and hearth coloring pages! Adorable animals cooking in rustic kitchens, baking by the fireplace, and preparing homemade meals. Free printable image downloads.",
+  description: "Warm your heart with cottage kitchen and hearth coloring pages! Adorable animals cooking in rustic kitchens, baking by the fireplace, and preparing homemade meals. Free printable coloring sheets.",
   datePublished: "2026-07-19",
-  dateModified: "2026-10-21",
+  dateModified: "2026-11-29",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "cottage kitchen coloring pages, hearth coloring pages, home cooking coloring, rustic kitchen coloring, cute animal cooking, free printable kitchen coloring pages",
@@ -44,17 +44,11 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Cottage Kitchen & Hearth Coloring Pages: Cozy Home Cooking Scenes</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-07-19 — 9 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
-
-          <div className="prose prose-cocoa max-w-none">
+<div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">
-              The kitchen is the heart of every home, and in a cozy cottage, it is the warmest room of all. Imagine a tiny mouse baking bread in a rustic kitchen, a duck stirring soup on a cast-iron stove, or a rabbit arranging fresh vegetables on a scrubbed wooden table. Our cottage kitchen and hearth coloring pages celebrate these scenes of home-cooked comfort, starring adorable animal cooks in the coziest kitchens imaginable. Every page is a free image download.
+              The kitchen is the heart of every home, and in a cozy cottage, it is the warmest room of all. Imagine a tiny mouse baking bread in a rustic kitchen, a duck stirring soup on a cast-iron stove, or a rabbit arranging fresh vegetables on a scrubbed wooden table. Our cottage kitchen and hearth coloring pages celebrate these scenes of home-cooked comfort, starring adorable animal cooks in the coziest kitchens imaginable. Every page is a free printable download.
             </p>
-          <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
-          </div>
-
-            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Cottage Kitchens Are So Wonderful to Color</h2>
+<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Cottage Kitchens Are So Wonderful to Color</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Cottage kitchens are rich in beloved details. Copper pots hanging from ceiling racks, jars of dried herbs on windowsills, checkered tablecloths, wooden spoons in ceramic crocks, loaves of bread cooling on racks — these familiar elements make kitchen scenes instantly comforting. Each detail is a tiny coloring project within the larger page, keeping colorists engaged and curious about what they will discover next.
             </p>
@@ -82,10 +76,7 @@ export default function BlogPost() {
             <p className="text-cocoa/75 leading-relaxed mb-4">
               For food details, focus on making edibles look appetizing. Bread crusts need golden brown with slightly darker edges and a pale cream center where sliced. Fruits and vegetables should be saturated and vibrant — bright red tomatoes, orange carrots, deep green herbs. A touch of white gel pen adds a fresh, juicy highlight to cut fruits and glazed pastries.
             </p>
-
-            <AdBanner slot="blog-mid-2" className="my-8" />
-
-            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Kitchen Coloring for All Ages</h2>
+<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Kitchen Coloring for All Ages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Cottage kitchen coloring pages appeal to a wonderfully broad audience. Children love coloring food and imagining they are helping to cook. The recognizable kitchen objects — pots, pans, fruits, vegetables — give young colorists confidence because they know what colors these items should be. Adults appreciate the nostalgic comfort and the satisfying detail work of kitchen implements and pantry shelves.
             </p>

@@ -16,7 +16,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "tiny-animal-coloring-pages",
     title: "Tiny Animal Coloring Pages: Free Printable Miniature World Scenes",
-    description: "Discover enchanting tiny animal coloring pages featuring miniature villages, mushroom houses, and adorable woodland creatures. Free printable image downloads for all ages!",
+    description: "Discover enchanting tiny animal coloring pages featuring miniature villages, mushroom houses, and adorable woodland creatures. Free printable coloring sheets for all ages!",
     updatedAt: "2026-10-21",
     date: "2026-06-10",
     category: "Tiny Animal",
@@ -98,7 +98,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "free-printable-coloring-pages",
     title: "Free Printable Coloring Pages: 180+ Cute and Cozy Designs",
-    description: "The complete guide to free printable coloring pages! Over 180 cute, cozy, and kawaii designs. All free image downloads.",
+    description: "The complete guide to free printable coloring pages! Over 180 cute, cozy, and kawaii designs. All free printable downloads.",
     updatedAt: "2026-10-21",
     date: "2026-06-19",
     category: "Free Printable",
@@ -108,7 +108,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "cute-bear-coloring-pages",
     title: "Cute Bear Coloring Pages: Free Printable Cozy Bear Scenes for All Ages",
-    description: "Explore our adorable collection of cute bear coloring pages! From cozy winter cabins to honey shops and camping adventures, all free image downloads for kids and adults.",
+    description: "Explore our adorable collection of cute bear coloring pages! From cozy winter cabins to honey shops and camping adventures, all free printable downloads for kids and adults.",
     updatedAt: "2026-10-21",
     date: "2026-06-20",
     category: "Cute Bear",
@@ -118,7 +118,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "cute-cat-coloring-pages",
     title: "Cute Cat Coloring Pages: Free Printable Cozy Kitty Scenes for Coloring Lovers",
-    description: "Discover purr-fectly adorable cute cat coloring pages! From cozy cafes and bookshops to rainy window scenes and knitting rooms, free image downloads for cat lovers everywhere.",
+    description: "Discover purr-fectly adorable cute cat coloring pages! From cozy cafes and bookshops to rainy window scenes and knitting rooms, free printable downloads for cat lovers everywhere.",
     updatedAt: "2026-10-21",
     date: "2026-06-21",
     category: "Cute Cat",
@@ -128,7 +128,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "tea-party-coloring-pages",
     title: "Tea Party Coloring Pages: Free Printable Elegant and Cozy Tea Time Scenes",
-    description: "Sip into creativity with our tea party coloring pages! Elegant tea sets, garden tea parties, and cozy afternoon tea scenes, all free image downloads for coloring enthusiasts.",
+    description: "Sip into creativity with our tea party coloring pages! Elegant tea sets, garden tea parties, and cozy afternoon tea scenes, all free printable downloads for coloring enthusiasts.",
     updatedAt: "2026-10-21",
     date: "2026-06-22",
     category: "Tea Party",
@@ -138,7 +138,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "garden-coloring-pages",
     title: "Garden Coloring Pages: Free Printable Flower Gardens and Botanical Scenes",
-    description: "Step into blooming creativity with our garden coloring pages! Flower gardens, greenhouses, butterfly meadows, and botanical scenes, all free image downloads for nature-loving colorists.",
+    description: "Step into blooming creativity with our garden coloring pages! Flower gardens, greenhouses, butterfly meadows, and botanical scenes, all free printable downloads for nature-loving colorists.",
     updatedAt: "2026-10-21",
     date: "2026-06-23",
     category: "Garden",
@@ -148,7 +148,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "bookstore-coloring-pages-blog",
     title: "Bookstore Coloring Pages: Free Printable Cozy Bookshop and Library Scenes",
-    description: "Get lost in the pages of our bookstore coloring pages! Charming bookshops, magical libraries, and cozy reading corners, free image downloads for book lovers who love to color.",
+    description: "Get lost in the pages of our bookstore coloring pages! Charming bookshops, magical libraries, and cozy reading corners, free printable downloads for book lovers who love to color.",
     updatedAt: "2026-10-21",
     date: "2026-06-24",
     category: "Bookstore",
@@ -158,7 +158,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "kawaii-coloring-pages",
     title: "Kawaii Coloring Pages: Free Printable Super Cute Japanese-Inspired Designs",
-    description: "Discover the adorable world of kawaii coloring pages! Super cute animals, smiling foods, pastel dreamscapes, and Japanese-inspired designs. All free image downloads for kawaii lovers.",
+    description: "Discover the adorable world of kawaii coloring pages! Super cute animals, smiling foods, pastel dreamscapes, and Japanese-inspired designs. All free printable downloads for kawaii lovers.",
     updatedAt: "2026-10-21",
     date: "2026-06-25",
     category: "Kawaii",
@@ -167,7 +167,7 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "printable-coloring-pages",
-    title: "Printable Coloring Pages: The Ultimate Guide to Free image Downloads",
+    title: "Printable Coloring Pages: The Ultimate Guide to Free Printable Downloads",
     description: "Your complete guide to printable coloring pages! Learn how to print, what paper to use, and discover 180+ free image coloring page downloads. Perfect for kids and adults.",
     updatedAt: "2026-10-21",
     date: "2026-06-26",
@@ -178,7 +178,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "coloring-pages-for-adults",
     title: "Coloring Pages for Adults: Free Printable Relaxing and Intricate Designs",
-    description: "Discover the best coloring pages for adults! Intricate designs, detailed patterns, and relaxing scenes for quiet creative time. 180+ free image downloads for mindful coloring.",
+    description: "Discover the best coloring pages for adults! Intricate designs, detailed patterns, and relaxing scenes for quiet creative time. 180+ free printable downloads for mindful coloring.",
     updatedAt: "2026-10-21",
     date: "2026-06-27",
     category: "Adults",
@@ -188,7 +188,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "relaxing-coloring-pages",
     title: "Relaxing Coloring Pages: Free Printable Calm and Soothing Designs for Quiet Creative Time",
-    description: "Unwind with our relaxing coloring pages! Calm scenes, gentle patterns, and soothing designs for quiet creative time. 180+ free image downloads for peaceful coloring.",
+    description: "Unwind with our relaxing coloring pages! Calm scenes, gentle patterns, and soothing designs for quiet creative time. 180+ free printable downloads for peaceful coloring.",
     updatedAt: "2026-10-21",
     date: "2026-06-28",
     category: "Relaxing",
@@ -198,7 +198,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "cute-animal-worlds",
     title: "Cute Animal Worlds: Free Printable Tiny Animal Village and Fantasy Scenes",
-    description: "Enter the enchanting realm of cute animal worlds! Tiny villages, miniature homes, and adorable animal communities. 180+ free image downloads for imaginative coloring adventures.",
+    description: "Enter the enchanting realm of cute animal worlds! Tiny villages, miniature homes, and adorable animal communities. 180+ free printable downloads for imaginative coloring adventures.",
     updatedAt: "2026-10-21",
     date: "2026-06-29",
     category: "Animal Worlds",
@@ -207,8 +207,8 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "best-free-coloring-pages",
-    title: "Best Free Coloring Pages: Top 180+ Printable image Downloads for 2026",
-    description: "Discover the best free coloring pages of 2026! Our top-rated collection of 180+ printable image downloads. Cute, cozy, and creative designs for kids and adults.",
+    title: "Best Free Coloring Pages: Top 180+ Printable Downloads for 2026",
+    description: "Discover the best free coloring pages of 2026! Our top-rated collection of 180+ printable coloring sheets. Cute, cozy, and creative designs for kids and adults.",
     updatedAt: "2026-10-21",
     date: "2026-06-30",
     category: "Best Free",
@@ -218,8 +218,8 @@ const allBlogPosts: BlogPost[] = [
 
   {
     slug: "best-cute-animal-coloring-pages",
-    title: "Best Cute Animal Coloring Pages: 50+ Free Printable image Downloads",
-    description: "Discover the best cute animal coloring pages! 50+ free printable image downloads featuring adorable cats, bunnies, bears, and more. Perfect for kids and adults!",
+    title: "Best Cute Animal Coloring Pages: 50+ Free Printable Downloads",
+    description: "Discover the best cute animal coloring pages! 50+ free printable coloring sheets featuring adorable cats, bunnies, bears, and more. Perfect for kids and adults!",
     updatedAt: "2026-10-21",
     date: "2026-07-01",
     category: "Cute Animals",
@@ -229,7 +229,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "cozy-coloring-pages-collection",
     title: "Cozy Coloring Pages Collection: Warm and Comforting Printable Scenes",
-    description: "Explore our complete cozy coloring pages collection! Warm reading nooks, rainy window scenes, and comforting interiors. 30+ free printable image downloads for relaxation.",
+    description: "Explore our complete cozy coloring pages collection! Warm reading nooks, rainy window scenes, and comforting interiors. 30+ free printable coloring sheets for relaxation.",
     updatedAt: "2026-10-21",
     date: "2026-07-02",
     category: "Cozy",
@@ -239,7 +239,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "fantasy-coloring-pages-guide",
     title: "Fantasy Coloring Pages: Free Printable Magical Worlds and Enchanted Scenes",
-    description: "Enter magical realms with our fantasy coloring pages! Dragons, unicorns, enchanted forests, and fairy tale worlds. Free printable image downloads for imaginative coloring.",
+    description: "Enter magical realms with our fantasy coloring pages! Dragons, unicorns, enchanted forests, and fairy tale worlds. Free printable coloring sheets for imaginative coloring.",
     updatedAt: "2026-10-21",
     date: "2026-07-03",
     category: "Fantasy",
@@ -258,8 +258,8 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "printable-coloring-pages-guide",
-    title: "Printable Coloring Pages: The Complete Guide to Free image Downloads",
-    description: "Everything you need to know about printable coloring pages! 280+ free image downloads, printing tips, paper recommendations, and creative ideas for kids and adults.",
+    title: "Printable Coloring Pages: The Complete Guide to Free Printable Downloads",
+    description: "Everything you need to know about printable coloring pages! 280+ free printable downloads, printing tips, paper recommendations, and creative ideas for kids and adults.",
     updatedAt: "2026-10-21",
     date: "2026-07-05",
     category: "Printable",
@@ -269,7 +269,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "bookstore-coloring-pages-guide",
     title: "Bookstore Coloring Pages: Cozy Bookshop and Library Scenes to Color",
-    description: "Fall in love with our bookstore coloring pages! Charming bookshops, magical libraries, and cozy reading corners. Free printable image downloads for book lovers.",
+    description: "Fall in love with our bookstore coloring pages! Charming bookshops, magical libraries, and cozy reading corners. Free printable coloring sheets for book lovers.",
     updatedAt: "2026-10-21",
     date: "2026-07-06",
     category: "Bookstore",
@@ -279,7 +279,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "bakery-coloring-pages-guide",
     title: "Bakery Coloring Pages: Sweet Printable Scenes of Bakeries and Pastry Shops",
-    description: "Indulge in our bakery coloring pages! Adorable bakery shops, baking kitchens, and sweet pastry scenes. Free printable image downloads for food and coloring lovers.",
+    description: "Indulge in our bakery coloring pages! Adorable bakery shops, baking kitchens, and sweet pastry scenes. Free printable coloring sheets for food and coloring lovers.",
     updatedAt: "2026-10-21",
     date: "2026-07-07",
     category: "Bakery",
@@ -289,7 +289,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "tiny-animal-worlds-guide",
     title: "Tiny Animal Worlds: Explore Miniature Villages and Adorable Communities",
-    description: "Discover the enchanting realm of tiny animal worlds! Miniature villages, market squares, and tiny homes filled with adorable animal communities. Free printable image downloads.",
+    description: "Discover the enchanting realm of tiny animal worlds! Miniature villages, market squares, and tiny homes filled with adorable animal communities. Free printable coloring sheets.",
     updatedAt: "2026-10-21",
     date: "2026-07-08",
     category: "Tiny Animal",
@@ -299,7 +299,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "cottagecore-coloring-pages-guide",
     title: "Cottagecore Coloring Pages: Free Printable Charming Countryside Scenes",
-    description: "Embrace the cottagecore aesthetic with our coloring pages! Flower gardens, herb cottages, countryside bakeries, and pastoral scenes. Free printable image downloads.",
+    description: "Embrace the cottagecore aesthetic with our coloring pages! Flower gardens, herb cottages, countryside bakeries, and pastoral scenes. Free printable coloring sheets.",
     updatedAt: "2026-10-21",
     date: "2026-07-09",
     category: "Cottagecore",
@@ -329,7 +329,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "cozy-craft-hobby-coloring-pages",
     title: "Cozy Craft & Hobby Coloring Pages: Knitting, Sewing & Art Studios",
-    description: "Discover charming craft room coloring pages! Knitting corners, sewing studios, and artist workspaces filled with yarn, fabric, and creativity. Free printable image downloads.",
+    description: "Discover charming craft room coloring pages! Knitting corners, sewing studios, and artist workspaces filled with yarn, fabric, and creativity. Free printable coloring sheets.",
     updatedAt: "2026-10-21",
     date: "2026-07-12",
     category: "Craft & Hobby",
@@ -339,7 +339,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "tiny-village-community-coloring-pages",
     title: "Tiny Village Community Coloring Pages: Market Day, Post Office & Train Station",
-    description: "Explore charming tiny village community coloring pages! Market day squares, cozy post offices, and woodland train stations filled with adorable animal citizens. Free printable image downloads.",
+    description: "Explore charming tiny village community coloring pages! Market day squares, cozy post offices, and woodland train stations filled with adorable animal citizens. Free printable coloring sheets.",
     updatedAt: "2026-10-21",
     date: "2026-07-13",
     category: "Village Community",
@@ -349,7 +349,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "florist-flower-market-coloring-pages",
     title: "Florist & Flower Market Coloring Pages: Free Printable Blooming Shop Scenes",
-    description: "Step into charming florist shops and flower markets! Adorable animal florists arranging bouquets, colorful flower stalls, and blooming storefronts. Free printable image downloads.",
+    description: "Step into charming florist shops and flower markets! Adorable animal florists arranging bouquets, colorful flower stalls, and blooming storefronts. Free printable coloring sheets.",
     updatedAt: "2026-10-21",
     date: "2026-07-14",
     category: "Florist & Flowers",
@@ -359,7 +359,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "harvest-farm-coloring-pages",
     title: "Harvest Farm Coloring Pages: Strawberry Fields, Apple Orchards & Pumpkin Patches",
-    description: "Celebrate the harvest season with our farm coloring pages! Strawberry fields, apple orchards, pumpkin patches, and adorable animal farmers. Free printable image downloads.",
+    description: "Celebrate the harvest season with our farm coloring pages! Strawberry fields, apple orchards, pumpkin patches, and adorable animal farmers. Free printable coloring sheets.",
     updatedAt: "2026-10-21",
     date: "2026-07-15",
     category: "Harvest & Farm",
@@ -369,7 +369,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "countryside-cottage-coloring-pages",
     title: "Countryside Cottage Coloring Pages: Riverside Retreats & Meadow Homes",
-    description: "Escape to the countryside with our cottage coloring pages! Riverside retreats, meadow cottages, winter cabins, and cozy rural homes with adorable animal residents. Free printable image downloads.",
+    description: "Escape to the countryside with our cottage coloring pages! Riverside retreats, meadow cottages, winter cabins, and cozy rural homes with adorable animal residents. Free printable coloring sheets.",
     updatedAt: "2026-10-21",
     date: "2026-07-16",
     category: "Countryside Cottage",
@@ -379,7 +379,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "candle-cozy-lighting-coloring-pages",
     title: "Candle & Cozy Lighting Coloring Pages: Warm Glow & Flickering Light Scenes",
-    description: "Illuminate your creativity with candle shop and cozy lighting coloring pages! Charming candle stores, twinkling fairy lights, and warm glowing interiors. Free printable image downloads.",
+    description: "Illuminate your creativity with candle shop and cozy lighting coloring pages! Charming candle stores, twinkling fairy lights, and warm glowing interiors. Free printable coloring sheets.",
     updatedAt: "2026-10-21",
     date: "2026-07-17",
     category: "Candle & Lighting",
@@ -389,7 +389,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "honey-sweet-treat-coloring-pages",
     title: "Honey & Sweet Treat Shop Coloring Pages: Bear Honey Shops & Candy Stores",
-    description: "Satisfy your sweet tooth with honey shop and candy store coloring pages! Cute bears running honey shops, candy-filled shelves, and sweet treat displays. Free printable image downloads.",
+    description: "Satisfy your sweet tooth with honey shop and candy store coloring pages! Cute bears running honey shops, candy-filled shelves, and sweet treat displays. Free printable coloring sheets.",
     updatedAt: "2026-10-21",
     date: "2026-07-18",
     category: "Sweet Treats",
@@ -399,7 +399,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "cottage-kitchen-hearth-coloring-pages",
     title: "Cottage Kitchen & Hearth Coloring Pages: Cozy Home Cooking Scenes",
-    description: "Warm your heart with cottage kitchen and hearth coloring pages! Adorable animals cooking in rustic kitchens, baking by the fireplace, and preparing homemade meals. Free printable image downloads.",
+    description: "Warm your heart with cottage kitchen and hearth coloring pages! Adorable animals cooking in rustic kitchens, baking by the fireplace, and preparing homemade meals. Free printable coloring sheets.",
     updatedAt: "2026-10-21",
     date: "2026-07-19",
     category: "Cottage Kitchen",
@@ -409,7 +409,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "lantern-festival-celebration-coloring-pages",
     title: "Lantern Festival & Celebration Coloring Pages: Magical Night Scenes",
-    description: "Celebrate with lantern festival and holiday coloring pages! Glowing paper lanterns, festival night markets, and seasonal celebrations with adorable animals. Free printable image downloads.",
+    description: "Celebrate with lantern festival and holiday coloring pages! Glowing paper lanterns, festival night markets, and seasonal celebrations with adorable animals. Free printable coloring sheets.",
     updatedAt: "2026-10-21",
     date: "2026-07-20",
     category: "Festival & Celebration",
@@ -420,8 +420,8 @@ const allBlogPosts: BlogPost[] = [
 
   {
     slug: "tiny-animal-vehicles-coloring-pages",
-    title: "Tiny Animal Vehicles & Transportation Coloring Pages: Free Printable image Downloads",
-    description: "Discover adorable tiny animal vehicles coloring pages! Cats driving bookmobiles, bears in RVs, foxes on motorcycles, squirrels in hot air balloons — 50+ free printable image downloads for kids and adults.",
+    title: "Tiny Animal Vehicles & Transportation Coloring Pages: Free Printable Downloads",
+    description: "Discover adorable tiny animal vehicles coloring pages! Cats driving bookmobiles, bears in RVs, foxes on motorcycles, squirrels in hot air balloons — 50+ free printable coloring sheets for kids and adults.",
     updatedAt: "2026-10-21",
     date: "2026-05-31",
     category: "Tiny Animal",
@@ -430,8 +430,8 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "cute-hamster-mouse-coloring-pages",
-    title: "Cute Hamster & Mouse Coloring Pages: Free Printable image Downloads",
-    description: "Download free cute hamster and mouse coloring pages! Adorable hamsters baking cupcakes, mice running cheese shops, and cozy rodent scenes. High-quality printable image downloads for all ages.",
+    title: "Cute Hamster & Mouse Coloring Pages: Free Printable Downloads",
+    description: "Download free cute hamster and mouse coloring pages! Adorable hamsters baking cupcakes, mice running cheese shops, and cozy rodent scenes. High-quality printable coloring sheets for all ages.",
     updatedAt: "2026-10-21",
     date: "2026-05-31",
     category: "Tiny Animal",
@@ -440,8 +440,8 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "tiny-animal-shops-coloring-pages",
-    title: "Tiny Animal Shops & Marketplaces Coloring Pages: Free image Downloads",
-    description: "Explore adorable tiny animal shops coloring pages! Fox bakeries, rabbit flower shops, squirrel bookstores, otter tea houses — 50+ free printable image downloads of animals running charming businesses.",
+    title: "Tiny Animal Shops & Marketplaces Coloring Pages: Free Printable Downloads",
+    description: "Explore adorable tiny animal shops coloring pages! Fox bakeries, rabbit flower shops, squirrel bookstores, otter tea houses — 50+ free printable coloring sheets of animals running charming businesses.",
     updatedAt: "2026-10-21",
     date: "2026-05-31",
     category: "Tiny Animal",
@@ -451,8 +451,8 @@ const allBlogPosts: BlogPost[] = [
 
   {
     slug: "duck-otter-raccoon-coloring-pages",
-    title: "Cute Duck, Otter & Raccoon Coloring Pages: Free Printable image Downloads",
-    description: "Download free cute duck, otter, and raccoon coloring pages! Otters at tea houses, ducks selling bread, raccoons in vintage shops — 30+ free printable image downloads featuring charming water and woodland animals.",
+    title: "Cute Duck, Otter & Raccoon Coloring Pages: Free Printable Downloads",
+    description: "Download free cute duck, otter, and raccoon coloring pages! Otters at tea houses, ducks selling bread, raccoons in vintage shops — 30+ free printable coloring sheets featuring charming water and woodland animals.",
     updatedAt: "2026-10-21",
     date: "2026-05-31",
     category: "Tiny Animal",
@@ -461,8 +461,8 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "cozy-bedroom-reading-nook-coloring-pages",
-    title: "Cozy Bedroom & Reading Nook Coloring Pages: Free image Downloads",
-    description: "Relax with cozy bedroom and reading nook coloring pages! Warm blankets, soft pillows, bookshelves, fireplaces, and rainy windows. Free printable image downloads for quiet creative time and creative comfort.",
+    title: "Cozy Bedroom & Reading Nook Coloring Pages: Free Printable Downloads",
+    description: "Relax with cozy bedroom and reading nook coloring pages! Warm blankets, soft pillows, bookshelves, fireplaces, and rainy windows. Free printable coloring sheets for quiet creative time and creative comfort.",
     updatedAt: "2026-10-21",
     date: "2026-05-31",
     category: "Cozy",
@@ -473,7 +473,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "cute-hedgehog-coloring-pages",
     title: "Cute Hedgehog Coloring Pages: Free Printable Spiky Friend Scenes",
-    description: "Discover adorable cute hedgehog coloring pages! Hedgehogs baking, gardening, reading, delivering mail, and living in mushroom houses. Free printable image downloads for kids and adults.",
+    description: "Discover adorable cute hedgehog coloring pages! Hedgehogs baking, gardening, reading, delivering mail, and living in mushroom houses. Free printable coloring sheets for kids and adults.",
     updatedAt: "2026-10-21",
     date: "2026-06-01",
     category: "Cute Animal",
@@ -482,8 +482,8 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "hidden-objects-coloring-pages",
-    title: "Hidden Objects & Search-and-Find Coloring Pages: Free image Downloads",
-    description: "Challenge your observation skills with hidden objects coloring pages! Search for hidden books, treasures, and surprises in cozy animal scenes. Free printable image downloads for kids and adults.",
+    title: "Hidden Objects & Search-and-Find Coloring Pages: Free Printable Downloads",
+    description: "Challenge your observation skills with hidden objects coloring pages! Search for hidden books, treasures, and surprises in cozy animal scenes. Free printable coloring sheets for kids and adults.",
     updatedAt: "2026-10-21",
     date: "2026-06-01",
     category: "Cozy",
@@ -492,8 +492,8 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "sweet-treats-chocolate-coloring-pages",
-    title: "Sweet Treats & Chocolate Factory Coloring Pages: Free image Downloads",
-    description: "Indulge in sweet treats and chocolate factory coloring pages! Fox chocolate shops, bear honey pancake cafes, squirrel acorn cookies, and candy-themed scenes. Free printable image downloads.",
+    title: "Sweet Treats & Chocolate Factory Coloring Pages: Free Printable Downloads",
+    description: "Indulge in sweet treats and chocolate factory coloring pages! Fox chocolate shops, bear honey pancake cafes, squirrel acorn cookies, and candy-themed scenes. Free printable coloring sheets.",
     updatedAt: "2026-10-21",
     date: "2026-06-01",
     category: "Bakery",
@@ -503,8 +503,8 @@ const allBlogPosts: BlogPost[] = [
 
   {
     slug: "animal-art-creative-coloring-pages",
-    title: "Animal Art Studio & Creative Workshop Coloring Pages: Free image Downloads",
-    description: "Explore adorable animal art studios and creative workshops! Mice painting, bunnies sewing, cats knitting — cozy creative spaces filled with craft supplies. Free printable image downloads.",
+    title: "Animal Art Studio & Creative Workshop Coloring Pages: Free Printable Downloads",
+    description: "Explore adorable animal art studios and creative workshops! Mice painting, bunnies sewing, cats knitting — cozy creative spaces filled with craft supplies. Free printable coloring sheets.",
     updatedAt: "2026-10-21",
     date: "2026-06-01",
     category: "Cozy",
@@ -513,8 +513,8 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "cozy-animal-camping-coloring-pages",
-    title: "Cozy Animal Camping & Outdoor Adventures Coloring Pages: Free image Downloads",
-    description: "Pack your imaginary backpack for cozy animal camping coloring pages! Bears camping by mountain lakes, foxes on woodland adventures, and squirrels in hot air balloons. Free printable image downloads.",
+    title: "Cozy Animal Camping & Outdoor Adventures Coloring Pages: Free Printable Downloads",
+    description: "Pack your imaginary backpack for cozy animal camping coloring pages! Bears camping by mountain lakes, foxes on woodland adventures, and squirrels in hot air balloons. Free printable coloring sheets.",
     updatedAt: "2026-10-21",
     date: "2026-06-01",
     category: "Cozy",
@@ -524,8 +524,8 @@ const allBlogPosts: BlogPost[] = [
 
   {
     slug: "cute-fox-coloring-pages",
-    title: "Cute Fox Coloring Pages: Free Printable image Downloads",
-    description: "Discover adorable cute fox coloring pages! Foxes running forest bakeries, chocolate shops, bookstores, candle shops, and woodland adventures. Free printable image downloads for kids and adults.",
+    title: "Cute Fox Coloring Pages: Free Printable Downloads",
+    description: "Discover adorable cute fox coloring pages! Foxes running forest bakeries, chocolate shops, bookstores, candle shops, and woodland adventures. Free printable coloring sheets for kids and adults.",
     updatedAt: "2026-10-21",
     date: "2026-06-01",
     category: "Cute Animal",
@@ -534,8 +534,8 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "bear-bakery-pastry-coloring-pages",
-    title: "Bear Bakery & Pastry Shop Coloring Pages: Free image Downloads",
-    description: "Step into the sweetest bear bakery coloring pages! Bears baking bread, decorating cakes, making donuts, and running charming pastry shops. Free printable image downloads for all ages.",
+    title: "Bear Bakery & Pastry Shop Coloring Pages: Free Printable Downloads",
+    description: "Step into the sweetest bear bakery coloring pages! Bears baking bread, decorating cakes, making donuts, and running charming pastry shops. Free printable coloring sheets for all ages.",
     updatedAt: "2026-10-21",
     date: "2026-06-01",
     category: "Bakery",
@@ -544,8 +544,8 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "squirrel-acorn-coloring-pages",
-    title: "Cute Squirrel & Acorn Coloring Pages: Free Printable image Downloads",
-    description: "Discover adorable squirrel and acorn coloring pages! Squirrels baking acorn cookies, running woodland cafes, flying hot air balloons, and living inside giant acorns. Free printable image downloads.",
+    title: "Cute Squirrel & Acorn Coloring Pages: Free Printable Downloads",
+    description: "Discover adorable squirrel and acorn coloring pages! Squirrels baking acorn cookies, running woodland cafes, flying hot air balloons, and living inside giant acorns. Free printable coloring sheets.",
     updatedAt: "2026-10-21",
     date: "2026-06-01",
     category: "Cute Animal",
@@ -554,8 +554,8 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "riverside-pond-life-coloring-pages",
-    title: "Riverside & Pond Life Coloring Pages: Free Printable image Downloads",
-    description: "Relax by the water with riverside and pond life coloring pages! Frogs on lily pads, otters by rivers, ducks on ponds, and cozy waterside cottages. Free printable image downloads.",
+    title: "Riverside & Pond Life Coloring Pages: Free Printable Downloads",
+    description: "Relax by the water with riverside and pond life coloring pages! Frogs on lily pads, otters by rivers, ducks on ponds, and cozy waterside cottages. Free printable coloring sheets.",
     updatedAt: "2026-10-21",
     date: "2026-06-01",
     category: "Cozy",
@@ -564,8 +564,8 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "mindfulness-stress-relief-coloring-pages",
-    title: "Coloring for Quiet Creative Time: Free Printable image Downloads",
-    description: "Find your calm with quiet creative time coloring pages! Cozy reading nooks, peaceful nature scenes, candlelit rooms, and relaxing animal moments. Free printable image downloads.",
+    title: "Coloring for Quiet Creative Time: Free Printable Downloads",
+    description: "Find your calm with quiet creative time coloring pages! Cozy reading nooks, peaceful nature scenes, candlelit rooms, and relaxing animal moments. Free printable coloring sheets.",
     updatedAt: "2026-10-21",
     date: "2026-06-01",
     category: "Cozy",
@@ -574,8 +574,8 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "bold-easy-coloring-pages",
-    title: "Bold & Easy Coloring Pages: Free Printable image Downloads for Beginners",
-    description: "Discover our bold and easy coloring pages! Simple, large designs perfect for beginners, young children, and anyone who loves stress-free coloring. Free printable image downloads.",
+    title: "Bold & Easy Coloring Pages: Free Printable Downloads for Beginners",
+    description: "Discover our bold and easy coloring pages! Simple, large designs perfect for beginners, young children, and anyone who loves stress-free coloring. Free printable coloring sheets.",
     updatedAt: "2026-10-21",
     date: "2026-06-01",
     category: "Cozy",
@@ -584,8 +584,8 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "woodland-maze-adventure-coloring-pages",
-    title: "Woodland Maze and Adventure Coloring Pages: Free Printable image Downloads",
-    description: "Embark on a coloring adventure with woodland maze and exploration pages! Hidden forests, secret trails, mystery paths, and lost route discoveries. Free printable image downloads.",
+    title: "Woodland Maze and Adventure Coloring Pages: Free Printable Downloads",
+    description: "Embark on a coloring adventure with woodland maze and exploration pages! Hidden forests, secret trails, mystery paths, and lost route discoveries. Free printable coloring sheets.",
     updatedAt: "2026-10-21",
     date: "2026-06-01",
     category: "Cozy",
@@ -594,8 +594,8 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "bold-easy-animal-faces-coloring-pages",
-    title: "Bold Easy Animal Faces Coloring Pages: Free Printable image Downloads",
-    description: "Color adorable bold easy animal faces! Bunny, bear, fox, cat, puppy, owl, frog, squirrel, and more. Simple, large designs perfect for kids and beginners. Free printable image downloads.",
+    title: "Bold Easy Animal Faces Coloring Pages: Free Printable Downloads",
+    description: "Color adorable bold easy animal faces! Bunny, bear, fox, cat, puppy, owl, frog, squirrel, and more. Simple, large designs perfect for kids and beginners. Free printable coloring sheets.",
     updatedAt: "2026-10-21",
     date: "2026-06-01",
     category: "Cute Animal",
@@ -604,8 +604,8 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "bold-easy-food-harvest-coloring-pages",
-    title: "Bold Easy Food and Harvest Coloring Pages: Free Printable image Downloads",
-    description: "Color delicious bold easy food and harvest pages! Orange groves, cherry bowls, watermelon slices, pumpkin patches, apple baskets, and more. Free printable image downloads for kids.",
+    title: "Bold Easy Food and Harvest Coloring Pages: Free Printable Downloads",
+    description: "Color delicious bold easy food and harvest pages! Orange groves, cherry bowls, watermelon slices, pumpkin patches, apple baskets, and more. Free printable coloring sheets for kids.",
     updatedAt: "2026-10-21",
     date: "2026-06-01",
     category: "Food",
@@ -614,8 +614,8 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "cozy-patterns-coloring-pages",
-    title: "Cozy Patterns and Simple Designs Coloring Pages: Free Printable image Downloads",
-    description: "Relax with cozy patterns and simple design coloring pages! Clouds, rainbows, stars, hearts, leaves, flowers, and more soothing patterns. Free printable image downloads for stress-free coloring.",
+    title: "Cozy Patterns and Simple Designs Coloring Pages: Free Printable Downloads",
+    description: "Relax with cozy patterns and simple design coloring pages! Clouds, rainbows, stars, hearts, leaves, flowers, and more soothing patterns. Free printable coloring sheets for stress-free coloring.",
     updatedAt: "2026-10-21",
     date: "2026-06-01",
     category: "Cozy",
@@ -624,8 +624,8 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "bold-easy-nature-outdoor-coloring-pages",
-    title: "Bold Easy Nature and Outdoor Scenes Coloring Pages: Free image Downloads",
-    description: "Explore bold easy nature and outdoor coloring pages! Watermills, cabins, bridges, gazebos, greenhouses, lighthouses, barns, windmills, and treehouses. Free printable image downloads.",
+    title: "Bold Easy Nature and Outdoor Scenes Coloring Pages: Free Printable Downloads",
+    description: "Explore bold easy nature and outdoor coloring pages! Watermills, cabins, bridges, gazebos, greenhouses, lighthouses, barns, windmills, and treehouses. Free printable coloring sheets.",
     updatedAt: "2026-10-21",
     date: "2026-06-01",
     category: "Garden",
@@ -634,8 +634,8 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "forest-exploration-trail-coloring-pages",
-    title: "Forest Exploration and Nature Trail Coloring Pages: Free image Downloads",
-    description: "Hit the trail with forest exploration coloring pages! Lost routes, hidden crossings, secret lookouts, observation decks, and woodland navigation. Free printable image downloads for nature lovers.",
+    title: "Forest Exploration and Nature Trail Coloring Pages: Free Printable Downloads",
+    description: "Hit the trail with forest exploration coloring pages! Lost routes, hidden crossings, secret lookouts, observation decks, and woodland navigation. Free printable coloring sheets for nature lovers.",
     updatedAt: "2026-10-21",
     date: "2026-06-01",
     category: "Nature",
@@ -644,8 +644,8 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "woodland-secret-garden-coloring-pages",
-    title: "Woodland Hideaway and Secret Garden Coloring Pages: Free image Downloads",
-    description: "Discover hidden woodland hideaways and secret garden coloring pages! Mysterious courtyards, hidden fountains, secret tunnels, and lost garden paths. Free printable image downloads.",
+    title: "Woodland Hideaway and Secret Garden Coloring Pages: Free Printable Downloads",
+    description: "Discover hidden woodland hideaways and secret garden coloring pages! Mysterious courtyards, hidden fountains, secret tunnels, and lost garden paths. Free printable coloring sheets.",
     updatedAt: "2026-10-21",
     date: "2026-06-01",
     category: "Garden",
@@ -654,8 +654,8 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "bold-easy-baby-animals-coloring-pages",
-    title: "Bold Easy Baby Animals and Pets Coloring Pages: Free image Downloads",
-    description: "Color the cutest bold easy baby animals! Baby chicks, robins, goldfish, turtles, snails, dragonflies, ladybugs, bumblebees, and butterflies. Free printable image downloads for kids.",
+    title: "Bold Easy Baby Animals and Pets Coloring Pages: Free Printable Downloads",
+    description: "Color the cutest bold easy baby animals! Baby chicks, robins, goldfish, turtles, snails, dragonflies, ladybugs, bumblebees, and butterflies. Free printable coloring sheets for kids.",
     updatedAt: "2026-10-21",
     date: "2026-06-01",
     category: "Cute Animal",
@@ -664,8 +664,8 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "seasonal-weather-coloring-pages",
-    title: "Seasonal and Weather Coloring Pages: Free Printable image Downloads",
-    description: "Celebrate every season with bold easy seasonal coloring pages! Winter mittens, spring gardens, summer picnics, autumn harvests, snowflakes, rainbows, and more. Free printable image downloads.",
+    title: "Seasonal and Weather Coloring Pages: Free Printable Downloads",
+    description: "Celebrate every season with bold easy seasonal coloring pages! Winter mittens, spring gardens, summer picnics, autumn harvests, snowflakes, rainbows, and more. Free printable coloring sheets.",
     updatedAt: "2026-10-21",
     date: "2026-06-01",
     category: "Seasonal",
@@ -674,8 +674,8 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "cozy-summer-outdoor-coloring",
-    title: "Cozy Summer Outdoor Coloring Pages: Free Printable image Downloads",
-    description: "Enjoy the warmth of summer with cozy outdoor coloring pages! Lakeside picnics, orchard walks, garden benches, hammock naps, and stargazing nights. Free printable image downloads for all ages.",
+    title: "Cozy Summer Outdoor Coloring Pages: Free Printable Downloads",
+    description: "Enjoy the warmth of summer with cozy outdoor coloring pages! Lakeside picnics, orchard walks, garden benches, hammock naps, and stargazing nights. Free printable coloring sheets for all ages.",
     updatedAt: "2026-10-21",
     date: "2026-06-02",
     category: "Seasonal",
@@ -684,8 +684,8 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "fox-bookstore-library-coloring",
-    title: "Fox Bookstore and Library Coloring Pages: Free Printable image Downloads",
-    description: "Join a charming fox in cozy bookstores and magical libraries! Fox reading nooks, vintage bookshops, library ladders, and bookstore village streets. Free printable image downloads.",
+    title: "Fox Bookstore and Library Coloring Pages: Free Printable Downloads",
+    description: "Join a charming fox in cozy bookstores and magical libraries! Fox reading nooks, vintage bookshops, library ladders, and bookstore village streets. Free printable coloring sheets.",
     updatedAt: "2026-10-21",
     date: "2026-06-02",
     category: "Bookstore",
@@ -694,8 +694,8 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "lakeside-waterfront-coloring",
-    title: "Lakeside and Waterfront Relaxing Coloring Pages: Free Printable image Downloads",
-    description: "Unwind by the water with lakeside and waterfront coloring pages! Lake cottages, riverside picnics, canoe rests, fishing docks, and sunset lake views. Free printable image downloads.",
+    title: "Lakeside and Waterfront Relaxing Coloring Pages: Free Printable Downloads",
+    description: "Unwind by the water with lakeside and waterfront coloring pages! Lake cottages, riverside picnics, canoe rests, fishing docks, and sunset lake views. Free printable coloring sheets.",
     updatedAt: "2026-10-21",
     date: "2026-06-02",
     category: "Nature",
@@ -704,8 +704,8 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "backyard-garden-coloring",
-    title: "Backyard and Garden Retreat Coloring Pages: Free Printable image Downloads",
-    description: "Find peace in the garden with backyard and garden coloring pages! Flower swings, herb corners, garden fountains, butterfly gardens, and sunset gatherings. Free printable image downloads.",
+    title: "Backyard and Garden Retreat Coloring Pages: Free Printable Downloads",
+    description: "Find peace in the garden with backyard and garden coloring pages! Flower swings, herb corners, garden fountains, butterfly gardens, and sunset gatherings. Free printable coloring sheets.",
     updatedAt: "2026-10-21",
     date: "2026-06-02",
     category: "Garden",
@@ -714,8 +714,8 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "outdoor-reading-coloring",
-    title: "Outdoor Reading and Relaxation Coloring Pages: Free Printable image Downloads",
-    description: "Read under the sun with outdoor reading coloring pages! Hammock reading, porch rocking chairs, garden bench books, and picnic blanket stories. Free printable image downloads for bookworms.",
+    title: "Outdoor Reading and Relaxation Coloring Pages: Free Printable Downloads",
+    description: "Read under the sun with outdoor reading coloring pages! Hammock reading, porch rocking chairs, garden bench books, and picnic blanket stories. Free printable coloring sheets for bookworms.",
     updatedAt: "2026-10-21",
     date: "2026-06-02",
     category: "Reading",
@@ -724,8 +724,8 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "hedgehog-garden-adventures",
-    title: "Hedgehog Garden Adventures Coloring Pages: Free Printable image Downloads",
-    description: "Join adorable hedgehogs in the garden! Flower planting, watering vegetables, greenhouse exploring, butterfly gardens, and strawberry picking. Free printable image downloads for all ages.",
+    title: "Hedgehog Garden Adventures Coloring Pages: Free Printable Downloads",
+    description: "Join adorable hedgehogs in the garden! Flower planting, watering vegetables, greenhouse exploring, butterfly gardens, and strawberry picking. Free printable coloring sheets for all ages.",
     updatedAt: "2026-10-21",
     date: "2026-06-03",
     category: "Cute Hedgehog",
@@ -734,8 +734,8 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "cute-woodland-creatures-coloring",
-    title: "Cute Woodland Creatures Coloring Pages: Free Printable image Downloads",
-    description: "Discover adorable woodland creatures in cozy scenes! Cute foxes, bunnies, deer, raccoons, hedgehogs, and more in forest and meadow settings. Free printable image downloads.",
+    title: "Cute Woodland Creatures Coloring Pages: Free Printable Downloads",
+    description: "Discover adorable woodland creatures in cozy scenes! Cute foxes, bunnies, deer, raccoons, hedgehogs, and more in forest and meadow settings. Free printable coloring sheets.",
     updatedAt: "2026-10-21",
     date: "2026-06-03",
     category: "Cute Animal",
@@ -744,8 +744,8 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "greenhouse-plant-coloring-pages",
-    title: "Greenhouse and Indoor Plant Coloring Pages: Free Printable image Downloads",
-    description: "Step into a cozy greenhouse with plant-themed coloring pages! Greenhouse interiors, potted plants, herb corners, flower arrangements, and botanical garden scenes. Free printable image downloads.",
+    title: "Greenhouse and Indoor Plant Coloring Pages: Free Printable Downloads",
+    description: "Step into a cozy greenhouse with plant-themed coloring pages! Greenhouse interiors, potted plants, herb corners, flower arrangements, and botanical garden scenes. Free printable coloring sheets.",
     updatedAt: "2026-10-21",
     date: "2026-06-03",
     category: "Garden",
@@ -754,8 +754,8 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "flower-meadow-coloring-pages",
-    title: "Flower Field and Meadow Coloring Pages: Free Printable image Downloads",
-    description: "Wander through beautiful flower fields and meadows! Wildflower scenes, butterfly gardens, sunflower fields, flower carts, and meadow picnics. Free printable image downloads for nature lovers.",
+    title: "Flower Field and Meadow Coloring Pages: Free Printable Downloads",
+    description: "Wander through beautiful flower fields and meadows! Wildflower scenes, butterfly gardens, sunflower fields, flower carts, and meadow picnics. Free printable coloring sheets for nature lovers.",
     updatedAt: "2026-10-21",
     date: "2026-06-03",
     category: "Garden",
@@ -764,23 +764,23 @@ const allBlogPosts: BlogPost[] = [
   },
   {
     slug: "animal-outdoor-fun-coloring",
-    title: "Cute Animal Outdoor Fun Coloring Pages: Free Printable image Downloads",
-    description: "Watch cute animals enjoying outdoor adventures! Camping, fishing, stargazing, picnicking, biking, and nature walks. Free printable image downloads for kids and adults who love animal fun.",
+    title: "Cute Animal Outdoor Fun Coloring Pages: Free Printable Downloads",
+    description: "Watch cute animals enjoying outdoor adventures! Camping, fishing, stargazing, picnicking, biking, and nature walks. Free printable coloring sheets for kids and adults who love animal fun.",
     updatedAt: "2026-10-21",
     date: "2026-06-03",
     category: "Cute Animal",
     coverImage: "/images/coloring/5_cute_raccoon_camping_in_forest.webp",
     readTime: "8 min read",
   },
-  { slug: "deer-cottage-coloring-pages", title: "Deer Cottage Coloring Pages: Free Printable image Downloads", description: "Discover adorable deer in cozy cottage scenes! Flower carts, cottage porches, woodland tea tables, baking kitchens, and reading corners. Free printable image downloads for all ages.", updatedAt: "2026-10-21",
+  { slug: "deer-cottage-coloring-pages", title: "Deer Cottage Coloring Pages: Free Printable Downloads", description: "Discover adorable deer in cozy cottage scenes! Flower carts, cottage porches, woodland tea tables, baking kitchens, and reading corners. Free printable coloring sheets for all ages.", updatedAt: "2026-10-21",
     date: "2026-06-04", category: "Cute Deer", coverImage: "/images/coloring/1_grand_deer_woodland_celebratio.webp", readTime: "8 min read" },
-  { slug: "cozy-cottage-interior-coloring", title: "Cozy Cottage Interior Coloring Pages: Free Printable image Downloads", description: "Step inside warm and inviting cottage interiors! Baking kitchens, cozy bedrooms, reading nooks by the fireplace, decorated living rooms, and crafting corners. Free printable image downloads.", updatedAt: "2026-10-21",
+  { slug: "cozy-cottage-interior-coloring", title: "Cozy Cottage Interior Coloring Pages: Free Printable Downloads", description: "Step inside warm and inviting cottage interiors! Baking kitchens, cozy bedrooms, reading nooks by the fireplace, decorated living rooms, and crafting corners. Free printable coloring sheets.", updatedAt: "2026-10-21",
     date: "2026-06-04", category: "Cottagecore", coverImage: "/images/coloring/16_deer_baking_in_cottage_kitchen.webp", readTime: "8 min read" },
-  { slug: "woodland-cottage-life-coloring", title: "Woodland Cottage Life Coloring Pages: Free Printable image Downloads", description: "Experience charming woodland cottage life! Countryside lanes, cottage villages, flower arch pathways, garden cottages, and lantern evening scenes. Free printable image downloads for nature lovers.", updatedAt: "2026-10-21",
+  { slug: "woodland-cottage-life-coloring", title: "Woodland Cottage Life Coloring Pages: Free Printable Downloads", description: "Experience charming woodland cottage life! Countryside lanes, cottage villages, flower arch pathways, garden cottages, and lantern evening scenes. Free printable coloring sheets for nature lovers.", updatedAt: "2026-10-21",
     date: "2026-06-04", category: "Cottagecore", coverImage: "/images/coloring/2_panoramic_deer_cottage_village.webp", readTime: "8 min read" },
-  { slug: "cute-deer-coloring-pages", title: "Cute Deer Coloring Pages: Free Printable image Downloads", description: "Color the sweetest deer in charming woodland settings! Deer relaxing under trees, reading by windows, carrying flower baskets, watering gardens, and enjoying flower markets. Free printable image downloads.", updatedAt: "2026-10-21",
+  { slug: "cute-deer-coloring-pages", title: "Cute Deer Coloring Pages: Free Printable Downloads", description: "Color the sweetest deer in charming woodland settings! Deer relaxing under trees, reading by windows, carrying flower baskets, watering gardens, and enjoying flower markets. Free printable coloring sheets.", updatedAt: "2026-10-21",
     date: "2026-06-04", category: "Cute Deer", coverImage: "/images/coloring/5_deer_relaxing_under_tree.webp", readTime: "8 min read" },
-  { slug: "cottage-garden-flowers-coloring", title: "Cottage Garden and Flower Coloring Pages: Free Printable image Downloads", description: "Stroll through blooming cottage gardens! Watering vegetable patches, flower carts, garden pathways, herb gardens, and sunflower meadows. Free printable image downloads for garden lovers.", updatedAt: "2026-10-21",
+  { slug: "cottage-garden-flowers-coloring", title: "Cottage Garden and Flower Coloring Pages: Free Printable Downloads", description: "Stroll through blooming cottage gardens! Watering vegetable patches, flower carts, garden pathways, herb gardens, and sunflower meadows. Free printable coloring sheets for garden lovers.", updatedAt: "2026-10-21",
     date: "2026-06-04", category: "Garden", coverImage: "/images/coloring/13_deer_watering_vegetable_garden.webp", readTime: "8 min read" },
   {
     slug: "otter-riverside-coloring",
@@ -884,7 +884,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "woodland-treehouse-coloring",
     title: "Woodland Treehouse Coloring Pages: Free Printable Squirrel Treehouse Scenes",
-    description: "Explore cozy woodland treehouse coloring pages! Squirrel treehouse porches, forest reading nooks, acorn shops in the trees — free printable image downloads.",
+    description: "Explore cozy woodland treehouse coloring pages! Squirrel treehouse porches, forest reading nooks, acorn shops in the trees — free printable coloring sheets.",
     updatedAt: "2026-10-21",
     date: "2026-06-07",
     category: "Cottagecore Coloring",
@@ -921,7 +921,7 @@ const allBlogPosts: BlogPost[] = [
   { slug: "tiny-woodland-helpers", title: "Tiny Woodland Helpers Coloring Pages: Free Printable Animal Worker Scenes", description: "Download free printable tiny woodland helper coloring pages! Bunnies building bridges, raccoons repairing fences, otters creating pathways — adorable animal workers in the forest.", date: "2026-06-07", category: "Cute Animals", coverImage: "/images/coloring/100_Hidden_Woodland_Treehouse_Maze.webp", readTime: "7 min read" },
   { slug: "tiny-woodland-shops", title: "Tiny Woodland Shops Coloring Pages: Free Printable Forest Market Scenes", description: "Explore tiny woodland shops and market stalls! Mice creating pottery, squirrels selling acorn preserves, rabbits running candle shops — free printable coloring pages.", date: "2026-06-07", category: "Cozy Coloring", coverImage: "/images/coloring/10_Tiny_mouse_toy_store__teddy_be.webp", readTime: "7 min read" },
   { slug: "woodland-explorers-coloring", title: "Woodland Explorers Coloring Pages: Free Printable Forest Adventure Scenes", description: "Join the woodland explorers! Foxes discovering cottages, otters finding crystal caves, deer making nature maps — free printable adventure coloring pages for kids.", date: "2026-06-07", category: "Cute Animals", coverImage: "/images/coloring/11_Chipmunk_Maintaining_a_Forest_.webp", readTime: "7 min read" },
-  { slug: "woodland-craft-workshop", title: "Woodland Craft Workshop Coloring Pages: Free Printable DIY Forest Scenes", description: "Get creative with woodland craft workshop coloring pages! Foxes making clothes, bunnies painting signs, mice decorating mushrooms — free printable image downloads.", date: "2026-06-07", category: "Cozy Coloring", coverImage: "/images/coloring/13_Badger_Building_Miniature_Bird.webp", readTime: "6 min read" },
+  { slug: "woodland-craft-workshop", title: "Woodland Craft Workshop Coloring Pages: Free Printable DIY Forest Scenes", description: "Get creative with woodland craft workshop coloring pages! Foxes making clothes, bunnies painting signs, mice decorating mushrooms — free printable coloring sheets.", date: "2026-06-07", category: "Cozy Coloring", coverImage: "/images/coloring/13_Badger_Building_Miniature_Bird.webp", readTime: "6 min read" },
   { slug: "squirrel-woodland-life", title: "Squirrel Woodland Life Coloring Pages: Free Printable Forest Living Scenes", description: "Discover squirrel woodland life! Acorn preserves, forest libraries, bird feeders, pine cone harvests — 30+ free printable squirrel coloring pages for all ages.", date: "2026-06-07", category: "Cute Animals", coverImage: "/images/coloring/100_Hidden_Woodland_Treehouse_Maze.webp", readTime: "7 min read" },
   { slug: "tiny-woodland-workers", title: "Tiny Woodland Workers Coloring Pages: Free Printable Forest Job Scenes", description: "Download free printable tiny woodland worker coloring pages! Bunnies, raccoons, otters, and squirrels doing forest jobs — building, cooking, crafting, and more.", date: "2026-06-07", category: "Cute Animals", coverImage: "/images/coloring/13_Badger_Building_Miniature_Bird.webp", readTime: "7 min read" },
   { slug: "woodland-community-life", title: "Woodland Community Life Coloring Pages: Free Printable Forest Village Scenes", description: "Explore woodland community life! Animal festivals, forest markets, lantern celebrations, and village gatherings — free printable coloring pages for all ages.", date: "2026-06-07", category: "Cozy Coloring", coverImage: "/images/coloring/10_Cute_frog_fishing_village_colo.webp", readTime: "7 min read" },
@@ -955,7 +955,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "cozy-duck-cottage-coloring-pages",
     title: "Cozy Duck Cottage Coloring Pages: Free Printable Pondside Duck Home Scenes",
-    description: "Relax by the pond with cozy duck cottage scenes! Ducks on cottage porches, lakeside family cottages, sunset pond views, and peaceful duck home life — free printable image downloads.",
+    description: "Relax by the pond with cozy duck cottage scenes! Ducks on cottage porches, lakeside family cottages, sunset pond views, and peaceful duck home life — free printable coloring sheets.",
     date: "2026-06-09",
     category: "Duck Cottage",
     coverImage: "/images/coloring/10_Cozy_Autumn_Fox_Cottage.webp",
@@ -982,7 +982,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "friends-family-word-search",
     title: "Friends & Family Word Search Puzzles: Free Printable Animal Activities",
-    description: "Discover adorable friends and family themed word search puzzles! Perfect for kids to learn about relationships, animals, and family bonds while having fun. Free printable image downloads.",
+    description: "Discover adorable friends and family themed word search puzzles! Perfect for kids to learn about relationships, animals, and family bonds while having fun. Free printable coloring sheets.",
     updatedAt: "2026-10-21",
     date: "2026-06-10",
     category: "Word Search",
@@ -992,7 +992,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "nature-outdoors-word-search",
     title: "Nature & Outdoors Word Search: Free Printable Animal Adventure Puzzles",
-    description: "Explore the great outdoors with nature-themed word search puzzles! Featuring trees, rivers, flowers, mountains, and adorable animals — free printable image downloads for kids and classrooms.",
+    description: "Explore the great outdoors with nature-themed word search puzzles! Featuring trees, rivers, flowers, mountains, and adorable animals — free printable coloring sheets for kids and classrooms.",
     updatedAt: "2026-10-21",
     date: "2026-06-10",
     category: "Word Search",
@@ -1002,7 +1002,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "adventure-quest-word-search",
     title: "Adventure Quest Word Search: Free Printable Animal Explorer Puzzles",
-    description: "Embark on an adventure quest with animal-themed word searches! Explore, discover, and find hidden treasure words with foxes, bears, and more. Free printable image downloads!",
+    description: "Embark on an adventure quest with animal-themed word searches! Explore, discover, and find hidden treasure words with foxes, bears, and more. Free printable coloring sheets!",
     updatedAt: "2026-10-21",
     date: "2026-06-10",
     category: "Word Search",
@@ -1022,7 +1022,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "forest-life-word-search",
     title: "Forest Life Word Search: Free Printable Woodland Animal Puzzles",
-    description: "Step into the magical forest with woodland animal word searches! Mushrooms, acorns, pinecones, streams, and adorable forest creatures — free printable image downloads for kids.",
+    description: "Step into the magical forest with woodland animal word searches! Mushrooms, acorns, pinecones, streams, and adorable forest creatures — free printable coloring sheets for kids.",
     updatedAt: "2026-10-21",
     date: "2026-06-10",
     category: "Word Search",
@@ -1052,7 +1052,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "seasonal-fun-word-search",
     title: "Seasonal Fun Word Search: Free Printable All-Season Animal Puzzles",
-    description: "Celebrate every season with fun animal word searches! Spring, summer, autumn, and winter puzzles featuring adorable animals — free printable image downloads for year-round learning.",
+    description: "Celebrate every season with fun animal word searches! Spring, summer, autumn, and winter puzzles featuring adorable animals — free printable coloring sheets for year-round learning.",
     updatedAt: "2026-10-21",
     date: "2026-06-10",
     category: "Word Search",
@@ -1082,7 +1082,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "duckling-baby-duck-coloring-pages",
     title: "Duckling & Baby Duck Coloring Pages: Free Printable Adorable Duck Family Scenes",
-    description: "Discover the cutest duckling and baby duck coloring pages! Mama ducks feeding ducklings, duck families walking together, and precious pond-side moments. Free printable image downloads!",
+    description: "Discover the cutest duckling and baby duck coloring pages! Mama ducks feeding ducklings, duck families walking together, and precious pond-side moments. Free printable coloring sheets!",
     updatedAt: "2026-10-21",
     date: "2026-06-10",
     category: "Cute Animals",
@@ -1092,7 +1092,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "duck-sunset-evening-coloring-pages",
     title: "Duck Sunset & Evening Coloring Pages: Free Printable Golden Hour Pond Scenes",
-    description: "Relax with beautiful duck sunset and evening coloring pages! Golden hour ponds, ducks enjoying twilight, lantern-lit reading by the water. Free printable image downloads for peaceful coloring.",
+    description: "Relax with beautiful duck sunset and evening coloring pages! Golden hour ponds, ducks enjoying twilight, lantern-lit reading by the water. Free printable coloring sheets for peaceful coloring.",
     updatedAt: "2026-10-21",
     date: "2026-06-10",
     category: "Cozy Coloring",
@@ -1102,7 +1102,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "duck-market-shopping-coloring-pages",
     title: "Duck Market & Shopping Coloring Pages: Free Printable Countryside Duck Village Scenes",
-    description: "Shop till you waddle! Adorable duck market and shopping coloring pages featuring flower carts, village markets, bakery visits, and countryside shopping trips. Free printable image downloads!",
+    description: "Shop till you waddle! Adorable duck market and shopping coloring pages featuring flower carts, village markets, bakery visits, and countryside shopping trips. Free printable coloring sheets!",
     updatedAt: "2026-10-21",
     date: "2026-06-10",
     category: "Village Life",
@@ -1122,7 +1122,7 @@ const allBlogPosts: BlogPost[] = [
   {
     slug: "duck-rain-water-coloring-pages",
     title: "Duck Rain & Water Coloring Pages: Free Printable Rainy Pond Day Duck Scenes",
-    description: "Splash into fun with duck rain and water coloring pages! Ducks enjoying rainy pond days, water ripples, puddle play, and cozy wet-weather scenes. Free printable image downloads!",
+    description: "Splash into fun with duck rain and water coloring pages! Ducks enjoying rainy pond days, water ripples, puddle play, and cozy wet-weather scenes. Free printable coloring sheets!",
     updatedAt: "2026-10-21",
     date: "2026-06-10",
     category: "Rainy Day Coloring",

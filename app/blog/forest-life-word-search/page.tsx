@@ -2,14 +2,16 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
 import { generateBreadcrumbSchema } from "@/lib/schema";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/100_Hidden_Woodland_Treehouse_Maze.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Forest Life Word Search: Free Printable Woodland Animal Puzzles", description: "Step into the magical forest with woodland animal word searches! Mushrooms, acorns, pinecones, streams, and adorable forest creatures — free printable image downloads for kids.", path: "/blog/forest-life-word-search" });
+  imageHeight: 1500, title: "Forest Life Word Search: Free Printable Woodland Animal Puzzles", description: "Step into the magical forest with woodland animal word searches! Mushrooms, acorns, pinecones, streams, and adorable forest creatures — free printable image downloads for kids.", path: "/blog/forest-life-word-search" }),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   const title = "Forest Life Word Search: Woodland Animal Puzzles"; const date = "2026-06-10";
@@ -22,7 +24,6 @@ export default function BlogPost() {
       <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
       <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">{title}</h1>
       <p className="text-sm text-cocoa/40 mb-8">Published {date} &middot; 7 min read</p>
-      <AdBanner slot="blog-top" className="mb-8" />
       <div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Welcome to the enchanted forest! Our forest life word search puzzles capture the magic of woodland living with vocabulary like woods, mushroom, acorn, pinecone, stream, fern, moss, deer, owl, and path. Each puzzle is a walk through the forest with adorable animal guides leading the way.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -32,7 +33,6 @@ export default function BlogPost() {
           <p className="text-cocoa/75 leading-relaxed mb-4">There&rsquo;s something truly special about forest life. The dappled sunlight through the trees, the crunch of leaves underfoot, the discovery of mushrooms and acorns along the path. Our forest-themed word searches bring this magic to the page with beautiful animal illustrations and carefully chosen woodland vocabulary.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Forest Animals as Word Guides</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Foxes, deer, owls, squirrels, bears, and raccoons guide children through forest vocabulary. Each animal represents a different aspect of woodland life — the owl watches from high branches, the deer tiptoes through ferns, the squirrel gathers acorns, and the fox explores hidden paths. Children connect with each animal while learning forest-themed words.</p>
-          <AdBanner slot="blog-mid" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Seasonal Forest Changes</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">The forest changes with every season, and our puzzles reflect this beautiful diversity. Spring brings new leaves and baby animals. Summer features lush green canopies and babbling streams. Autumn covers the forest floor in colorful leaves. Winter transforms the woods into a quiet, snowy wonderland. Each season gets its own special puzzles.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Download Free Word Searches</h2>

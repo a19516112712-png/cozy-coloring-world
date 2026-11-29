@@ -1,33 +1,24 @@
 # PROJECT STATUS
 
-更新日期：2026-11-27（Asia/Shanghai）。已完成 AdSense 合规与内容质量全面整改并合并至 `main` 部署上线。
+更新日期：2026-11-29（Asia/Shanghai）。已完成第二轮 AdSense 精品化深度改造，并同步部署至 Cloudflare Pages 生产环境。
 
 | 实测指标 | 数量 |
 |---|---:|
-| 涂色原始记录 / 可索引精选页 | 2,026 / 1,624 |
-| 涂色 `noindex` 隔离（占位 29 + B类截断 323 + 重复图 48 + 历史 2） | 402 |
-| Word Search 原始记录 / 可索引精选页 | 2,099 / 125 |
-| Word Search `noindex` 隔离（重复词表/文题不符/节日拼接） | 1,974 |
-| 博客目录有效文章 / `noindex` 短文与未列草稿 | 175 / 30 |
-| 导出 HTML 总数 / 可索引 / `noindex` | 4,907 / 1,958 / 2,949 |
-| `sitemap.xml` URL 数（0 重复、0 `noindex` 目标） | 1,956 |
-| `out/` 总文件数（Cloudflare Pages 上限 20,000） | 13,088 |
+| `sitemap.xml` 精品 URL 总数（0 重复、0 `noindex`） | 157 |
+| 可索引精选涂色页（实图核验、唯一场景描述、专属配色方案） | 80 |
+| 可索引精选深度博客（去 `Quick Facts` 模板、每篇仅 1 个中部广告位） | 25 |
+| 可索引精选动物字谜（100% 唯一词表、内置 98 词自然科普词汇表） | 20 |
+| 扩展实用 FAQ 指南（400+ 词打印/纸张/授权说明，零广告） | 3 |
+| 历史已删博客 301 重定向（消除 GSC 404） | 64 |
+| 导出 HTML 总数 / 可索引 / `noindex`（零死链保留） | 4,673 / 159 / 4,514 |
 
-## 本轮 AdSense 关键整改
+## 第二轮核心升级
 
-1. **技术阻断项修复**
-   - `functions/_middleware.ts`：边缘 301 永久重定向 `https://www.tinyanimalworlds.com/*` → `https://tinyanimalworlds.com/*`，消除双域名重复抓取。
-   - `app/robots.ts`：移除 `Disallow: /_next/`，显式允许 `Mediapartners-Google` 与 `Googlebot`，屏蔽 `/api/` 与 `/admin/`。
-   - `public/_redirects` + `/terms`：合并重复的 `/terms-of-service` 到 `/terms`（301 + `noindex` + 移除旧内链）。
-   - `components/Newsletter.tsx`：移除伪造 `setTimeout` 假订阅表单，改为真实主题导航与联系入口。
-
-2. **内容质量与低价值页瘦身**
-   - 涂色页：通过 `data/coloring-quality-noindex.json` 将 29 个占位页、323 个未核截断标题、48 个重复图别名与历史副本全部设为 `noindex, follow`、停用广告、移出 `sitemap.xml` 与全站列表/分类/推荐。
-   - Word Search：通过 `data/word-search-curated.json` 仅保留 125 个词表唯一且文题相符的动物主题谜题，其余 1,974 个程序化错配/重复谜题全部 `noindex, follow` 且停用广告。
-   - 博客与薄弱归档：30 篇 `<300` 词短文及未列草稿全部 `noindex, follow` 且停用广告；所有 `page > 1` 分页、`/tag/*`、`/collections/*`、`/html-sitemap` 均设为 `noindex, follow`、移除广告并移出 sitemap。
-   - 3 篇 FAQ 指南扩写为 400+ 词实用打印/纸张/授权说明并移除顶部广告。
-
-3. **首页与 E-E-A-T / 政策页升级**
-   - 统一品牌名与社交账号为 `Tiny Animal Worlds` / `@tinyanimalworlds`，首页改为确定性精选展示且数字全部实时同步。
-   - 重写 `/about` 与 `/how-we-create-content`，移除“程序化批量模板生成”自述文案；更新 `/privacy-policy` 明确 COPPA 合规及面向家长/教师/成人使用定位。
-   - TypeScript (`npm run typecheck`)、ESLint (`npm run lint:all`)、静态构建 (`npm run build:check`) 及全站导出校验全部通过（0 `noindex` 页违规广告、0 法律/404/后台页广告）。
+1. **彻底消除大规模模板页稀释（Scaled Content Abuse）**：
+   - 将索引体量从 1,956 页进一步精简至 **157 个 100% 高价值精品页**，其余历史页面全部保持 HTTP 200（外链不掉）但设置 `noindex, follow` 且停用广告。
+2. **实质性内容增值**：
+   - 涂色页新增场景专属 **Suggested Color Palette & Shading Guide**（含色板与上色技法），同时移除下载按钮下方易触发误点的广告位。
+   - Word Search 谜题新增手工编写的 **Animal & Nature Vocabulary Glossary**（覆盖 20 个动物主题全部 98 个单词的科普释义），移除顶部干扰广告位。
+   - 25 篇旗舰博客彻底删除 `Quick Facts` AI 机械模板、修复 `image Downloads` 语法问题并精简为单广告位。
+3. **历史 404 修复**：
+   - 在 `public/_redirects` 为 64 个历史删除博客路由配置 301 永久重定向至 `/blog` 或 `/word-search`。

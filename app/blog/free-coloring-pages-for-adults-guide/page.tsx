@@ -3,18 +3,20 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/31_cozy_evening_study_desk__candl.webp",
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Discover the best free coloring pages for adults! 280+ relaxing printable designs for quiet creative time, quiet coloring, and creative expression",
   description: "Discover the best free coloring pages for adults! 280+ relaxing printable designs for quiet creative time, quiet coloring, and creative expression. Free image downloads.",
   path: "/blog/free-coloring-pages-for-adults-guide",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -52,8 +54,6 @@ export default function BlogPost() {
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
-          <AdBanner slot="blog-top" className="mb-8" />
-
           <p className="text-lg text-cocoa/80 leading-relaxed mb-10">
             Adult coloring has become one of the most popular quiet coloring activities worldwide, and for good reason! Our collection of free coloring pages for adults offers the perfect way to unwind after a long day, spend quiet creative time, and express your creativity. With over 280 designs ranging from cozy interiors to magical fantasy scenes, there's something for every adult colorist at Tiny Animal Worlds.
           </p>
@@ -77,8 +77,6 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mb-4">Creating a Coloring Self-Care Routine</h2>
             <p className="text-cocoa/80 leading-relaxed mb-6">For an evening coloring session, prepare your preferred supplies, optional background music, and a page with a suitable level of detail. Complete as much or as little of the page as you wish.</p>
           </section>
-
-          <AdBanner slot="blog-middle" className="my-10" />
 
           <section className="mb-12">
             <h2 className="text-2xl font-bold text-cocoa mb-6">Explore These Adults Coloring Pages</h2>

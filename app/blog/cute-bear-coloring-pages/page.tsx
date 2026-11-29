@@ -2,18 +2,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/blog-covers/cute-bear-coloring-pages.webp",
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Cute Bear Coloring Pages: Free Printable Cozy Bear Scenes for All Ages",
   description: "Explore our adorable collection of cute bear coloring pages! From cozy winter cabins to honey shops and camping adventures, all free image downloads for kids and adults.",
   path: "/blog/cute-bear-coloring-pages",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -44,7 +46,6 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Cute Bear Coloring Pages: Free Printable Cozy Bear Scenes for All Ages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-20 - 8 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Explore our adorable collection of cute bear coloring pages! From cozy winter cabins to honey shops and camping adventures, all free image downloads for kids and adults.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -54,7 +55,6 @@ export default function BlogPost() {
             <p className="text-cocoa/75 leading-relaxed mb-4">There is something undeniably comforting about bears. Whether it is a sleepy bear tucked into a winter cabin, a cheerful bear running a honey shop, or a family of bears enjoying a camping trip under the stars, bear coloring pages capture a sense of warmth and coziness that appeals to colorists of all ages. Our complete collection of cute bear coloring pages is available as free image downloads with no sign-up required.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why These Pages Are So Popular</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">Bears are one of the most popular coloring subjects for good reason. Their round, cuddly shapes are naturally inviting and satisfying to color. The contrast between a bear's warm fur tones and the cool blues and whites of winter cabin scenes creates visually stunning finished pages. Bears also appear in countless cozy settings, making them perfect for cottagecore and cozy aesthetics.</p>
-            <AdBanner slot="blog-mid-1" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">How to Get Beautiful Coloring Results</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">For the best results with cute bear coloring pages, use warm earth tones as your foundation: honey browns, cinnamon reds, and golden ambers for the bears themselves. Pair with deep forest greens for outdoor scenes or warm fireplace oranges and soft cream tones for indoor cabin settings. Use colored pencils for detailed fur texture or markers for bold color blocks.</p>
             <p className="text-cocoa/75 leading-relaxed mb-4">
@@ -65,7 +65,6 @@ export default function BlogPost() {
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Remember that coloring is about the journey, not just the destination. Put on some calming music, make a cup of tea, and allow yourself to get lost in the creative process. There are no mistakes in coloring, only happy accidents that make your page uniquely yours.
             </p>
-            <AdBanner slot="blog-mid-2" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
             <div className="space-y-3 not-prose mb-8">
               {[

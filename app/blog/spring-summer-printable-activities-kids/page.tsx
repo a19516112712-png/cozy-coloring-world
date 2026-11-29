@@ -2,14 +2,16 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
 import { generateBreadcrumbSchema } from "@/lib/schema";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/1_Owl_enjoying_a_quiet_evening_i.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Spring & Summer Printable Activities for Kids: Free Word Search & Coloring", description: "Browse 2000+ free printable word-search puzzles and coloring pages featuring seasonal animals for optional spring and summer activities.", path: "/blog/spring-summer-printable-activities-kids" });
+  imageHeight: 1500, title: "Spring & Summer Printable Activities for Kids: Free Word Search & Coloring", description: "Browse 2000+ free printable word-search puzzles and coloring pages featuring seasonal animals for optional spring and summer activities.", path: "/blog/spring-summer-printable-activities-kids" }),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   const title = "Spring & Summer Printable Activities: Free Kids' Word Search & Coloring"; const date = "2026-06-10";
@@ -22,7 +24,6 @@ export default function BlogPost() {
       <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
       <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">{title}</h1>
       <p className="text-sm text-cocoa/40 mb-8">Published {date} &middot; 7 min read</p>
-      <AdBanner slot="blog-top" className="mb-8" />
       <div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">School breaks are wonderful — until the 'I am bored' chorus begins. Our spring and summer printable activities collection is your boredom-busting secret weapon. With 2000+ free word search puzzles and coloring pages featuring seasonal animals, outdoor themes, and warm-weather fun, you will have engaging activities ready for every single day of break.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -32,7 +33,6 @@ export default function BlogPost() {
           <p className="text-cocoa/75 leading-relaxed mb-4">Word searches can be included as an optional summer activity alongside reading, outdoor play, and other family plans. Choose puzzles by theme and difficulty rather than following a fixed schedule.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Seasonal Activity Themes</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Spring brings baby animals, blooming gardens, and rainy day adventures. Summer delivers ocean creatures, safari explorations, and outdoor fun. Our seasonal word search and coloring collections tap into what kids are already excited about. When activities connect to real-world experiences — like finding ocean words after a beach trip — learning becomes deeply meaningful.</p>
-          <AdBanner slot="blog-mid" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Road Trip and Vacation Ready</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Long car rides, airport delays, and rainy vacation days are no match for a well-stocked activity folder! Print a variety of puzzles before you travel and keep them in an accessible spot. Word searches keep minds busy during drives, while coloring pages provide calm airport entertainment. No screens, no Wi-Fi, no complaints.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Download Free Printables</h2>

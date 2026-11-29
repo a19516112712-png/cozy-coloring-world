@@ -2,18 +2,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/25_Tiny_Squirrel_Living_Inside_an.webp",
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Cute Squirrel & Acorn Coloring Pages: Free Printable image Downloads",
   description: "Discover adorable squirrel and acorn coloring pages! Squirrels baking acorn cookies, running woodland cafes, flying hot air balloons, and living inside giant acorns. Free printable image downloads.",
   path: "/blog/squirrel-acorn-coloring-pages",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -46,7 +48,6 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Cute Squirrel & Acorn Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 8 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Discover adorable squirrel and acorn coloring pages! Squirrels baking acorn cookies, running woodland cafes, flying hot air balloons, and living inside giant acorns. Free printable image downloads....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -57,13 +58,11 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Squirrel Bakeries and Acorn Treats</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Indulge in squirrel-made sweets! A squirrel bakes acorn cookies in a tiny kitchen, another makes berry jam in a sunny cottage, and a squirrel runs an acorn cafe serving woodland treats. These food-themed pages are perfect for warm brown and berry-bright color palettes.</p>
 
-            <AdBanner slot="blog-mid-1" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Squirrel Adventures: Flying and Exploring</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Take to the skies with adventurous squirrels! A squirrel flies a hot air balloon over patchwork fields, another rides a leaf skateboard through the forest, and a squirrel explores a magical fairy garden. These pages invite dreamy sky colors and magical forest palettes.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Acorn Homes and Woodland Living</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Live the tiny life! A squirrel lives inside a giant acorn converted into the coziest home, another manages a woodland market, and a squirrel hosts an acorn tea party for friends. These interior and community scenes are rich with tiny furniture, decorations, and woodland charm.</p>
 
-            <AdBanner slot="blog-mid-2" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Coloring Tips for Squirrel Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">For realistic squirrels, use 2-3 shades of brown — light tan for the belly, medium brown for the body, and dark brown for the tail's shadow areas. Red squirrels look beautiful with rust and auburn tones. Acorns are satisfying to color with their simple two-tone cap-and-nut design.</p>
 

@@ -2,18 +2,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/1_Tiny_Otter_Hosting_a_Riverside.webp",
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Cute Duck, Otter & Raccoon Coloring Pages | Free Printable image Downloads",
   description: "Download free cute duck, otter, and raccoon coloring pages! Adorable water animals in cozy scenes — otters at tea houses, ducks selling bread, raccoons in vintage shops. Free printable images.",
   path: "/blog/duck-otter-raccoon-coloring-pages",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -46,7 +48,6 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Cute Duck, Otter & Raccoon Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-05-31 - 8 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Dive into the delightful world of our duck, otter, and raccoon coloring pages! These charming water-loving and woodland creatures bring personality and whimsy to every scene. From otters piloting seaplanes to ducks selling fresh bread at country markets, each page offers a unique story. Free printable image downloads for all ages!</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -59,15 +60,11 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Otter Adventures: Rivers, Lakes, and Tea Houses</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Otters are the playful stars of our water-themed collection. Color an otter hosting a riverside tea house, another selling fresh fish at a lakeside market, and a brave otter piloting a seaplane over sparkling waters. These pages invite cool aquatic blues, teal greens, and warm sandy browns that capture the beauty of riverside life.</p>
 
-            <AdBanner slot="blog-mid-1" className="my-8" />
-
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Duck Delights: Bakeries, Kitchens, and Country Life</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Our duck coloring pages celebrate the sweetest side of country life. A duck sells fresh bread at a village bakery, another cooks in a cozy country kitchen, and duck families gather by flower-filled ponds. Use sunny yellows for duck bills, bright whites for feathers, and soft greens for countryside backgrounds.</p>
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Raccoon Rarities: Vintage Shops and Forest Finds</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Raccoons bring a mischievous, vintage charm to our collection. Color a raccoon owning a vintage shop filled with curiosities, another managing a riverside business, and raccoons exploring moonlit forests. Gray tones with dark mask accents create striking, dramatic coloring pages that older kids and adults especially enjoy.</p>
-
-            <AdBanner slot="blog-mid-2" className="my-8" />
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Coloring Tips for Water and Woodland Animals</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">For water scenes, layer shades of blue and teal for depth, and use white gel pens for water highlights and ripples. Duck feathers benefit from soft gray blending with bright accent colors for bills and feet. Otters look great in rich browns, and raccoons come alive with layered grays and distinctive dark facial masks.</p>

@@ -2,18 +2,20 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
 import { generateBreadcrumbSchema } from "@/lib/schema";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   title: "Printable Coloring and Word Search Combo: 2-in-1 Screen-Free Activities for Kids",
   description: "Double the fun with combo printable activities! Pair our adorable animal coloring pages with matching word search puzzles for a complete screen-free learning bundle. Perfect for classrooms, homeschool, and rainy day fun.",
   path: "/blog/printable-coloring-word-search-combo-activities",
   imageUrl: "/images/coloring/5_Cute_bunny_picnic_meadow_color.webp",
   imageWidth: 1200,
   imageHeight: 1500,
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   const title = "Printable Coloring and Word Search Combo: 2-in-1 Screen-Free Activities for Kids";
@@ -39,7 +41,6 @@ export default function BlogPost() {
       <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
       <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">{title}</h1>
       <p className="text-sm text-cocoa/40 mb-8">Published {date} · 8 min read</p>
-      <AdBanner slot="blog-top" className="mb-8" />
       <div className="prose prose-cocoa max-w-none">
         <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Double the fun with combo printable activities! Pair our adorable animal coloring pages with matching word search puzzles for a complete screen-free learning bundle. Perfect for classrooms, homeschool, and rainy day fun.</p>
 
@@ -60,8 +61,6 @@ export default function BlogPost() {
             <li><Link prefetch={false} href="/word-search/pig-spring-bloom-word-search" className="text-rose hover:underline">Free Printable Pig Spring Bloom Word Search</Link></li>
             <li><Link prefetch={false} href="/word-search/owl-meadow-walk-word-search" className="text-rose hover:underline">Free Printable Owl Meadow Walk Word Search</Link></li>
         </ul>
-
-        <AdBanner slot="blog-mid" className="my-8" />
 
         <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Featured Coloring Pages</h2>
         <p className="text-cocoa/75 leading-relaxed mb-4">Pair a word search with a matching coloring page when you want two printable activities around the same theme. The puzzle provides a word-finding task, while the coloring page provides an open-ended art activity.</p>

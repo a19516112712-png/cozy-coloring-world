@@ -2,18 +2,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/4_Tiny_Frog_Operating_a_Mushroom.webp",
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Riverside & Pond Life Coloring Pages: Free Printable image Downloads",
   description: "Relax by the water with riverside and pond life coloring pages! Frogs on lily pads, otters by rivers, ducks on ponds, and cozy waterside cottages. Free printable image downloads.",
   path: "/blog/riverside-pond-life-coloring-pages",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -46,7 +48,6 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Riverside & Pond Life Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 8 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Relax by the water with riverside and pond life coloring pages! Frogs on lily pads, otters by rivers, ducks on ponds, and cozy waterside cottages. Free printable image downloads....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -57,13 +58,11 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frog Pond Life: Lily Pads and Riverside Cottages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Our frog collection celebrates pond life at its coziest! A frog operates a mushroom ferry across a pond, another fishes from a lily pad, and frogs live in floating houses and giant mushrooms beside the water. Color bright greens for lily pads, soft pinks for lotus flowers, and warm browns for mushroom homes.</p>
 
-            <AdBanner slot="blog-mid-1" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Otter Adventures: Houseboats and Riverside Tea</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Otters are the most charming water companions! An otter sails a cozy houseboat along a gentle river, another hosts a riverside tea party under willow trees, and otters bake croissants in riverside bakeries. These pages combine water colors with warm, inviting food and decor palettes.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Ducks, Ponds, and Waterside Cottages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Nothing says peaceful countryside like a duck on a pond beside a flower-covered cottage. Our pond scenes feature ducks, blooming water lilies, and charming waterside homes. Use soft yellows and whites for ducks, layered greens for reeds and grasses, and warm cottage colors for the cozy buildings.</p>
 
-            <AdBanner slot="blog-mid-2" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Coloring Tips for Water Scenes</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">For realistic water, layer light blue as a base, then add deeper blue horizontal strokes for depth. Use a white gel pen or very light blue pencil for ripple highlights and reflections. Water reflections should be slightly blurred versions of whatever they are reflecting — softer and lighter than the original.</p>
 

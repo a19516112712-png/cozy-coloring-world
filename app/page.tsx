@@ -39,7 +39,7 @@ export default function HomePage() {
   const popularSlugSet = new Set(popularPages.map((p) => p.slug));
   const trendingPages = remainingPages
     .filter((p) => !popularSlugSet.has(p.slug))
-    .filter((_, idx) => idx % 11 === 0)
+    .filter((_, idx) => idx % 5 === 0)
     .slice(0, 8);
 
   const latestWordSearches = [...wordSearches]
@@ -519,11 +519,6 @@ export default function HomePage() {
         </div>
       </div>
     </section>
-
-    {/* ===== Ad Banner — before footer ===== */}
-    <div className="page-container py-6">
-      <AdBanner slot="above-footer" />
-    </div>
 
     {/* ===== Newsletter ===== */}
     <Newsletter />

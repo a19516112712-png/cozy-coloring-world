@@ -2,14 +2,16 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
 import { generateBreadcrumbSchema } from "@/lib/schema";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/1_Owl_enjoying_a_quiet_evening_i.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Screen-Free Kids Activities: Free Printable Word Search & Coloring Fun", description: "Unplug and play with screen-free kids activities! 2000+ free printable word search puzzles and coloring pages. Perfect for reducing screen time while keeping kids learning and creating!", path: "/blog/screen-free-kids-activities-printable" });
+  imageHeight: 1500, title: "Screen-Free Kids Activities: Free Printable Word Search & Coloring Fun", description: "Unplug and play with screen-free kids activities! 2000+ free printable word search puzzles and coloring pages. Perfect for reducing screen time while keeping kids learning and creating!", path: "/blog/screen-free-kids-activities-printable" }),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   const title = "Screen-Free Kids Activities: Printable Word Search & Coloring"; const date = "2026-06-10";
@@ -22,7 +24,6 @@ export default function BlogPost() {
       <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
       <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">{title}</h1>
       <p className="text-sm text-cocoa/40 mb-8">Published {date} &middot; 7 min read</p>
-      <AdBanner slot="blog-top" className="mb-8" />
       <div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">In a world dominated by screens, finding engaging screen-free activities for kids can feel like a challenge. Our collection of 2000+ free printable word search puzzles and coloring pages is the ultimate screen-free solution — keeping children entertained, learning, and creating without a single pixel in sight.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -32,7 +33,6 @@ export default function BlogPost() {
           <p className="text-cocoa/75 leading-relaxed mb-4">Word searches and coloring pages provide two screen-free activity formats. Users can search a printed letter grid or color an illustration without an app, account, or connected device.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Easy Transition Away from Screens</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Transitioning from screen time to offline activities can be tough. Our strategy: make the offline option MORE appealing. Print a colorful stack of animal word searches and coloring pages, set out fresh crayons or colored pencils, and create an inviting activity station. The adorable animal themes naturally draw kids in — no battles required.</p>
-          <AdBanner slot="blog-mid" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Perfect for Travel, Restaurants, and Waiting Rooms</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Printable activities are the ultimate on-the-go entertainment. Keep a folder of word searches and coloring pages in your bag for restaurants, doctor's appointments, long car rides, and flights. Add a small pouch of colored pencils and you have instant, quiet entertainment that works anywhere — no Wi-Fi, no batteries, no screens.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Download Free Printables</h2>

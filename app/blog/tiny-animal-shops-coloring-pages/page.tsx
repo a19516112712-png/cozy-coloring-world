@@ -10,18 +10,18 @@ export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/5_Tiny_Fox_Running_a_Forest_Bake.webp",
   imageWidth: 1200,
   imageHeight: 1500,
-  title: "Tiny Animal Shops & Marketplaces Coloring Pages | Free image Downloads",
-  description: "Explore adorable tiny animal shops coloring pages! Fox bakeries, rabbit flower shops, squirrel bookstores, and more. Free printable image downloads featuring cute animals running charming businesses.",
+  title: "Tiny Animal Shops & Marketplaces Coloring Pages | Free Printable Downloads",
+  description: "Explore adorable tiny animal shops coloring pages! Fox bakeries, rabbit flower shops, squirrel bookstores, and more. Free printable coloring sheets featuring cute animals running charming businesses.",
   path: "/blog/tiny-animal-shops-coloring-pages",
 });
 
 const blogSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  headline: "Tiny Animal Shops & Marketplaces Coloring Pages | Free image Downloads",
-  description: "Explore adorable tiny animal shops coloring pages! Fox bakeries, rabbit flower shops, squirrel bookstores, and more. Free printable image downloads featuring cute animals running charming businesses.",
+  headline: "Tiny Animal Shops & Marketplaces Coloring Pages | Free Printable Downloads",
+  description: "Explore adorable tiny animal shops coloring pages! Fox bakeries, rabbit flower shops, squirrel bookstores, and more. Free printable coloring sheets featuring cute animals running charming businesses.",
   datePublished: "2026-05-31",
-  dateModified: "2026-10-21",
+  dateModified: "2026-11-29",
   author: { "@type": "Organization", name: "Tiny Animal Worlds" },
   publisher: { "@type": "Organization", name: "Tiny Animal Worlds" },
   keywords: "tiny animal shops coloring pages, animal marketplace coloring, cute shop coloring pages, animal bakery coloring, free printable animal business coloring",
@@ -47,14 +47,9 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Tiny Animal Shops & Marketplaces Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-05-31 - 9 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
-          <div className="prose prose-cocoa max-w-none">
-            <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Step into the most charming shopping district ever imagined! Our tiny animal shops and marketplaces coloring pages feature adorable animals running the cutest businesses — from fox bakeries and rabbit flower shops to squirrel bookstores and otter tea houses. Every page is a miniature world of commerce and creativity. Free printable image downloads!</p>
-          <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
-            <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
-          </div>
-
-            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Magic of Tiny Animal Shops</h2>
+<div className="prose prose-cocoa max-w-none">
+            <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Step into the most charming shopping district ever imagined! Our tiny animal shops and marketplaces coloring pages feature adorable animals running the cutest businesses — from fox bakeries and rabbit flower shops to squirrel bookstores and otter tea houses. Every page is a miniature world of commerce and creativity. Free printable coloring sheets!</p>
+<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Magic of Tiny Animal Shops</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">There is something irresistibly charming about tiny animals running shops. A cat organizing a cozy yarn shop, a bear operating a honey farm, a mouse managing a cheese cafe — these scenes combine the warmth of small businesses with the cuteness of animal characters. Each page invites you to color not just the animal, but an entire miniature shop filled with delightful details.</p>
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Bakeries and Sweet Shops</h2>
@@ -67,10 +62,7 @@ export default function BlogPost() {
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Bookstores and Reading Nooks</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">For book lovers, our bookstore collection is a dream. A fox operates a forest bookstore, a mouse works in a cozy bookshop, a hedgehog runs an autumn bookstore, and a cat manages a rainy day library. Color warm wood tones for shelves, jewel tones for book spines, and soft amber for reading lamps.</p>
-
-            <AdBanner slot="blog-mid-2" className="my-8" />
-
-            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Tea Houses, Cafes, and Specialty Shops</h2>
+<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Tea Houses, Cafes, and Specialty Shops</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Every tiny animal community needs places to gather! An otter hosts a riverside tea house, a squirrel runs an acorn cafe, a fox operates a lantern shop, a hedgehog sells autumn decorations, and a bunny manages a cozy ice cream stand. These gathering-place scenes are perfect for practicing warm, inviting color schemes.</p>
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Farmers Markets and Village Squares</h2>

@@ -3,18 +3,20 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/5_fantasy_floating_island_villag.webp",
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Enter magical realms with our fantasy coloring pages! Dragons, unicorns, enchanted forests, and fairy tale worlds",
   description: "Enter magical realms with our fantasy coloring pages! Dragons, unicorns, enchanted forests, and fairy tale worlds. Free printable image downloads for imaginative coloring.",
   path: "/blog/fantasy-coloring-pages-guide",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -52,8 +54,6 @@ export default function BlogPost() {
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
-          <AdBanner slot="blog-top" className="mb-8" />
-
           <p className="text-lg text-cocoa/80 leading-relaxed mb-10">
             Step into a world of magic and wonder with our fantasy coloring pages! From majestic dragons and graceful unicorns to enchanted castles and wizard cottages, our fantasy collection invites you to explore realms limited only by your imagination. Each page is a portal to a magical adventure waiting to be brought to life with color.
           </p>
@@ -77,8 +77,6 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mb-4">Benefits of Fantasy-Themed Coloring</h2>
             <p className="text-cocoa/80 leading-relaxed mb-6">Fantasy coloring encourages creative thinking and storytelling. As you color, you naturally imagine the stories behind each scene—what adventures do these characters have? This form of creative play is beneficial for both children developing their imagination and adults seeking creative quiet creative time.</p>
           </section>
-
-          <AdBanner slot="blog-middle" className="my-10" />
 
           <section className="mb-12">
             <h2 className="text-2xl font-bold text-cocoa mb-6">Explore These Fantasy Coloring Pages</h2>

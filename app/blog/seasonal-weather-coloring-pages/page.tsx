@@ -2,14 +2,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/5_Bold_Easy_Forest_Adventure.webp",
   imageWidth: 1200,
-  imageHeight: 1500, title: "Seasonal and Weather Coloring Pages: Free Printable image Downloads", description: "Celebrate every season with bold easy seasonal coloring pages! Winter mittens, spring gardens, summer picnics, autumn harvests, snowflakes, rainbows, and more. Free printable image downloads.", path: "/blog/seasonal-weather-coloring-pages" });
+  imageHeight: 1500, title: "Seasonal and Weather Coloring Pages: Free Printable image Downloads", description: "Celebrate every season with bold easy seasonal coloring pages! Winter mittens, spring gardens, summer picnics, autumn harvests, snowflakes, rainbows, and more. Free printable image downloads.", path: "/blog/seasonal-weather-coloring-pages" }),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = { "@context": "https://schema.org", "@type": "BlogPosting", headline: "Seasonal and Weather Coloring Pages: Free Printable image Downloads", description: "Celebrate every season with bold easy seasonal coloring pages! Winter mittens, spring gardens, summer picnics, autumn harvests, snowflakes, rainbows, and more. Free printable image downloads.", datePublished: "2026-06-01", dateModified: "2026-10-21", author: { "@type": "Organization", name: "Tiny Animal Worlds" }, publisher: { "@type": "Organization", name: "Tiny Animal Worlds" }, keywords: "seasonal coloring pages, weather coloring printable, four seasons coloring, winter spring summer autumn pages, bold easy seasonal" };
 
@@ -22,7 +24,6 @@ export default function BlogPost() {
           <nav className="mb-6 text-sm"><Link prefetch={false} href="/" className="text-rose hover:underline">Home</Link><span className="mx-2 text-cocoa/30">/</span><Link prefetch={false} href="/blog" className="text-rose hover:underline">Blog</Link></nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Seasonal and Weather Coloring Pages</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-01 - 8 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none"><p className="text-lg text-cocoa/70 leading-relaxed mb-6">Celebrate every season with bold easy seasonal coloring pages! Winter mittens, spring gardens, summer picnics, autumn harvests, snowflakes, rainbows, and more. Free printable image downloads....</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
@@ -32,13 +33,11 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Winter Wonder</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Embrace the cozy side of winter! Color winter mittens with snowflake patterns, a peaceful snowflake design, a crescent moon in the winter sky, and a star cluster on a clear cold night. Use cool blues, crisp whites, and silver accents for frosty magic.</p>
 
-            <AdBanner slot="blog-mid-1" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Spring and Summer Sunshine</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Welcome warmer days! A spring garden blooming with flowers, a summer picnic under a shady tree, a rainbow arching after spring rain, and sunshine beaming down on a beautiful day. Use bright pinks, yellows, and greens to capture the energy of spring and summer.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Autumn Harvest and Cozy Weather</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Fall into autumn's warm embrace! An autumn harvest scene with pumpkins and gourds, an autumn leaf pattern in rich seasonal colors, and cozy forest scenes. Use warm oranges, deep reds, golden yellows, and earthy browns.</p>
 
-            <AdBanner slot="blog-mid-2" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Coloring Tips for Seasonal Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Use color temperature to tell the seasonal story such as cool blues and whites for winter, soft pastels for spring, bright warm colors for summer, and rich earthy tones for autumn. The bold outlines mean you can use strong, confident colors without worrying about staying in the lines.</p>
 

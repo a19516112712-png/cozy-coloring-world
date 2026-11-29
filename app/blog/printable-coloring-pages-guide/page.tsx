@@ -3,18 +3,20 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/28_cute_bear_baking_cookies__prin.webp",
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Everything you need to know about printable coloring pages! 280+ free image downloads, printing tips, paper recommendations, and creative ideas for kids and adults",
   description: "Everything you need to know about printable coloring pages! 280+ free image downloads, printing tips, paper recommendations, and creative ideas for kids and adults.",
   path: "/blog/printable-coloring-pages-guide",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -52,8 +54,6 @@ export default function BlogPost() {
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
-          <AdBanner slot="blog-top" className="mb-8" />
-
           <p className="text-lg text-cocoa/80 leading-relaxed mb-10">
             Welcome to the complete guide to printable coloring pages! Whether you're a parent looking for creative activities for your kids, a teacher seeking classroom resources, or an adult exploring coloring for relaxation, this guide covers everything you need to know. With over 280 free printable image coloring pages at Tiny Animal Worlds, you'll never run out of beautiful designs to color.
           </p>
@@ -77,8 +77,6 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mb-4">Creative Ways to Use Printable Coloring Pages</h2>
             <p className="text-cocoa/80 leading-relaxed mb-6">Beyond just coloring, there are many creative uses for printable pages! Frame completed pages as DIY wall art, use them as gift wrap for small presents, create handmade greeting cards, make a coloring binder or portfolio, or use them as party activities. Teachers can use them for classroom rewards, quiet activity corners, and art lesson warm-ups.</p>
           </section>
-
-          <AdBanner slot="blog-middle" className="my-10" />
 
           <section className="mb-12">
             <h2 className="text-2xl font-bold text-cocoa mb-6">Explore These Printable Coloring Pages</h2>

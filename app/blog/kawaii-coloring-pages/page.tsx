@@ -2,18 +2,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/blog-covers/kawaii-coloring-pages.webp",
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Kawaii Coloring Pages: Free Printable Super Cute Japanese-Inspired Designs",
   description: "Discover the adorable world of kawaii coloring pages! Super cute animals, smiling foods, pastel dreamscapes, and Japanese-inspired designs. All free image downloads for kawaii lovers.",
   path: "/blog/kawaii-coloring-pages",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -44,7 +46,6 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Kawaii Coloring Pages: Free Printable Super Cute Japanese-Inspired Designs</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-25 - 8 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Discover the adorable world of kawaii coloring pages! Super cute animals, smiling foods, pastel dreamscapes, and Japanese-inspired designs. All free image downloads for kawaii lovers.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -54,7 +55,6 @@ export default function BlogPost() {
             <p className="text-cocoa/75 leading-relaxed mb-4">Kawaii, the Japanese culture of cuteness, has captured hearts worldwide, and our kawaii coloring pages bring that irresistible charm to your coloring collection. From blushing animals with oversized eyes to smiling desserts and pastel dreamscapes, each page embodies the joyful, heartwarming aesthetic that makes kawaii so beloved. Every design is a free image download.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why These Pages Are So Popular</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">Kawaii coloring pages are uniquely joyful to color. The simple, rounded shapes and expressive faces create an immediate emotional connection. The pastel-heavy palette associated with kawaii, soft pinks, mint greens, baby blues, lavender purples, is inherently soothing to work with. These pages are especially popular with younger colorists but appeal to anyone who loves things that make them smile.</p>
-            <AdBanner slot="blog-mid-1" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">How to Get Beautiful Coloring Results</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">The kawaii color palette is all about soft, sweet tones. Build your collection around pastel pinks, mint greens, baby blues, butter yellows, and lavender purples. Use gel pens for sparkly highlights and metallic accents. Keep shading minimal and gentle for that signature flat, clean kawaii look. White space is your friend in kawaii coloring.</p>
             <p className="text-cocoa/75 leading-relaxed mb-4">
@@ -65,7 +65,6 @@ export default function BlogPost() {
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Remember that coloring is about the journey, not just the destination. Put on some calming music, make a cup of tea, and allow yourself to get lost in the creative process. There are no mistakes in coloring, only happy accidents that make your page uniquely yours.
             </p>
-            <AdBanner slot="blog-mid-2" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
             <div className="space-y-3 not-prose mb-8">
               {[

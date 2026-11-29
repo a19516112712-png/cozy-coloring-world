@@ -2,18 +2,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/blog-covers/printable-coloring-pages.webp",
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Printable Coloring Pages: The Ultimate Guide to Free image Downloads",
   description: "Your complete guide to printable coloring pages! Learn how to print, what paper to use, and discover 180+ free image coloring page downloads. Perfect for kids and adults.",
   path: "/blog/printable-coloring-pages",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -44,7 +46,6 @@ export default function BlogPost() {
           </nav>
           <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">Printable Coloring Pages: The Ultimate Guide to Free image Downloads</h1>
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-26 - 8 min read</p>
-          <AdBanner slot="blog-top" className="mb-8" />
           <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Your complete guide to printable coloring pages! Learn how to print, what paper to use, and discover 180+ free image coloring page downloads. Perfect for kids and adults.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -54,7 +55,6 @@ export default function BlogPost() {
             <p className="text-cocoa/75 leading-relaxed mb-4">Welcome to the ultimate resource for printable coloring pages! Whether you are a parent looking for screen-free activities, a teacher building classroom resources, or an adult seeking relaxing creative time, this guide covers everything you need to know. We share our complete collection of 180+ free printable coloring pages along with expert tips for getting the best prints every time.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why These Pages Are So Popular</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">Printable coloring pages have become one of the most popular free resources online, and for good reason. They are instantly accessible (download and print in seconds), endlessly reusable (print as many copies as you want), and require no special equipment beyond a printer and basic coloring supplies. Unlike physical coloring books, printable pages let you curate your own collection, mixing and matching from different themes and difficulty levels.</p>
-            <AdBanner slot="blog-mid-1" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">How to Get Beautiful Coloring Results</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">Getting professional-quality prints is easier than you think. Start with a good printer: any modern inkjet or laser printer works great. For the paper, standard 20lb printer paper is fine for crayons and colored pencils. Upgrade to 80lb cardstock for markers, gel pens, or watercolors. Always select High Quality or Best in your printer settings. For the sharpest lines, print in black and white or grayscale mode.</p>
             <p className="text-cocoa/75 leading-relaxed mb-4">
@@ -65,7 +65,6 @@ export default function BlogPost() {
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Remember that coloring is about the journey, not just the destination. Put on some calming music, make a cup of tea, and allow yourself to get lost in the creative process. There are no mistakes in coloring, only happy accidents that make your page uniquely yours.
             </p>
-            <AdBanner slot="blog-mid-2" className="my-8" />
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Frequently Asked Questions</h2>
             <div className="space-y-3 not-prose mb-8">
               {[

@@ -2,18 +2,20 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
 import { generateBreadcrumbSchema } from "@/lib/schema";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/10_Cute_squirrel_tea_party_colori.webp",
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Farmers Market Coloring Pages: Cute Animal Market Scenes to Print Free",
   description: "Download 30+ free printable farmers market coloring pages featuring raccoons, otters, and woodland animals selling fresh produce, bread, flowers, and more!",
   path: "/blog/farmers-market-animal-coloring",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 export default function BlogPost() {
   const title = "Farmers Market Coloring Pages: Cute Animal Market Scenes";
@@ -49,7 +51,6 @@ export default function BlogPost() {
         </nav>
         <h1 className="text-3xl sm:text-4xl font-bold text-cocoa leading-tight mb-3">{title}</h1>
         <p className="text-sm text-cocoa/40 mb-8">Published {date} · 6 min read</p>
-        <AdBanner slot="blog-top" className="mb-8" />
         <div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Farmers markets are one of the coziest settings for a coloring page — and when you add adorable woodland animals running the stalls, they become irresistible! Our new collection features raccoons and otters selling everything from fresh bread to flower bouquets in charming market settings.</p>
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
@@ -65,7 +66,6 @@ export default function BlogPost() {
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Color Palette Ideas for Market Pages</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">For farmers market scenes, try warm harvest colors: pumpkin orange, apple red, golden yellow, and earthy brown. Add fresh greens for produce stalls and soft blues for sky and river backgrounds. Mix in pastels for flower carts and bright accents for signs and awnings.</p>
 
-          <AdBanner slot="blog-mid" className="my-8" />
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Related Coloring Pages to Download</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">
             Ready to start coloring? Download these free printable pages from our collection — no sign-up required! Browse more in our <Link prefetch={false} href="/category/tiny-animal-worlds" className="text-rose hover:underline">category</Link> <Link prefetch={false} href="/category/food-bakery" className="text-rose hover:underline">category</Link> <Link prefetch={false} href="/category/garden-coloring" className="text-rose hover:underline">category</Link> <Link prefetch={false} href="/category/cute-animals" className="text-rose hover:underline">category</Link> sections.

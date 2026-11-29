@@ -3,18 +3,20 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { generatePageMetadata } from "@/lib/seo";
-import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
 
-export const metadata: Metadata = generatePageMetadata({
+export const metadata: Metadata = {
+  ...generatePageMetadata({
   imageUrl: "/images/coloring/33_cozy_bakery_kitchen__cakes__co.webp",
   imageWidth: 1200,
   imageHeight: 1500,
   title: "Indulge in our bakery coloring pages! Adorable bakery shops, baking kitchens, and sweet pastry scenes",
   description: "Indulge in our bakery coloring pages! Adorable bakery shops, baking kitchens, and sweet pastry scenes. Free printable image downloads for food and coloring lovers.",
   path: "/blog/bakery-coloring-pages-guide",
-});
+}),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const blogSchema = {
   "@context": "https://schema.org",
@@ -52,8 +54,6 @@ export default function BlogPost() {
           <div className="my-6 p-4 bg-cream rounded-lg border border-mocha/10">
             <p className="text-cocoa/70 leading-relaxed text-sm"><strong>Quick Facts About This Collection:</strong> Part of our <Link prefetch={false} href="/blog" className="text-rose hover:underline">Kids Activities</Link> series · Free to download and print · No sign-up required · Unlimited copies for personal and classroom use · New content added regularly.</p>
           </div>
-          <AdBanner slot="blog-top" className="mb-8" />
-
           <p className="text-lg text-cocoa/80 leading-relaxed mb-10">
             Get ready to satisfy your creative sweet tooth with our bakery coloring pages! From cozy corner bakeries with fresh bread in the window to bustling pastry kitchens filled with cupcakes and cookies, these charming scenes will warm your heart. Warning: coloring these pages may cause cravings for freshly baked treats!
           </p>
@@ -77,8 +77,6 @@ export default function BlogPost() {
             <h2 className="text-2xl font-bold text-cocoa mb-4">Perfect for Food-Themed Party Activities</h2>
             <p className="text-cocoa/80 leading-relaxed mb-6">Hosting a baking party or tea party? These bakery coloring pages make wonderful activities for guests of all ages. Set up a coloring station with pages, colored pencils, and real treats for the ultimate sweet experience!</p>
           </section>
-
-          <AdBanner slot="blog-middle" className="my-10" />
 
           <section className="mb-12">
             <h2 className="text-2xl font-bold text-cocoa mb-6">Explore These Bakery Coloring Pages</h2>
