@@ -1,7 +1,6 @@
 import {
-  getAffiliateLink,
   getAmazonRegionalLinks,
-  KDP_BOOKS,
+  getKdpBookForContext,
   AMAZON_TAGS,
 } from "@/lib/affiliate";
 import Image from "next/image";
@@ -10,32 +9,25 @@ interface AmazonBookPromoProps {
   className?: string;
   categoryId?: string;
   bookKey?: string;
+  slug?: string;
 }
-
-const DEFAULT_FEATURES = [
-  "50+ exclusive coloring pages",
-  "Single-sided printing",
-  "Large 8.5×11 format",
-  "Perfect gift idea",
-  "Beginner friendly",
-];
 
 export default function AmazonBookPromo({
   className = "",
   categoryId,
   bookKey,
+  slug,
 }: AmazonBookPromoProps) {
-  const book = bookKey ? KDP_BOOKS[bookKey] : undefined;
-  const regionalLinks = book ? getAmazonRegionalLinks(book.asin) : null;
-  const fallbackLink = getAffiliateLink(categoryId || "");
+  const book = getKdpBookForContext({ bookKey, categoryId, slug });
+  const regionalLinks = getAmazonRegionalLinks(book.asin);
   const hasActiveTag = Boolean(
     AMAZON_TAGS.us || AMAZON_TAGS.uk || AMAZON_TAGS.ca || AMAZON_TAGS.au
   );
 
-  const badge = book ? `📚 ${book.badge}` : "📚 Premium Coloring Book";
-  const heading = book ? book.title : "Love These Coloring Pages?";
-  const coverImage = book ? book.coverImage : "/images/kdp-cover.webp";
-  const features = book ? book.features : DEFAULT_FEATURES;
+  const badge = `📚 ${book.badge}`;
+  const heading = book.title;
+  const coverImage = book.coverImage;
+  const features = book.features;
 
   return (
     <aside
@@ -66,14 +58,7 @@ export default function AmazonBookPromo({
               {heading}
             </h2>
             <p className="text-cocoa/70 text-sm sm:text-base mb-4 leading-relaxed">
-              {book ? (
-                book.subtitle
-              ) : (
-                <>
-                  Get the <strong>complete cozy coloring book collection</strong> on Amazon — a
-                  beautiful paperback filled with adorable, relaxing designs for families and adults.
-                </>
-              )}
+              {book.subtitle}
             </p>
 
             {/* Feature List */}
@@ -89,48 +74,33 @@ export default function AmazonBookPromo({
             </ul>
 
             {/* CTA Buttons */}
-            {regionalLinks ? (
-              <div>
-                <p className="text-xs font-medium text-cocoa/55 mb-2.5">
-                  Available in paperback on Amazon worldwide:
-                </p>
-                <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2.5">
-                  {regionalLinks.map((store, idx) => (
-                    <a
-                      key={store.region}
-                      href={store.url}
-                      target="_blank"
-                      rel="nofollow sponsored noopener noreferrer"
-                      className={
-                        idx === 0
-                          ? "inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full text-white text-sm font-semibold transition-all hover:opacity-90 shadow-sm"
-                          : "inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-white text-cocoa border border-blush/50 text-sm font-semibold hover:border-rose hover:text-rose transition-all"
-                      }
-                      style={idx === 0 ? { backgroundColor: "#C97B63" } : undefined}
-                    >
-                      {store.label}
-                      <span aria-hidden="true">↗</span>
-                    </a>
-                  ))}
-                </div>
+            <div>
+              <p className="text-xs font-medium text-cocoa/55 mb-2.5">
+                Available in paperback on Amazon worldwide:
+              </p>
+              <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2.5">
+                {regionalLinks.map((store, idx) => (
+                  <a
+                    key={store.region}
+                    href={store.url}
+                    target="_blank"
+                    rel="nofollow sponsored noopener noreferrer"
+                    className={
+                      idx === 0
+                        ? "inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full text-white text-sm font-semibold transition-all hover:opacity-90 shadow-sm"
+                        : "inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-white text-cocoa border border-blush/50 text-sm font-semibold hover:border-rose hover:text-rose transition-all"
+                    }
+                    style={idx === 0 ? { backgroundColor: "#C97B63" } : undefined}
+                  >
+                    {store.label}
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                ))}
               </div>
-            ) : (
-              <a
-                href={fallbackLink}
-                target="_blank"
-                rel="nofollow sponsored noopener noreferrer"
-                className="inline-flex items-center gap-2 px-7 py-3 rounded-full text-white text-sm sm:text-base font-semibold transition-all hover:opacity-90 hover:-translate-y-0.5 shadow-md"
-                style={{ backgroundColor: "#C97B63" }}
-              >
-                View Paperback Edition on Amazon
-                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </svg>
-              </a>
-            )}
+            </div>
 
             <p className="mt-4 text-xs text-cocoa/45">
-              {book && !hasActiveTag
+              {!hasActiveTag
                 ? `Direct Amazon paperback link (ASIN: ${book.asin}). Free printable practice pages on this site remain 100% free with no purchase required.`
                 : "As an Amazon Associate, we earn from qualifying purchases at no extra cost to you."}
             </p>

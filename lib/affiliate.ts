@@ -103,6 +103,126 @@ export const KDP_BOOKS: Record<string, KdpBookConfig> = {
       "Perfect for cozy autumn coloring sessions & animal lovers",
     ],
   },
+  "tiny-cozy-animal-worlds": {
+    key: "tiny-cozy-animal-worlds",
+    asin: "B0H3NMM8ND",
+    badge: "Paperback Coloring Book",
+    title: "Tiny Cozy Animal Worlds Coloring Book",
+    subtitle:
+      "Enjoyed this free printable page? Explore the full paperback edition filled with adorable animal neighbors, cozy cottages, little cafes, and relaxing miniature village scenes.",
+    coverImage: "/images/kdp-cover.webp",
+    features: [
+      "Cute & easy miniature animal village scenes for adults and teens",
+      "Single-sided pages to help prevent bleed-through",
+      "Large 8.5 × 11 inch format for relaxed coloring",
+      "Great gift for cottagecore & cozy animal lovers",
+    ],
+  },
+  "tiny-cozy-frog-village": {
+    key: "tiny-cozy-frog-village",
+    asin: "B0H3P6D7LB",
+    badge: "Paperback Coloring Book",
+    title: "Tiny Cozy Frog Village Coloring Book",
+    subtitle:
+      "Love adorable cottagecore frogs? Browse the complete paperback collection featuring tiny frog cafes, bakeries, bookstores, flower shops, and peaceful village corners.",
+    coverImage: "/images/kdp-cover.webp",
+    features: [
+      "Cute & easy frog village illustrations for stress relief",
+      "Single-sided pages ready for markers and colored pencils",
+      "Large 8.5 × 11 inch paperback format",
+      "Cozy gift for frog fans, teens, and adults",
+    ],
+  },
+  "cozy-baking": {
+    key: "cozy-baking",
+    asin: "B0H2J76DZY",
+    badge: "Paperback Coloring Book",
+    title: "Cozy Baking Moments Coloring Book",
+    subtitle:
+      "Bring warm kitchen charm offline with our full paperback edition featuring sweet cakes, cookies, pastries, and comforting homemade drinks to color and unwind.",
+    coverImage: "/images/kdp-cover.webp",
+    features: [
+      "Sweet bakery & cozy kitchen scenes with clean outlines",
+      "Single-sided pages for markers, pencils, and gel pens",
+      "Large 8.5 × 11 inch format for relaxed evening coloring",
+      "Ideal gift for baking & cafe lovers",
+    ],
+  },
+  "cozy-rainy-cafe": {
+    key: "cozy-rainy-cafe",
+    asin: "B0H28M3YP8",
+    badge: "Paperback Coloring Book",
+    title: "Cozy Rainy Café Coloring Book",
+    subtitle:
+      "Unwind with rainy windows, warm mugs, and quiet indoor coffee-shop corners in the full paperback edition—crafted for gentle, stress-free coloring.",
+    coverImage: "/images/kdp-cover.webp",
+    features: [
+      "Simple, calming rainy-day cafe & indoor hygge scenes",
+      "Single-sided pages to keep artwork clean",
+      "Large 8.5 × 11 inch paperback format",
+      "Perfect rainy-afternoon creative escape",
+    ],
+  },
+  "cozy-bookstore": {
+    key: "cozy-bookstore",
+    asin: "B0H2PP42P7",
+    badge: "Paperback Coloring Book",
+    title: "Cozy Bookstore Coloring Book",
+    subtitle:
+      "Love bookish corners and peaceful libraries? Explore the full paperback edition packed with charming reading nooks, book cafes, and warm hygge shelves.",
+    coverImage: "/images/kdp-cover.webp",
+    features: [
+      "Cozy reading nooks, book cafes & library scenes",
+      "Single-sided printing for colored pencils and markers",
+      "Large 8.5 × 11 inch paperback format",
+      "Thoughtful gift for book lovers & quiet-evening colorists",
+    ],
+  },
+  "afternoon-tea-garden": {
+    key: "afternoon-tea-garden",
+    asin: "B0HGQ21LQ1",
+    badge: "Paperback Coloring Book",
+    title: "Afternoon Tea & Garden Party Coloring Book",
+    subtitle:
+      "Celebrate tiered cake stands, floral teacups, and sunlit garden archways in the full paperback edition—crafted for calm, joyful coloring sessions.",
+    coverImage: "/images/kdp-cover.webp",
+    features: [
+      "Floral teacups, cake stands & wisteria garden scenes",
+      "Single-sided pages for clean blending and shading",
+      "Large 8.5 × 11 inch paperback format",
+      "Delightful gift for tea party & cottagecore fans",
+    ],
+  },
+  "fantasy-realism": {
+    key: "fantasy-realism",
+    asin: "B0HPZZ7B65",
+    badge: "Paperback Coloring Book",
+    title: "Fantasy Realism Coloring Book for Adults",
+    subtitle:
+      "Step into enchanted castles, mythical creatures, and storybook landscapes with 50 detailed illustrations in the full paperback edition.",
+    coverImage: "/images/kdp-cover.webp",
+    features: [
+      "50 intricate enchanted castle & magical landscape scenes",
+      "Single-sided pages for detailed pencil & marker work",
+      "Large 8.5 × 11 inch paperback format",
+      "Rewarding creative escape for fantasy art fans",
+    ],
+  },
+  "christmas-cozy": {
+    key: "christmas-cozy",
+    asin: "B0G11RHC86",
+    badge: "Paperback Coloring Book",
+    title: "Christmas Calm & Cozy Adult Coloring Book",
+    subtitle:
+      "Unwind during the holiday season with festive cozy designs crafted for stress relief, mindfulness, and peaceful winter evenings.",
+    coverImage: "/images/kdp-cover.webp",
+    features: [
+      "Festive holiday & mandala-inspired cozy winter designs",
+      "Single-sided pages to protect your finished artwork",
+      "Large 8.5 × 11 inch paperback format",
+      "Warm seasonal gift for adults and teens",
+    ],
+  },
 };
 
 export interface AmazonStoreLink {
@@ -123,14 +243,43 @@ export function getAmazonRegionalLinks(asin: string): AmazonStoreLink[] {
   ];
 }
 
-export const AFFILIATE_LINKS: Record<string, string> = {
-  "cute-animals": "https://amzn.to/4al3M0O",
-  "cozy-coloring": "https://amzn.to/4vka1dx",
-  "fantasy-coloring": "https://amzn.to/4u6nHI8",
-  "cottagecore-coloring": "https://amzn.to/4uGMi7p",
-  "tiny-animal-worlds": "https://amzn.to/4a1goKo",
+const CATEGORY_TO_BOOK_KEY: Record<string, string> = {
+  "garden-coloring": "alcohol-marker-botanicals",
+  "food-bakery": "cozy-baking",
+  "coffee-shop-scenes": "cozy-rainy-cafe",
+  "rainy-day-coloring": "cozy-rainy-cafe",
+  "bookstore-coloring": "cozy-bookstore",
+  "reading-coloring": "cozy-bookstore",
+  "tea-party-scenes": "afternoon-tea-garden",
+  "fantasy-coloring": "fantasy-realism",
+  "christmas-coloring": "christmas-cozy",
+  "cute-animals": "tiny-cozy-animal-worlds",
+  "tiny-animal-worlds": "tiny-cozy-animal-worlds",
+  "cottagecore-coloring": "tiny-cozy-animal-worlds",
+  "village-life": "tiny-cozy-animal-worlds",
+  "seasonal-coloring": "tiny-cozy-animal-worlds",
+  "halloween-coloring": "tiny-cozy-animal-worlds",
 };
 
+export function getKdpBookForContext(options: {
+  bookKey?: string;
+  categoryId?: string;
+  slug?: string;
+}): KdpBookConfig {
+  if (options.bookKey && KDP_BOOKS[options.bookKey]) {
+    return KDP_BOOKS[options.bookKey];
+  }
+  const s = (options.slug || "").toLowerCase();
+  if (s.includes("fox")) return KDP_BOOKS["woodland-fox"];
+  if (s.includes("frog")) return KDP_BOOKS["tiny-cozy-frog-village"];
+  if (s.includes("otter") || s.includes("duck") || s.includes("pond")) {
+    return KDP_BOOKS["watercolor-ocean"];
+  }
+  const mappedKey = options.categoryId ? CATEGORY_TO_BOOK_KEY[options.categoryId] : undefined;
+  return KDP_BOOKS[mappedKey || "tiny-cozy-animal-worlds"];
+}
+
 export function getAffiliateLink(categoryId: string): string {
-  return AFFILIATE_LINKS[categoryId] || "https://amzn.to/4vka1dx";
+  const book = getKdpBookForContext({ categoryId });
+  return getAmazonRegionalLinks(book.asin)[0].url;
 }

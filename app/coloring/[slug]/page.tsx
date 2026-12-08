@@ -350,7 +350,7 @@ export default async function ColoringDetailPage({ params }: Props) {
 
 
             {/* Amazon Book Promo */}
-            <AmazonBookPromo className="mb-10" categoryId={page.category} />
+            <AmazonBookPromo className="mb-10" categoryId={page.category} slug={page.slug} />
 
             {/* Ad Banner in content */}
             {isIndexable && available && <AdBanner slot="2222222222" className="mb-10" />}
