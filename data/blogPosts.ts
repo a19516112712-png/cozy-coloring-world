@@ -37,7 +37,7 @@ const allBlogPosts: BlogPost[] = [
     description: "Build a restorative evening coloring routine with floral ink tracing and balanced botanical palettes—including split-complementary color formulas, gel pen highlights, and free floral printables.",
     date: "2026-12-08",
     category: "Coloring Techniques",
-    coverImage: "/images/coloring/19_Cute_bunny_decorating_a_flower.webp",
+    coverImage: "/images/kdp-samples/b0h6v4zhvs-floral-mandala-trace.webp",
     readTime: "6 min read",
   },
   {

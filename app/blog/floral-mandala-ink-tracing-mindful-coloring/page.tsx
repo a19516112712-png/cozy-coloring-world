@@ -13,7 +13,8 @@ const slug = "floral-mandala-ink-tracing-mindful-coloring";
 const path = `/blog/${slug}`;
 const title = "Mindful Floral & Botanical Ink Tracing: Color Harmony, Line Weight & Calm Routines";
 const description = "Build a restorative evening coloring routine with floral ink tracing and balanced botanical palettes—including split-complementary color formulas, gel pen highlights, and free floral printables.";
-const coverImage = "/images/coloring/19_Cute_bunny_decorating_a_flower.webp";
+const coverImage = "/images/kdp-samples/b0h6v4zhvs-floral-mandala-trace.webp";
+const secondSampleImage = "/images/kdp-samples/b0h6v4zhvs-lotus-mandala-trace.webp";
 
 export const metadata: Metadata = generatePageMetadata({
   title,
@@ -123,47 +124,68 @@ export default function FloralMindfulColoringGuide() {
 
             <AdBanner slot="blog-mid-1" className="my-8" />
 
-            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">3. Free Printable Floral Practice Page</h2>
+            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">3. Free Printable Floral &amp; Mandala Tracing Sample Sheets</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Try one of the three palettes above on this floral stand scene—print full page on 32 lb smooth paper for colored pencils and sepia fineliners.
+              Try one of the three palettes or a 0.1 mm sepia fineliner on these two real sample sheets from our <em>Ink Tracing Coloring Book for Adults: Florals, Mandalas &amp; Relaxing Patterns</em> edition—ready for 1-click full-page printing on smooth 32 lb paper.
             </p>
           </div>
 
-          <div className="my-8 p-6 bg-white rounded-cozy border border-blush/20 shadow-card">
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 items-center">
-              <div className="relative aspect-[4/5] bg-cream rounded-xl overflow-hidden border border-blush/20">
+          <div className="my-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="p-5 bg-white rounded-cozy border border-blush/20 shadow-card flex flex-col">
+              <div className="relative aspect-[4/5] bg-cream rounded-xl overflow-hidden border border-blush/20 mb-4">
                 <Image
                   src={coverImage}
-                  alt="Cute Bunny Decorating a Flower Stand free printable floral coloring page"
+                  alt="Intricate Diamond Floral Mandala free printable light-gray ink tracing sample page"
                   fill
                   className="object-contain"
-                  sizes="(max-width: 640px) 100vw, 340px"
+                  sizes="(max-width: 768px) 100vw, 340px"
                 />
               </div>
-              <div>
-                <h3 className="text-xl font-bold text-cocoa mb-2">Bunny Flower Stand Printable</h3>
-                <p className="text-sm text-cocoa/70 leading-relaxed mb-4">
-                  A crisp bouquet basket, flowing ribbons, and scalloped canopy—wonderful for practicing symmetrical floral shading and fineliner accents.
-                </p>
-                <div className="flex flex-wrap items-center gap-3">
-                  <div className="min-w-[160px]">
-                    <DownloadButton imageUrl={coverImage} title="Cute Bunny Decorating a Flower Stand" format="WebP" />
-                  </div>
-                  <PrintColoringButton imageUrl={coverImage} title="Cute Bunny Decorating a Flower Stand" />
+              <h3 className="text-lg font-bold text-cocoa mb-1.5">Sample 1: Diamond Floral Mandala</h3>
+              <p className="text-sm text-cocoa/70 leading-relaxed mb-4 flex-1">
+                Symmetrical botanical flourishes radiating from a central lotus—work outward from the center with a 0.1 mm–0.3 mm archival pen to melt away tension.
+              </p>
+              <div className="flex flex-wrap items-center gap-2.5">
+                <div className="flex-1 min-w-[135px]">
+                  <DownloadButton imageUrl={coverImage} title="Diamond Floral Mandala Ink Tracing Sample" format="WebP" />
                 </div>
-                <p className="mt-4 text-xs text-cocoa/55">
-                  Also explore{" "}
-                  <Link prefetch={false} href="/coloring/tiny-deer-building-a-flower-ob" className="text-rose hover:underline">
-                    Tiny Deer Building a Flower Observatory
-                  </Link>{" "}
-                  and{" "}
-                  <Link prefetch={false} href="/blog/florist-flower-market-coloring-pages" className="text-rose hover:underline">
-                    Florist &amp; Flower Market Coloring Guide
-                  </Link>.
-                </p>
+                <PrintColoringButton imageUrl={coverImage} title="Diamond Floral Mandala Ink Tracing Sample" />
+              </div>
+            </div>
+
+            <div className="p-5 bg-white rounded-cozy border border-blush/20 shadow-card flex flex-col">
+              <div className="relative aspect-[4/5] bg-cream rounded-xl overflow-hidden border border-blush/20 mb-4">
+                <Image
+                  src={secondSampleImage}
+                  alt="Blooming Lotus Mandala free printable light-gray ink tracing sample page"
+                  fill
+                  className="object-contain"
+                  sizes="(max-width: 768px) 100vw, 340px"
+                />
+              </div>
+              <h3 className="text-lg font-bold text-cocoa mb-1.5">Sample 2: Blooming Lotus Mandala</h3>
+              <p className="text-sm text-cocoa/70 leading-relaxed mb-4 flex-1">
+                Layered repeating petals with balanced light-gray lines—try tracing in dark sepia ink before shading gently with Cottage Rose or Lavender &amp; Honey colored pencils.
+              </p>
+              <div className="flex flex-wrap items-center gap-2.5">
+                <div className="flex-1 min-w-[135px]">
+                  <DownloadButton imageUrl={secondSampleImage} title="Blooming Lotus Mandala Ink Tracing Sample" format="WebP" />
+                </div>
+                <PrintColoringButton imageUrl={secondSampleImage} title="Blooming Lotus Mandala Ink Tracing Sample" />
               </div>
             </div>
           </div>
+
+          <p className="mb-8 text-xs text-cocoa/55 text-center">
+            Also explore{" "}
+            <Link prefetch={false} href="/coloring/tiny-deer-building-a-flower-ob" className="text-rose hover:underline">
+              Tiny Deer Building a Flower Observatory
+            </Link>{" "}
+            and{" "}
+            <Link prefetch={false} href="/blog/florist-flower-market-coloring-pages" className="text-rose hover:underline">
+              Florist &amp; Flower Market Coloring Guide
+            </Link>.
+          </p>
 
           <AmazonBookPromo className="mb-10" bookKey="ink-tracing-florals" />
 

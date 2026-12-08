@@ -64,7 +64,7 @@ export const KDP_BOOKS: Record<string, KdpBookConfig> = {
     title: "Mindful Florals & Mandalas Ink Tracing Book",
     subtitle:
       "Bring the calm of botanical petals and balanced floral patterns offline with the full paperback edition—ready for fineliners, gel pens, and colored pencils.",
-    coverImage: "/images/coloring/19_Cute_bunny_decorating_a_flower.webp",
+    coverImage: "/images/kdp-samples/b0h6v4zhvs-floral-mandala-trace.webp",
     features: [
       "Intricate floral & mandala designs for mindful unwinding",
       "Single-sided printing for clean pen and pencil layering",
