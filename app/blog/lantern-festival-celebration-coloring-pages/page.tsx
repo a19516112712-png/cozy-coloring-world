@@ -113,7 +113,7 @@ export default function BlogPost() {
               If celebration pages inspire you, explore our <Link prefetch={false} href="/blog/fantasy-coloring-pages" className="text-rose hover:underline">fantasy coloring pages</Link> for more magical scenes, and our <Link prefetch={false} href="/blog/tiny-animal-coloring-pages" className="text-rose hover:underline">tiny animal coloring pages</Link> for miniature world adventures. For cozy night scenes, visit our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy coloring pages collection</Link>.
             </p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Discover your next celebration in our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 300+ free printable coloring pages</Link>.
+              Discover your next celebration in our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of curated free printable coloring pages</Link>.
             </p>
           </div>
 

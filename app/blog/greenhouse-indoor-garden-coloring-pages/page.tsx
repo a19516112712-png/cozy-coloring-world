@@ -108,7 +108,7 @@ export default function BlogPost() {
               If you love our greenhouse coloring pages, you will adore our <Link prefetch={false} href="/blog/garden-coloring-pages" className="text-rose hover:underline">garden coloring pages collection</Link> featuring outdoor flower gardens, and our <Link prefetch={false} href="/blog/cottagecore-coloring-pages" className="text-rose hover:underline">cottagecore coloring pages</Link> with charming countryside scenes. For more cozy botanical vibes, explore our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy coloring pages</Link> with reading nooks and warm interiors.
             </p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 300+ free printable coloring pages</Link> and discover your next favorite page. Every design is a free printable download — no strings attached.
+              Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of curated free printable coloring pages</Link> and discover your next favorite page. Every design is a free printable download — no strings attached.
             </p>
           </div>
 

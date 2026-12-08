@@ -113,7 +113,7 @@ export default function BlogPost() {
               If craft room pages spark your creativity, you will love our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy interior coloring pages</Link> featuring warm living spaces, and our <Link prefetch={false} href="/blog/cottagecore-coloring-pages" className="text-rose hover:underline">cottagecore coloring pages</Link> with charming domestic scenes. For more relaxing themes, explore our <Link prefetch={false} href="/blog/relaxing-coloring-pages" className="text-rose hover:underline">relaxing coloring pages collection</Link>.
             </p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Ready to color? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">full collection of 300+ free printable coloring pages</Link>. Every design is a free printable download.
+              Ready to color? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">full collection of curated free printable coloring pages</Link>. Every design is a free printable download.
             </p>
           </div>
 

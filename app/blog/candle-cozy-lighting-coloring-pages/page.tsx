@@ -108,7 +108,7 @@ export default function BlogPost() {
               If candlelight and cozy lighting warm your heart, you will love our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy interior coloring pages</Link> for more warm indoor scenes, and our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy coloring pages collection</Link>. For nighttime ambiance, explore our <Link prefetch={false} href="/blog/rainy-day-coloring-pages" className="text-rose hover:underline">rainy day coloring pages</Link>.
             </p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Discover all 300+ pages in our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete free printable coloring collection</Link>.
+              Discover all dozens of pages in our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete free printable coloring collection</Link>.
             </p>
           </div>
 

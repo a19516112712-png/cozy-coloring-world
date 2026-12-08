@@ -105,7 +105,7 @@ export default function BlogPost() {
             Love flowers? You will adore our <Link prefetch={false} href="/blog/garden-coloring-pages" className="text-rose hover:underline">garden coloring pages</Link> featuring outdoor flower gardens, and our <Link prefetch={false} href="/blog" className="text-rose hover:underline">spring garden collection</Link>. For more shop-themed pages, explore our <Link prefetch={false} href="/blog" className="text-rose hover:underline">cozy shop coloring pages</Link>.
             </p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">full collection of 300+ free printable coloring pages</Link> — every page is a free printable download.
+              Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">full collection of curated free printable coloring pages</Link> — every page is a free printable download.
             </p>
           </div>
 

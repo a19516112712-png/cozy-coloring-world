@@ -99,7 +99,7 @@ export default function BlogPost() {
                 { q: "What age are these best for?", a: "Our village pages span all difficulty levels. Simpler market and post office scenes are perfect for ages 4-8, while detailed village squares and train stations with many characters suit older children and adults." },
                 { q: "Can teachers use these for community helper lessons?", a: "Absolutely! Our post office, market day, and train station pages are excellent teaching tools for community helper units, economics lessons, and social studies activities in elementary classrooms." },
                 { q: "How do I print these for best results?", a: "Use standard letter or A4 paper for everyday coloring. For display-worthy results, print on smooth cardstock (65-80lb). Set your printer to 'high quality' and select 'borderless' if available for a full-page image." },
-                { q: "Are there more village-themed pages beyond these?", a: "Yes! Explore our broader tiny animal worlds collection with village cafes, bookshops, bakeries, and more. Our full collection has over 300 free coloring pages covering countless cozy themes." },
+                { q: "Are there more village-themed pages beyond these?", a: "Yes! Explore our broader tiny animal worlds collection with village cafes, bookshops, bakeries, and more. Our full collection has our curated library of free coloring pages covering countless cozy themes." },
               ].map((faq, i) => (
                 <details key={i} className="group bg-white rounded-xl border border-blush/20 shadow-card overflow-hidden">
                   <summary className="flex items-center justify-between p-4 cursor-pointer hover:bg-cream/50 transition-colors font-medium text-cocoa text-sm">
@@ -116,7 +116,7 @@ export default function BlogPost() {
               If village community scenes warm your heart, you will love our <Link prefetch={false} href="/blog/tiny-animal-coloring-pages" className="text-rose hover:underline">tiny animal coloring pages</Link> for more miniature world adventures, and our <Link prefetch={false} href="/blog/cute-animal-worlds" className="text-rose hover:underline">cute animal worlds collection</Link>. For cozy domestic scenes, explore our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy interior coloring pages</Link>.
             </p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Discover your next favorite page in our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 300+ free printable coloring pages</Link>.
+              Discover your next favorite page in our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of curated free printable coloring pages</Link>.
             </p>
           </div>
 

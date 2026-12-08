@@ -84,7 +84,7 @@ export default function BlogPost() {
 
           
           <h3 className="text-xl font-semibold text-cocoa mt-6 mb-2">How often do you add new puzzles?</h3>
-          <p className="text-cocoa/75 leading-relaxed mb-4">We add new word search puzzles and coloring pages regularly — often weekly! Our collection now includes over 2,000 word searches and 2,000+ coloring pages, with new themes added based on teacher requests, seasonal events, and educational trends. Bookmark our site or follow us on Pinterest to stay updated on new releases.</p>
+          <p className="text-cocoa/75 leading-relaxed mb-4">We add new word search puzzles and coloring pages regularly — often weekly! Our collection now includes over 2,000 word searches and curated coloring pages, with new themes added based on teacher requests, seasonal events, and educational trends. Bookmark our site or follow us on Pinterest to stay updated on new releases.</p>
         </div>
         <section className="mb-10">
           <h2 className="text-2xl font-bold text-cocoa mb-6">Related Word Searches</h2>

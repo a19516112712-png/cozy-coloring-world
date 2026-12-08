@@ -16,11 +16,11 @@
   },
   "state": {
     "pages": 80,
-    "blogs": 25,
+    "blogs": 30,
     "pins": 130,
     "pinterestDays": 13,
     "build": "passing",
-    "lastUpdated": "2026-11-29T04:02:00.000Z",
+    "lastUpdated": "2026-12-08T01:49:00.000Z",
     "wordSearch": 20
   },
   "paths": {
@@ -68,7 +68,7 @@
     "catalogBlogRecords": 196,
     "generatedBlogPages": 205,
     "generatedHtmlFiles": 4673,
-    "sitemapUrls": 157,
+    "sitemapUrls": 162,
     "titleReviewCandidates": 323,
     "wordSearchReviewCandidates": 2079,
     "productionDeployment": "deployed_to_main",

@@ -10,20 +10,20 @@ export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/blog-covers/cozy-coloring-pages.webp",
   imageWidth: 1200,
   imageHeight: 1500,
-  title: "Cozy Coloring Pages: 180+ Free Printable Warm and Comforting Scenes",
+  title: "Cozy Coloring Pages: Curated Free Printable Warm and Comforting Scenes",
   description: "The ultimate collection of cozy coloring pages! From reading nooks to rainy windows, find your perfect relaxing coloring page.",
   path: "/blog/cozy-coloring-pages",
 });
 
 export default function BlogPost() {
-  const title = "Cozy Coloring Pages: 180+ Free Printable Warm and Comforting Scenes";
+  const title = "Cozy Coloring Pages: Curated Free Printable Warm and Comforting Scenes";
   const date = "2026-06-12";
 
 
 const blogSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Cozy Coloring Pages: 180+ Free Printable Warm and Comforting Scenes",
+  "headline": "Cozy Coloring Pages: Curated Free Printable Warm and Comforting Scenes",
   "description": "The ultimate collection of cozy coloring pages! From reading nooks to rainy windows, find your perfect relaxing coloring page.",
   "url": "https://tinyanimalworlds.com/blog/cozy-coloring-pages",
   "datePublished": "2026-06-12",
@@ -47,7 +47,7 @@ const blogSchema = {
 const breadcrumbSchema = generateBreadcrumbSchema([
   { name: "Home", url: "https://tinyanimalworlds.com" },
   { name: "Blog", url: "https://tinyanimalworlds.com/blog" },
-  { name: "Cozy Coloring Pages: 180+ Free Printable Warm and Comforting Scenes", url: "https://tinyanimalworlds.com/blog/cozy-coloring-pages" }
+  { name: "Cozy Coloring Pages: Curated Free Printable Warm and Comforting Scenes", url: "https://tinyanimalworlds.com/blog/cozy-coloring-pages" }
 ]);
   return (<>
     <script

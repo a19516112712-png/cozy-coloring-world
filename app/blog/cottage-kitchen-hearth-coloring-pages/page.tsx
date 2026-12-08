@@ -113,7 +113,7 @@ export default function BlogPost() {
               If cottage kitchens warm your heart, you will love our <Link prefetch={false} href="/blog/bakery-coloring-pages" className="text-rose hover:underline">bakery coloring pages</Link> for more baking-themed fun, and our <Link prefetch={false} href="/blog/cottagecore-coloring-pages" className="text-rose hover:underline">cottagecore coloring pages</Link> for rural domestic scenes. For tea lovers, visit our <Link prefetch={false} href="/blog/tea-party-coloring-pages" className="text-rose hover:underline">tea party coloring pages</Link>.
             </p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Explore our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 300+ free printable coloring pages</Link>.
+              Explore our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of curated free printable coloring pages</Link>.
             </p>
           </div>
 

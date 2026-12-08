@@ -108,7 +108,7 @@ export default function BlogPost() {
               If harvest season inspires you, explore our <Link prefetch={false} href="/blog/garden-coloring-pages" className="text-rose hover:underline">garden coloring pages</Link> for more growing-themed scenes, and our <Link prefetch={false} href="/blog/cottagecore-coloring-pages" className="text-rose hover:underline">cottagecore coloring pages</Link> for rural countryside charm. For autumn vibes, visit our <Link prefetch={false} href="/blog/autumn-fall-coloring-pages" className="text-rose hover:underline">autumn and fall coloring collection</Link>.
             </p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Discover hundreds more in our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">full collection of 300+ free printable coloring pages</Link>.
+              Discover hundreds more in our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">full collection of curated free printable coloring pages</Link>.
             </p>
           </div>
 

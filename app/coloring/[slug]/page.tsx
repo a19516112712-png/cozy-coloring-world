@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
 import DownloadButton from "@/components/DownloadButton";
+import PrintColoringButton from "@/components/PrintColoringButton";
 import PinterestSaveButton from "@/components/PinterestSaveButton";
 import AdBanner from "@/components/AdBanner";
 import AmazonBookPromo from "@/components/AmazonBookPromo";
@@ -268,12 +269,23 @@ export default async function ColoringDetailPage({ params }: Props) {
             </div>
 
             {/* Action Buttons */}
-            <div className="flex flex-wrap gap-3 mb-8">
-              {available ? <DownloadButton imageUrl={page.imageUrl} title={page.title} format={format} /> : <p role="status" className="rounded-xl bg-cream p-4 text-cocoa">Printable artwork is currently unavailable. This preview is a placeholder title card.</p>}
-              <PinterestSaveButton
-                imageUrl={page.imageUrl}
-                description={`Free printable ${page.title} coloring page. ${page.description}. Download this cute image from Tiny Animal Worlds!`}
-              />
+            <div className="flex flex-wrap items-center gap-3 mb-8">
+              {available ? (
+                <>
+                  <div className="min-w-[180px] flex-1 sm:flex-none">
+                    <DownloadButton imageUrl={page.imageUrl} title={page.title} format={format} />
+                  </div>
+                  <PrintColoringButton imageUrl={page.imageUrl} title={page.title} />
+                </>
+              ) : (
+                <p role="status" className="rounded-xl bg-cream p-4 text-cocoa">Printable artwork is currently unavailable. This preview is a placeholder title card.</p>
+              )}
+              <div className="mt-4">
+                <PinterestSaveButton
+                  imageUrl={page.imageUrl}
+                  description={`Free printable ${page.title} coloring page. ${page.description}. Print or download free at Tiny Animal Worlds!`}
+                />
+              </div>
             </div>
 
             {/* Scene-Specific Color Palette & Shading Guide */}

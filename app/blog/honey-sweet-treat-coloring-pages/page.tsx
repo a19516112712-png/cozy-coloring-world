@@ -105,7 +105,7 @@ export default function BlogPost() {
               If sweet shops delight you, explore our <Link prefetch={false} href="/blog/bakery-coloring-pages" className="text-rose hover:underline">bakery coloring pages</Link> for more food-filled fun, and our <Link prefetch={false} href="/blog/coffee-shop-coloring-pages" className="text-rose hover:underline">coffee shop coloring pages</Link> for cozy cafe scenes. For adorable bear content, visit our <Link prefetch={false} href="/blog/cute-bear-coloring-pages" className="text-rose hover:underline">cute bear coloring pages</Link>.
             </p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">full collection of 300+ free printable coloring pages</Link>.
+              Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">full collection of curated free printable coloring pages</Link>.
             </p>
           </div>
 

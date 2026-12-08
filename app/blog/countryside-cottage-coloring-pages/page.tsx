@@ -113,7 +113,7 @@ export default function BlogPost() {
               If countryside cottages capture your heart, explore our <Link prefetch={false} href="/blog/cottagecore-coloring-pages" className="text-rose hover:underline">cottagecore coloring pages</Link> for more rural charm, and our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy coloring pages</Link> for warm interior scenes. For winter lovers, try our <Link prefetch={false} href="/blog/rainy-day-coloring-pages" className="text-rose hover:underline">rainy day coloring collection</Link>.
             </p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Browse all 300+ free pages in our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete coloring collection</Link>.
+              Browse all curated free pages in our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete coloring collection</Link>.
             </p>
           </div>
 
