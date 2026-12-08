@@ -19,7 +19,7 @@ const allBlogPosts: BlogPost[] = [
     description: "A practical studio guide to coloring botanical and garden pages with alcohol markers—covering paper weight tests, streak-free blending, nib control, and free printable practice sheets.",
     date: "2026-12-08",
     category: "Coloring Techniques",
-    coverImage: "/images/coloring/11_Tiny_deer_organizing_a_butterf.webp",
+    coverImage: "/images/kdp-samples/b0hb4xtqw1-botanical-bouquet.webp",
     readTime: "7 min read",
   },
   {

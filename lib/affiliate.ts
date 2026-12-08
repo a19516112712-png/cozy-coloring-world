@@ -33,7 +33,7 @@ export const KDP_BOOKS: Record<string, KdpBookConfig> = {
     title: "Alcohol Marker Botanicals Coloring Book",
     subtitle:
       "Enjoyed this free botanical practice sheet? Explore the full paperback edition designed with clean bold outlines and single-sided pages for smooth alcohol marker blending.",
-    coverImage: "/images/coloring/11_Tiny_deer_organizing_a_butterf.webp",
+    coverImage: "/images/kdp-samples/b0hb4xtqw1-botanical-bouquet.webp",
     features: [
       "Single-sided pages to help reduce bleed-through",
       "Clean, bold botanical outlines built for alcohol markers",

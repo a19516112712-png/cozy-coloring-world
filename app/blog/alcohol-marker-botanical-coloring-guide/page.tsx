@@ -13,7 +13,8 @@ const slug = "alcohol-marker-botanical-coloring-guide";
 const path = `/blog/${slug}`;
 const title = "Alcohol Marker Coloring Guide for Botanicals & Gardens: Blending, Paper & Bleed Control";
 const description = "A practical studio guide to coloring botanical and garden pages with alcohol markers—covering paper weight tests, streak-free blending, nib control, and free printable practice sheets.";
-const coverImage = "/images/coloring/11_Tiny_deer_organizing_a_butterf.webp";
+const coverImage = "/images/kdp-samples/b0hb4xtqw1-botanical-bouquet.webp";
+const secondSampleImage = "/images/kdp-samples/b0hb4xtqw1-lotus-bloom.webp";
 
 export const metadata: Metadata = generatePageMetadata({
   title,
@@ -143,47 +144,65 @@ export default function AlcoholMarkerBotanicalGuide() {
               <li><strong>Re-blend while damp:</strong> Return with the midtone over the shadow edge, then pass the lightest marker over the transition zone to soften any visible step.</li>
             </ol>
 
-            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">4. Free Printable Botanical Practice Sheet</h2>
+            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">4. Free Printable Botanical Sample Sheets</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Practice three-tone leaf and flower blending on this curated garden scene from our library. Use the <strong>Print Full Page</strong> button below to send a clean portrait layout straight to your printer on 80 lb+ smooth cardstock, or save the full-resolution file to print later.
+              Practice three-tone petal and leaf blending on these two real sample sheets from our <em>Alcohol Marker Coloring Book for Adults: Bold Botanical Florals</em> edition. Use the <strong>Print Full Page</strong> button below to send a crisp portrait sheet straight to your printer on 80 lb+ smooth cardstock, or save the full-resolution image for later.
             </p>
           </div>
 
-          <div className="my-8 p-6 bg-white rounded-cozy border border-blush/20 shadow-card">
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 items-center">
-              <div className="relative aspect-[4/5] bg-cream rounded-xl overflow-hidden border border-blush/20">
+          <div className="my-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="p-5 bg-white rounded-cozy border border-blush/20 shadow-card flex flex-col">
+              <div className="relative aspect-[4/5] bg-cream rounded-xl overflow-hidden border border-blush/20 mb-4">
                 <Image
                   src={coverImage}
-                  alt="Tiny Deer Organizing a Butterfly Garden free printable coloring page for alcohol marker practice"
+                  alt="Bold Botanical Rose and Lily Bouquet free printable sample coloring page for alcohol markers"
                   fill
                   className="object-contain"
-                  sizes="(max-width: 640px) 100vw, 340px"
+                  sizes="(max-width: 768px) 100vw, 340px"
                 />
               </div>
-              <div>
-                <h3 className="text-xl font-bold text-cocoa mb-2">Butterfly Garden Practice Page</h3>
-                <p className="text-sm text-cocoa/70 leading-relaxed mb-4">
-                  Features broad botanical petals, layered woodland foliage, and clean outlines ideal for testing sage, rose, and buttercup alcohol marker gradients.
-                </p>
-                <div className="flex flex-wrap items-center gap-3">
-                  <div className="min-w-[160px]">
-                    <DownloadButton imageUrl={coverImage} title="Tiny Deer Organizing a Butterfly Garden" format="WebP" />
-                  </div>
-                  <PrintColoringButton imageUrl={coverImage} title="Tiny Deer Organizing a Butterfly Garden" />
+              <h3 className="text-lg font-bold text-cocoa mb-1.5">Sample 1: Botanical Rose &amp; Lily Bouquet</h3>
+              <p className="text-sm text-cocoa/70 leading-relaxed mb-4 flex-1">
+                Layered rose petals, wide monstera leaves, and fern fronds designed for testing three-tone sage, blush, and sunlit yellow blends.
+              </p>
+              <div className="flex flex-wrap items-center gap-2.5">
+                <div className="flex-1 min-w-[135px]">
+                  <DownloadButton imageUrl={coverImage} title="Botanical Rose and Lily Bouquet Sample" format="WebP" />
                 </div>
-                <p className="mt-4 text-xs text-cocoa/55">
-                  Want another botanical scene? Try{" "}
-                  <Link prefetch={false} href="/coloring/19-cute-bunny-decorating-a-flower" className="text-rose hover:underline">
-                    Cute Bunny Decorating a Flower Stand
-                  </Link>{" "}
-                  or browse all{" "}
-                  <Link prefetch={false} href="/category/garden-coloring" className="text-rose hover:underline">
-                    Garden Coloring Pages
-                  </Link>.
-                </p>
+                <PrintColoringButton imageUrl={coverImage} title="Botanical Rose and Lily Bouquet Sample" />
+              </div>
+            </div>
+
+            <div className="p-5 bg-white rounded-cozy border border-blush/20 shadow-card flex flex-col">
+              <div className="relative aspect-[4/5] bg-cream rounded-xl overflow-hidden border border-blush/20 mb-4">
+                <Image
+                  src={secondSampleImage}
+                  alt="Bold Lotus Bloom and Lily Pads free printable sample coloring page for alcohol markers"
+                  fill
+                  className="object-contain"
+                  sizes="(max-width: 768px) 100vw, 340px"
+                />
+              </div>
+              <h3 className="text-lg font-bold text-cocoa mb-1.5">Sample 2: Bold Lotus &amp; Lily Pads</h3>
+              <p className="text-sm text-cocoa/70 leading-relaxed mb-4 flex-1">
+                Spacious, clean lotus petals and floating pads with generous open areas—ideal for smooth beginner-friendly alcohol marker gradients.
+              </p>
+              <div className="flex flex-wrap items-center gap-2.5">
+                <div className="flex-1 min-w-[135px]">
+                  <DownloadButton imageUrl={secondSampleImage} title="Bold Lotus and Lily Pads Sample" format="WebP" />
+                </div>
+                <PrintColoringButton imageUrl={secondSampleImage} title="Bold Lotus and Lily Pads Sample" />
               </div>
             </div>
           </div>
+
+          <p className="mb-8 text-xs text-cocoa/55 text-center">
+            Looking for more floral &amp; garden scenes? Browse our{" "}
+            <Link prefetch={false} href="/category/garden-coloring" className="text-rose hover:underline">
+              Free Garden Coloring Pages
+            </Link>{" "}
+            collection.
+          </p>
 
           <div className="prose prose-cocoa max-w-none mb-10">
             <h2 className="text-2xl font-bold text-cocoa mt-8 mb-4">5. Finishing Touches With Colored Pencils &amp; Gel Pens</h2>
