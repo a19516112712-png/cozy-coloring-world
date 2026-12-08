@@ -28,7 +28,7 @@ const allBlogPosts: BlogPost[] = [
     description: "Learn how to use archival fineliners for relaxing ink tracing and line-art coloring—covering nib sizes from 0.05 mm to 0.8 mm, paper smoothness, and free water-themed practice sheets.",
     date: "2026-12-08",
     category: "Coloring Techniques",
-    coverImage: "/images/coloring/18_duck_enjoying_rainy_pond_day.webp",
+    coverImage: "/images/kdp-samples/b0h9dn6xhk-sea-turtle-trace.webp",
     readTime: "7 min read",
   },
   {

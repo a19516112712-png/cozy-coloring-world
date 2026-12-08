@@ -13,7 +13,8 @@ const slug = "ink-tracing-coloring-guide-ocean-nature";
 const path = `/blog/${slug}`;
 const title = "Ink Tracing & Fineliner Coloring Guide: Calming Water, Pond & Nature Scenes";
 const description = "Learn how to use archival fineliners for relaxing ink tracing and line-art coloring—covering nib sizes from 0.05 mm to 0.8 mm, paper smoothness, and free water-themed practice sheets.";
-const coverImage = "/images/coloring/18_duck_enjoying_rainy_pond_day.webp";
+const coverImage = "/images/kdp-samples/b0h9dn6xhk-sea-turtle-trace.webp";
+const secondSampleImage = "/images/kdp-samples/b0h9dn6xhk-seashell-medallion-trace.webp";
 
 export const metadata: Metadata = generatePageMetadata({
   title,
@@ -134,47 +135,68 @@ export default function InkTracingNatureGuide() {
               <li><strong>Gentle stippling for mist and spray:</strong> Hold a 0.2 mm pen nearly vertical and tap light dots along rainy splashes or shoreline foam for an airy vintage-etching effect.</li>
             </ol>
 
-            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">4. Free Printable Water &amp; Nature Practice Sheet</h2>
+            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">4. Free Printable Ocean Ink Tracing Sample Sheets</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Print this peaceful rainy-pond scene in light grayscale to practice fineliner tracing, or print at full contrast to add pen-and-ink ripple textures before coloring.
+              Try real light-gray ink tracing at home with these two sample sheets straight from our <em>Ink Tracing Ocean Coloring Book for Adults</em> edition. Print at 100% scale on smooth 32 lb paper—the soft gray marine guidelines are already calibrated so your 0.1 mm–0.5 mm archival fineliner strokes stand out cleanly.
             </p>
           </div>
 
-          <div className="my-8 p-6 bg-white rounded-cozy border border-blush/20 shadow-card">
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 items-center">
-              <div className="relative aspect-[4/5] bg-cream rounded-xl overflow-hidden border border-blush/20">
+          <div className="my-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="p-5 bg-white rounded-cozy border border-blush/20 shadow-card flex flex-col">
+              <div className="relative aspect-[4/5] bg-cream rounded-xl overflow-hidden border border-blush/20 mb-4">
                 <Image
                   src={coverImage}
-                  alt="Duck Enjoying Rainy Pond Day free printable coloring and ink tracing practice page"
+                  alt="Ocean Sea Turtle and Kelp free printable light-gray ink tracing sample page"
                   fill
                   className="object-contain"
-                  sizes="(max-width: 640px) 100vw, 340px"
+                  sizes="(max-width: 768px) 100vw, 340px"
                 />
               </div>
-              <div>
-                <h3 className="text-xl font-bold text-cocoa mb-2">Rainy Pond Tracing &amp; Coloring Sheet</h3>
-                <p className="text-sm text-cocoa/70 leading-relaxed mb-4">
-                  Clean water ripples, shoreline foliage, and bold character contours make this sheet a relaxing companion for 0.1 mm–0.5 mm archival fineliners.
-                </p>
-                <div className="flex flex-wrap items-center gap-3">
-                  <div className="min-w-[160px]">
-                    <DownloadButton imageUrl={coverImage} title="Duck Enjoying Rainy Pond Day" format="WebP" />
-                  </div>
-                  <PrintColoringButton imageUrl={coverImage} title="Duck Enjoying Rainy Pond Day" />
+              <h3 className="text-lg font-bold text-cocoa mb-1.5">Sample 1: Sea Turtle &amp; Flowing Kelp</h3>
+              <p className="text-sm text-cocoa/70 leading-relaxed mb-4 flex-1">
+                Intricate shell medallions, swirling water currents, and swaying kelp fronds—ready to trace with 0.1 mm and 0.3 mm waterproof fineliners.
+              </p>
+              <div className="flex flex-wrap items-center gap-2.5">
+                <div className="flex-1 min-w-[135px]">
+                  <DownloadButton imageUrl={coverImage} title="Ocean Sea Turtle Ink Tracing Sample" format="WebP" />
                 </div>
-                <p className="mt-4 text-xs text-cocoa/55">
-                  More calming water scenes:{" "}
-                  <Link prefetch={false} href="/coloring/baby-otter-maintaining-a-float" className="text-rose hover:underline">
-                    Baby Otter Maintaining a Floating Dock
-                  </Link>{" "}
-                  and{" "}
-                  <Link prefetch={false} href="/coloring/duck-feeding-fish" className="text-rose hover:underline">
-                    Duck Feeding Fish
-                  </Link>.
-                </p>
+                <PrintColoringButton imageUrl={coverImage} title="Ocean Sea Turtle Ink Tracing Sample" />
+              </div>
+            </div>
+
+            <div className="p-5 bg-white rounded-cozy border border-blush/20 shadow-card flex flex-col">
+              <div className="relative aspect-[4/5] bg-cream rounded-xl overflow-hidden border border-blush/20 mb-4">
+                <Image
+                  src={secondSampleImage}
+                  alt="Seashell and Coral Reef Medallion free printable light-gray ink tracing sample page"
+                  fill
+                  className="object-contain"
+                  sizes="(max-width: 768px) 100vw, 340px"
+                />
+              </div>
+              <h3 className="text-lg font-bold text-cocoa mb-1.5">Sample 2: Seashell &amp; Coral Medallion</h3>
+              <p className="text-sm text-cocoa/70 leading-relaxed mb-4 flex-1">
+                Symmetrical scallop shell framed by starfish and sea plants—a deeply calming 20-minute evening tracing ritual with zero color-choice pressure.
+              </p>
+              <div className="flex flex-wrap items-center gap-2.5">
+                <div className="flex-1 min-w-[135px]">
+                  <DownloadButton imageUrl={secondSampleImage} title="Seashell Coral Medallion Ink Tracing Sample" format="WebP" />
+                </div>
+                <PrintColoringButton imageUrl={secondSampleImage} title="Seashell Coral Medallion Ink Tracing Sample" />
               </div>
             </div>
           </div>
+
+          <p className="mb-8 text-xs text-cocoa/55 text-center">
+            More calming water scenes:{" "}
+            <Link prefetch={false} href="/coloring/baby-otter-maintaining-a-float" className="text-rose hover:underline">
+              Baby Otter Maintaining a Floating Dock
+            </Link>{" "}
+            and{" "}
+            <Link prefetch={false} href="/coloring/duck-feeding-fish" className="text-rose hover:underline">
+              Duck Feeding Fish
+            </Link>.
+          </p>
 
           <AmazonBookPromo className="mb-10" bookKey="ink-tracing-ocean" />
 

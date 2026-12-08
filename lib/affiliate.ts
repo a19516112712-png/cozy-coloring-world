@@ -48,7 +48,7 @@ export const KDP_BOOKS: Record<string, KdpBookConfig> = {
     title: "Ink Tracing Ocean & Water Scenes Coloring Book",
     subtitle:
       "Loved practicing calming fineliner strokes on water and nature motifs? Get the full paperback collection crafted for peaceful evening ink tracing and line-art relaxation.",
-    coverImage: "/images/coloring/18_duck_enjoying_rainy_pond_day.webp",
+    coverImage: "/images/kdp-samples/b0h9dn6xhk-sea-turtle-trace.webp",
     features: [
       "Calming ocean & water-inspired tracing compositions",
       "Single-sided sheets ready for archival fineliners",
