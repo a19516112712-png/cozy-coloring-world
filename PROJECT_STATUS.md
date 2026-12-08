@@ -1,14 +1,14 @@
 # PROJECT STATUS
 
-更新日期：2026-12-08（Asia/Shanghai）。已完成站内细节精修、一键满页打印升级、5 篇高原创成人技法专题指南与 **5 本 KDP 爆款书 4 站点（US/UK/CA/AU）精准推书卡片**，并上线首批 **25 张 2:3（1000×1500 px）Pinterest 导流竖图 + 批量排期表（`pinterest/kdp-launch-25.csv`）**，已部署至 Cloudflare Pages 生产环境。
+更新日期：2026-12-08（Asia/Shanghai）。已完成站内细节精修、一键满页打印升级、**5 本店铺 A 核心 KDP 爆款书的 100% 真实内页免费样张（共 10 张）+ 4 站点（US/UK/CA/AU）精准推书卡片**，完成 `https://www.pinterest.com/fy7766/` 官网认证（Claim Website）、品牌主页优化、6 个核心画板搭建，以及 **25 张真内页 2:3 竖图 + 3 条免弹窗 Auto-publish RSS 自动发图源** 部署至 Cloudflare Pages 生产环境。
 
 | 实测指标 | 数量 |
 |---|---:|
 | `sitemap.xml` 精品 URL 总数（0 重复、0 `noindex`） | 162 |
 | 可索引精选涂色页（80 页全人工核图去截断、专属色板、一键打印） | 80 |
 | 可索引精选深度博客（原 25 篇统一口径 + 新增 5 篇 KDP 成人技法专题长文） | 30 |
-| 5 篇技法专题精准匹配 KDP 实体书 ASIN（US/UK/CA/AU 4 站点直链） | 5 |
-| 首批 KDP 导流 Pinterest 2:3 竖图 + 批量上传 CSV（`public/pinterest/kdp-launch-25/`） | 25 |
+| 店铺 A 主力书真内页专题闭环（`B0HB4XTQW1` / `B0H9DN6XHK` / `B0H6V4ZHVS` / `B0H87JXZMD` / `B0HF5DDTXB`，每篇 2 张真内页样张 + 4 站点购买按钮） | 5 |
+| 真内页 2:3 Pinterest 竖图（每本主力书 5 张）+ 3 条自动发布 RSS 源（`public/pinterest/rss/`） | 25 |
 | 可索引精选动物字谜（100% 唯一词表、内置 98 词自然科普词汇表） | 20 |
 | 扩展实用 FAQ 指南（400+ 词打印/纸张/授权说明，零广告） | 3 |
 | 历史已删博客 301 重定向（消除 GSC 404） | 64 |

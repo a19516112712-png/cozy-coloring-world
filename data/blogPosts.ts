@@ -55,7 +55,7 @@ const allBlogPosts: BlogPost[] = [
     description: "Master lifelike woodland fox coloring with layered colored-pencil fur strokes, autumn forest lighting, ear and tail shading recipes, and free printable fox coloring pages.",
     date: "2026-12-08",
     category: "Coloring Techniques",
-    coverImage: "/images/coloring/32_Cute_fox_exploring_an_abandone.webp",
+    coverImage: "/images/kdp-samples/b0hf5ddtxb-fox-floral-portrait.webp",
     readTime: "7 min read",
   },
   {

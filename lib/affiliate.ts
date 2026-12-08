@@ -95,7 +95,7 @@ export const KDP_BOOKS: Record<string, KdpBookConfig> = {
     title: "Woodland Fox Cozy Coloring Book",
     subtitle:
       "If you loved layering warm russet and golden ochre tones on this fox scene, explore the complete paperback edition filled with charming woodland fox adventures.",
-    coverImage: "/images/coloring/32_Cute_fox_exploring_an_abandone.webp",
+    coverImage: "/images/kdp-samples/b0hf5ddtxb-fox-floral-portrait.webp",
     features: [
       "Charming woodland fox & forest cottage illustrations",
       "Single-sided pages ideal for colored-pencil fur layering",

@@ -13,7 +13,8 @@ const slug = "woodland-fox-coloring-guide-fur-shading-palettes";
 const path = `/blog/${slug}`;
 const title = "Woodland Fox Coloring Guide: Realistic Fur Shading, Autumn Palettes & Free Printables";
 const description = "Master lifelike woodland fox coloring with layered colored-pencil fur strokes, autumn forest lighting, ear and tail shading recipes, and free printable fox coloring pages.";
-const coverImage = "/images/coloring/32_Cute_fox_exploring_an_abandone.webp";
+const coverImage = "/images/kdp-samples/b0hf5ddtxb-fox-floral-portrait.webp";
+const secondSampleImage = "/images/kdp-samples/b0hf5ddtxb-fox-tree-hollow.webp";
 
 export const metadata: Metadata = generatePageMetadata({
   title,
@@ -105,9 +106,9 @@ export default function WoodlandFoxColoringGuide() {
               Because russet orange sits opposite blue and blue-green on the color wheel, placing a warm fox against <strong>mossy pine greens, slate-blue cottage roofs, or misty twilight skies</strong> makes the focal character stand out effortlessly. If you prefer an autumn palette, keep background leaves slightly lighter and more golden-yellow so the richer burnt-sienna coat stays the centerpiece.
             </p>
 
-            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">4. Free Printable Woodland Fox Practice Page</h2>
+            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">4. Free Printable Woodland Fox Sample Sheets</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Download or print this detailed woodland fox cottage scene on 32 lb smooth paper to try the four-pencil fur recipe above—and pair it with our{" "}
+              Download or print these two real sample sheets straight from our <em>Fox Coloring Book for Adults: Beautiful Forest Wildlife Art Pages</em> edition on 32 lb smooth paper to try the four-pencil fur recipe above—and pair them with our{" "}
               <Link prefetch={false} href="/word-search/fox-habitats-word-search" className="text-rose hover:underline">
                 Fox Habitats Word Search &amp; Nature Glossary
               </Link>{" "}
@@ -115,41 +116,62 @@ export default function WoodlandFoxColoringGuide() {
             </p>
           </div>
 
-          <div className="my-8 p-6 bg-white rounded-cozy border border-blush/20 shadow-card">
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 items-center">
-              <div className="relative aspect-[4/5] bg-cream rounded-xl overflow-hidden border border-blush/20">
+          <div className="my-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="p-5 bg-white rounded-cozy border border-blush/20 shadow-card flex flex-col">
+              <div className="relative aspect-[4/5] bg-cream rounded-xl overflow-hidden border border-blush/20 mb-4">
                 <Image
                   src={coverImage}
-                  alt="Cute Fox Exploring an Abandoned Cottage free printable woodland fox coloring page"
+                  alt="Woodland Fox Floral Portrait free printable adult coloring sample page"
                   fill
                   className="object-contain"
-                  sizes="(max-width: 640px) 100vw, 340px"
+                  sizes="(max-width: 768px) 100vw, 340px"
                 />
               </div>
-              <div>
-                <h3 className="text-xl font-bold text-cocoa mb-2">Woodland Fox &amp; Cottage Sheet</h3>
-                <p className="text-sm text-cocoa/70 leading-relaxed mb-4">
-                  Rich woodland textures—stone cottage walls, creeping ivy, and a curious fox—ideal for colored-pencil fur layering and warm autumn contrast.
-                </p>
-                <div className="flex flex-wrap items-center gap-3">
-                  <div className="min-w-[160px]">
-                    <DownloadButton imageUrl={coverImage} title="Cute Fox Exploring an Abandoned Cottage" format="WebP" />
-                  </div>
-                  <PrintColoringButton imageUrl={coverImage} title="Cute Fox Exploring an Abandoned Cottage" />
+              <h3 className="text-lg font-bold text-cocoa mb-1.5">Sample 1: Botanical Fox Portrait</h3>
+              <p className="text-sm text-cocoa/70 leading-relaxed mb-4 flex-1">
+                A regal woodland fox framed in roses and autumn leaves—ideal for testing directional fur strokes from cream muzzle to burnt-sienna coat.
+              </p>
+              <div className="flex flex-wrap items-center gap-2.5">
+                <div className="flex-1 min-w-[135px]">
+                  <DownloadButton imageUrl={coverImage} title="Botanical Woodland Fox Portrait Sample" format="WebP" />
                 </div>
-                <p className="mt-4 text-xs text-cocoa/55">
-                  Explore more woodland favorites in{" "}
-                  <Link prefetch={false} href="/category/cottagecore-coloring" className="text-rose hover:underline">
-                    Cottagecore Coloring Pages
-                  </Link>{" "}
-                  and{" "}
-                  <Link prefetch={false} href="/category/cute-animals" className="text-rose hover:underline">
-                    Cute Animal Coloring Pages
-                  </Link>.
-                </p>
+                <PrintColoringButton imageUrl={coverImage} title="Botanical Woodland Fox Portrait Sample" />
+              </div>
+            </div>
+
+            <div className="p-5 bg-white rounded-cozy border border-blush/20 shadow-card flex flex-col">
+              <div className="relative aspect-[4/5] bg-cream rounded-xl overflow-hidden border border-blush/20 mb-4">
+                <Image
+                  src={secondSampleImage}
+                  alt="Sleeping Fox in Cozy Tree Hollow free printable woodland coloring sample page"
+                  fill
+                  className="object-contain"
+                  sizes="(max-width: 768px) 100vw, 340px"
+                />
+              </div>
+              <h3 className="text-lg font-bold text-cocoa mb-1.5">Sample 2: Sleeping Fox in Tree Hollow</h3>
+              <p className="text-sm text-cocoa/70 leading-relaxed mb-4 flex-1">
+                A peaceful curled-up fox nestled inside a mossy tree trunk with woodland mushrooms—wonderful for warm-vs-cool forest shading contrast.
+              </p>
+              <div className="flex flex-wrap items-center gap-2.5">
+                <div className="flex-1 min-w-[135px]">
+                  <DownloadButton imageUrl={secondSampleImage} title="Sleeping Fox Tree Hollow Sample" format="WebP" />
+                </div>
+                <PrintColoringButton imageUrl={secondSampleImage} title="Sleeping Fox Tree Hollow Sample" />
               </div>
             </div>
           </div>
+
+          <p className="mb-8 text-xs text-cocoa/55 text-center">
+            Explore more woodland favorites in{" "}
+            <Link prefetch={false} href="/category/cottagecore-coloring" className="text-rose hover:underline">
+              Cottagecore Coloring Pages
+            </Link>{" "}
+            and{" "}
+            <Link prefetch={false} href="/category/cute-animals" className="text-rose hover:underline">
+              Cute Animal Coloring Pages
+            </Link>.
+          </p>
 
           <AmazonBookPromo className="mb-10" bookKey="woodland-fox" />
 
