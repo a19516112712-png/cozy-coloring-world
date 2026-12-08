@@ -19,7 +19,7 @@ const orgSchema = {
   email: "hello@tinyanimalworlds.com",
   foundingDate: "2025",
   sameAs: [
-    "https://www.pinterest.com/tinyanimalworlds",
+    "https://www.pinterest.com/fy7766/",
   ],
 };
 
@@ -138,7 +138,7 @@ export default function AboutPage() {
               <Link prefetch={false} href="/contact" className="inline-flex items-center px-6 py-3 bg-rose text-white rounded-full font-semibold hover:bg-rose/90 transition-colors">
                 📧 Contact Us
               </Link>
-              <a href="https://www.pinterest.com/tinyanimalworlds" target="_blank" rel="noopener noreferrer" className="inline-flex items-center px-6 py-3 bg-red-600 text-white rounded-full font-semibold hover:bg-red-700 transition-colors">
+              <a href="https://www.pinterest.com/fy7766/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center px-6 py-3 bg-red-600 text-white rounded-full font-semibold hover:bg-red-700 transition-colors">
                 📌 Follow on Pinterest
               </a>
             </div>

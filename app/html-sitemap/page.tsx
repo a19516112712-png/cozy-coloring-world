@@ -44,7 +44,7 @@ export default function HtmlSitemapPage() {
               { label: "🏷️ Categories", href: "/categories" },
               { label: "📚 Collections", href: "/collections" },
               { label: "📝 Blog", href: "/blog" },
-              { label: "📌 Pinterest", href: "https://www.pinterest.com/tinyanimalworlds" },
+              { label: "📌 Pinterest", href: "https://www.pinterest.com/fy7766/" },
               { label: "ℹ️ About", href: "/about" },
               { label: "📧 Contact", href: "/contact" },
               { label: "🔒 Privacy", href: "/privacy-policy" },

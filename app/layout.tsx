@@ -18,6 +18,7 @@ export default function RootLayout({
     <html lang="en">
       <head>
         <meta name="google-adsense-account" content="ca-pub-6710458178434465" />
+        <meta name="p:domain_verify" content="d571f81db2625d187c5078fcf83ad1c4" />
         <link rel="icon" href="/favicon.ico" sizes="any" />
         <link rel="apple-touch-icon" href="/favicon.ico" />
       </head>
@@ -33,7 +34,7 @@ export default function RootLayout({
               "url": SITE_URL,
               "logo": `${SITE_URL}/apple-touch-icon.webp`,
               "sameAs": [
-                "https://www.pinterest.com/tinyanimalworlds"
+                "https://www.pinterest.com/fy7766/"
               ]
             })
           }}

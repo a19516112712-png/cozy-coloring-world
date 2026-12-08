@@ -355,7 +355,7 @@ export default function HomePage() {
             <span>📌</span> Browse Pinterest Pins
           </Link>
           <a
-            href="https://www.pinterest.com/tinyanimalworlds"
+            href="https://www.pinterest.com/fy7766/"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-5 py-2.5 bg-white border-2 border-[#e60023] text-[#e60023] rounded-full text-sm font-semibold hover:bg-red-50 transition-colors"
@@ -513,7 +513,7 @@ export default function HomePage() {
               <li><Link prefetch={false} href="/educational-purpose" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Educational Purpose</Link></li>
               <li><Link prefetch={false} href="/how-we-create-content" className="text-xs text-cocoa/60 hover:text-rose transition-colors">How We Create Content</Link></li>
               <li><Link prefetch={false} href="/contact" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Contact</Link></li>
-              <li><a href="https://www.pinterest.com/tinyanimalworlds" target="_blank" rel="noopener noreferrer" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Pinterest ↗</a></li>
+              <li><a href="https://www.pinterest.com/fy7766/" target="_blank" rel="noopener noreferrer" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Pinterest ↗</a></li>
             </ul>
           </div>
         </div>

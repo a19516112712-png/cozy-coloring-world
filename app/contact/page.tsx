@@ -42,7 +42,7 @@ export default function ContactPage() {
             <div className="text-2xl mb-2">📌</div>
             <h3 className="font-semibold text-cocoa mb-1">Pinterest</h3>
             <p className="text-sm text-cocoa/70 mb-2">Follow us for new coloring pages and inspiration:</p>
-            <a href="https://www.pinterest.com/tinyanimalworlds" target="_blank" rel="noopener noreferrer" className="text-rose hover:underline font-medium">
+            <a href="https://www.pinterest.com/fy7766/" target="_blank" rel="noopener noreferrer" className="text-rose hover:underline font-medium">
               @tinyanimalworlds
             </a>
           </div>

@@ -24,7 +24,7 @@ export default function Newsletter({ className }: { className?: string }) {
             Browse All Themes
           </Link>
           <a
-            href="https://www.pinterest.com/tinyanimalworlds"
+            href="https://www.pinterest.com/fy7766/"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-pill bg-white text-cocoa text-sm font-semibold border border-blush/50 hover:border-rose hover:text-rose transition-all"
