@@ -1,0 +1,267 @@
+{
+  "feeds": {
+    "ink-tracing": {
+      "file": "public/pinterest/rss/ink-tracing.xml",
+      "board": "Ink Tracing Coloring Books",
+      "title": "Tiny Animal Worlds - Ink Tracing Coloring Books (Ocean & Florals)",
+      "link": "https://tinyanimalworlds.com/blog",
+      "description": "Real interior ink tracing sample pages (Ocean Waves, Seashells, Florals & Mandalas) and archival fineliner tutorials from Tiny Animal Worlds."
+    },
+    "watercolor-ocean": {
+      "file": "public/pinterest/rss/watercolor-ocean.xml",
+      "board": "Watercolor Coloring Pages",
+      "title": "Tiny Animal Worlds - Watercolor Ocean Coloring",
+      "link": "https://tinyanimalworlds.com/blog/watercolor-coloring-guide-paper-brushes-techniques",
+      "description": "Real interior ocean watercolor coloring sample pages and wet-on-wet wash tutorials from Tiny Animal Worlds."
+    },
+    "woodland-fox": {
+      "file": "public/pinterest/rss/woodland-fox.xml",
+      "board": "Woodland Fox & Forest Coloring",
+      "title": "Tiny Animal Worlds - Woodland Fox Coloring",
+      "link": "https://tinyanimalworlds.com/blog/woodland-fox-coloring-guide-fur-shading-palettes",
+      "description": "Real interior woodland fox coloring sample pages and colored-pencil fur shading guides from Tiny Animal Worlds."
+    }
+  },
+  "items": [
+    {
+      "feed": "ink-tracing",
+      "guid": "https://tinyanimalworlds.com/pinterest/kdp-b0h9dn6xhk/b0h9dn6xhk-pin-01-sea-turtle-ink-trace.jpg",
+      "title": "Relaxing Ocean Ink Tracing Guide + Free Sea Turtle Tracing Sample Page",
+      "link": "https://tinyanimalworlds.com/blog/ink-tracing-coloring-guide-ocean-nature",
+      "description": "Discover why ink tracing ocean waves and sea turtles with a single archival fineliner melts away evening stress! Includes nib size tips (0.05mm–0.8mm) and 2 free real tracing sample sheets from our Ink Tracing Ocean book.",
+      "image_url": "https://tinyanimalworlds.com/pinterest/kdp-b0h9dn6xhk/b0h9dn6xhk-pin-01-sea-turtle-ink-trace.jpg",
+      "image_bytes": 317008,
+      "released": true,
+      "released_batch": 1,
+      "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "feed": "ink-tracing",
+      "guid": "https://tinyanimalworlds.com/pinterest/kdp-b0h9dn6xhk/b0h9dn6xhk-pin-02-seashell-medallion-sample.jpg",
+      "title": "Free Printable Seashell Medallion Ink Tracing Sheet for Adults",
+      "link": "https://tinyanimalworlds.com/blog/ink-tracing-coloring-guide-ocean-nature",
+      "description": "Print this calming seashell and coral reef ink-tracing page at home with 1-click full-page printing! Soft light-gray guidelines let your black, sepia, or navy fineliner strokes stand out crisply.",
+      "image_url": "https://tinyanimalworlds.com/pinterest/kdp-b0h9dn6xhk/b0h9dn6xhk-pin-02-seashell-medallion-sample.jpg",
+      "image_bytes": 237138,
+      "released": false,
+      "released_batch": null,
+      "pubDate": null
+    },
+    {
+      "feed": "ink-tracing",
+      "guid": "https://tinyanimalworlds.com/pinterest/kdp-b0h9dn6xhk/b0h9dn6xhk-pin-03-whale-tail-waves-split.jpg",
+      "title": "Before & After Ocean Wave Ink Tracing: Fineliner Line Weight Guide",
+      "link": "https://tinyanimalworlds.com/blog/ink-tracing-coloring-guide-ocean-nature",
+      "description": "See how light-gray ocean waves and a whale tail come to life with 0.1mm and 0.5mm waterproof fineliners! Get our step-by-step ink tracing tutorial and print 2 free ocean tracing pages.",
+      "image_url": "https://tinyanimalworlds.com/pinterest/kdp-b0h9dn6xhk/b0h9dn6xhk-pin-03-whale-tail-waves-split.jpg",
+      "image_bytes": 306132,
+      "released": false,
+      "released_batch": null,
+      "pubDate": null
+    },
+    {
+      "feed": "ink-tracing",
+      "guid": "https://tinyanimalworlds.com/pinterest/kdp-b0h9dn6xhk/b0h9dn6xhk-pin-04-moonlight-waves-nibs.jpg",
+      "title": "Best Fineliner Nib Sizes for Ocean Ink Tracing (0.05mm to 0.8mm Chart)",
+      "link": "https://tinyanimalworlds.com/blog/ink-tracing-coloring-guide-ocean-nature",
+      "description": "Which archival pen nib works best for ocean ripples, seashells, and bold foreground waves? Save this quick fineliner chart and download 2 free ocean ink tracing sheets to practice tonight.",
+      "image_url": "https://tinyanimalworlds.com/pinterest/kdp-b0h9dn6xhk/b0h9dn6xhk-pin-04-moonlight-waves-nibs.jpg",
+      "image_bytes": 322796,
+      "released": false,
+      "released_batch": null,
+      "pubDate": null
+    },
+    {
+      "feed": "ink-tracing",
+      "guid": "https://tinyanimalworlds.com/pinterest/kdp-b0h9dn6xhk/b0h9dn6xhk-pin-05-lighthouse-waves-split.jpg",
+      "title": "Mindful Coastal Lighthouse Ink Tracing + Free Ocean Tracing Printables",
+      "link": "https://tinyanimalworlds.com/blog/ink-tracing-coloring-guide-ocean-nature",
+      "description": "Unwind with a single fineliner and zero color-choice stress! Trace flowing ocean swirls, shells, and coastal scenes—grab 2 free real interior tracing sheets from our Ink Tracing Ocean Coloring Book.",
+      "image_url": "https://tinyanimalworlds.com/pinterest/kdp-b0h9dn6xhk/b0h9dn6xhk-pin-05-lighthouse-waves-split.jpg",
+      "image_bytes": 302846,
+      "released": false,
+      "released_batch": null,
+      "pubDate": null
+    },
+    {
+      "feed": "ink-tracing",
+      "guid": "https://tinyanimalworlds.com/pinterest/kdp-b0h6v4zhvs/b0h6v4zhvs-pin-01-floral-mandala-split.jpg",
+      "title": "Mindful Floral Mandala Ink Tracing Guide + 2 Free Printable Sample Sheets",
+      "link": "https://tinyanimalworlds.com/blog/floral-mandala-ink-tracing-mindful-coloring",
+      "description": "Slow down a busy mind with symmetrical floral mandala ink tracing! See the crisp before-and-after fineliner contrast, explore 3 calming floral palettes, and print 2 free real book sample pages.",
+      "image_url": "https://tinyanimalworlds.com/pinterest/kdp-b0h6v4zhvs/b0h6v4zhvs-pin-01-floral-mandala-split.jpg",
+      "image_bytes": 248152,
+      "released": true,
+      "released_batch": 1,
+      "pubDate": "Tue, 08 Dec 2026 13:00:00 GMT"
+    },
+    {
+      "feed": "ink-tracing",
+      "guid": "https://tinyanimalworlds.com/pinterest/kdp-b0h6v4zhvs/b0h6v4zhvs-pin-02-lotus-mandala-sample.jpg",
+      "title": "Free Printable Lotus Mandala Ink Tracing Page for Mindful Relaxation",
+      "link": "https://tinyanimalworlds.com/blog/floral-mandala-ink-tracing-mindful-coloring",
+      "description": "Download and print this blooming lotus mandala tracing sheet for free! Gentle light-gray outlines let your black, sepia, or burgundy 0.1mm fineliner glide smoothly for a calm 20-minute unwind.",
+      "image_url": "https://tinyanimalworlds.com/pinterest/kdp-b0h6v4zhvs/b0h6v4zhvs-pin-02-lotus-mandala-sample.jpg",
+      "image_bytes": 241337,
+      "released": false,
+      "released_batch": null,
+      "pubDate": null
+    },
+    {
+      "feed": "ink-tracing",
+      "guid": "https://tinyanimalworlds.com/pinterest/kdp-b0h6v4zhvs/b0h6v4zhvs-pin-03-botanical-butterfly-sepia.jpg",
+      "title": "Try 0.1mm Sepia Fineliners on Floral Ink Tracing Pages for a Vintage Look",
+      "link": "https://tinyanimalworlds.com/blog/floral-mandala-ink-tracing-mindful-coloring",
+      "description": "Swap stark black for warm sepia or burgundy archival fineliners! See how brown ink turns botanical butterflies and florals into vintage journal art—plus grab 2 free printable tracing sheets.",
+      "image_url": "https://tinyanimalworlds.com/pinterest/kdp-b0h6v4zhvs/b0h6v4zhvs-pin-03-botanical-butterfly-sepia.jpg",
+      "image_bytes": 235971,
+      "released": false,
+      "released_batch": null,
+      "pubDate": null
+    },
+    {
+      "feed": "ink-tracing",
+      "guid": "https://tinyanimalworlds.com/pinterest/kdp-b0h6v4zhvs/b0h6v4zhvs-pin-04-sacred-petal-mandala.jpg",
+      "title": "20-Minute Mindful Floral Mandala Routine + 3 Calming Color Palettes",
+      "link": "https://tinyanimalworlds.com/blog/floral-mandala-ink-tracing-mindful-coloring",
+      "description": "Eliminate decision fatigue with our 3 foolproof botanical palettes (Cottage Rose, Lavender & Honey, Pressed Herbarium) and center-outward tracing method. Includes 2 free real mandala sample pages!",
+      "image_url": "https://tinyanimalworlds.com/pinterest/kdp-b0h6v4zhvs/b0h6v4zhvs-pin-04-sacred-petal-mandala.jpg",
+      "image_bytes": 264630,
+      "released": false,
+      "released_batch": null,
+      "pubDate": null
+    },
+    {
+      "feed": "ink-tracing",
+      "guid": "https://tinyanimalworlds.com/pinterest/kdp-b0h6v4zhvs/b0h6v4zhvs-pin-05-floral-wreath-trace.jpg",
+      "title": "Satisfying Floral Wreath Ink Tracing for Stress Relief + Free Samples",
+      "link": "https://tinyanimalworlds.com/blog/floral-mandala-ink-tracing-mindful-coloring",
+      "description": "Discover the soothing rhythm of tracing delicate floral wreaths and mandalas line by line. Read our mindful ink tracing guide and print 2 free full-page sample sheets at home.",
+      "image_url": "https://tinyanimalworlds.com/pinterest/kdp-b0h6v4zhvs/b0h6v4zhvs-pin-05-floral-wreath-trace.jpg",
+      "image_bytes": 203588,
+      "released": false,
+      "released_batch": null,
+      "pubDate": null
+    },
+    {
+      "feed": "watercolor-ocean",
+      "guid": "https://tinyanimalworlds.com/pinterest/kdp-b0h87jxzmd/b0h87jxzmd-pin-01-sea-turtle-watercolor-split.jpg",
+      "title": "Watercolor Ocean Coloring Guide: Sea Turtle & Waves + 2 Free Sample Sheets",
+      "link": "https://tinyanimalworlds.com/blog/watercolor-coloring-guide-paper-brushes-techniques",
+      "description": "Turn printable ocean coloring pages into luminous watercolor art! Learn laser vs. inkjet waterproof rules, wet-on-wet sea washes, and print 2 free real sample sheets from Watercolor Ocean Coloring Book.",
+      "image_url": "https://tinyanimalworlds.com/pinterest/kdp-b0h87jxzmd/b0h87jxzmd-pin-01-sea-turtle-watercolor-split.jpg",
+      "image_bytes": 252176,
+      "released": true,
+      "released_batch": 1,
+      "pubDate": "Tue, 08 Dec 2026 18:00:00 GMT"
+    },
+    {
+      "feed": "watercolor-ocean",
+      "guid": "https://tinyanimalworlds.com/pinterest/kdp-b0h87jxzmd/b0h87jxzmd-pin-02-coastal-village-printable.jpg",
+      "title": "Free Printable Mediterranean Coastal Village Watercolor Coloring Page",
+      "link": "https://tinyanimalworlds.com/blog/watercolor-coloring-guide-paper-brushes-techniques",
+      "description": "Print this serene coastal cliffside village on 110 lb cardstock or mixed-media paper and paint soft cerulean sea washes and warm sunlit roofs! Free 1-click full-page print.",
+      "image_url": "https://tinyanimalworlds.com/pinterest/kdp-b0h87jxzmd/b0h87jxzmd-pin-02-coastal-village-printable.jpg",
+      "image_bytes": 226152,
+      "released": false,
+      "released_batch": null,
+      "pubDate": null
+    },
+    {
+      "feed": "watercolor-ocean",
+      "guid": "https://tinyanimalworlds.com/pinterest/kdp-b0h87jxzmd/b0h87jxzmd-pin-03-jellyfish-wash-split.jpg",
+      "title": "How to Paint Glowing Watercolor Jellyfish & Sea Life + Free Sample Pages",
+      "link": "https://tinyanimalworlds.com/blog/watercolor-coloring-guide-paper-brushes-techniques",
+      "description": "Master wet-on-wet watercolor gradients with zero paper warping! Includes our painter's-tape anti-curl method, printer ink checklist, and 2 free printable ocean watercolor pages.",
+      "image_url": "https://tinyanimalworlds.com/pinterest/kdp-b0h87jxzmd/b0h87jxzmd-pin-03-jellyfish-wash-split.jpg",
+      "image_bytes": 168705,
+      "released": false,
+      "released_batch": null,
+      "pubDate": null
+    },
+    {
+      "feed": "watercolor-ocean",
+      "guid": "https://tinyanimalworlds.com/pinterest/kdp-b0h87jxzmd/b0h87jxzmd-pin-04-lighthouse-laser-vs-inkjet.jpg",
+      "title": "Laser vs. Inkjet Printing for Watercolor Coloring Pages (Stop Smearing!)",
+      "link": "https://tinyanimalworlds.com/blog/watercolor-coloring-guide-paper-brushes-techniques",
+      "description": "Why do printed coloring outlines smear when painted with watercolor? Read our tested laser vs. inkjet ink guide, learn how to print on heavy cardstock without jamming, and print 2 free ocean samples.",
+      "image_url": "https://tinyanimalworlds.com/pinterest/kdp-b0h87jxzmd/b0h87jxzmd-pin-04-lighthouse-laser-vs-inkjet.jpg",
+      "image_bytes": 190605,
+      "released": false,
+      "released_batch": null,
+      "pubDate": null
+    },
+    {
+      "feed": "watercolor-ocean",
+      "guid": "https://tinyanimalworlds.com/pinterest/kdp-b0h87jxzmd/b0h87jxzmd-pin-05-palm-sunset-split.jpg",
+      "title": "Beginner Coastal Sunset Watercolor Coloring Tutorial + Free Printable Sheets",
+      "link": "https://tinyanimalworlds.com/blog/watercolor-coloring-guide-paper-brushes-techniques",
+      "description": "Paint dreamy peach-and-gold skies fading into turquoise ocean waves! Follow our two-step wet-on-wet and wet-on-dry watercolor guide and grab 2 free ocean coloring samples.",
+      "image_url": "https://tinyanimalworlds.com/pinterest/kdp-b0h87jxzmd/b0h87jxzmd-pin-05-palm-sunset-split.jpg",
+      "image_bytes": 233313,
+      "released": false,
+      "released_batch": null,
+      "pubDate": null
+    },
+    {
+      "feed": "woodland-fox",
+      "guid": "https://tinyanimalworlds.com/pinterest/kdp-b0hf5ddtxb/b0hf5ddtxb-pin-01-fox-floral-portrait-split.jpg",
+      "title": "Woodland Fox Coloring Guide: Realistic 4-Pencil Fur Shading + 2 Free Samples",
+      "link": "https://tinyanimalworlds.com/blog/woodland-fox-coloring-guide-fur-shading-palettes",
+      "description": "Stop coloring foxes flat orange! Follow our 4-pencil fur layering formula (Warm Cream, Golden Ochre, Burnt Sienna, Dark Espresso) and print 2 free real sample pages from our Fox Coloring Book for Adults.",
+      "image_url": "https://tinyanimalworlds.com/pinterest/kdp-b0hf5ddtxb/b0hf5ddtxb-pin-01-fox-floral-portrait-split.jpg",
+      "image_bytes": 260254,
+      "released": true,
+      "released_batch": 1,
+      "pubDate": "Tue, 08 Dec 2026 23:00:00 GMT"
+    },
+    {
+      "feed": "woodland-fox",
+      "guid": "https://tinyanimalworlds.com/pinterest/kdp-b0hf5ddtxb/b0hf5ddtxb-pin-02-sleeping-fox-hollow-sample.jpg",
+      "title": "Free Printable Sleeping Fox in a Cozy Tree Hollow Coloring Page for Adults",
+      "link": "https://tinyanimalworlds.com/blog/woodland-fox-coloring-guide-fur-shading-palettes",
+      "description": "Download and print this adorable curled-up fox in a woodland tree hollow for free! Crisp outlines designed for colored-pencil fur layering, autumn shading, and relaxing evening coloring.",
+      "image_url": "https://tinyanimalworlds.com/pinterest/kdp-b0hf5ddtxb/b0hf5ddtxb-pin-02-sleeping-fox-hollow-sample.jpg",
+      "image_bytes": 262039,
+      "released": false,
+      "released_batch": null,
+      "pubDate": null
+    },
+    {
+      "feed": "woodland-fox",
+      "guid": "https://tinyanimalworlds.com/pinterest/kdp-b0hf5ddtxb/b0hf5ddtxb-pin-03-oak-tree-fox-palette.jpg",
+      "title": "How to Choose Forest Backgrounds That Make Fox Coloring Pages Pop",
+      "link": "https://tinyanimalworlds.com/blog/woodland-fox-coloring-guide-fur-shading-palettes",
+      "description": "Discover why mossy pine greens and slate-blue shadows make copper-orange fox fur glow on the page! Includes directional fur-stroke tips and 2 free woodland fox printable samples.",
+      "image_url": "https://tinyanimalworlds.com/pinterest/kdp-b0hf5ddtxb/b0hf5ddtxb-pin-03-oak-tree-fox-palette.jpg",
+      "image_bytes": 262850,
+      "released": false,
+      "released_batch": null,
+      "pubDate": null
+    },
+    {
+      "feed": "woodland-fox",
+      "guid": "https://tinyanimalworlds.com/pinterest/kdp-b0hf5ddtxb/b0hf5ddtxb-pin-04-ornate-fox-botanical-split.jpg",
+      "title": "Detailed Woodland Fox Botanical Coloring Page + Fur Blending Tutorial",
+      "link": "https://tinyanimalworlds.com/blog/woodland-fox-coloring-guide-fur-shading-palettes",
+      "description": "Preview an intricate woodland fox surrounded by forest flora from our 55-page Fox Coloring Book for Adults! Learn soft muzzle-to-russet blending and download 2 free sample sheets.",
+      "image_url": "https://tinyanimalworlds.com/pinterest/kdp-b0hf5ddtxb/b0hf5ddtxb-pin-04-ornate-fox-botanical-split.jpg",
+      "image_bytes": 298588,
+      "released": false,
+      "released_batch": null,
+      "pubDate": null
+    },
+    {
+      "feed": "woodland-fox",
+      "guid": "https://tinyanimalworlds.com/pinterest/kdp-b0hf5ddtxb/b0hf5ddtxb-pin-05-moonlit-fox-pine-forest.jpg",
+      "title": "Moonlit Forest Fox Coloring Inspiration + 2 Free Printable Fox Pages",
+      "link": "https://tinyanimalworlds.com/blog/woodland-fox-coloring-guide-fur-shading-palettes",
+      "description": "Contrast warm russet fox fur against cool twilight blues and starry pine silhouettes for instant storybook depth! Read our woodland fox shading guide and grab 2 free sample pages.",
+      "image_url": "https://tinyanimalworlds.com/pinterest/kdp-b0hf5ddtxb/b0hf5ddtxb-pin-05-moonlit-fox-pine-forest.jpg",
+      "image_bytes": 229329,
+      "released": false,
+      "released_batch": null,
+      "pubDate": null
+    }
+  ]
+}
