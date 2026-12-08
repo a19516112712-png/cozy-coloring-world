@@ -46,7 +46,7 @@ const allBlogPosts: BlogPost[] = [
     description: "Turn free printable coloring pages into luminous watercolor art—learn laser vs inkjet rules, how to print on heavy cardstock without jamming, and easy wet-on-wet sky and water washes.",
     date: "2026-12-08",
     category: "Coloring Techniques",
-    coverImage: "/images/coloring/12_Cute_otter_assembling_a_rivers.webp",
+    coverImage: "/images/kdp-samples/b0h87jxzmd-sea-turtle-ocean.webp",
     readTime: "7 min read",
   },
   {

@@ -80,7 +80,7 @@ export const KDP_BOOKS: Record<string, KdpBookConfig> = {
     title: "Watercolor Ocean & Nature Coloring Book",
     subtitle:
       "Ready to expand beyond a single practice sheet? Browse the full paperback collection featuring open water scenes and gentle nature motifs suited for watercolor pencils and light washes.",
-    coverImage: "/images/coloring/12_Cute_otter_assembling_a_rivers.webp",
+    coverImage: "/images/kdp-samples/b0h87jxzmd-sea-turtle-ocean.webp",
     features: [
       "Serene ocean, coastal & riverside illustrations",
       "Single-sided pages to protect neighboring artwork",

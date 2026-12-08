@@ -13,7 +13,8 @@ const slug = "watercolor-coloring-guide-paper-brushes-techniques";
 const path = `/blog/${slug}`;
 const title = "Watercolor Coloring Pages Guide: Printable Paper, Wet-on-Wet Washes & Anti-Warp Tips";
 const description = "Turn free printable coloring pages into luminous watercolor art—learn laser vs inkjet rules, how to print on heavy cardstock without jamming, and easy wet-on-wet sky and water washes.";
-const coverImage = "/images/coloring/12_Cute_otter_assembling_a_rivers.webp";
+const coverImage = "/images/kdp-samples/b0h87jxzmd-sea-turtle-ocean.webp";
+const secondSampleImage = "/images/kdp-samples/b0h87jxzmd-coastal-village.webp";
 
 export const metadata: Metadata = generatePageMetadata({
   title,
@@ -99,47 +100,68 @@ export default function WatercolorColoringGuide() {
               <li><strong>Crisp Wet-on-Dry Foreground Details:</strong> Let background washes dry completely so colors do not bleed into neighboring objects. Then paint boats, lanterns, baskets, and animal characters with less water on your brush for rich, controlled color.</li>
             </ol>
 
-            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">4. Free Printable Riverside Watercolor Practice Sheet</h2>
+            <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">4. Free Printable Ocean Watercolor Sample Sheets</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              This riverside market scene offers generous sky and water areas for gentle washes alongside cozy foreground details for controlled brushwork.
+              Test wet-on-wet sky washes and coastal details on these two real sample sheets from our <em>Watercolor Ocean Coloring Book</em> edition. Print via laser printer on 110 lb matte cardstock or mixed-media paper, tape all four edges flat, and enjoy luminous sea gradients.
             </p>
           </div>
 
-          <div className="my-8 p-6 bg-white rounded-cozy border border-blush/20 shadow-card">
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 items-center">
-              <div className="relative aspect-[4/5] bg-cream rounded-xl overflow-hidden border border-blush/20">
+          <div className="my-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="p-5 bg-white rounded-cozy border border-blush/20 shadow-card flex flex-col">
+              <div className="relative aspect-[4/5] bg-cream rounded-xl overflow-hidden border border-blush/20 mb-4">
                 <Image
                   src={coverImage}
-                  alt="Cute Otter Assembling a Riverside Market free printable watercolor coloring page"
+                  alt="Sea Turtle and Dolphins Under Ocean Waves free printable watercolor sample page"
                   fill
                   className="object-contain"
-                  sizes="(max-width: 640px) 100vw, 340px"
+                  sizes="(max-width: 768px) 100vw, 340px"
                 />
               </div>
-              <div>
-                <h3 className="text-xl font-bold text-cocoa mb-2">Riverside Otter Watercolor Sheet</h3>
-                <p className="text-sm text-cocoa/70 leading-relaxed mb-4">
-                  Print on 110 lb matte cardstock or mixed-media paper via laser printer, tape the edges down, and test soft teal river washes paired with warm ochre market stalls.
-                </p>
-                <div className="flex flex-wrap items-center gap-3">
-                  <div className="min-w-[160px]">
-                    <DownloadButton imageUrl={coverImage} title="Cute Otter Assembling a Riverside Market" format="WebP" />
-                  </div>
-                  <PrintColoringButton imageUrl={coverImage} title="Cute Otter Assembling a Riverside Market" />
+              <h3 className="text-lg font-bold text-cocoa mb-1.5">Sample 1: Sea Turtle &amp; Ocean Waves</h3>
+              <p className="text-sm text-cocoa/70 leading-relaxed mb-4 flex-1">
+                Radiant sunrise beams, flowing waves, dolphins, and a gliding sea turtle—ideal for layering soft cerulean washes over crisp foreground contours.
+              </p>
+              <div className="flex flex-wrap items-center gap-2.5">
+                <div className="flex-1 min-w-[135px]">
+                  <DownloadButton imageUrl={coverImage} title="Sea Turtle Ocean Watercolor Sample" format="WebP" />
                 </div>
-                <p className="mt-4 text-xs text-cocoa/55">
-                  More water &amp; nature pages:{" "}
-                  <Link prefetch={false} href="/coloring/little-otter-running-a-river-r" className="text-rose hover:underline">
-                    Little Otter Running a River Rescue Station
-                  </Link>{" "}
-                  and{" "}
-                  <Link prefetch={false} href="/coloring/frog-carpenter-building-a-tree" className="text-rose hover:underline">
-                    Frog Carpenter Building a Bridge Under a Tree
-                  </Link>.
-                </p>
+                <PrintColoringButton imageUrl={coverImage} title="Sea Turtle Ocean Watercolor Sample" />
+              </div>
+            </div>
+
+            <div className="p-5 bg-white rounded-cozy border border-blush/20 shadow-card flex flex-col">
+              <div className="relative aspect-[4/5] bg-cream rounded-xl overflow-hidden border border-blush/20 mb-4">
+                <Image
+                  src={secondSampleImage}
+                  alt="Mediterranean Coastal Cliffside Village free printable watercolor sample page"
+                  fill
+                  className="object-contain"
+                  sizes="(max-width: 768px) 100vw, 340px"
+                />
+              </div>
+              <h3 className="text-lg font-bold text-cocoa mb-1.5">Sample 2: Coastal Cliffside Village</h3>
+              <p className="text-sm text-cocoa/70 leading-relaxed mb-4 flex-1">
+                Sunlit seaside cottages perched above gentle surf—practice turquoise ocean washes alongside warm terracotta roofs and coastal greenery.
+              </p>
+              <div className="flex flex-wrap items-center gap-2.5">
+                <div className="flex-1 min-w-[135px]">
+                  <DownloadButton imageUrl={secondSampleImage} title="Coastal Cliffside Village Watercolor Sample" format="WebP" />
+                </div>
+                <PrintColoringButton imageUrl={secondSampleImage} title="Coastal Cliffside Village Watercolor Sample" />
               </div>
             </div>
           </div>
+
+          <p className="mb-8 text-xs text-cocoa/55 text-center">
+            More water &amp; nature pages:{" "}
+            <Link prefetch={false} href="/coloring/little-otter-running-a-river-r" className="text-rose hover:underline">
+              Little Otter Running a River Rescue Station
+            </Link>{" "}
+            and{" "}
+            <Link prefetch={false} href="/coloring/frog-carpenter-building-a-tree" className="text-rose hover:underline">
+              Frog Carpenter Building a Bridge Under a Tree
+            </Link>.
+          </p>
 
           <AmazonBookPromo className="mb-10" bookKey="watercolor-ocean" />
 
