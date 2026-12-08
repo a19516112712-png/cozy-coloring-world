@@ -151,7 +151,7 @@ export default function WoodlandFoxColoringGuide() {
             </div>
           </div>
 
-          <AmazonBookPromo className="mb-10" categoryId="cute-animals" />
+          <AmazonBookPromo className="mb-10" bookKey="woodland-fox" />
 
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-6">More Coloring Technique Guides</h2>

@@ -176,7 +176,7 @@ export default function InkTracingNatureGuide() {
             </div>
           </div>
 
-          <AmazonBookPromo className="mb-10" categoryId="rainy-day-coloring" />
+          <AmazonBookPromo className="mb-10" bookKey="ink-tracing-ocean" />
 
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-6">More Coloring Technique Guides</h2>

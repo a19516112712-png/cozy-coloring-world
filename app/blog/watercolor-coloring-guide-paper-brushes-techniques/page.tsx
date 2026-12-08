@@ -141,7 +141,7 @@ export default function WatercolorColoringGuide() {
             </div>
           </div>
 
-          <AmazonBookPromo className="mb-10" categoryId="cute-animals" />
+          <AmazonBookPromo className="mb-10" bookKey="watercolor-ocean" />
 
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-6">More Coloring Technique Guides</h2>

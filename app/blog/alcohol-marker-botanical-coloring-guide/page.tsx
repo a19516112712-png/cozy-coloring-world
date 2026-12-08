@@ -192,7 +192,7 @@ export default function AlcoholMarkerBotanicalGuide() {
             </p>
           </div>
 
-          <AmazonBookPromo className="mb-10" categoryId="garden-coloring" />
+          <AmazonBookPromo className="mb-10" bookKey="alcohol-marker-botanicals" />
 
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-6">More Coloring Technique Guides</h2>
