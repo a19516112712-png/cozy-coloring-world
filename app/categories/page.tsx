@@ -145,10 +145,7 @@ export default function CategoriesPage() {
             🔍 Word Search Puzzles
           </Link>
           <Link prefetch={false} href="/blog" className="px-5 py-2.5 bg-white border border-blush/20 text-cocoa rounded-pill text-sm font-semibold hover:border-rose/30 transition-all">
-            📝 Blog Articles
-          </Link>
-          <Link prefetch={false} href="/collections" className="px-5 py-2.5 bg-white border border-blush/20 text-cocoa rounded-pill text-sm font-semibold hover:border-rose/30 transition-all">
-            📚 Collections
+            📝 Coloring Guides &amp; Blog
           </Link>
         </div>
       </div>

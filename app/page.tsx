@@ -18,9 +18,16 @@ import { categories } from "@/data/categories";
 import { indexableColoringPages as coloringPages } from "@/lib/coloringCatalog";
 import { getCategoryPages } from "@/lib/categoryTaxonomy";
 import { blogPosts } from "@/data/blogPosts";
-import { collections } from "@/data/collections";
 import { faqPages } from "@/data/faqs";
 import { indexableWordSearches as wordSearches } from "@/lib/wordSearchCatalog";
+
+const FEATURED_GUIDE_SLUGS = [
+  "alcohol-marker-botanical-coloring-guide",
+  "ink-tracing-coloring-guide-ocean-nature",
+  "floral-mandala-ink-tracing-mindful-coloring",
+  "watercolor-coloring-guide-paper-brushes-techniques",
+  "woodland-fox-coloring-guide-fur-shading-palettes",
+];
 
 export default function HomePage() {
   const latestPages = (() => {
@@ -46,11 +53,15 @@ export default function HomePage() {
     .sort((a, b) => b.createdAt.localeCompare(a.createdAt))
     .slice(0, 6);
 
+  const featuredGuideSet = new Set(FEATURED_GUIDE_SLUGS);
+  const featuredGuides = FEATURED_GUIDE_SLUGS
+    .map((slug) => blogPosts.find((p) => p.slug === slug))
+    .filter((p): p is NonNullable<typeof p> => Boolean(p));
+
   const recentBlogs = [...blogPosts]
+    .filter((p) => !featuredGuideSet.has(p.slug))
     .sort((a, b) => b.date.localeCompare(a.date))
     .slice(0, 6);
-
-  const topCollections = collections.slice(0, 8);
 
   const topFaqs = faqPages.slice(0, 6);
   const getLiveCategoryCount = (slug: string) =>
@@ -66,6 +77,54 @@ export default function HomePage() {
     }) }} />
 
     <Hero />
+
+    {/* ===== Featured Original Technique Guides (Editorial Highlight) ===== */}
+    <section className="page-container py-10 sm:py-14 bg-cream/40">
+      <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between mb-8 gap-3">
+        <div>
+          <span className="inline-block text-xs font-semibold uppercase tracking-wider text-rose mb-1">
+            Original Tutorials &amp; Free Sample Sheets
+          </span>
+          <h2 className="text-xl sm:text-2xl font-bold text-cocoa flex items-center gap-2">
+            <span>✨</span> Featured Coloring Technique Guides
+          </h2>
+          <p className="mt-1 text-sm text-cocoa/60">
+            Step-by-step blending, ink tracing, watercolor, and colored-pencil shading guides with printable practice pages
+          </p>
+        </div>
+        <Link prefetch={false} href="/blog" className="text-sm font-medium text-rose hover:underline whitespace-nowrap">
+          View All {blogPosts.length} Guides →
+        </Link>
+      </div>
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        {featuredGuides.map((guide) => (
+          <Link
+            prefetch={false}
+            key={guide.slug}
+            href={`/blog/${guide.slug}`}
+            className="bg-white rounded-cozy border border-blush/25 p-5 shadow-card hover:shadow-md hover:-translate-y-0.5 transition-all group flex flex-col justify-between"
+          >
+            <div>
+              <div className="flex items-center justify-between gap-2 mb-2">
+                <span className="text-[11px] font-semibold uppercase tracking-wide text-rose bg-rose/10 px-2.5 py-0.5 rounded-full">
+                  {guide.category}
+                </span>
+                <span className="text-xs text-cocoa/45">{guide.readTime}</span>
+              </div>
+              <h3 className="text-base font-bold text-cocoa group-hover:text-rose transition-colors leading-snug">
+                {guide.title}
+              </h3>
+              <p className="text-xs text-cocoa/60 mt-2 line-clamp-3 leading-relaxed">
+                {guide.description}
+              </p>
+            </div>
+            <span className="inline-block mt-4 text-xs font-semibold text-rose group-hover:underline">
+              Read Guide &amp; Print Free Samples →
+            </span>
+          </Link>
+        ))}
+      </div>
+    </section>
 
     {/* ===== Latest Coloring Pages — 12 cards ===== */}
     <section className="page-container py-10 sm:py-14">
@@ -239,38 +298,7 @@ export default function HomePage() {
       </div>
     </section>
 
-    {/* ===== Top Collections ===== */}
-    <section className="page-container py-10 sm:py-14 bg-cream/30">
-      <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between mb-8 gap-3">
-        <div>
-          <h2 className="text-xl sm:text-2xl font-bold text-cocoa flex items-center gap-2">
-            <span>📚</span> Top Coloring Collections
-          </h2>
-          <p className="mt-1 text-sm text-cocoa/55">
-            Curated sets of themed coloring pages — download entire collections
-          </p>
-        </div>
-        <Link prefetch={false} href="/collections" className="text-sm font-medium text-rose hover:underline whitespace-nowrap">
-          All Collections →
-        </Link>
-      </div>
-      <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
-        {topCollections.map((col) => (
-          <Link prefetch={false} key={col.slug}
-            href={`/collections/${col.slug}`}
-            className="bg-white rounded-xl border border-blush/20 p-4 hover:shadow-md hover:-translate-y-0.5 transition-all group"
-          >
-            <span className="text-2xl block mb-2">📚</span>
-            <h3 className="text-sm font-semibold text-cocoa group-hover:text-rose transition-colors line-clamp-2">
-              {col.title}
-            </h3>
-            <p className="text-xs text-cocoa/40 mt-1">{col.pageCount}+ pages</p>
-          </Link>
-        ))}
-      </div>
-    </section>
-
-    {/* ===== From Our Blog — 6 recent posts ===== */}
+    {/* ===== From Our Blog — 6 more editorial articles ===== */}
     <section className="page-container py-10 sm:py-14">
       <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between mb-8 gap-3">
         <div>
@@ -351,8 +379,8 @@ export default function HomePage() {
           Love our coloring pages? Save them to your Pinterest boards and share with friends!
         </p>
         <div className="flex flex-wrap justify-center gap-3">
-          <Link prefetch={false} href="/collections" className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#e60023] text-white rounded-full text-sm font-semibold hover:bg-[#cc001f] transition-colors shadow-md">
-            <span>📌</span> Browse Pinterest Pins
+          <Link prefetch={false} href="/blog" className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#e60023] text-white rounded-full text-sm font-semibold hover:bg-[#cc001f] transition-colors shadow-md">
+            <span>✨</span> Explore Technique Guides
           </Link>
           <a
             href="https://www.pinterest.com/fy7766/"
@@ -476,17 +504,15 @@ export default function HomePage() {
             <ul className="space-y-1.5">
               <li><Link prefetch={false} href="/coloring-pages" className="text-xs text-cocoa/60 hover:text-rose transition-colors">All Pages</Link></li>
               <li><Link prefetch={false} href="/categories" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Categories</Link></li>
-              <li><Link prefetch={false} href="/collections" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Collections</Link></li>
-              <li><Link prefetch={false} href="/coloring-pages" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Latest</Link></li>
               <li><Link prefetch={false} href="/word-search" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Word Search</Link></li>
             </ul>
           </div>
           <div>
             <h3 className="text-sm font-semibold text-cocoa mb-3">📝 Resources</h3>
             <ul className="space-y-1.5">
-              <li><Link prefetch={false} href="/blog" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Blog</Link></li>
-              <li><Link prefetch={false} href="/faq/faq-what-paper-is-best-for-coloring-pages" className="text-xs text-cocoa/60 hover:text-rose transition-colors">FAQ</Link></li>
-              <li><Link prefetch={false} href="/collections" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Pinterest</Link></li>
+              <li><Link prefetch={false} href="/blog" className="text-xs text-cocoa/60 hover:text-rose transition-colors">All Guides &amp; Blog</Link></li>
+              <li><Link prefetch={false} href="/faq/faq-what-paper-is-best-for-coloring-pages" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Paper &amp; Printing FAQ</Link></li>
+              <li><a href="https://www.pinterest.com/fy7766/" target="_blank" rel="noopener noreferrer" className="text-xs text-cocoa/60 hover:text-rose transition-colors">Pinterest Boards ↗</a></li>
             </ul>
           </div>
           <div>

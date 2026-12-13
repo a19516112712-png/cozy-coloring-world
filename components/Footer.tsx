@@ -15,12 +15,13 @@ const footerLinks = {
     { href: "/word-search/bear-habitats-homes-word-search", label: "Bear Word Search" },
     { href: "/word-search/duck-friends-family-word-search", label: "Duck Word Search" },
   ],
-  "Blog & Resources": [
-    { href: "/blog", label: "Blog" },
-    { href: "/blog/spring-animals-word-search", label: "Spring Word Search Tips" },
-    { href: "/blog/winter-animals-word-search", label: "Winter Animal Puzzles" },
-    { href: "/blog/cozy-coloring-pages", label: "Cozy Coloring Guide" },
-    { href: "/blog/best-free-coloring-pages", label: "Best Free Pages 2026" },
+  "Blog & Guides": [
+    { href: "/blog", label: "All Coloring Guides" },
+    { href: "/blog/alcohol-marker-botanical-coloring-guide", label: "Alcohol Marker Blending" },
+    { href: "/blog/ink-tracing-coloring-guide-ocean-nature", label: "Ocean Ink Tracing Guide" },
+    { href: "/blog/floral-mandala-ink-tracing-mindful-coloring", label: "Floral Mandala Tracing" },
+    { href: "/blog/watercolor-coloring-guide-paper-brushes-techniques", label: "Watercolor Coloring Guide" },
+    { href: "/blog/woodland-fox-coloring-guide-fur-shading-palettes", label: "Woodland Fox Shading" },
   ],
   Legal: [
     { href: "/about", label: "About" },
@@ -53,9 +54,6 @@ export default function Footer() {
           </Link>
           <Link prefetch={false} href="/categories" className="px-4 py-2 bg-cream/10 text-cream/80 rounded-pill text-xs font-medium hover:bg-rose/20 hover:text-white transition-all">
             🏷️ Categories
-          </Link>
-          <Link prefetch={false} href="/collections" className="px-4 py-2 bg-cream/10 text-cream/80 rounded-pill text-xs font-medium hover:bg-rose/20 hover:text-white transition-all">
-            📚 Collections
           </Link>
         </div>
 
@@ -97,8 +95,8 @@ export default function Footer() {
         {/* Bottom Bar */}
         <div className="mt-12 pt-8 border-t border-cream/10">
           <p className="text-center text-sm text-cream/40">
-            &copy; {new Date().getFullYear()} Tiny Animal Worlds. All coloring pages and word searches are free for personal use. 🎨
-            <br /><span className="text-cocoa/30 text-xs">As an Amazon Associate, we earn from qualifying purchases.</span>
+            &copy; {new Date().getFullYear()} Tiny Animal Worlds. All coloring pages and word searches are free for personal and classroom use. 🎨
+            <br /><span className="text-cream/45 text-xs">Original printable samples and technique guides — links to our printed coloring books on Amazon are clearly labeled.</span>
           </p>
         </div>
       </div>

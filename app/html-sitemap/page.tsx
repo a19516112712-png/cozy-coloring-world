@@ -4,7 +4,6 @@ import { generatePageMetadata } from "@/lib/seo";
 import { categories } from "@/data/categories";
 import { indexableColoringPages as coloringPages } from "@/lib/coloringCatalog";
 import { blogPosts } from "@/data/blogPosts";
-import { collections } from "@/data/collections";
 import { faqPages } from "@/data/faqs";
 
 export const metadata: Metadata = {
@@ -32,7 +31,7 @@ export default function HtmlSitemapPage() {
         </nav>
 
         <h1 className="text-3xl sm:text-4xl font-bold text-cocoa mb-4">HTML Sitemap</h1>
-        <p className="text-cocoa/60 mb-10">Complete index of all pages on Tiny Animal Worlds — {coloringPages.length} coloring pages, {categories.length} categories, {collections.length} collections, {faqPages.length} FAQs, and {blogPosts.length} blog posts.</p>
+        <p className="text-cocoa/60 mb-10">Complete index of all pages on Tiny Animal Worlds — {coloringPages.length} coloring pages, {categories.length} categories, {faqPages.length} FAQs, and {blogPosts.length} blog posts.</p>
 
         {/* Main Pages */}
         <section className="mb-10">
@@ -42,7 +41,6 @@ export default function HtmlSitemapPage() {
               { label: "🏠 Home", href: "/" },
               { label: "🎨 All Coloring Pages", href: "/coloring-pages" },
               { label: "🏷️ Categories", href: "/categories" },
-              { label: "📚 Collections", href: "/collections" },
               { label: "📝 Blog", href: "/blog" },
               { label: "📌 Pinterest", href: "https://www.pinterest.com/fy7766/" },
               { label: "ℹ️ About", href: "/about" },
@@ -74,20 +72,6 @@ export default function HtmlSitemapPage() {
                 <span>{cat.emoji}</span>
                 <span>{cat.name}</span>
                 <span className="text-xs text-cocoa/30">({cat.count})</span>
-              </Link>
-            ))}
-          </div>
-        </section>
-
-        {/* Collections */}
-        <section className="mb-10">
-          <h2 className="text-xl font-bold text-cocoa mb-4">
-            <Link prefetch={false} href="/collections" className="hover:text-rose transition-colors">📚 Collections ({collections.length})</Link>
-          </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
-            {collections.map((col) => (
-              <Link prefetch={false} key={col.slug} href={`/collections/${col.slug}`} className="text-sm text-cocoa/70 hover:text-rose transition-colors py-1">
-                📚 {col.title}
               </Link>
             ))}
           </div>

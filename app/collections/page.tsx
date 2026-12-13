@@ -2,15 +2,17 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
 import { generateBreadcrumbSchema } from "@/lib/schema";
-import AdBanner from "@/components/AdBanner";
 import Breadcrumb from "@/components/Breadcrumb";
 import { collections } from "@/data/collections";
 
-export const metadata: Metadata = generatePageMetadata({
-  title: "Coloring Page Collections | Themed Bundles for Kids & Adults | Tiny Animal Worlds",
-  description: "Browse curated collections of themed coloring pages — foxes, bunnies, bears, cottagecore scenes, and more. Free printable image bundles organized by theme for easy discovery.",
-  path: "/collections",
-});
+export const metadata: Metadata = {
+  ...generatePageMetadata({
+    title: "Coloring Page Collections | Themed Bundles for Kids & Adults | Tiny Animal Worlds",
+    description: "Browse curated collections of themed coloring pages — foxes, bunnies, bears, cottagecore scenes, and more. Free printable image bundles organized by theme for easy discovery.",
+    path: "/collections",
+  }),
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
+};
 
 const collectionSchema = {
   "@context": "https://schema.org",
@@ -68,8 +70,6 @@ export default function CollectionsPage() {
             <span className="text-sm text-cocoa/40">📥 Free image downloads</span>
           </div>
         </div>
-
-        <AdBanner slot="blog-top" className="mb-10" />
 
         {/* === Animal Collections === */}
         {animalCollections.length > 0 && (
@@ -183,8 +183,6 @@ export default function CollectionsPage() {
             </Link>
           </div>
         </section>
-
-        <AdBanner slot="below-content" className="mt-10" />
       </div>
     </>
   );
