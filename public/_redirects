@@ -1,6 +1,15 @@
 # Cloudflare Pages redirects — legacy URL migration
 /coloring-pages/:slug /coloring/:slug 308
+/categories/cozy-coloring /category/cottagecore-coloring 301
+/categories/kawaii-coloring /category/cute-animals 301
 /categories/:slug /category/:slug 308
+/category/fox-coloring /blog/woodland-fox-coloring-guide-fur-shading-palettes 301
+/category/bunny-coloring /category/cute-animals 301
+/category/cozy-coloring /category/cottagecore-coloring 301
+/category/kawaii-coloring /category/cute-animals 301
+/category/bakery-coloring /category/food-bakery 301
+/category/tea-party-coloring /category/tea-party-scenes 301
+/pins /collections 301
 /privacy /privacy-policy 308
 /terms-of-service /terms 301
 /coloring/28_Cute_bunny_cottage_coloring_pa /coloring/cute-bunny-cottage 301
