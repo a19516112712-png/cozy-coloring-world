@@ -14,12 +14,14 @@ QUEUE_PATH = "pinterest/rss-queue.json"
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--release", type=int, default=0, help="Number of new items to release across feeds")
+    ap.add_argument("--all", action="store_true", help="Rebuild all feed XML files even if no new items were released to them")
     args = ap.parse_args()
 
     data = json.load(open(QUEUE_PATH, encoding="utf-8"))
     items = data["items"]
     feeds = data["feeds"]
 
+    touched_feeds = set()
     if args.release > 0:
         cur_batch = max([x["released_batch"] or 0 for x in items]) + 1
         # Round-robin across feeds so each batch stays balanced across books/boards
@@ -38,6 +40,7 @@ def main():
                     cand["released_batch"] = cur_batch
                     cand["pubDate"] = formatdate(now_ts + len(released_now) * 600, usegmt=True)
                     released_now.append(cand)
+                    touched_feeds.add(fk)
                     progressed = True
                     if len(released_now) >= args.release:
                         break
@@ -49,16 +52,20 @@ def main():
         for r in released_now:
             print(f"  + [{r['feed']}] {r['title']}")
 
-    # Rebuild all RSS XML files from currently released items
-    for fk, meta in feeds.items():
+    target_feeds = list(feeds.keys()) if (args.all or args.release == 0) else [fk for fk in feeds if fk in touched_feeds]
+
+    # Rebuild target RSS XML files from currently released items
+    for fk in target_feeds:
+        meta = feeds[fk]
         rel = [x for x in items if x["feed"] == fk and x["released"]]
         blocks = []
         for x in rel:
+            pub_date = x.get("pubDate") or "Tue, 08 Dec 2026 08:00:00 GMT"
             blocks.append(f"""    <item>
       <title>{escape(x['title'])}</title>
       <link>{escape(x['link'])}</link>
       <guid isPermaLink="false">{escape(x['guid'])}</guid>
-      <pubDate>{escape(x['pubDate'])}</pubDate>
+      <pubDate>{escape(pub_date)}</pubDate>
       <description>{escape(x['description'])}</description>
       <enclosure url="{escape(x['image_url'])}" length="{x['image_bytes']}" type="image/jpeg" />
       <media:content url="{escape(x['image_url'])}" medium="image" type="image/jpeg" width="1000" height="1500" />
