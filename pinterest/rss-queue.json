@@ -247,9 +247,9 @@
       "description": "Preview an intricate woodland fox surrounded by forest flora from our 55-page Fox Coloring Book for Adults! Learn soft muzzle-to-russet blending and download 2 free sample sheets.",
       "image_url": "https://tinyanimalworlds.com/pinterest/kdp-b0hf5ddtxb/b0hf5ddtxb-pin-04-ornate-fox-botanical-split.jpg",
       "image_bytes": 298588,
-      "released": false,
-      "released_batch": null,
-      "pubDate": null
+      "released": true,
+      "released_batch": 3,
+      "pubDate": "Mon, 14 Dec 2026 23:41:57 GMT"
     },
     {
       "feed": "woodland-fox",
@@ -259,9 +259,9 @@
       "description": "Contrast warm russet fox fur against cool twilight blues and starry pine silhouettes for instant storybook depth! Read our woodland fox shading guide and grab 2 free sample pages.",
       "image_url": "https://tinyanimalworlds.com/pinterest/kdp-b0hf5ddtxb/b0hf5ddtxb-pin-05-moonlit-fox-pine-forest.jpg",
       "image_bytes": 229329,
-      "released": false,
-      "released_batch": null,
-      "pubDate": null
+      "released": true,
+      "released_batch": 3,
+      "pubDate": "Mon, 14 Dec 2026 23:51:57 GMT"
     }
   ]
 }
