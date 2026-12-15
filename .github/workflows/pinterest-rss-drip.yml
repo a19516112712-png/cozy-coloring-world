@@ -1,0 +1,53 @@
+name: Pinterest RSS Drip Auto-Publish
+
+on:
+  schedule:
+    # Run every 2 days at 02:00 UTC (10:00 AM Beijing Time)
+    - cron: "0 2 */2 * *"
+  workflow_dispatch:
+    inputs:
+      release_count:
+        description: "Number of queued Pins to release into RSS feeds"
+        required: false
+        default: "2"
+
+permissions:
+  contents: write
+
+jobs:
+  drip-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Check queued RSS items
+        id: check
+        run: |
+          PENDING=$(python3 -c 'import json; d=json.load(open("pinterest/rss-queue.json", encoding="utf-8")); print(sum(1 for x in d["items"] if not x.get("released")))')
+          echo "pending=$PENDING" >> "$GITHUB_OUTPUT"
+          echo "Queued Pinterest RSS items: $PENDING"
+
+      - name: Release next batch into RSS XML
+        if: steps.check.outputs.pending != '0'
+        run: |
+          COUNT="${{ github.event.inputs.release_count || '2' }}"
+          python3 scripts/drip_pinterest_rss.py --release "$COUNT"
+
+      - name: Commit and push updated RSS feeds
+        if: steps.check.outputs.pending != '0'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pinterest/rss-queue.json public/pinterest/rss/
+          if git diff --cached --quiet; then
+            echo "No RSS changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(pinterest): auto-drip RSS pins via GitHub Actions"
+          git push origin HEAD:main
