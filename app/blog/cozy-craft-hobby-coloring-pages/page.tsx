@@ -5,6 +5,7 @@ import { generatePageMetadata } from "@/lib/seo";
 import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
+import BlogIllustrationShowcase from "@/components/BlogIllustrationShowcase";
 
 export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/22_Tiny_squirrel_knitting_corner_.webp",
@@ -48,7 +49,10 @@ export default function BlogPost() {
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">
               There is a reason craft rooms feel like the coziest places in any home. Baskets of colorful yarn, fabric scraps waiting to become something beautiful, easels by sunlit windows, and the peaceful rhythm of making something with your hands. Our cozy craft and hobby coloring pages capture that creative sanctuary feeling, featuring adorable animals in their knitting corners, sewing cottages, and artist studios. Every page is a free printable download — print and color your own creative hideaway.
             </p>
-<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Coloring Craft Rooms Is So Satisfying</h2>
+
+        <BlogIllustrationShowcase blogSlug="cozy-craft-hobby-coloring-pages" keywords={["cozy", "craft", "hobby"]} count={3} />
+
+        <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Coloring Craft Rooms Is So Satisfying</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Craft room coloring pages are uniquely delightful because they are filled with small, interesting details. Spools of thread, balls of yarn, paintbrushes in jars, fabric bolts stacked on shelves, scissors, buttons, and ribbon spools — each tiny object becomes its own miniature coloring challenge within the larger scene. This detail-rich quality makes craft room pages especially satisfying for colorists who love precision work and enjoy spending time on intricate elements.
             </p>
@@ -110,7 +114,7 @@ export default function BlogPost() {
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Discover More Cozy Coloring Inspiration</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
-              If craft room pages spark your creativity, you will love our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy interior coloring pages</Link> featuring warm living spaces, and our <Link prefetch={false} href="/blog/cottagecore-coloring-pages" className="text-rose hover:underline">cottagecore coloring pages</Link> with charming domestic scenes. For more relaxing themes, explore our <Link prefetch={false} href="/blog/relaxing-coloring-pages" className="text-rose hover:underline">relaxing coloring pages collection</Link>.
+              If craft room pages spark your creativity, you will love our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy interior coloring pages</Link> featuring warm living spaces, and our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cottagecore coloring pages</Link> with charming domestic scenes. For more relaxing themes, explore our <Link prefetch={false} href="/blog" className="text-rose hover:underline">relaxing coloring pages collection</Link>.
             </p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
               Ready to color? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">full collection of curated free printable coloring pages</Link>. Every design is a free printable download.

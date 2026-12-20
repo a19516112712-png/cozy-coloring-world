@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import { SITE_URL } from "@/lib/site";
 import { defaultMetadata } from "@/lib/seo";
-import AdNavigationGuard from "@/components/AdNavigationGuard";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import "./globals.css";
@@ -18,6 +17,11 @@ export default function RootLayout({
     <html lang="en">
       <head>
         <meta name="google-adsense-account" content="ca-pub-6710458178434465" />
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6710458178434465"
+          crossOrigin="anonymous"
+        />
         <meta name="p:domain_verify" content="d571f81db2625d187c5078fcf83ad1c4" />
         <link rel="icon" href="/favicon.ico" sizes="any" />
         <link rel="apple-touch-icon" href="/favicon.ico" />
@@ -52,7 +56,6 @@ export default function RootLayout({
         />
 
 
-        <AdNavigationGuard />
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />

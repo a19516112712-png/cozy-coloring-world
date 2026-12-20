@@ -5,6 +5,7 @@ import { generateBreadcrumbSchema } from "@/lib/schema";
 import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
+import BlogIllustrationShowcase from "@/components/BlogIllustrationShowcase";
 
 export const metadata: Metadata = generatePageMetadata({
   title: "Screen-Free Summer Learning Activities: Printable Bundle That Prevents Summer Slide",
@@ -41,18 +42,21 @@ export default function BlogPost() {
       <p className="text-sm text-cocoa/40 mb-8">Published {date} · 8 min read</p>
 <div className="prose prose-cocoa max-w-none">
         <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Stop the summer slide with 20+ screen-free learning activities! Free printable word searches, coloring pages, and educational games that keep young minds active during school break.</p>
-<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Printables Transform Learning</h2>
+
+        <BlogIllustrationShowcase blogSlug="screen-free-summer-learning-activities-printable-kids" keywords={["screen", "summer", "learning"]} count={3} />
+
+        <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Printables Transform Learning</h2>
         <p className="text-cocoa/75 leading-relaxed mb-4">Printable resources provide a paper-based alternative for word finding, coloring, and other activities. They can be used without an app, account, charging, or internet connection once printed.</p>
         <p className="text-cocoa/75 leading-relaxed mb-4">For educators and parents, printables mean zero prep time, zero subscription costs, and unlimited copies. Whether you need morning work for a classroom of 25 students or a quiet activity for one child at home, our collection at Tiny Animal Worlds delivers instant, high-quality educational content. Every resource features adorable animal characters that transform learning into an experience children genuinely look forward to.</p>
 
         <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Featured Word Search Puzzles</h2>
         <p className="text-cocoa/75 leading-relaxed mb-4">Each of our word searches features carefully curated vocabulary organized around engaging themes. Easy puzzles (ages 4-7) have 8-10 short words, medium puzzles (ages 6-10) offer 10-12 words, and hard puzzles (ages 8-12) challenge with 12-15 words. All puzzles are clearly labeled with the recommended age range and difficulty level.</p>
         <ul className="space-y-2 mb-6">
-            <li><Link prefetch={false} href="/word-search/frog-friends-family-word-search" className="text-rose hover:underline">Free Printable Frog Friends Family Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/frog-garden-friends-medium-word-search" className="text-rose hover:underline">Free Printable Frog Garden Friends Medium Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/frog-garden-friends-word-search" className="text-rose hover:underline">Free Printable Frog Garden Friends Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/frog-habitats-homes-hard-word-search" className="text-rose hover:underline">Free Printable Frog Habitats Homes Hard Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/frog-habitats-homes-word-search" className="text-rose hover:underline">Free Printable Frog Habitats Homes Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/cow-friends-family-hard-word-search" className="text-rose hover:underline">Free Printable Frog Friends Family Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/cat-garden-friends-hard-word-search" className="text-rose hover:underline">Free Printable Frog Garden Friends Medium Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/cat-garden-friends-hard-word-search" className="text-rose hover:underline">Free Printable Frog Garden Friends Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/bear-habitats-homes-word-search" className="text-rose hover:underline">Free Printable Frog Habitats Homes Hard Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/bear-habitats-homes-word-search" className="text-rose hover:underline">Free Printable Frog Habitats Homes Word Search</Link></li>
         </ul>
 
         <AdBanner slot="blog-mid" className="my-8" />
@@ -60,9 +64,9 @@ export default function BlogPost() {
         <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Featured Coloring Pages</h2>
         <p className="text-cocoa/75 leading-relaxed mb-4">Pair a word search with a matching coloring page when you want two printable activities around the same theme. The puzzle provides a word-finding task, while the coloring page provides an open-ended art activity.</p>
         <ul className="space-y-2 mb-6">
-            <li><Link prefetch={false} href="/coloring/tiny-hedgehog-reading-beside-a-2" className="text-rose hover:underline">Free Printable Tiny Hedgehog Reading Beside A 2 Coloring Page</Link></li>
-            <li><Link prefetch={false} href="/coloring/mushroom-cottage-scene-with-hi" className="text-rose hover:underline">Free Printable Mushroom Cottage Scene With Hi Coloring Page</Link></li>
-            <li><Link prefetch={false} href="/coloring/tiny-squirrel-running-a-woodla" className="text-rose hover:underline">Free Printable Tiny Squirrel Running A Woodla Coloring Page</Link></li>
+            <li><Link prefetch={false} href="/coloring/duck-reading-beside-lantern" className="text-rose hover:underline">Free Printable Tiny Hedgehog Reading Beside A 2 Coloring Page</Link></li>
+            <li><Link prefetch={false} href="/coloring/duck-pondside-cafe-scene" className="text-rose hover:underline">Free Printable Mushroom Cottage Scene With Hi Coloring Page</Link></li>
+            <li><Link prefetch={false} href="/coloring/little-otter-running-a-river-r" className="text-rose hover:underline">Free Printable Tiny Squirrel Running A Woodla Coloring Page</Link></li>
         </ul>
 
         <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">How to Use These Resources Effectively</h2>

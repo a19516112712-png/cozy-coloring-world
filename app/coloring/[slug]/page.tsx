@@ -11,11 +11,10 @@ import AdBanner from "@/components/AdBanner";
 import AmazonBookPromo from "@/components/AmazonBookPromo";
 import RelatedArticles from "@/components/RelatedArticles";
 import {
-  allColoringPages,
   indexableColoringPages,
   isIndexableColoringPage,
 } from "@/lib/coloringCatalog";
-import { generateFAQSchema, generateImageSchema, generateBreadcrumbSchema } from "@/lib/schema";
+import { generateImageSchema, generateBreadcrumbSchema } from "@/lib/schema";
 import { categories } from "@/data/categories";
 import { getCategoryPages, getColoringCategorySlugs } from "@/lib/categoryTaxonomy";
 import { getColoringPaletteGuide } from "@/lib/coloringPalette";
@@ -26,30 +25,22 @@ interface Props {
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return allColoringPages.map((page) => ({ slug: page.slug }));
+  return indexableColoringPages
+    .filter((page) => getColoringAsset(page.imageUrl)?.available === true)
+    .map((page) => ({ slug: page.slug }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  const page = allColoringPages.find((p) => p.slug === slug);
+  const page = indexableColoringPages.find((p) => p.slug === slug);
   if (!page) return {};
   const asset = getColoringAsset(page.imageUrl);
-  const metadata = generatePageMetadata({
-    title: `${page.title}${asset?.available ? " | " + getAssetFormatLabel(asset) + " Download" : " | Artwork Unavailable"}`,
+  return generatePageMetadata({
+    title: `${page.title}${asset?.available ? " | " + getAssetFormatLabel(asset) + " Download" : ""}`,
     description: page.description,
     path: `/coloring/${slug}`,
     imageUrl: page.imageUrl,
   });
-  if (isIndexableColoringPage(slug)) return metadata;
-
-  return {
-    ...metadata,
-    robots: {
-      index: false,
-      follow: true,
-      googleBot: { index: false, follow: true },
-    },
-  };
 }
 
 const difficultyColors: Record<string, string> = {
@@ -58,54 +49,16 @@ const difficultyColors: Record<string, string> = {
   Hard: "bg-lavender/60 text-cocoa",
 };
 
-const commonFAQs = [
-  {
-    question: "How do I download and print this coloring page?",
-    answer: "Use the download button, which identifies the actual file format. Open the file and print on standard 8.5x11 letter paper or A4 size. For best results, use cardstock or thicker paper, especially if using markers or watercolors.",
-  },
-  {
-    question: "Are these coloring pages really free?",
-    answer: "Yes! All coloring pages on Tiny Animal Worlds are 100% free to download and print for personal use. You can print as many copies as you like for yourself, your family, or your classroom.",
-  },
-  {
-    question: "What materials work best for coloring these pages?",
-    answer: "These coloring pages work great with colored pencils, crayons, gel pens, fine-tip markers, and even watercolor paints. We recommend printing on slightly thicker paper if you plan to use markers or paints to prevent bleed-through.",
-  },
-  {
-    question: "Can I share my colored pages online?",
-    answer: "Absolutely! We love seeing your creativity. Share your finished coloring pages on social media and tag us. Please link back to tinyanimalworlds.com when sharing so others can download the original pages too.",
-  },
-  {
-    question: "Are these coloring pages suitable for both kids and adults?",
-    answer: "Yes! We design pages with varying difficulty levels. Easy pages with bold outlines are perfect for young children, while Medium and Hard pages with intricate details are ideal for older kids and adults who enjoy detailed coloring.",
-  },
-];
-
 export default async function ColoringDetailPage({ params }: Props) {
   const { slug } = await params;
-  const page = allColoringPages.find((p) => p.slug === slug);
+  const page = indexableColoringPages.find((p) => p.slug === slug);
   if (!page) notFound();
   const asset = getColoringAsset(page.imageUrl);
   const available = asset?.available === true;
   const format = getAssetFormatLabel(asset);
   const isIndexable = isIndexableColoringPage(slug);
 
-  if (!available) {
-    const alternatives = allColoringPages
-      .filter(item => getColoringAsset(item.imageUrl)?.available)
-      .sort((a, b) => b.createdAt.localeCompare(a.createdAt))
-      .slice(0, 6);
-    return (
-      <article className="page-container py-12 max-w-3xl">
-        <h1 className="text-3xl font-bold text-cocoa mb-4">{page.title} — Artwork Unavailable</h1>
-        <p role="status" className="text-lg text-cocoa/70 mb-6">This entry currently has a placeholder title card. A printable illustration and download are not available while it awaits review.</p>
-        <Image src={page.imageUrl} alt={page.altText} width={asset?.width || 400} height={asset?.height || 500} className="max-w-full h-auto mb-8" />
-        <h2 className="text-xl font-semibold mb-4">Available coloring illustrations</h2>
-        <ul className="space-y-2">{alternatives.map(item => <li key={item.slug}><Link prefetch={false} href={`/coloring/${item.slug}`} className="text-rose hover:underline">{item.title}</Link></li>)}</ul>
-        <p className="mt-8"><Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">Browse the coloring catalog</Link></p>
-      </article>
-    );
-  }
+  if (!available) notFound();
 
   const categorySlug = getColoringCategorySlugs(page)[0];
   const category = categories.find((c) => c.slug === categorySlug);
@@ -147,11 +100,6 @@ export default async function ColoringDetailPage({ params }: Props) {
     .filter((p) => p.slug !== page.slug && !categoryResourceSlugs.has(p.slug))
     .sort((a, b) => b.createdAt.localeCompare(a.createdAt))
     .slice(0, 4);
-  const pageFAQs = available ? commonFAQs : [{
-    question: "Is printable artwork available for this entry?",
-    answer: "This entry currently has a placeholder preview. Printable artwork and downloads are unavailable while it awaits review. Browse the related pages for available illustrations.",
-  }];
-  const faqSchema = generateFAQSchema(pageFAQs);
   const breadcrumbItems = [
     { name: "Home", url: baseUrl },
     { name: "Coloring Pages", url: `${baseUrl}/coloring-pages` },
@@ -175,10 +123,6 @@ export default async function ColoringDetailPage({ params }: Props) {
       <script key="breadcrumb"
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
-      />
-      <script key="faq"
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <script key="image"
         type="application/ld+json"
@@ -316,7 +260,7 @@ export default async function ColoringDetailPage({ params }: Props) {
               </p>
             </section>
 
-            {/* Long Description — SEO Content */}
+            {/* Long Description — Scene-Specific Editorial Notes */}
             <div className="prose prose-cocoa max-w-none mb-10">
               <h2 className="text-2xl font-bold text-cocoa mb-4">
                 About This Illustration
@@ -325,60 +269,19 @@ export default async function ColoringDetailPage({ params }: Props) {
                 {page.longDescription}
               </p>
 
-              <h3 className="text-xl font-semibold text-cocoa mt-8 mb-3">
-                Why You&apos;ll Love This Coloring Page
-              </h3>
-              <ul className="space-y-2 text-cocoa/75">
-                <li>🖍️ <strong>High-quality design</strong> — crisp lines and thoughtful details for an enjoyable coloring experience</li>
-                <li>📄 <strong>{available ? `${format} image` : "Artwork pending review"}</strong>{available ? ` — ${asset?.width} × ${asset?.height} pixels; download for printing` : " — download unavailable"}</li>
-                <li>👶👵 <strong>For all ages</strong> — suitable for kids, teens, and adults who love coloring</li>
-                <li>🎨 <strong>Works with any medium</strong> — colored pencils, markers, crayons, gel pens, or watercolors</li>
-                <li>💯 <strong>100% free</strong> — no sign-up required, no subscription needed</li>
-              </ul>
-
-              <h3 className="text-xl font-semibold text-cocoa mt-8 mb-3">
-                Tips for Printing
-              </h3>
-              <p className="text-cocoa/75 leading-relaxed">
-                For the best coloring experience, print this page on letter-size (8.5x11 inches) or A4 paper.
-                Use cardstock or thicker paper (at least 80lb/120gsm) if you plan to use markers or watercolors
-                to prevent bleed-through. Set your printer to &ldquo;Best&rdquo; or &ldquo;High Quality&rdquo;
-                mode for the sharpest lines. You can also scale the print to fit different paper sizes in your
-                printer settings.
+              <p className="text-sm text-cocoa/60 mt-6 p-4 rounded-xl bg-cream/40 border border-blush/15">
+                <strong>File &amp; Print Specs:</strong> {format} ({asset?.width} × {asset?.height} px), formatted for US Letter &amp; A4. Need paper weight or printer settings advice? Read our{" "}
+                <Link prefetch={false} href="/faq/faq-how-do-i-print-coloring-pages-at-home" className="text-rose hover:underline">Home Printing Guide</Link>{" "}
+                and{" "}
+                <Link prefetch={false} href="/faq/faq-what-paper-is-best-for-coloring-pages" className="text-rose hover:underline">Best Paper for Coloring FAQ</Link>.
               </p>
             </div>
-
 
             {/* Amazon Book Promo */}
             <AmazonBookPromo className="mb-10" categoryId={page.category} slug={page.slug} />
 
             {/* Ad Banner in content */}
             {isIndexable && available && <AdBanner slot="2222222222" className="mb-10" />}
-
-            {/* FAQ Section */}
-            <section className="mb-10">
-              <h2 className="text-2xl font-bold text-cocoa mb-6">
-                Frequently Asked Questions 🩷
-              </h2>
-              <div className="space-y-4">
-                {pageFAQs.map((faq, i) => (
-                  <details
-                    key={i}
-                    className="group bg-white rounded-cozy border border-blush/20 shadow-card overflow-hidden"
-                  >
-                    <summary className="flex items-center justify-between p-5 cursor-pointer hover:bg-cream/50 transition-colors font-semibold text-cocoa">
-                      {faq.question}
-                      <span className="text-rose group-open:rotate-180 transition-transform text-lg ml-3 flex-shrink-0">
-                        ▼
-                      </span>
-                    </summary>
-                    <div className="px-5 pb-5 text-cocoa/70 leading-relaxed">
-                      {faq.answer}
-                    </div>
-                  </details>
-                ))}
-              </div>
-            </section>
 
             {/* Tags */}
             <div className="flex flex-wrap gap-2 mb-6">

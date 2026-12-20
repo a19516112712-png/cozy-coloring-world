@@ -5,6 +5,7 @@ import { generatePageMetadata } from "@/lib/seo";
 import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
+import BlogIllustrationShowcase from "@/components/BlogIllustrationShowcase";
 
 export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/40_cozy_rainy_day_reading_nook__l.webp",
@@ -49,7 +50,10 @@ export default function BlogPost() {
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-05-31 - 9 min read</p>
 <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Welcome to the coziest coloring corner on the internet! Our bedroom and reading nook coloring pages are designed to wrap you in warmth and comfort. Picture soft blankets draped over armchairs, floor-to-ceiling bookshelves, flickering fireplaces, and window seats with rainy day views. Every page is a sanctuary of calm. Free printable coloring sheets!</p>
-<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Comfort of Coloring Cozy Interiors</h2>
+
+        <BlogIllustrationShowcase blogSlug="cozy-bedroom-reading-nook-coloring-pages" keywords={["cozy", "bedroom", "reading", "nook"]} count={3} />
+
+        <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Comfort of Coloring Cozy Interiors</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">There is a special kind of magic in coloring indoor scenes. Unlike landscapes or abstract designs, cozy room coloring pages invite you into a personal, intimate space. You can almost feel the warmth of the fireplace and hear the rustle of turning pages. These pages are perfect for quiet coloring, quiet creative time, or simply escaping into a world of comfort for an hour or two.</p>
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Reading Nooks: A Book Lover's Paradise</h2>
@@ -93,12 +97,12 @@ export default function BlogPost() {
             <div className="mb-10">
               <h3 className="text-xl font-bold text-cocoa mb-4">✨ Related Coloring Pages</h3>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
-                <Link prefetch={false} href="/coloring/rainy-window-with-books" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">📚</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Rainy Window with Books</span></div></Link>
-                <Link prefetch={false} href="/coloring/cat-bedroom-with-blankets-and" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🐱</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cat Bedroom with Blankets</span></div></Link>
-                <Link prefetch={false} href="/coloring/cute-cat-knitting-room-colorin" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🧶</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cat Knitting Room</span></div></Link>
-                <Link prefetch={false} href="/coloring/fireplace-reading-spot" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🔥</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Fireplace Reading Spot</span></div></Link>
-                <Link prefetch={false} href="/coloring/window-seat-reading" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🪟</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Window Seat Reading</span></div></Link>
-                <Link prefetch={false} href="/coloring/bedtime-story-scene" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🌙</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Bedtime Story Scene</span></div></Link>
+                <Link prefetch={false} href="/coloring/13-tiny-candy-shop-window-display" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">📚</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Rainy Window with Books</span></div></Link>
+                <Link prefetch={false} href="/coloring/cat-bookstore-cafe-combination" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🐱</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cat Bedroom with Blankets</span></div></Link>
+                <Link prefetch={false} href="/coloring/cat-bookstore-cafe-combination" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🧶</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Cat Knitting Room</span></div></Link>
+                <Link prefetch={false} href="/coloring/duck-reading-beside-lantern" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🔥</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Fireplace Reading Spot</span></div></Link>
+                <Link prefetch={false} href="/coloring/13-tiny-candy-shop-window-display" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🪟</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Window Seat Reading</span></div></Link>
+                <Link prefetch={false} href="/coloring/duck-pondside-cafe-scene" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🌙</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Bedtime Story Scene</span></div></Link>
               </div>
             </div>
             <RelatedArticles categoryId="cozy-coloring" type="coloring" count={6} title="Coloring Pages You'll Love" />

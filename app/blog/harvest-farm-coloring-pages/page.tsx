@@ -5,6 +5,7 @@ import { generatePageMetadata } from "@/lib/seo";
 import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
+import BlogIllustrationShowcase from "@/components/BlogIllustrationShowcase";
 
 export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/11_cottagecore_herb_garden__rabbi.webp",
@@ -48,7 +49,10 @@ export default function BlogPost() {
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">
               Few things capture the cozy charm of countryside life quite like harvest season. Rows of ruby-red strawberries gleaming in the sun, apple trees heavy with ripe fruit, and pumpkin patches dotted with orange gourds waiting to be picked. Our harvest farm coloring pages bring these idyllic agricultural scenes to life, featuring adorable animal farmers tending their crops with love and care. Every page is a free printable download — pick your favorite harvest and start coloring.
             </p>
-<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Appeal of Farm and Harvest Coloring Pages</h2>
+
+        <BlogIllustrationShowcase blogSlug="harvest-farm-coloring-pages" keywords={["harvest", "farm"]} count={3} />
+
+        <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Appeal of Farm and Harvest Coloring Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Harvest farm coloring pages combine two things people love: adorable animals and the satisfying imagery of abundance. There is something deeply comforting about rows of ripe strawberries, baskets overflowing with apples, and fields ready for harvest. These pages tap into our collective nostalgia for farm life and connection to the land. Coloring a harvest scene feels grounding — it connects us to the rhythms of nature and the simple pleasure of growing things.
             </p>
@@ -105,7 +109,7 @@ export default function BlogPost() {
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">More Farm and Garden Adventures</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
-              If harvest season inspires you, explore our <Link prefetch={false} href="/blog/garden-coloring-pages" className="text-rose hover:underline">garden coloring pages</Link> for more growing-themed scenes, and our <Link prefetch={false} href="/blog/cottagecore-coloring-pages" className="text-rose hover:underline">cottagecore coloring pages</Link> for rural countryside charm. For autumn vibes, visit our <Link prefetch={false} href="/blog/autumn-fall-coloring-pages" className="text-rose hover:underline">autumn and fall coloring collection</Link>.
+              If harvest season inspires you, explore our <Link prefetch={false} href="/category/garden-coloring" className="text-rose hover:underline">garden coloring pages</Link> for more growing-themed scenes, and our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cottagecore coloring pages</Link> for rural countryside charm. For autumn vibes, visit our <Link prefetch={false} href="/blog" className="text-rose hover:underline">autumn and fall coloring collection</Link>.
             </p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
               Discover hundreds more in our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">full collection of curated free printable coloring pages</Link>.

@@ -5,6 +5,7 @@ import { generatePageMetadata } from "@/lib/seo";
 import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
+import BlogIllustrationShowcase from "@/components/BlogIllustrationShowcase";
 
 export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/1_Cute_animal_fantasy_village_wi.webp",
@@ -48,7 +49,10 @@ export default function BlogPost() {
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">
               There is something truly magical about a festival at night. Hundreds of paper lanterns floating into the sky, their warm glow reflected in the water below. Streets lined with colorful decorations, music drifting through the air, and the joyful chatter of a community coming together to celebrate. Our lantern festival and celebration coloring pages capture these enchanting nighttime gatherings, featuring adorable animals enjoying seasonal festivities. Every page is a free printable download.
             </p>
-<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Enchantment of Night Festival Coloring Pages</h2>
+
+        <BlogIllustrationShowcase blogSlug="lantern-festival-celebration-coloring-pages" keywords={["lantern", "festival", "celebration"]} count={3} />
+
+        <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Enchantment of Night Festival Coloring Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Nighttime festival pages are uniquely beautiful to color because of the dramatic contrast between darkness and light. A dark evening sky becomes the perfect canvas for glowing lanterns, twinkling stars, and warmly lit festival stalls. The interplay of warm light against cool darkness creates a mood that is both exciting and peaceful — the excitement of celebration balanced with the calm of a starlit night.
             </p>
@@ -110,7 +114,7 @@ export default function BlogPost() {
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">More Celebrations to Discover</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
-              If celebration pages inspire you, explore our <Link prefetch={false} href="/blog/fantasy-coloring-pages" className="text-rose hover:underline">fantasy coloring pages</Link> for more magical scenes, and our <Link prefetch={false} href="/blog/tiny-animal-coloring-pages" className="text-rose hover:underline">tiny animal coloring pages</Link> for miniature world adventures. For cozy night scenes, visit our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy coloring pages collection</Link>.
+              If celebration pages inspire you, explore our <Link prefetch={false} href="/category/fantasy-coloring" className="text-rose hover:underline">fantasy coloring pages</Link> for more magical scenes, and our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">tiny animal coloring pages</Link> for miniature world adventures. For cozy night scenes, visit our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy coloring pages collection</Link>.
             </p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
               Discover your next celebration in our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of curated free printable coloring pages</Link>.

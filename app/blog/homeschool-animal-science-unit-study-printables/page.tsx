@@ -5,6 +5,7 @@ import { generateBreadcrumbSchema } from "@/lib/schema";
 import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
+import BlogIllustrationShowcase from "@/components/BlogIllustrationShowcase";
 
 export const metadata: Metadata = generatePageMetadata({
   title: "Homeschool Animal Science Unit Study: Complete Printable Bundle for Grades K-5",
@@ -41,18 +42,21 @@ export default function BlogPost() {
       <p className="text-sm text-cocoa/40 mb-8">Published {date} · 9 min read</p>
 <div className="prose prose-cocoa max-w-none">
         <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Build a complete animal science unit study with free printable word searches, coloring pages, and vocabulary worksheets. Perfect for homeschool families teaching biology, habitats, and animal classification.</p>
-<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Printables Transform Learning</h2>
+
+        <BlogIllustrationShowcase blogSlug="homeschool-animal-science-unit-study-printables" keywords={["homeschool", "animal", "science", "unit", "study"]} count={3} />
+
+        <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Printables Transform Learning</h2>
         <p className="text-cocoa/75 leading-relaxed mb-4">Printable resources provide a paper-based alternative for word finding, coloring, and other activities. They can be used without an app, account, charging, or internet connection once printed.</p>
         <p className="text-cocoa/75 leading-relaxed mb-4">For educators and parents, printables mean zero prep time, zero subscription costs, and unlimited copies. Whether you need morning work for a classroom of 25 students or a quiet activity for one child at home, our collection at Tiny Animal Worlds delivers instant, high-quality educational content. Every resource features adorable animal characters that transform learning into an experience children genuinely look forward to.</p>
 
         <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Featured Word Search Puzzles</h2>
         <p className="text-cocoa/75 leading-relaxed mb-4">Each of our word searches features carefully curated vocabulary organized around engaging themes. Easy puzzles (ages 4-7) have 8-10 short words, medium puzzles (ages 6-10) offer 10-12 words, and hard puzzles (ages 8-12) challenge with 12-15 words. All puzzles are clearly labeled with the recommended age range and difficulty level.</p>
         <ul className="space-y-2 mb-6">
-            <li><Link prefetch={false} href="/word-search/zebra-adventure-word-search" className="text-rose hover:underline">Free Printable Zebra Adventure Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/fox-adventure-quest-easy-word-search" className="text-rose hover:underline">Free Printable Fox Adventure Quest Easy Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/fox-adventure-quest-medium-word-search" className="text-rose hover:underline">Free Printable Fox Adventure Quest Medium Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/fox-adventure-quest-word-search" className="text-rose hover:underline">Free Printable Fox Adventure Quest Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/fox-cozy-village-hard-word-search" className="text-rose hover:underline">Free Printable Fox Cozy Village Hard Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/zebra-friends-word-search" className="text-rose hover:underline">Free Printable Zebra Adventure Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/fox-habitats-word-search" className="text-rose hover:underline">Free Printable Fox Adventure Quest Easy Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/fox-habitats-word-search" className="text-rose hover:underline">Free Printable Fox Adventure Quest Medium Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/fox-habitats-word-search" className="text-rose hover:underline">Free Printable Fox Adventure Quest Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/cat-garden-friends-hard-word-search" className="text-rose hover:underline">Free Printable Fox Cozy Village Hard Word Search</Link></li>
         </ul>
 
         <AdBanner slot="blog-mid" className="my-8" />
@@ -60,9 +64,9 @@ export default function BlogPost() {
         <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Featured Coloring Pages</h2>
         <p className="text-cocoa/75 leading-relaxed mb-4">Pair a word search with a matching coloring page when you want two printable activities around the same theme. The puzzle provides a word-finding task, while the coloring page provides an open-ended art activity.</p>
         <ul className="space-y-2 mb-6">
-            <li><Link prefetch={false} href="/coloring/tiny-bunny-operating-a-woodlan" className="text-rose hover:underline">Free Printable Tiny Bunny Operating A Woodlan Coloring Page</Link></li>
-            <li><Link prefetch={false} href="/coloring/tiny-mouse-exploring-a-fairy-g-2" className="text-rose hover:underline">Free Printable Tiny Mouse Exploring A Fairy G 2 Coloring Page</Link></li>
-            <li><Link prefetch={false} href="/coloring/animal-sweet-shop" className="text-rose hover:underline">Free Printable Animal Sweet Shop Coloring Page</Link></li>
+            <li><Link prefetch={false} href="/coloring/11-cute-bunny-sitting-on-a-cabin-" className="text-rose hover:underline">Free Printable Tiny Bunny Operating A Woodlan Coloring Page</Link></li>
+            <li><Link prefetch={false} href="/coloring/cute-fox-exploring-an-abandone" className="text-rose hover:underline">Free Printable Tiny Mouse Exploring A Fairy G 2 Coloring Page</Link></li>
+            <li><Link prefetch={false} href="/coloring/12-animal-neighbors-visiting-each" className="text-rose hover:underline">Free Printable Animal Sweet Shop Coloring Page</Link></li>
         </ul>
 
         <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">How to Use These Resources Effectively</h2>

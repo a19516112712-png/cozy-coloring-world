@@ -5,6 +5,7 @@ import { generatePageMetadata } from "@/lib/seo";
 import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
+import BlogIllustrationShowcase from "@/components/BlogIllustrationShowcase";
 
 export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/1_Cute_animal_fantasy_village_wi.webp",
@@ -48,7 +49,10 @@ export default function BlogPost() {
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">
               There is something irresistible about a tiny village where everyone knows each other. The market square bustling with stalls, the post office where letters arrive with a friendly smile, the train station where adventures begin — these community spaces form the beating heart of any cozy town. Our tiny village community coloring pages bring these beloved neighborhood scenes to life, filled with adorable animal citizens going about their daily routines. Every page is a free printable download, ready to transport you to a miniature world of warmth and togetherness.
             </p>
-<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Magic of Village Community Coloring Pages</h2>
+
+        <BlogIllustrationShowcase blogSlug="tiny-village-community-coloring-pages" keywords={["tiny", "village", "community"]} count={3} />
+
+        <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Magic of Village Community Coloring Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Village community scenes are especially engaging to color because they tell a story. A market day page is not just vegetables and baskets — it is a fox farmer selling fresh carrots to a rabbit family. A post office is not just mailboxes — it is a tiny mouse sorting love letters while a hedgehog waits patiently in line. These narrative details invite you into the scene, turning each coloring page into a miniature storybook illustration. Children love pointing out the tiny interactions between animal characters, while adults appreciate the nostalgic charm.
             </p>
@@ -113,7 +117,7 @@ export default function BlogPost() {
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Continue Your Village Adventure</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
-              If village community scenes warm your heart, you will love our <Link prefetch={false} href="/blog/tiny-animal-coloring-pages" className="text-rose hover:underline">tiny animal coloring pages</Link> for more miniature world adventures, and our <Link prefetch={false} href="/blog/cute-animal-worlds" className="text-rose hover:underline">cute animal worlds collection</Link>. For cozy domestic scenes, explore our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy interior coloring pages</Link>.
+              If village community scenes warm your heart, you will love our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">tiny animal coloring pages</Link> for more miniature world adventures, and our <Link prefetch={false} href="/category/cute-animals" className="text-rose hover:underline">cute animal worlds collection</Link>. For cozy domestic scenes, explore our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy interior coloring pages</Link>.
             </p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
               Discover your next favorite page in our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of curated free printable coloring pages</Link>.

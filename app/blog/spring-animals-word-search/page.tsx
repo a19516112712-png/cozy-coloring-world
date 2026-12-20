@@ -5,6 +5,7 @@ import { generateBreadcrumbSchema } from "@/lib/schema";
 import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
+import BlogIllustrationShowcase from "@/components/BlogIllustrationShowcase";
 
 export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/100_Bold_Easy_Bunny_Face.webp",
@@ -24,7 +25,10 @@ export default function BlogPost() {
       <p className="text-sm text-cocoa/40 mb-8">Published {date} &middot; 7 min read</p>
 <div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Spring has sprung, and so have our spring animals word search puzzles! Featuring vocabulary like bloom, hatch, nest, bunny, lamb, chick, duckling, tulip, garden, and rain, these puzzles celebrate the season of new life and renewal. Adorable baby animals make every word search a joyful springtime experience.</p>
-<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Baby Animals Welcome Spring</h2>
+
+        <BlogIllustrationShowcase blogSlug="spring-animals-word-search" keywords={["spring", "animals"]} count={3} />
+
+        <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Baby Animals Welcome Spring</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Spring is the season of new beginnings, and nothing captures this better than baby animals! Our puzzles feature bunnies hopping through meadows, ducklings paddling in ponds, lambs frolicking in fields, and chicks peeping in nests. Each puzzle includes spring vocabulary that connects children to the natural rhythms of the season.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Spring Science and Nature Learning</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">These word searches naturally support spring science curriculum. Kids learn about animal life cycles (egg, hatch, chick, bird), plant growth (seed, sprout, bloom, flower), and spring weather (rain, rainbow, sunshine, breeze). The puzzles can be used alongside butterfly life cycle units, seed planting projects, and nature observation journals.</p>
@@ -36,16 +40,16 @@ export default function BlogPost() {
           <h3 className="text-xl font-bold text-cocoa mt-8 mb-3">Featured Spring Animals Word Search Puzzles</h3>
           <ul className="space-y-2 mb-6">
             <li><Link prefetch={false} href="/word-search/bunny-spring-animals-word-search" className="text-rose hover:underline">Bunny Spring Animals Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/duck-spring-animals-word-search" className="text-rose hover:underline">Duck Spring Animals Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/goat-spring-animals-word-search" className="text-rose hover:underline">Goat Spring Animals Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/chicken-spring-animals-word-search" className="text-rose hover:underline">Chicken Spring Animals Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/frog-spring-animals-word-search" className="text-rose hover:underline">Frog Spring Animals Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/bunny-spring-animals-word-search" className="text-rose hover:underline">Duck Spring Animals Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/bunny-spring-animals-word-search" className="text-rose hover:underline">Goat Spring Animals Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/bunny-spring-animals-word-search" className="text-rose hover:underline">Chicken Spring Animals Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/bunny-spring-animals-word-search" className="text-rose hover:underline">Frog Spring Animals Word Search</Link></li>
           </ul>
           <h3 className="text-xl font-bold text-cocoa mt-8 mb-3">Related Coloring Pages</h3>
           <ul className="space-y-2 mb-6">
-            <li><Link prefetch={false} href="/coloring/29-cute-bunny-selling-carrots-and" className="text-rose hover:underline">Bunny Spring Meadow</Link></li>
-            <li><Link prefetch={false} href="/coloring/bold-easy-cute-duckling" className="text-rose hover:underline">Duckling by Pond</Link></li>
-            <li><Link prefetch={false} href="/coloring/cute-frog-fishing-village-colo" className="text-rose hover:underline">Chick in Nest</Link></li>
+            <li><Link prefetch={false} href="/coloring/11-cute-bunny-sitting-on-a-cabin-" className="text-rose hover:underline">Bunny Spring Meadow</Link></li>
+            <li><Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">Duckling by Pond</Link></li>
+            <li><Link prefetch={false} href="/coloring/13-tiny-mountain-village-bakery-s" className="text-rose hover:underline">Chick in Nest</Link></li>
           </ul>
           <p className="text-cocoa/75 leading-relaxed mb-6">Explore 1500+ free printable coloring pages and 1000+ word search puzzles at Tiny Animal Worlds!</p>
       </div>

@@ -5,6 +5,7 @@ import { generatePageMetadata } from "@/lib/seo";
 import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
+import BlogIllustrationShowcase from "@/components/BlogIllustrationShowcase";
 
 export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/blog-covers/best-free-coloring-pages.webp",
@@ -46,7 +47,10 @@ export default function BlogPost() {
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-06-30 - 8 min read</p>
 <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Discover the best free coloring pages of 2026! Our top-rated collection of our curated printable coloring sheets. Cute, cozy, and creative designs for kids and adults.</p>
-<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Welcome to Our Collection</h2>
+
+        <BlogIllustrationShowcase blogSlug="best-free-coloring-pages" keywords={["cozy", "animal", "cottage"]} count={3} />
+
+        <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Welcome to Our Collection</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">Looking for the best free coloring pages on the internet? You have found them. We have curated a collection of our curated printable coloring sheets spanning fifteen delightful categories. Every page has been selected for quality, charm, and coloring satisfaction. Whether you are a parent, teacher, or coloring enthusiast, this guide highlights our community's most-loved designs. All pages are completely free with no sign-up required.</p>
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why These Pages Are So Popular</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">What makes a coloring page truly great? We believe it comes down to three things: quality line art with clean, bold outlines; engaging subject matter that sparks joy and creativity; and accessibility (free, easy to download, and print-friendly). Our collection meets all three criteria. Community favorites include our tiny animal village scenes, cozy reading nook designs, and kawaii animal collections.</p>

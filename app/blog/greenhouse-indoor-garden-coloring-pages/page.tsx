@@ -5,6 +5,7 @@ import { generatePageMetadata } from "@/lib/seo";
 import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
+import BlogIllustrationShowcase from "@/components/BlogIllustrationShowcase";
 
 export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/19_Cute_rabbit_flower_shop_interi.webp",
@@ -48,7 +49,10 @@ export default function BlogPost() {
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">
               There is something genuinely magical about a greenhouse. The way light filters through glass panes, the earthy scent of potting soil, the quiet companionship of thriving plants — it is one of the coziest places on earth. Now imagine bringing that same warmth to your coloring table. Our greenhouse and indoor garden coloring pages capture these beloved botanical spaces, from sun-drenched Victorian glasshouses to tiny rabbit-tended garden cottages. Every page is a free printable download, ready to print.
             </p>
-<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Greenhouse Coloring Pages Are So Relaxing</h2>
+
+        <BlogIllustrationShowcase blogSlug="greenhouse-indoor-garden-coloring-pages" keywords={["greenhouse", "indoor", "garden"]} count={3} />
+
+        <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Greenhouse Coloring Pages Are So Relaxing</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Greenhouses combine geometric window frames and shelves with organic plant shapes such as trailing ivy, blooming roses, and lush ferns. These pages provide a mix of structured and flowing areas that can be colored with any palette or medium.
             </p>
@@ -105,7 +109,7 @@ export default function BlogPost() {
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore More Coloring Adventures</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
-              If you love our greenhouse coloring pages, you will adore our <Link prefetch={false} href="/blog/garden-coloring-pages" className="text-rose hover:underline">garden coloring pages collection</Link> featuring outdoor flower gardens, and our <Link prefetch={false} href="/blog/cottagecore-coloring-pages" className="text-rose hover:underline">cottagecore coloring pages</Link> with charming countryside scenes. For more cozy botanical vibes, explore our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy coloring pages</Link> with reading nooks and warm interiors.
+              If you love our greenhouse coloring pages, you will adore our <Link prefetch={false} href="/category/garden-coloring" className="text-rose hover:underline">garden coloring pages collection</Link> featuring outdoor flower gardens, and our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cottagecore coloring pages</Link> with charming countryside scenes. For more cozy botanical vibes, explore our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy coloring pages</Link> with reading nooks and warm interiors.
             </p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
               Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of curated free printable coloring pages</Link> and discover your next favorite page. Every design is a free printable download — no strings attached.

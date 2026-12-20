@@ -5,6 +5,7 @@ import { generateBreadcrumbSchema } from "@/lib/schema";
 import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
+import BlogIllustrationShowcase from "@/components/BlogIllustrationShowcase";
 
 export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/13_Cute_rabbit_winter_cabin_color.webp",
@@ -24,7 +25,10 @@ export default function BlogPost() {
       <p className="text-sm text-cocoa/40 mb-8">Published {date} &middot; 7 min read</p>
 <div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Bundle up for a winter animal adventure! Our winter animals word search puzzles feature the amazing creatures that thrive in cold climates. With vocabulary like snow, ice, mittens, scarf, igloo, penguin, seal, walrus, arctic, and tundra, kids explore the frozen world while practicing their word-finding skills.</p>
-<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Animals of the Arctic and Beyond</h2>
+
+        <BlogIllustrationShowcase blogSlug="winter-animals-word-search" keywords={["winter", "animals"]} count={3} />
+
+        <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Animals of the Arctic and Beyond</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">From penguins sliding on Antarctic ice to polar bears roaming the Arctic tundra, winter animals are truly fascinating. Our puzzles introduce children to arctic foxes, seals, walruses, moose, and snowy owls. Each animal gets its own puzzle with vocabulary specific to its icy habitat. Kids learn about animal adaptations while having puzzle-solving fun.</p>
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Winter Vocabulary Building</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Winter brings a rich vocabulary all its own. Children learn words for cold-weather clothing (mittens, scarf, coat), winter activities (sledding, skating, skiing), and winter nature (icicle, frost, snowflake, blizzard). The cozy winter theme makes these puzzles perfect for indoor learning during cold or rainy days.</p>
@@ -35,15 +39,15 @@ export default function BlogPost() {
           <p className="text-cocoa/75 leading-relaxed mb-4">All free — no sign-up required. Browse our <Link prefetch={false} href="/word-search" className="text-rose hover:underline">Word Search Hub</Link> for 1000+ puzzles, or check out <Link prefetch={false} href="/category/word-search" className="text-rose hover:underline">Word Search Categories</Link>.</p>
           <h3 className="text-xl font-bold text-cocoa mt-8 mb-3">Featured Winter Animals Word Search Puzzles</h3>
           <ul className="space-y-2 mb-6">
-            <li><Link prefetch={false} href="/word-search/penguin-winter-animals-word-search" className="text-rose hover:underline">Penguin Winter Animals Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/polar-bear-winter-animals-word-search" className="text-rose hover:underline">Polar Bear Winter Animals Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/seal-winter-animals-word-search" className="text-rose hover:underline">Seal Winter Animals Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/arctic-fox-winter-animals-word-search" className="text-rose hover:underline">Arctic Fox Winter Animals Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/moose-winter-animals-word-search" className="text-rose hover:underline">Moose Winter Animals Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/bunny-spring-animals-word-search" className="text-rose hover:underline">Penguin Winter Animals Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/bear-habitats-homes-word-search" className="text-rose hover:underline">Polar Bear Winter Animals Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/bunny-spring-animals-word-search" className="text-rose hover:underline">Seal Winter Animals Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/bunny-spring-animals-word-search" className="text-rose hover:underline">Arctic Fox Winter Animals Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/bunny-spring-animals-word-search" className="text-rose hover:underline">Moose Winter Animals Word Search</Link></li>
           </ul>
           <h3 className="text-xl font-bold text-cocoa mt-8 mb-3">Related Coloring Pages</h3>
           <ul className="space-y-2 mb-6">
-            <li><Link prefetch={false} href="/coloring/cute-penguin-reading-room-colo" className="text-rose hover:underline">Penguin in Winter</Link></li>
+            <li><Link prefetch={false} href="/coloring/cute-hedgehog-winter-tea-room" className="text-rose hover:underline">Penguin in Winter</Link></li>
             <li><Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">Polar Bear Arctic</Link></li>
             <li><Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">Seal on Ice</Link></li>
           </ul>

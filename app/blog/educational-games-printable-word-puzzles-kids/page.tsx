@@ -5,6 +5,7 @@ import { generateBreadcrumbSchema } from "@/lib/schema";
 import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
+import BlogIllustrationShowcase from "@/components/BlogIllustrationShowcase";
 
 export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/43_Cute_cat_rain_window_coloring_.webp",
@@ -43,18 +44,21 @@ export default function BlogPost() {
         <p className="text-sm text-cocoa/40 mb-8">Published {date} · 7 min read</p>
 <div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Turn screen time into learning time! These free printable educational word search games feature adorable animals and fun themes that make vocabulary building feel like playtime.</p>
-<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Printables Matter for Learning</h2>
+
+        <BlogIllustrationShowcase blogSlug="educational-games-printable-word-puzzles-kids" keywords={["educational", "games"]} count={3} />
+
+        <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Printables Matter for Learning</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Printable word searches and coloring pages offer hands-on, screen-free activity formats. Users can circle words or color illustrations on paper without needing an app, account, or connected device.</p>
           <p className="text-cocoa/75 leading-relaxed mb-4">For parents and teachers, printables mean zero prep time, zero subscription costs, and unlimited copies. Whether you need a quick morning work activity for a classroom of 25 students or a rainy day activity for one child at home, printable word searches deliver instant, high-quality educational content. Our collection at Tiny Animal Worlds brings together adorable animal themes with carefully curated vocabulary lists that span science, geography, history, careers, and more.</p>
           
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Featured Free Printable Word Searches</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">We have curated some of our newest and most engaging printable word search puzzles that are perfect for learning at home or in the classroom. Each puzzle features 10-15 carefully selected words organized around a single theme, making them ideal for building subject-specific vocabulary.</p>
           <ul className="space-y-2 mb-6">
-            <li><Link prefetch={false} href="/word-search/cow-rainforest-canopy-word-search" className="text-rose hover:underline">Free Printable Word Search — Pig Rainforest Canopy Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/swan-desert-oasis-word-search" className="text-rose hover:underline">Free Printable Word Search — Dolphin Desert Oasis Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/pig-coral-reef-dive-word-search" className="text-rose hover:underline">Free Printable Word Search — Whale Coral Reef Dive Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/otter-grasslands-safari-word-search" className="text-rose hover:underline">Free Printable Word Search — Otter Grasslands Safari Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/turtle-human-body-word-search" className="text-rose hover:underline">Free Printable Word Search — Bee Human Body Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/cow-friends-family-hard-word-search" className="text-rose hover:underline">Free Printable Word Search — Pig Rainforest Canopy Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search" className="text-rose hover:underline">Free Printable Word Search — Dolphin Desert Oasis Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search" className="text-rose hover:underline">Free Printable Word Search — Whale Coral Reef Dive Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search" className="text-rose hover:underline">Free Printable Word Search — Otter Grasslands Safari Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search" className="text-rose hover:underline">Free Printable Word Search — Bee Human Body Word Search</Link></li>
           </ul>
           
           <AdBanner slot="blog-mid" className="my-8" />

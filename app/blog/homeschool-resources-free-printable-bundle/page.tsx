@@ -5,6 +5,7 @@ import { generateBreadcrumbSchema } from "@/lib/schema";
 import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
+import BlogIllustrationShowcase from "@/components/BlogIllustrationShowcase";
 
 export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/35_Cute_bear_winter_cabin_colorin.webp",
@@ -43,18 +44,21 @@ export default function BlogPost() {
         <p className="text-sm text-cocoa/40 mb-8">Published {date} · 9 min read</p>
 <div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Build your homeschool curriculum with this free printable resource bundle! Animal word searches, coloring pages, and worksheets that cover science, vocabulary, and art all in one.</p>
-<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Printables Matter for Learning</h2>
+
+        <BlogIllustrationShowcase blogSlug="homeschool-resources-free-printable-bundle" keywords={["homeschool", "resources"]} count={3} />
+
+        <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Printables Matter for Learning</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">Printable word searches and coloring pages offer hands-on, screen-free activity formats. Users can circle words or color illustrations on paper without needing an app, account, or connected device.</p>
           <p className="text-cocoa/75 leading-relaxed mb-4">For parents and teachers, printables mean zero prep time, zero subscription costs, and unlimited copies. Whether you need a quick morning work activity for a classroom of 25 students or a rainy day activity for one child at home, printable word searches deliver instant, high-quality educational content. Our collection at Tiny Animal Worlds brings together adorable animal themes with carefully curated vocabulary lists that span science, geography, history, careers, and more.</p>
           
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Featured Free Printable Word Searches</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">We have curated some of our newest and most engaging printable word search puzzles that are perfect for learning at home or in the classroom. Each puzzle features 10-15 carefully selected words organized around a single theme, making them ideal for building subject-specific vocabulary.</p>
           <ul className="space-y-2 mb-6">
-            <li><Link prefetch={false} href="/word-search/tiger-medieval-castle-word-search" className="text-rose hover:underline">Free Printable Word Search — Owl Medieval Castle Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/giraffe-gold-rush-word-search" className="text-rose hover:underline">Free Printable Word Search — Lion Gold Rush Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/elephant-pirate-cove-word-search" className="text-rose hover:underline">Free Printable Word Search — Monkey Pirate Cove Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/zebra-space-mission-word-search" className="text-rose hover:underline">Free Printable Word Search — Elephant Space Mission Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/goat-mountain-peak-word-search" className="text-rose hover:underline">Free Printable Word Search — Giraffe Mountain Peak Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/tiger-friends-word-search" className="text-rose hover:underline">Free Printable Word Search — Owl Medieval Castle Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/giraffe-friends-word-search" className="text-rose hover:underline">Free Printable Word Search — Lion Gold Rush Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/elephant-friends-family-word-search" className="text-rose hover:underline">Free Printable Word Search — Monkey Pirate Cove Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/zebra-friends-word-search" className="text-rose hover:underline">Free Printable Word Search — Elephant Space Mission Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search" className="text-rose hover:underline">Free Printable Word Search — Giraffe Mountain Peak Word Search</Link></li>
           </ul>
           
           <AdBanner slot="blog-mid" className="my-8" />

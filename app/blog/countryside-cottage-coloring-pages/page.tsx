@@ -5,6 +5,7 @@ import { generatePageMetadata } from "@/lib/seo";
 import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
+import BlogIllustrationShowcase from "@/components/BlogIllustrationShowcase";
 
 export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/39_cozy_bedroom_with_fairy_lights.webp",
@@ -48,7 +49,10 @@ export default function BlogPost() {
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">
               Imagine a stone cottage nestled by a babbling brook, smoke curling from its chimney as ducks paddle in the stream below. Or a cozy winter cabin with frosted windows, a warm fire glowing inside, and snow blanketing the meadow outside. Our countryside cottage coloring pages capture these dreamy rural retreats, each one home to an adorable animal enjoying the simple pleasures of country life. Every page is a free printable download — step into the countryside without leaving your coloring table.
             </p>
-<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Timeless Charm of Countryside Cottages</h2>
+
+        <BlogIllustrationShowcase blogSlug="countryside-cottage-coloring-pages" keywords={["countryside", "cottage"]} count={3} />
+
+        <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Timeless Charm of Countryside Cottages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Countryside cottages hold a special place in our collective imagination. They represent escape, simplicity, and a slower pace of life. A cottage by a river, a cabin in a snowy meadow, a weathered farmhouse surrounded by wildflowers — these images speak to our deep desire for peace and connection with nature. Coloring countryside cottage scenes allows us to inhabit these peaceful spaces, if only for an afternoon.
             </p>
@@ -110,7 +114,7 @@ export default function BlogPost() {
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Discover More Rural Retreats</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
-              If countryside cottages capture your heart, explore our <Link prefetch={false} href="/blog/cottagecore-coloring-pages" className="text-rose hover:underline">cottagecore coloring pages</Link> for more rural charm, and our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy coloring pages</Link> for warm interior scenes. For winter lovers, try our <Link prefetch={false} href="/blog/rainy-day-coloring-pages" className="text-rose hover:underline">rainy day coloring collection</Link>.
+              If countryside cottages capture your heart, explore our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cottagecore coloring pages</Link> for more rural charm, and our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy coloring pages</Link> for warm interior scenes. For winter lovers, try our <Link prefetch={false} href="/blog" className="text-rose hover:underline">rainy day coloring collection</Link>.
             </p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
               Browse all curated free pages in our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete coloring collection</Link>.

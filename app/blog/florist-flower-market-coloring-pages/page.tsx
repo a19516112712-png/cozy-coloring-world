@@ -5,6 +5,7 @@ import { generatePageMetadata } from "@/lib/seo";
 import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
+import BlogIllustrationShowcase from "@/components/BlogIllustrationShowcase";
 
 export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/19_Cute_rabbit_flower_shop_interi.webp",
@@ -48,7 +49,10 @@ export default function BlogPost() {
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">
               Is there any shop more delightful than a florist? Buckets of fresh blooms spilling onto the sidewalk, the sweet fragrance of roses and lavender in the air, and the quiet artistry of arranging stems into beautiful bouquets. Our florist and flower market coloring pages capture all the charm of these beloved neighborhood shops, starring adorable animal florists tending to their colorful displays. Each page is a free printable download, ready to blossom with your colors.
             </p>
-<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Florist Coloring Pages Are So Popular</h2>
+
+        <BlogIllustrationShowcase blogSlug="florist-flower-market-coloring-pages" keywords={["florist", "flower", "market"]} count={3} />
+
+        <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Florist Coloring Pages Are So Popular</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Florist shops and flower markets are a colorist's dream. They are naturally bursting with vibrant hues — crimson roses, sunny sunflowers, lavender wisteria, pink peonies, orange marigolds. Every bucket and vase offers a new opportunity to play with color combinations. Unlike many coloring themes where you might stick with a restrained palette, florist pages invite you to go wild with the entire rainbow.
             </p>
@@ -102,7 +106,7 @@ export default function BlogPost() {
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore More Floral Delights</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
-            Love flowers? You will adore our <Link prefetch={false} href="/blog/garden-coloring-pages" className="text-rose hover:underline">garden coloring pages</Link> featuring outdoor flower gardens, and our <Link prefetch={false} href="/blog" className="text-rose hover:underline">spring garden collection</Link>. For more shop-themed pages, explore our <Link prefetch={false} href="/blog" className="text-rose hover:underline">cozy shop coloring pages</Link>.
+            Love flowers? You will adore our <Link prefetch={false} href="/category/garden-coloring" className="text-rose hover:underline">garden coloring pages</Link> featuring outdoor flower gardens, and our <Link prefetch={false} href="/blog" className="text-rose hover:underline">spring garden collection</Link>. For more shop-themed pages, explore our <Link prefetch={false} href="/blog" className="text-rose hover:underline">cozy shop coloring pages</Link>.
             </p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
               Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">full collection of curated free printable coloring pages</Link> — every page is a free printable download.

@@ -122,9 +122,10 @@ export default function AboutPage() {
           <section className="mb-10">
             <h2 className="text-2xl font-bold text-cocoa mb-4">How We Support the Site</h2>
             <p className="text-cocoa/70 leading-relaxed mb-4">
-              Hosting thousands of high-resolution printable files is supported by unobtrusive display
-              advertising (Google AdSense) and clearly disclosed Amazon Associates affiliate links for
-              coloring supplies. We never sell user data or lock our printables behind paywalls.
+              Hosting and maintaining our curated library of free high-resolution printable files and
+              original coloring technique guides is supported by unobtrusive display advertising
+              (Google AdSense) and clearly labeled links to our published coloring books. We never
+              sell user data or lock our printables behind paywalls.
             </p>
           </section>
 

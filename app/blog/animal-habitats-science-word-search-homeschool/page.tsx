@@ -5,6 +5,7 @@ import { generateBreadcrumbSchema } from "@/lib/schema";
 import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
+import BlogIllustrationShowcase from "@/components/BlogIllustrationShowcase";
 
 export const metadata: Metadata = generatePageMetadata({
   title: "Animal Habitats Science Word Search: Complete Homeschool Unit for Grades 1-5",
@@ -41,18 +42,21 @@ export default function BlogPost() {
       <p className="text-sm text-cocoa/40 mb-8">Published {date} · 10 min read</p>
 <div className="prose prose-cocoa max-w-none">
         <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Build a complete animal habitats science unit with free printable word searches covering forests, oceans, deserts, and more. Step-by-step homeschool lesson plans with vocabulary activities.</p>
-<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Printables Outperform Digital Alternatives</h2>
+
+        <BlogIllustrationShowcase blogSlug="animal-habitats-science-word-search-homeschool" keywords={["animal", "habitats", "science", "homeschool"]} count={3} />
+
+        <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Printables Outperform Digital Alternatives</h2>
         <p className="text-cocoa/75 leading-relaxed mb-4">Printable word searches and coloring pages offer a tactile, device-free option for classrooms and homes. An animal-habitat puzzle can introduce or revisit topic vocabulary, but it should be paired with explanations, reading, or discussion when the goal is scientific understanding. This guide does not claim a fixed learning advantage over digital tools.</p>
         <p className="text-cocoa/75 leading-relaxed mb-4">For classrooms, printables require no app or subscription and can be selected by theme and difficulty. Families can also use them for quiet time, travel, waiting rooms, or rainy-day activities.</p>
 
         <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Featured Word Search Puzzles</h2>
         <p className="text-cocoa/75 leading-relaxed mb-4">Each puzzle is carefully designed with age-appropriate vocabulary. Easy puzzles (ages 4-7) feature 8-10 words with large letter grids. Medium puzzles (ages 6-10) include 10-12 words with standard grids. Hard puzzles (ages 8-12) challenge students with 12-15 words on larger grids. Every puzzle is labeled with difficulty level and recommended age range.</p>
         <ul className="space-y-2 mb-6">
-            <li><Link prefetch={false} href="/word-search/frog-forest-life-word-search" className="text-rose hover:underline">Free Printable Frog Forest Life Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/frog-friends-family-medium-word-search" className="text-rose hover:underline">Free Printable Frog Friends Family Medium Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/frog-friends-family-word-search" className="text-rose hover:underline">Free Printable Frog Friends Family Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/frog-garden-friends-medium-word-search" className="text-rose hover:underline">Free Printable Frog Garden Friends Medium Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/frog-garden-friends-word-search" className="text-rose hover:underline">Free Printable Frog Garden Friends Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/deer-forest-life-word-search" className="text-rose hover:underline">Free Printable Frog Forest Life Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/cow-friends-family-hard-word-search" className="text-rose hover:underline">Free Printable Frog Friends Family Medium Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/cow-friends-family-hard-word-search" className="text-rose hover:underline">Free Printable Frog Friends Family Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/cat-garden-friends-hard-word-search" className="text-rose hover:underline">Free Printable Frog Garden Friends Medium Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/cat-garden-friends-hard-word-search" className="text-rose hover:underline">Free Printable Frog Garden Friends Word Search</Link></li>
         </ul>
 
         <AdBanner slot="blog-mid" className="my-8" />
@@ -60,9 +64,9 @@ export default function BlogPost() {
         <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Featured Coloring Pages</h2>
         <p className="text-cocoa/75 leading-relaxed mb-4">Pair a word search with a coloring page when you want two printable activities around the same theme. Users can complete the puzzle and then choose colors, shading, or patterns for the illustration.</p>
         <ul className="space-y-2 mb-6">
-            <li><Link prefetch={false} href="/coloring/bunny-castle-town-mag" className="text-rose hover:underline">Free Printable Bunny Castle Town Mag Coloring Page</Link></li>
-            <li><Link prefetch={false} href="/coloring/tiny-mouse-toy-store-teddy-be" className="text-rose hover:underline">Free Printable Tiny Mouse Toy Store Teddy Be Coloring Page</Link></li>
-            <li><Link prefetch={false} href="/coloring/cute-fox-candle-shop-shelves" className="text-rose hover:underline">Free Printable Cute Fox Candle Shop Shelves Coloring Page</Link></li>
+            <li><Link prefetch={false} href="/coloring/11-cute-bunny-sitting-on-a-cabin-" className="text-rose hover:underline">Free Printable Bunny Castle Town Mag Coloring Page</Link></li>
+            <li><Link prefetch={false} href="/coloring/beaver-crafting-a-toy-train-on-a-workbench" className="text-rose hover:underline">Free Printable Tiny Mouse Toy Store Teddy Be Coloring Page</Link></li>
+            <li><Link prefetch={false} href="/coloring/13-tiny-candy-shop-window-display" className="text-rose hover:underline">Free Printable Cute Fox Candle Shop Shelves Coloring Page</Link></li>
         </ul>
 
         <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Classroom Implementation Guide</h2>

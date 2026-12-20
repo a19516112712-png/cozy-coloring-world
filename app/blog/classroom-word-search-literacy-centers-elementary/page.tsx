@@ -5,6 +5,7 @@ import { generateBreadcrumbSchema } from "@/lib/schema";
 import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
+import BlogIllustrationShowcase from "@/components/BlogIllustrationShowcase";
 
 export const metadata: Metadata = generatePageMetadata({
   title: "Classroom Word Search Literacy Centers: How to Set Up Engaging Stations for K-5",
@@ -41,18 +42,21 @@ export default function BlogPost() {
       <p className="text-sm text-cocoa/40 mb-8">Published {date} · 9 min read</p>
 <div className="prose prose-cocoa max-w-none">
         <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Explore practical setup ideas and selection tips for using free printable animal-themed word searches in elementary literacy centers.</p>
-<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Printables Outperform Digital Alternatives</h2>
+
+        <BlogIllustrationShowcase blogSlug="classroom-word-search-literacy-centers-elementary" keywords={["classroom", "literacy", "centers", "elementary"]} count={3} />
+
+        <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Printables Outperform Digital Alternatives</h2>
         <p className="text-cocoa/75 leading-relaxed mb-4">Printable word searches offer a tactile, device-free option for a literacy center. They can provide repeated exposure to spellings and topic vocabulary, but finding a word does not by itself demonstrate comprehension. Pair puzzles with reading, discussion, or writing and evaluate them in the context of the intended class.</p>
         <p className="text-cocoa/75 leading-relaxed mb-4">For classrooms, printables require no app or subscription and can be selected by theme and difficulty. Families can also use them for quiet time, travel, waiting rooms, or rainy-day activities.</p>
 
         <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Featured Word Search Puzzles</h2>
         <p className="text-cocoa/75 leading-relaxed mb-4">Each puzzle is carefully designed with age-appropriate vocabulary. Easy puzzles (ages 4-7) feature 8-10 words with large letter grids. Medium puzzles (ages 6-10) include 10-12 words with standard grids. Hard puzzles (ages 8-12) challenge students with 12-15 words on larger grids. Every puzzle is labeled with difficulty level and recommended age range.</p>
         <ul className="space-y-2 mb-6">
-            <li><Link prefetch={false} href="/word-search/monkey-forest-life-word-search" className="text-rose hover:underline">Free Printable Monkey Forest Life Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/monkey-friends-family-hard-word-search" className="text-rose hover:underline">Free Printable Monkey Friends Family Hard Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/deer-forest-life-word-search" className="text-rose hover:underline">Free Printable Monkey Forest Life Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/cow-friends-family-hard-word-search" className="text-rose hover:underline">Free Printable Monkey Friends Family Hard Word Search</Link></li>
             <li><Link prefetch={false} href="/word-search/monkey-friends-family-word-search" className="text-rose hover:underline">Free Printable Monkey Friends Family Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/monkey-garden-friends-hard-word-search" className="text-rose hover:underline">Free Printable Monkey Garden Friends Hard Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/monkey-garden-friends-word-search" className="text-rose hover:underline">Free Printable Monkey Garden Friends Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/cat-garden-friends-hard-word-search" className="text-rose hover:underline">Free Printable Monkey Garden Friends Hard Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/cat-garden-friends-hard-word-search" className="text-rose hover:underline">Free Printable Monkey Garden Friends Word Search</Link></li>
         </ul>
 
         <AdBanner slot="blog-mid" className="my-8" />
@@ -60,9 +64,9 @@ export default function BlogPost() {
         <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Featured Coloring Pages</h2>
         <p className="text-cocoa/75 leading-relaxed mb-4">Pair a word search with a coloring page when you want two printable activities around the same theme. Users can complete the puzzle and then choose colors, shading, or patterns for the illustration.</p>
         <ul className="space-y-2 mb-6">
-            <li><Link prefetch={false} href="/coloring/13-tiny-produce-stand-overflowing" className="text-rose hover:underline">Free Printable 13 Tiny Produce Stand Overflowing Coloring Page</Link></li>
-            <li><Link prefetch={false} href="/coloring/14-cute-duck-enjoying-a-relaxing-" className="text-rose hover:underline">Free Printable 14 Cute Duck Enjoying A Relaxing  Coloring Page</Link></li>
-            <li><Link prefetch={false} href="/coloring/14-tiny-duck-sitting-under-an-umb" className="text-rose hover:underline">Free Printable 14 Tiny Duck Sitting Under An Umb Coloring Page</Link></li>
+            <li><Link prefetch={false} href="/coloring/raccoon-carrying-produce-baske" className="text-rose hover:underline">Free Printable 13 Tiny Produce Stand Overflowing Coloring Page</Link></li>
+            <li><Link prefetch={false} href="/coloring/duck-enjoying-rainy-pond-day" className="text-rose hover:underline">Free Printable 14 Cute Duck Enjoying A Relaxing  Coloring Page</Link></li>
+            <li><Link prefetch={false} href="/coloring/11-cute-bunny-sitting-on-a-cabin-" className="text-rose hover:underline">Free Printable 14 Tiny Duck Sitting Under An Umb Coloring Page</Link></li>
         </ul>
 
         <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Classroom Implementation Guide</h2>

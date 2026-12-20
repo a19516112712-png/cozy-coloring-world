@@ -5,6 +5,7 @@ import { generateBreadcrumbSchema } from "@/lib/schema";
 import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
+import BlogIllustrationShowcase from "@/components/BlogIllustrationShowcase";
 
 export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/blog-covers/cozy-coloring-pages.webp",
@@ -73,12 +74,15 @@ const breadcrumbSchema = generateBreadcrumbSchema([
         <p className="text-sm text-cocoa/40 mb-8">Published {date} · 8 min read</p>
 <div className="prose prose-cocoa max-w-none">
           <p className="text-lg text-cocoa/70 leading-relaxed mb-6">The ultimate collection of cozy coloring pages! From reading nooks to rainy windows, find your perfect relaxing coloring page.</p>
-<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why These Coloring Pages Are Special</h2>
+
+        <BlogIllustrationShowcase blogSlug="cozy-coloring-pages" keywords={["cozy"]} count={3} />
+
+        <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why These Coloring Pages Are Special</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">
             Coloring has become one of the most beloved creative activities for people of all ages. Whether you are looking for a relaxing evening activity, a classroom resource, or quality family time, our collection of free printable coloring pages delivers. Each design is carefully crafted with bold, clear outlines that work beautifully with crayons, colored pencils, markers, and gel pens.
           </p>
           <p className="text-cocoa/75 leading-relaxed mb-4">
-            What makes our coloring pages different? Every single one is completely free — no sign-up, no subscription, no hidden costs. Just download the image, print, and start coloring. We believe creativity should be accessible to everyone, which is why we have built a collection of over 180 unique designs spanning cozy, cottagecore, kawaii, and fantasy themes.
+            What makes our coloring pages different? Every single one is completely free — no sign-up, no subscription, no hidden costs. Just download the image, print, and start coloring. We believe creativity should be accessible to everyone, which is why we have built a collection of our curated library of 80+ unique designs spanning cozy, cottagecore, kawaii, and fantasy themes.
           </p>
 
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">How to Get the Best Coloring Results</h2>
@@ -109,7 +113,7 @@ const breadcrumbSchema = generateBreadcrumbSchema([
 
           <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore Our Full Collection</h2>
           <p className="text-cocoa/75 leading-relaxed mb-4">
-            With over 180 free printable coloring pages and growing, you will never run out of creative inspiration. Browse by category — from tiny animal worlds and cottagecore scenes to cozy coffee shops and enchanted fantasy realms. Every page is a new adventure waiting for your colors.
+            With our curated library of 80+ free printable coloring pages and growing, you will never run out of creative inspiration. Browse by category — from tiny animal worlds and cottagecore scenes to cozy coffee shops and enchanted fantasy realms. Every page is a new adventure waiting for your colors.
           </p>
           <p className="text-cocoa/75 leading-relaxed mb-6">
             Ready to start coloring? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection</Link> and find your perfect page. Download, print, and let your creativity flow. Happy coloring!

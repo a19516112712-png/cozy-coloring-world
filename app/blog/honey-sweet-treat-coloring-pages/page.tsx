@@ -5,6 +5,7 @@ import { generatePageMetadata } from "@/lib/seo";
 import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
+import BlogIllustrationShowcase from "@/components/BlogIllustrationShowcase";
 
 export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/28_cute_bear_baking_cookies__prin.webp",
@@ -48,7 +49,10 @@ export default function BlogPost() {
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">
               Is there anything sweeter than a tiny bear running a honey shop? Shelves lined with golden jars, honeycomb dripping with sweetness, and the warm amber glow of a shop dedicated to nature's most delightful treat. Our honey and sweet treat shop coloring pages capture the irresistible charm of these sugary storefronts, starring adorable animal shopkeepers. Every page is a free printable download — indulge your sweet tooth without a single calorie.
             </p>
-<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Sweet Appeal of Honey Shop Coloring Pages</h2>
+
+        <BlogIllustrationShowcase blogSlug="honey-sweet-treat-coloring-pages" keywords={["honey", "sweet", "treat"]} count={3} />
+
+        <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Sweet Appeal of Honey Shop Coloring Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Honey shops are a natural fit for cozy coloring. The warm golden hues of honey itself, the hexagonal patterns of honeycomb, the rustic charm of glass jars lined on wooden shelves — every element of a honey shop is visually delightful. Add an adorable bear shopkeeper and you have a coloring page that practically glows with warmth. The limited but rich color palette of honey shops (gold, amber, warm brown, cream) creates naturally harmonious results even for beginner colorists.
             </p>
@@ -102,7 +106,7 @@ export default function BlogPost() {
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">More Sweet Inspiration</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
-              If sweet shops delight you, explore our <Link prefetch={false} href="/blog/bakery-coloring-pages" className="text-rose hover:underline">bakery coloring pages</Link> for more food-filled fun, and our <Link prefetch={false} href="/blog/coffee-shop-coloring-pages" className="text-rose hover:underline">coffee shop coloring pages</Link> for cozy cafe scenes. For adorable bear content, visit our <Link prefetch={false} href="/blog/cute-bear-coloring-pages" className="text-rose hover:underline">cute bear coloring pages</Link>.
+              If sweet shops delight you, explore our <Link prefetch={false} href="/category/food-bakery" className="text-rose hover:underline">bakery coloring pages</Link> for more food-filled fun, and our <Link prefetch={false} href="/category/coffee-shop-scenes" className="text-rose hover:underline">coffee shop coloring pages</Link> for cozy cafe scenes. For adorable bear content, visit our <Link prefetch={false} href="/category/cute-animals" className="text-rose hover:underline">cute bear coloring pages</Link>.
             </p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
               Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">full collection of curated free printable coloring pages</Link>.

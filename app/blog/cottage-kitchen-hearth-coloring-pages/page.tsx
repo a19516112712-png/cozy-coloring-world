@@ -5,6 +5,7 @@ import { generatePageMetadata } from "@/lib/seo";
 import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
+import BlogIllustrationShowcase from "@/components/BlogIllustrationShowcase";
 
 export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/20_Tiny_mouse_cottage_kitchen__co.webp",
@@ -48,7 +49,10 @@ export default function BlogPost() {
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">
               The kitchen is the heart of every home, and in a cozy cottage, it is the warmest room of all. Imagine a tiny mouse baking bread in a rustic kitchen, a duck stirring soup on a cast-iron stove, or a rabbit arranging fresh vegetables on a scrubbed wooden table. Our cottage kitchen and hearth coloring pages celebrate these scenes of home-cooked comfort, starring adorable animal cooks in the coziest kitchens imaginable. Every page is a free printable download.
             </p>
-<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Cottage Kitchens Are So Wonderful to Color</h2>
+
+        <BlogIllustrationShowcase blogSlug="cottage-kitchen-hearth-coloring-pages" keywords={["cottage", "kitchen", "hearth"]} count={3} />
+
+        <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Cottage Kitchens Are So Wonderful to Color</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Cottage kitchens are rich in beloved details. Copper pots hanging from ceiling racks, jars of dried herbs on windowsills, checkered tablecloths, wooden spoons in ceramic crocks, loaves of bread cooling on racks — these familiar elements make kitchen scenes instantly comforting. Each detail is a tiny coloring project within the larger page, keeping colorists engaged and curious about what they will discover next.
             </p>
@@ -110,7 +114,7 @@ export default function BlogPost() {
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">More Cozy Kitchen Inspiration</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
-              If cottage kitchens warm your heart, you will love our <Link prefetch={false} href="/blog/bakery-coloring-pages" className="text-rose hover:underline">bakery coloring pages</Link> for more baking-themed fun, and our <Link prefetch={false} href="/blog/cottagecore-coloring-pages" className="text-rose hover:underline">cottagecore coloring pages</Link> for rural domestic scenes. For tea lovers, visit our <Link prefetch={false} href="/blog/tea-party-coloring-pages" className="text-rose hover:underline">tea party coloring pages</Link>.
+              If cottage kitchens warm your heart, you will love our <Link prefetch={false} href="/category/food-bakery" className="text-rose hover:underline">bakery coloring pages</Link> for more baking-themed fun, and our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cottagecore coloring pages</Link> for rural domestic scenes. For tea lovers, visit our <Link prefetch={false} href="/category/tea-party-scenes" className="text-rose hover:underline">tea party coloring pages</Link>.
             </p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
               Explore our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of curated free printable coloring pages</Link>.

@@ -5,6 +5,7 @@ import { generatePageMetadata } from "@/lib/seo";
 import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
+import BlogIllustrationShowcase from "@/components/BlogIllustrationShowcase";
 
 export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/31_cozy_evening_study_desk__candl.webp",
@@ -48,7 +49,10 @@ export default function BlogPost() {
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">
               Light transforms a space. A single candle flickering on a windowsill, a string of fairy lights draped across a bookshop ceiling, a warm lantern glowing on a cottage porch — these small sources of illumination create an atmosphere of pure coziness. Our candle and cozy lighting coloring pages celebrate these luminous moments, featuring adorable animals in candle-lit shops, lamp-lit reading nooks, and spaces aglow with twinkling lights. Every page is a free printable download.
             </p>
-<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Magic of Coloring Light</h2>
+
+        <BlogIllustrationShowcase blogSlug="candle-cozy-lighting-coloring-pages" keywords={["candle", "cozy", "lighting"]} count={3} />
+
+        <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">The Magic of Coloring Light</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
               Lighting-themed coloring pages are uniquely rewarding because they teach you to think about light and shadow in your coloring. A candle is not just a yellow flame — it is a warm glow that radiates outward, casting golden light on nearby surfaces and creating soft shadows in distant corners. Coloring these scenes develops your artistic eye and elevates your coloring skills. You begin to notice how light behaves and learn to recreate that magic with pencils and markers.
             </p>
@@ -105,7 +109,7 @@ export default function BlogPost() {
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Continue the Cozy Glow</h2>
             <p className="text-cocoa/75 leading-relaxed mb-4">
-              If candlelight and cozy lighting warm your heart, you will love our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy interior coloring pages</Link> for more warm indoor scenes, and our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy coloring pages collection</Link>. For nighttime ambiance, explore our <Link prefetch={false} href="/blog/rainy-day-coloring-pages" className="text-rose hover:underline">rainy day coloring pages</Link>.
+              If candlelight and cozy lighting warm your heart, you will love our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy interior coloring pages</Link> for more warm indoor scenes, and our <Link prefetch={false} href="/blog/cozy-coloring-pages" className="text-rose hover:underline">cozy coloring pages collection</Link>. For nighttime ambiance, explore our <Link prefetch={false} href="/blog" className="text-rose hover:underline">rainy day coloring pages</Link>.
             </p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
               Discover all dozens of pages in our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete free printable coloring collection</Link>.

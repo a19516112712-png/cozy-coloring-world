@@ -5,6 +5,7 @@ import { generatePageMetadata } from "@/lib/seo";
 import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
+import BlogIllustrationShowcase from "@/components/BlogIllustrationShowcase";
 
 export const metadata: Metadata = generatePageMetadata({
   imageUrl: "/images/coloring/24_Tiny_Bear_Driving_a_Cozy_RV.webp",
@@ -49,7 +50,10 @@ export default function BlogPost() {
           <p className="text-sm text-cocoa/40 mb-8">Published 2026-05-31 - 9 min read</p>
 <div className="prose prose-cocoa max-w-none">
             <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Get ready for the cutest road trip ever! Our tiny animal vehicles and transportation coloring pages feature your favorite miniature animals driving, flying, and riding the most adorable vehicles imaginable. From cats in vintage Vespas to bears in cozy RVs, every page is a whimsical adventure on wheels — or wings! Free printable coloring sheets for all ages.</p>
-<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Kids (and Adults!) Love Vehicle Coloring Pages</h2>
+
+        <BlogIllustrationShowcase blogSlug="tiny-animal-vehicles-coloring-pages" keywords={["tiny", "animal", "vehicles"]} count={3} />
+
+        <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Kids (and Adults!) Love Vehicle Coloring Pages</h2>
             <p className="text-cocoa/75 leading-relaxed mb-6">Vehicles spark imagination. Combine them with cute animals, and you have a coloring experience that is twice as engaging. A hamster driving a tiny school bus, a squirrel piloting a hot air balloon, or an otter steering a river boat — each scene tells a story. These pages offer vehicle-themed scenes with varying levels of detail for younger and adult colorists.</p>
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Road Adventures: Cars, Campers, and Convertibles</h2>
@@ -96,12 +100,12 @@ export default function BlogPost() {
             <div className="mb-10">
               <h3 className="text-xl font-bold text-cocoa mb-4">✨ Related Coloring Pages</h3>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
-                <Link prefetch={false} href="/coloring/tiny-bear-driving-a-cozy-rv" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🚐</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Bear Driving a Cozy RV</span></div></Link>
-                <Link prefetch={false} href="/coloring/tiny-cat-driving-a-bookmobile" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">📚</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Cat Driving a Bookmobile</span></div></Link>
-                <Link prefetch={false} href="/coloring/tiny-squirrel-flying-a-hot-air" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎈</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Squirrel Flying a Hot Air Balloon</span></div></Link>
-                <Link prefetch={false} href="/coloring/tiny-frog-driving-a-mushroom-b" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍄</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Frog Driving a Mushroom Bus</span></div></Link>
-                <Link prefetch={false} href="/coloring/tiny-otter-piloting-a-seaplane" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">✈️</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Otter Piloting a Seaplane</span></div></Link>
-                <Link prefetch={false} href="/coloring/tiny-bunny-riding-a-flower-bic" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🌸</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Bunny Riding a Flower Bicycle</span></div></Link>
+                <Link prefetch={false} href="/coloring/baby-bear-constructing-a-minia" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🚐</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Bear Driving a Cozy RV</span></div></Link>
+                <Link prefetch={false} href="/coloring/cat-bookstore-cafe-combination" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">📚</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Cat Driving a Bookmobile</span></div></Link>
+                <Link prefetch={false} href="/coloring/little-squirrel-building-a-bir" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🎈</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Squirrel Flying a Hot Air Balloon</span></div></Link>
+                <Link prefetch={false} href="/coloring/frog-carpenter-building-a-tree" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🍄</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Frog Driving a Mushroom Bus</span></div></Link>
+                <Link prefetch={false} href="/coloring/baby-otter-maintaining-a-float" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">✈️</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Otter Piloting a Seaplane</span></div></Link>
+                <Link prefetch={false} href="/coloring/19-cute-bunny-decorating-a-flower" className="group bg-white rounded-xl border border-blush/20 p-3 hover:shadow-md transition-all hover:-translate-y-0.5"><div className="flex items-center gap-2"><span className="text-lg">🌸</span><span className="text-xs text-cocoa/70 group-hover:text-rose transition-colors line-clamp-2">Tiny Bunny Riding a Flower Bicycle</span></div></Link>
               </div>
             </div>
             <RelatedArticles categoryId="tiny-animal-worlds" type="coloring" count={6} title="Coloring Pages You'll Love" />

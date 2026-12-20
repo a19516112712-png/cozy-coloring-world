@@ -2,8 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { generatePageMetadata } from "@/lib/seo";
-import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/schema";
-import { wordSearches } from "@/data/wordSearches";
+import { generateBreadcrumbSchema } from "@/lib/schema";
 import { indexableColoringPages as coloringPages } from "@/lib/coloringCatalog";
 import AdBanner from "@/components/AdBanner";
 import WordSearchGrid from "@/components/WordSearchGrid";
@@ -20,27 +19,18 @@ interface Props {
 
 export const dynamicParams = false;
 export function generateStaticParams() {
-  return wordSearches.map((ws) => ({ slug: ws.slug }));
+  return indexableWordSearches.map((ws) => ({ slug: ws.slug }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  const ws = wordSearches.find((w) => w.slug === slug);
+  const ws = indexableWordSearches.find((w) => w.slug === slug);
   if (!ws) return {};
-  const metadata = generatePageMetadata({
+  return generatePageMetadata({
     title: `${getWordSearchPageTitle(ws)} | Free Printable`,
     description: ws.description,
     path: `/word-search/${slug}`,
   });
-  if (isIndexableWordSearch(slug)) return metadata;
-  return {
-    ...metadata,
-    robots: {
-      index: false,
-      follow: true,
-      googleBot: { index: false, follow: true },
-    },
-  };
 }
 
 const difficultyColors: Record<string, string> = {
@@ -48,29 +38,6 @@ const difficultyColors: Record<string, string> = {
   Medium: "bg-yellow-100 text-yellow-800",
   Hard: "bg-red-100 text-red-800",
 };
-
-const commonFAQs = [
-  {
-    question: "How do I download and print this word search?",
-    answer: "Simply view the puzzle and use your browser's print function (Ctrl+P or Cmd+P) to print. For best results, select 'Fit to Page' in print settings. You can also screenshot the puzzle to save it digitally.",
-  },
-  {
-    question: "Are these word search puzzles really free?",
-    answer: "Yes! All word search puzzles on Tiny Animal Worlds are 100% free to view, print, and use for personal and classroom purposes. No sign-up required.",
-  },
-  {
-    question: "What age group are these word searches for?",
-    answer: "Age labels are suggestions. Review the displayed word list, grid size, word lengths, and search directions; a simple grid can still contain advanced vocabulary.",
-  },
-  {
-    question: "Can teachers use these in classrooms?",
-    answer: "Yes. Teachers can print these word search puzzles for classroom activities, optional homework, or quiet activity time after reviewing the displayed words and difficulty.",
-  },
-  {
-    question: "How does this word search activity work?",
-    answer: "Simply print the grid or solve it directly on screen by locating and circling each vocabulary word in the letter grid. Use the built-in Show Solution toggle whenever you want to verify row and column coordinates.",
-  },
-];
 
 const animalEmojis: Record<string, string> = {
   fox: "🦊", bunny: "🐰", bear: "🐻", duck: "🦆", cat: "🐱", dog: "🐶",
@@ -86,7 +53,7 @@ function puzzleDirections(difficulty: string) {
 
 export default async function WordSearchPage({ params }: Props) {
   const { slug } = await params;
-  const ws = wordSearches.find((w) => w.slug === slug);
+  const ws = indexableWordSearches.find((w) => w.slug === slug);
   if (!ws) notFound();
 
   const isIndexable = isIndexableWordSearch(slug);
@@ -111,33 +78,16 @@ export default async function WordSearchPage({ params }: Props) {
 
   const animalName = ws.animal.charAt(0).toUpperCase() + ws.animal.slice(1);
   const directions = puzzleDirections(ws.difficulty);
-  const pageFAQs = [...commonFAQs, {
-    question: "Which directions and words does this puzzle use?",
-    answer: `This ${puzzle.size} by ${puzzle.size} grid contains ${wordCount} words. Search ${directions}. The longest listed word has ${Math.max(...puzzle.words.map(w => w.word.length))} letters.`,
-  }];
-  const faqSchema = generateFAQSchema(pageFAQs);
   const breadcrumbSchema = generateBreadcrumbSchema([
     { name: "Home", url: baseUrl },
     { name: "Word Search", url: `${baseUrl}/word-search` },
     { name: pageTitle, url: `${baseUrl}/word-search/${ws.slug}` },
   ]);
 
-
-
-  const teacherNote = `Preview the ${wordCount} listed words, including ${puzzle.words.slice(0, 3).map(w => w.labels[0]).join(", ")}, before assigning this activity. Difficulty describes the search directions, not a verified reading level. The age label is a suggestion; explain unfamiliar vocabulary first.`;
-  const howToUseSteps = [
-    { step: 1, title: "Read the list", desc: "Check the meaning and spelling of each displayed word. Spaces, hyphens, and apostrophes are omitted in the letter grid." },
-    { step: 2, title: "Print the puzzle", desc: "Use the Print Word Search button for a clean copy of this same grid. Select Fit to Page on US Letter or A4 paper." },
-    { step: 3, title: "Search the grid", desc: `Look ${directions}. Mark each found word on the list.` },
-    { step: 4, title: "Check the answer", desc: "Open Show Solution to see each word's start and end row and column. Row and column numbers start at 1." },
-  ];
+  const teacherNote = `This ${puzzle.size}×${puzzle.size} ${animalName.toLowerCase()} puzzle hides ${wordCount} vocabulary words (${directions}), including ${puzzle.words.slice(0, 3).map(w => w.labels[0]).join(", ")}. Review the glossary below before printing or solving on screen.`;
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
@@ -284,55 +234,11 @@ export default async function WordSearchPage({ params }: Props) {
                 </section>
               )}
 
-              {/* Educational Benefits */}
-              <div className="bg-white rounded-cozy border border-blush/20 p-6 shadow-card mb-8">
-                {/* How to Use + Print Instructions */}
-              <div className="bg-white rounded-cozy border border-blush/20 p-6 shadow-card mb-8">
-                <h2 className="text-xl font-bold text-cocoa mb-4 flex items-center gap-2">
-                  <span>📋</span> How to Use This {animalName} Word Search
-                </h2>
-                <ol className="space-y-4">
-                  {howToUseSteps.map((s) => (
-                    <li key={s.step} className="flex gap-3">
-                      <span className="flex-shrink-0 w-6 h-6 bg-rose/10 text-rose rounded-full flex items-center justify-center text-xs font-bold">{s.step}</span>
-                      <div>
-                        <p className="text-sm font-medium text-cocoa">{s.title}</p>
-                        <p className="text-xs text-cocoa/60 mt-0.5">{s.desc}</p>
-                      </div>
-                    </li>
-                  ))}
-                </ol>
-                <div className="mt-6 pt-6 border-t border-blush/10">
-                  <h3 className="text-sm font-semibold text-cocoa mb-3 flex items-center gap-2">
-                    <span>🖨️</span> Print Settings
-                  </h3>
-                  <ul className="space-y-2 text-xs text-cocoa/60">
-                    <li>• Use standard 8.5"x11" letter paper or A4</li>
-                    <li>• Select <strong>Fit to Page</strong> in your print dialog</li>
-                    <li>• Choose <strong>Portrait</strong> orientation for best fit</li>
-                    <li>• Cardstock recommended for classroom reuse</li>
-                  </ul>
-                </div>
-              </div>
-              </div>
-
-              {/* FAQ */}
-              <div className="bg-white rounded-cozy border border-blush/20 p-6 shadow-card mb-8">
-                <h2 className="text-xl font-bold text-cocoa mb-4 flex items-center gap-2">
-                  <span>❓</span> Frequently Asked Questions
-                </h2>
-                <div className="space-y-2">
-                  {pageFAQs.map((faq, i) => (
-                    <details key={i} className="group bg-cream/50 rounded-xl border border-blush/10 overflow-hidden">
-                      <summary className="flex items-center justify-between p-3.5 cursor-pointer hover:bg-cream transition-colors font-medium text-cocoa text-sm">
-                        {faq.question}
-                        <span className="text-rose text-xs group-open:rotate-180 transition-transform ml-2">▼</span>
-                      </summary>
-                      <p className="px-3.5 pb-3.5 text-xs text-cocoa/65 leading-relaxed">{faq.answer}</p>
-                    </details>
-                  ))}
-                </div>
-              </div>
+              <p className="text-xs text-cocoa/60 bg-cream/40 rounded-xl p-4 border border-blush/15 mb-8">
+                <strong>Printing tip:</strong> Use the Print button above with <em>Fit to Page</em> on US Letter or A4 paper. See our{" "}
+                <Link prefetch={false} href="/faq/faq-how-do-i-print-coloring-pages-at-home" className="text-rose hover:underline">Home Printing Guide</Link>{" "}
+                for classroom printing tips.
+              </p>
 
               {isIndexable && (
                 <div className="mb-8">

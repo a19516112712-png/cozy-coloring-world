@@ -198,7 +198,7 @@ export default function HomePage() {
         {[
           { emoji: "🎨", label: "All Pages", href: "/coloring-pages" },
           { emoji: "🏷️", label: "Categories", href: "/categories" },
-          { emoji: "📚", label: "Collections", href: "/collections" },
+          { emoji: "✨", label: "Technique Guides", href: "/blog" },
           { emoji: "📝", label: "Blog", href: "/blog" },
           { emoji: "❓", label: "FAQ", href: faqPages.length > 0 ? `/faq/${faqPages[0].slug}` : "/faq" },
           { emoji: "🔍", label: "Word Search", href: "/word-search" },

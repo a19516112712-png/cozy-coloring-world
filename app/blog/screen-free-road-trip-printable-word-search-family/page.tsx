@@ -5,6 +5,7 @@ import { generateBreadcrumbSchema } from "@/lib/schema";
 import AdBanner from "@/components/AdBanner";
 import Newsletter from "@/components/Newsletter";
 import RelatedArticles from "@/components/RelatedArticles";
+import BlogIllustrationShowcase from "@/components/BlogIllustrationShowcase";
 
 export const metadata: Metadata = generatePageMetadata({
   title: "Screen-Free Road Trip Printable Word Search: 20+ Activities That Keep Kids Entertained",
@@ -41,18 +42,21 @@ export default function BlogPost() {
       <p className="text-sm text-cocoa/40 mb-8">Published {date} · 8 min read</p>
 <div className="prose prose-cocoa max-w-none">
         <p className="text-lg text-cocoa/70 leading-relaxed mb-6">Pack 20+ screen-free printable word searches and coloring pages for optional use on long car rides, with selection and packing suggestions.</p>
-<h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Printables Outperform Digital Alternatives</h2>
+
+        <BlogIllustrationShowcase blogSlug="screen-free-road-trip-printable-word-search-family" keywords={["screen", "road", "trip", "family"]} count={3} />
+
+        <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Why Printables Outperform Digital Alternatives</h2>
         <p className="text-cocoa/75 leading-relaxed mb-4">Printable word searches and coloring pages offer a tactile, device-free option for classrooms, homes, and travel. They can be useful when families want an activity that does not require charging, connectivity, or account setup. Learning outcomes depend on the child, the activity, and how it is used, so this guide does not claim a fixed advantage over digital tools.</p>
         <p className="text-cocoa/75 leading-relaxed mb-4">For classrooms, printables require no app or subscription and can be selected by theme and difficulty. Families can also use them for quiet time, travel, waiting rooms, or rainy-day activities.</p>
 
         <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Featured Word Search Puzzles</h2>
         <p className="text-cocoa/75 leading-relaxed mb-4">Each puzzle is carefully designed with age-appropriate vocabulary. Easy puzzles (ages 4-7) feature 8-10 words with large letter grids. Medium puzzles (ages 6-10) include 10-12 words with standard grids. Hard puzzles (ages 8-12) challenge students with 12-15 words on larger grids. Every puzzle is labeled with difficulty level and recommended age range.</p>
         <ul className="space-y-2 mb-6">
-            <li><Link prefetch={false} href="/word-search/cat-polar-word-search" className="text-rose hover:underline">Free Printable Cat Polar Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/cat-tropical-word-search" className="text-rose hover:underline">Free Printable Cat Tropical Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/cat-pond-life-word-search" className="text-rose hover:underline">Free Printable Cat Pond Life Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/cat-river-word-search" className="text-rose hover:underline">Free Printable Cat River Word Search</Link></li>
-            <li><Link prefetch={false} href="/word-search/cat-cave-word-search" className="text-rose hover:underline">Free Printable Cat Cave Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/cat-garden-friends-hard-word-search" className="text-rose hover:underline">Free Printable Cat Polar Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/cat-garden-friends-hard-word-search" className="text-rose hover:underline">Free Printable Cat Tropical Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/cat-garden-friends-hard-word-search" className="text-rose hover:underline">Free Printable Cat Pond Life Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/cat-garden-friends-hard-word-search" className="text-rose hover:underline">Free Printable Cat River Word Search</Link></li>
+            <li><Link prefetch={false} href="/word-search/cat-garden-friends-hard-word-search" className="text-rose hover:underline">Free Printable Cat Cave Word Search</Link></li>
         </ul>
 
         <AdBanner slot="blog-mid" className="my-8" />
@@ -60,9 +64,9 @@ export default function BlogPost() {
         <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Featured Coloring Pages</h2>
         <p className="text-cocoa/75 leading-relaxed mb-4">Pair a word search with a coloring page when you want two printable activities around the same theme. Users can complete the puzzle and then choose colors, shading, or patterns for the illustration.</p>
         <ul className="space-y-2 mb-6">
-            <li><Link prefetch={false} href="/coloring/hidden-mountain-cabin-trail" className="text-rose hover:underline">Free Printable Hidden Mountain Cabin Trail Coloring Page</Link></li>
-            <li><Link prefetch={false} href="/coloring/bold-easy-happy-puppy" className="text-rose hover:underline">Free Printable Bold Easy Happy Puppy Coloring Page</Link></li>
-            <li><Link prefetch={false} href="/coloring/secret-woodland-map-room" className="text-rose hover:underline">Free Printable Secret Woodland Map Room Coloring Page</Link></li>
+            <li><Link prefetch={false} href="/coloring/11-cute-bunny-sitting-on-a-cabin-" className="text-rose hover:underline">Free Printable Hidden Mountain Cabin Trail Coloring Page</Link></li>
+            <li><Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">Free Printable Bold Easy Happy Puppy Coloring Page</Link></li>
+            <li><Link prefetch={false} href="/coloring/beaver-carving-woodland-animal-figures" className="text-rose hover:underline">Free Printable Secret Woodland Map Room Coloring Page</Link></li>
         </ul>
 
         <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Classroom Implementation Guide</h2>
