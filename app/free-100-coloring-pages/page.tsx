@@ -16,6 +16,7 @@ export const metadata: Metadata = {
   title: {
     absolute: "Free Cozy Animal Coloring Page Previews | Tiny Animal Worlds",
   },
+  robots: { index: false, follow: true, googleBot: { index: false, follow: true } },
 };
 
 const heroPreviews = [

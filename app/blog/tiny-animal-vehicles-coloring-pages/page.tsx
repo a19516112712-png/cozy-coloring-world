@@ -89,9 +89,9 @@ export default function BlogPost() {
             </div>
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore More Free Coloring Pages</h2>
-            <p className="text-cocoa/75 leading-relaxed mb-4">Transportation is just one theme in our collection of over 500 free printable coloring pages across fifteen categories. If you enjoy vehicle coloring pages, you will also love our cute cat coloring pages, cozy reading nook scenes, and tiny animal worlds collections. Every page is free to download as a image.</p>
+            <p className="text-cocoa/75 leading-relaxed mb-4">Transportation is just one theme in our collection of 80+ free printable coloring pages across fifteen categories. If you enjoy vehicle coloring pages, you will also love our cute cat coloring pages, cozy reading nook scenes, and tiny animal worlds collections. Every page is free to download as a image.</p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Ready to start your coloring adventure? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 500+ free printable coloring pages</Link>, or explore our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> to find exactly what you are looking for.
+              Ready to start your coloring adventure? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 80+ free printable coloring pages</Link>, or explore our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> to find exactly what you are looking for.
             </p>
           </div>
 

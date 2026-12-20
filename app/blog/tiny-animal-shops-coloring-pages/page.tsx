@@ -89,9 +89,9 @@ export default function BlogPost() {
             </div>
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore More Free Coloring Pages</h2>
-            <p className="text-cocoa/75 leading-relaxed mb-4">Shops and marketplaces are just one delightful theme in our collection of over 500 free printable coloring pages. If you enjoy these charming business scenes, you will also love our bakery coloring pages, bookstore coloring pages, and coffee shop coloring pages. Every page is a free high-quality image download.</p>
+            <p className="text-cocoa/75 leading-relaxed mb-4">Shops and marketplaces are just one delightful theme in our collection of 80+ free printable coloring pages. If you enjoy these charming business scenes, you will also love our bakery coloring pages, bookstore coloring pages, and coffee shop coloring pages. Every page is a free high-quality image download.</p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Ready for a shopping spree? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 500+ free printable coloring pages</Link> or visit our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> for even more adorable animal scenes.
+              Ready for a shopping spree? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 80+ free printable coloring pages</Link> or visit our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link> for even more adorable animal scenes.
             </p>
           </div>
 

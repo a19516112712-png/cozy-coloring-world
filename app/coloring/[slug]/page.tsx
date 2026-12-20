@@ -189,7 +189,10 @@ export default async function ColoringDetailPage({ params }: Props) {
 
             {/* Title */}
             <h1 className="text-3xl sm:text-4xl font-bold text-cocoa mb-4 leading-tight">
-              {page.title} <span className="text-rose font-normal text-lg">— Free Printable Coloring Page</span>
+              {page.title}{" "}
+              <span className="text-rose font-normal text-lg">
+                {page.title.toLowerCase().includes("coloring page") ? "— Free Printable" : "— Free Printable Coloring Page"}
+              </span>
             </h1>
 
             {/* Intro description */}

@@ -60,6 +60,19 @@ const descriptionOverrides: Record<string, string> = {
   "11-cute-bunny-sitting-on-a-cabin-": "A cute bunny relaxes by a cozy woodland cabin on this free printable coloring page.",
   "12-animal-neighbors-visiting-each": "Three wildcat neighbors meet along a stepping-stone path lined with rustic cottages and garden bushes.",
   "13-tiny-mountain-village-bakery-s": "A charming wooden mountain village bakery with a striped awning, pastry display, smoking chimney, pine trees, and towering alpine peaks.",
+  "raccoon-pie-stand": "A cheerful raccoon baker displays freshly baked lattice fruit pies beneath a striped wooden village market awning on this free printable coloring page.",
+  "raccoon-jam-stand": "A cozy raccoon shopkeeper arranges rows of homemade berry jam jars and cloth-topped preserves at a rustic farmers market stand.",
+  "raccoon-reading-at-market-stal": "A relaxed raccoon sits quietly reading a storybook behind a cozy wooden village market stall surrounded by produce baskets.",
+  "raccoon-market-lantern-scene": "A warm evening village market glows with hanging paper lanterns while a friendly raccoon tends a charming outdoor stall.",
+  "raccoon-fruit-basket-display": "A smiling raccoon stacks woven baskets brimming with crisp apples, pears, and orchard fruit at a sunny farmers market table.",
+  "raccoon-farmers-market-picnic": "A happy raccoon enjoys a relaxing farmers market picnic spread with fresh pastries, fruit, and checkered blanket details.",
+  "raccoon-vegetable-garden-marke": "A diligent raccoon sells freshly harvested carrots, leafy greens, and garden vegetables at a charming wooden market booth.",
+  "raccoon-flower-cart": "A friendly raccoon tends a rolling wooden flower cart overflowing with fresh bouquets, blossoms, and leafy stems.",
+  "grand-raccoon-harvest-festival": "Woodland raccoons celebrate a bustling autumn harvest festival filled with bunting flags, produce stands, pumpkins, and village stalls.",
+  "raccoon-tea-stand": "A cozy raccoon pours warm cups of herbal tea beside a teapot and teacups at a peaceful village market tea stand.",
+  "raccoon-bakery-display": "A proud raccoon baker stands beside tiered trays of croissants, cupcakes, and crusty loaves in a charming bakery showcase.",
+  "raccoon-carrying-produce-baske": "A helpful raccoon carries a woven market basket filled with fresh farm produce along a cozy village path.",
+  "raccoon-bakery-booth": "A welcoming raccoon greets neighbors from an awning-covered outdoor bakery booth stocked with sweet breads and muffins.",
 };
 
 function normalizeTitle(page: ColoringPage) {

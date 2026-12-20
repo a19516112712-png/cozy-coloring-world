@@ -86,9 +86,9 @@ export default function BlogPost() {
             </div>
 
             <h2 className="text-2xl font-bold text-cocoa mt-10 mb-4">Explore More Free Coloring Pages</h2>
-            <p className="text-cocoa/75 leading-relaxed mb-4">Cozy interiors are just one soothing theme in our collection of over 500 free printable coloring pages. If you enjoy these relaxing scenes, explore our rainy day coloring pages, coffee shop coloring pages, and cottage kitchen coloring pages for even more cozy comfort. Every page is free to download and print.</p>
+            <p className="text-cocoa/75 leading-relaxed mb-4">Cozy interiors are just one soothing theme in our collection of 80+ free printable coloring pages. If you enjoy these relaxing scenes, explore our rainy day coloring pages, coffee shop coloring pages, and cottage kitchen coloring pages for even more cozy comfort. Every page is free to download and print.</p>
             <p className="text-cocoa/75 leading-relaxed mb-6">
-              Ready to curl up and color? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 500+ free printable coloring pages</Link> or find your perfect cozy scene in our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link>.
+              Ready to curl up and color? Browse our <Link prefetch={false} href="/coloring-pages" className="text-rose hover:underline">complete collection of 80+ free printable coloring pages</Link> or find your perfect cozy scene in our <Link prefetch={false} href="/categories" className="text-rose hover:underline">fifteen curated categories</Link>.
             </p>
           </div>
 
